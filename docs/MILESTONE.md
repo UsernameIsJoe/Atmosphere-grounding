@@ -4,6 +4,37 @@ Date: November 30, 2026
 
 Current navigation: [Overview](../README.md) · [Status](STATUS.md) · [Key experiments](EXPERIMENTS.md) · [Method](METHOD.md)
 
+## Start here: what this project is about
+
+Why does one street feel safe or lively while another feels boring or depressing? This project investigates whether a model can learn relationships between a place’s visible features and how people describe experiencing that place. The intended use is to predict a perception profile from visual information, without needing new reviews when making a prediction.
+
+Photographs show physical features, while reviews contain accounts of experience. They offer different, incomplete observations: a review may describe the whole visit, while a photograph shows one view. We therefore organize the data around a **local place**, such as a defined street segment or public space. The exact boundaries remain to be decided.
+
+### How the proposed system works
+
+1. **Describe the text.** Split each review into meaningful passages. Record which physical features each passage discusses, which perceptions it expresses, and how relevant it is to the place. Retain the original wording and context so interpretations can be checked.
+2. **Describe the images.** Measure visible features using the same descriptive categories as the text—for example, vegetation, buildings or people. These measurements are the proposed image attributes.
+3. **Build place profiles.** Combine the passages and images associated with each place into representative summaries. Preserve which features are associated with which perceptions, along with missing information and disagreement.
+4. **Learn across places.** Train a model to predict the review-derived perception profile from the visual profile. At prediction time, provide visual attributes and obtain predicted perceptions. A second candidate uses CLIP, an existing image–text model, to learn visual representations from image collections under the same place-level supervision.
+
+A **vector** here simply means a list of scores, one for each defined category. The descriptive categories say *what is present or discussed*; the perception categories say *how the place is perceived*. The provisional perception categories are **safe, lively, beautiful, wealthy, boring and depressing**. They are separate dimensions, rather than mutually exclusive labels. “Wealthy,” for example, refers to perceived appearance, not measured resident income.
+
+### Why the images and reviews do not need exact pairs
+
+An image and a review belong together because they concern the same place; we do not assume that a particular sentence describes a particular photograph. This is what **weak pairing** means. For example, reviews might discuss a tree-lined street across several visits, while its images show different portions of that street. Combining observations could provide a broader account than any one observation. Whether the collections actually share enough information to improve prediction must be tested.
+
+### What Place Pulse contributes—and what it cannot establish alone
+
+Place Pulse is a street-image dataset with coordinates and human judgments. Participants compared two displayed images on questions such as which looks safer. We propose to use its images, associate reviews with local places around their coordinates, and use its human comparisons as an external reference for evaluating predictions. Converting comparisons into suitable statistical targets requires a defined method; existing precedents make this a tractable methodological task.
+
+The central limitation is **the difference between judging an image and judging a place**. Place Pulse tells us how people perceived a displayed view. Our review profiles aim to summarize experiences of a broader place. Agreement with Place Pulse would support visual-perception prediction, but would not by itself prove that we have captured the place’s complete or enduring character. Reviews interpreted by a language model are also imperfect supervision, not human-verified emotion labels.
+
+### Where the project stands at this milestone
+
+Earlier experiments investigated review filtering, text interpretation, model-output stability and ways to summarize review passages. The Place Pulse release structure and rating provenance have also been checked. **The newly associated review–Place Pulse dataset and the complete prediction model have not yet been built or validated.** The attribute-based and CLIP-based routes remain candidates. The next research step is to construct a small, defensible place-linked dataset and test whether the proposed relationships hold on unseen places using independent human judgments.
+
+The rest of this milestone records the agreed direction, representation choices, evidence and unresolved decisions in greater detail.
+
 > **Release structure verified (November 30):** [Actual files, joins, human-vote score replay and methodological assessment](../evidence/placepulse/README.md). Place Pulse's place_id identifies a city; local site groups and review associations must be constructed. The checked score table is largely reproducible from exported human votes; direct human judgments, derived ratings and model-synthetic scores must remain distinct.
 
 **Status:** Current project direction, reconciled with prior discussions and repository records. The Place Pulse category choice is provisional ("for now"). This records the research direction. The separately linked Place Pulse release audit verifies data structure and rating provenance; no end-to-end perception model has been trained. Detailed implementation choices are deferred.
