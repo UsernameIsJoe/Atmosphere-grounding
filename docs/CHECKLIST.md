@@ -1,0 +1,46 @@
+# Project checklist
+
+Last updated: November 30, 2026. [Overview](../README.md) · [Milestone](MILESTONE.md) · [Status](STATUS.md) · [Key experiments](EXPERIMENTS.md).
+
+This is the working checklist for planning, recording decisions and tracking progress. A checked item means the specific activity named was completed—not that the whole component is validated. Earlier text tests used calm/inviting/safe; they do not establish performance on all six provisional Place Pulse dimensions.
+
+## Completed investigations and agreed direction
+
+- [x] Test LLM candidates for review-derived emotion judgments, including repeatability and response sensitivity. See experiments T04–T09 in the [experiment guide](EXPERIMENTS.md).
+- [x] Test embedding similarity as a segment-to-full-review representativeness score: 100 reviews / 379 segments. See T10. This is not an image-correspondence or location-relevance score; saved embeddings predate the subsequent segmentation fix.
+- [x] Adopt decision LLMs as the intended approach for judging the evidence vector. This is an approach decision, not a completed evidence-vector validation experiment.
+- [x] Replace the earlier E/T scheme with the evidence vector in the current method.
+- [x] Adopt location as the weak association and learning unit; exact image–review pairs are not required.
+- [x] Provisionally adopt safe, lively, beautiful, wealthy, boring and depressing as perception outputs.
+- [x] Audit the Place Pulse release structure and human-vote rating provenance. See [release audit](../evidence/placepulse/README.md).
+- [x] Retain explicit-attribute learning and place-supervised CLIP as candidates; neither is selected as the final primary route.
+
+## Remaining work
+
+| ID | Work item | Current state / completion criterion |
+|---|---|---|
+| L1 | Define “location” | Open: choose spatial unit, radius or boundaries, image grouping and review-bearing-place association rules. Check coverage, shared spatial meaning, overlapping groups and repeated establishments. |
+| D1 | Construct a small Place Pulse–review cohort | Open: resolve permitted acquisition/reuse; record coordinates, place identities, dates and provenance; measure usable review/image yield and inspect association quality. Depends on L1. |
+| T1 | Finalize emotion-vector extraction | Candidates tested; settle model, six-category definitions, prompting, score meaning and missingness. Validate against independent human judgments. |
+| T2 | Finalize relevance/representativeness scoring | Embeddings tested; choose weighting role and handling of length, position and self-match. Rerun saved scores after the segmentation repair before claiming updated results. |
+| T3 | Define and validate evidence-vector judgments | Decision-LLM approach chosen; define shared categories, multi-category assignments, prompts and scoring. Audit category judgments on human-checked examples. |
+| I1 | Define image attribute vectors | Open: align category meanings with T3; specify measurements, extractors, scales, missingness and checks against visible content. Matching names alone does not make text and image scores comparable. |
+| A1 | Define representative text profiles | Open: aggregate segments/reviews while retaining evidence–emotion relationships, disagreement and coverage. Specify how relevance weights enter and how review/segment counts affect contribution. |
+| A2 | Define representative image profiles | Open: aggregate attributes or learned representations; specify handling of repeated views, variation, sparse coverage and missing attributes. |
+| P1 | Define Place Pulse statistical targets | Open: choose direct pairwise use or statistically derived ratings; handle ties, sparse votes, uncertainty, malformed rows and export discrepancies. Preserve human-label provenance. |
+| V1 | Define independent evaluation | Open: distinguish image-level perception evaluation from place-level claims. Set geographic/place splits and prevent shared reviews, sites or nearby correlated observations leaking across splits. |
+| M1 | Train a small end-to-end baseline | Not started: use a fixed cohort and protocol, simple baselines, and shuffled-association controls to test whether correct place associations add useful information. |
+| M2 | Compare learning routes | Not started: compare explicit attributes and place-supervised CLIP on compatible data/targets and independent human evaluation; select primary/secondary roles from results. |
+
+## Next dependency
+
+**Start with L1: define and inspect the location unit.** It determines which reviews and images belong together and what their representative profiles should summarize. Category definitions and statistical-target design can proceed alongside it. No radius or aggregation method is selected by this checklist.
+
+## Working notes
+
+Add notes under the relevant ID so decisions remain traceable. Link supporting protocols, reports and results rather than overwriting earlier findings. When an item is completed, record the decision, evidence and remaining limitations here, then reconcile the status/method pages. Keep archived experiment files unchanged.
+
+| Date | Item | Note / decision | Evidence / next action |
+|---|---|---|---|
+| 2026-11-30 | T3 | Researcher confirmed decision LLMs as the evidence-vector approach. | Define categories and validate judgments; existing emotion-model tests are not evidence-vector validation. |
+| 2026-11-30 | L1 | Researcher identified location boundaries/radius as an unresolved dependency after adopting Place Pulse imagery. | Compare candidate spatial units on real association quality and data coverage; no radius chosen. |

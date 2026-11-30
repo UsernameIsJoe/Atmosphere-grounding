@@ -1,6 +1,6 @@
 # Current status
 
-As of November 30, 2026. [Overview](../README.md) · [Milestone](MILESTONE.md) · [Key experiments](EXPERIMENTS.md).
+As of November 30, 2026. [Overview](../README.md) · [Milestone](MILESTONE.md) · [Key experiments](EXPERIMENTS.md) · [Working checklist](CHECKLIST.md).
 
 ## Agreed direction
 

@@ -23,6 +23,7 @@ Both keep supervision at place level. Neither requires manufacturing individual 
 |---|---|
 | The agreed direction and its boundaries | [Milestone](docs/MILESTONE.md) |
 | What exists, what was decided, and what is still open | [Current status](docs/STATUS.md) |
+| Working tasks, decisions and updateable notes | [Project checklist](docs/CHECKLIST.md) |
 | Representations, supervision and evaluation | [Method](docs/METHOD.md) |
 | Which tests matter and why earlier approaches changed | [Key experiments and past attempts](docs/EXPERIMENTS.md) |
 | Original figures, reports and result data | [Evidence guide](evidence/README.md) |
