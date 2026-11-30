@@ -36,6 +36,8 @@ This is the working checklist for planning, recording decisions and tracking pro
 
 **Start with L1: define and inspect the location unit.** It determines which reviews and images belong together and what their representative profiles should summarize. Category definitions and statistical-target design can proceed alongside it. No radius or aggregation method is selected by this checklist.
 
+Location-definition proposals and references: [adaptive grouping discussion](LOCATION_GROUPING.md). L1 remains open.
+
 ## Working notes
 
 Add notes under the relevant ID so decisions remain traceable. Link supporting protocols, reports and results rather than overwriting earlier findings. When an item is completed, record the decision, evidence and remaining limitations here, then reconcile the status/method pages. Keep archived experiment files unchanged.
@@ -44,3 +46,4 @@ Add notes under the relevant ID so decisions remain traceable. Link supporting p
 |---|---|---|---|
 | 2026-11-30 | T3 | Researcher confirmed decision LLMs as the evidence-vector approach. | Define categories and validate judgments; existing emotion-model tests are not evidence-vector validation. |
 | 2026-11-30 | L1 | Researcher identified location boundaries/radius as an unresolved dependency after adopting Place Pulse imagery. | Compare candidate spatial units on real association quality and data coverage; no radius chosen. |
+| 2026-11-30 | L1 | Discussed initial spatial neighbourhoods refined by descriptive vector similarity, possibly with overlap; no radius or algorithm adopted. | [Discussion and references](LOCATION_GROUPING.md): seeded region growing, SKATER and Max-p; compare with fixed-distance grouping. |

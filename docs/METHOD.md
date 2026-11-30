@@ -2,6 +2,8 @@
 
 [Overview](../README.md) · [Milestone](MILESTONE.md) · [Current status](STATUS.md).
 
+See the [location-grouping discussion and references](LOCATION_GROUPING.md) for the adaptive spatial-boundary proposal and algorithm candidates. No grouping method or radius is selected.
+
 ## Unit and representations
 
 The location is the association and learning unit. It contains review segments and available images. These collections need shared spatial meaning, without requiring every segment to match a particular photograph.
