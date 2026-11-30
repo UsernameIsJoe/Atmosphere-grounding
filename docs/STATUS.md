@@ -14,7 +14,7 @@ As of November 30, 2026. [Overview](../README.md) Â· [Milestone](MILESTONE.md) Â
 | Learning routes | Explicit attributes and CLIP with place-level supervision remain candidates; no final primary model selected |
 | Human reference | Place Pulse comparisons, or statistical ratings traced to human votes; image-conditioned judgments do not automatically establish full place-level validity |
 
-Evidence/attribute categories describe what is visible or discussed. They are different from the six perception outputs. E/T provenance describes how text supports an interpretation and is another separate field.
+Evidence/attribute categories describe what is visible or discussed. They are different from the six perception outputs. The evidence vector replaces the earlier E/T scheme; E/T is historical and is not part of the current representation.
 
 ## What exists
 
@@ -23,7 +23,7 @@ Evidence/attribute categories describe what is visible or discussed. They are di
 | Original review corpus | 214 real review records across 43 places, with provenance records in the archive | Earlier pilot corpus; not a newly matched Place Pulse dataset |
 | Segmentation | Source-offset-preserving clause segmentation; abbreviation/name fix is in the preserved code | The saved embedding results predate that fix; no corrected-score rerun is claimed |
 | Review eligibility | Version-controlled v0.4 / Qwen3:8B accepted pilot baseline and 36-review regression audit | Known private-event false positives and evidence-selection errors remain; not independently validated accuracy |
-| Directional extraction | v0.5 codebook/prompt pilot on 12 targets; supporting/opposing claims and E/T metadata retained | Reused development cases; stable and exact quotes can still support incorrect interpretations |
+| Directional extraction | v0.5 codebook/prompt pilot on 12 targets; supporting/opposing claims tested; superseded E/T annotations preserved only in the archive | Reused development cases; stable and exact quotes can still support incorrect interpretations |
 | Native probabilities | Repeatability, mapping, cache, response format, logits and softening experiments completed | Native preference is not emotion intensity; calibration and downstream soft-target benefit remain unproven |
 | Decision-model candidates | Mammoth-1, Karpo 31B, GLiDE 27B, PPLX-Decider v1.2 and Gemma4 31B BF16 retained | Probability side study paused; no final ranking or probability-weight rule adopted |
 | Representativeness | 100-review / 379-segment embedding diagnostic; Qwen provisional main, MPNet robustness check | Length, position and self-match effects; no human gold representativeness benchmark |

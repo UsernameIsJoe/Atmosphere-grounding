@@ -8,10 +8,12 @@ The location is the association and learning unit. It contains review segments a
 
 | Unit | Information to retain |
 |---|---|
-| Segment | Original span/context; evidence-category vector; perception vector; relevance/representativeness; eligibility, missingness and provenance |
+| Segment | Original span/context; evidence-category vector; perception vector; relevance/representativeness; eligibility, missingness and source traceability |
 | Review | Membership of its segments, so segmentation does not create extra independent reviewers |
 | Image | Descriptive attributes and their scene context; optionally a learned visual representation |
 | Place | Representative profiles of its text and image collections, with evidence–emotion associations, coverage and disagreement retained |
+
+The evidence-category vector replaces the earlier E/T representation. E/T is not an additional annotation axis or training requirement in the current method. Source traceability means retaining the original review, passage and offsets so an interpretation can be checked.
 
 The evidence/attribute catalogue organizes the relationship between modalities. Its entries are not the six perception dimensions, confidence scores or causal contributions. Matching category names does not make text mention scores and visible measurements numerically interchangeable.
 

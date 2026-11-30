@@ -67,7 +67,7 @@ The **evidence/attribute dimensions** and the **emotion dimensions** have differ
 
 The shared catalogue aligns category meanings between text evidence and image attributes. Exact numerical comparability, score scales, profile construction, aggregation, weighting and training objectives remain unspecified.
 
-Existing E/T provenance describes how an emotional judgment is supported; it remains distinct from the evidence-type vector. Category membership, target eligibility, relevance and visual correspondence also remain separate fields. The prior service/waitress exclusion is not reopened by this milestone.
+The evidence-type/category vector replaces the earlier E/T scheme. E/T is a superseded representation, not an additional field in the current method. Category membership, target eligibility, relevance and visual correspondence remain separate concerns. The prior service/waitress exclusion is not reopened by this milestone.
 
 ## 3. What changes with Place Pulse
 
