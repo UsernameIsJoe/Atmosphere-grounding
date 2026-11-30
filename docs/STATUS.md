@@ -1,0 +1,56 @@
+# Current status
+
+As of November 30, 2026. [Overview](../README.md) · [Milestone](MILESTONE.md) · [Key experiments](EXPERIMENTS.md).
+
+## Agreed direction
+
+| Decision | Current meaning |
+|---|---|
+| Base unit | A local place containing collections of review segments and images |
+| Pairing | Weak association through place identity; exact segment–photo pairs are optional refinements |
+| Text representation | Evidence-category vector, emotion vector, relevance/representativeness information and source context |
+| Image representation | Descriptive visual attributes organized through a shared evidence/attribute catalogue |
+| Provisional perception outputs | Safe, lively, beautiful, wealthy, boring and depressing |
+| Learning routes | Explicit attributes and CLIP with place-level supervision remain candidates; no final primary model selected |
+| Human reference | Place Pulse comparisons, or statistical ratings traced to human votes; image-conditioned judgments do not automatically establish full place-level validity |
+
+Evidence/attribute categories describe what is visible or discussed. They are different from the six perception outputs. E/T provenance describes how text supports an interpretation and is another separate field.
+
+## What exists
+
+| Workstream | Verified state | Limits |
+|---|---|---|
+| Original review corpus | 214 real review records across 43 places, with provenance records in the archive | Earlier pilot corpus; not a newly matched Place Pulse dataset |
+| Segmentation | Source-offset-preserving clause segmentation; abbreviation/name fix is in the preserved code | The saved embedding results predate that fix; no corrected-score rerun is claimed |
+| Review eligibility | Version-controlled v0.4 / Qwen3:8B accepted pilot baseline and 36-review regression audit | Known private-event false positives and evidence-selection errors remain; not independently validated accuracy |
+| Directional extraction | v0.5 codebook/prompt pilot on 12 targets; supporting/opposing claims and E/T metadata retained | Reused development cases; stable and exact quotes can still support incorrect interpretations |
+| Native probabilities | Repeatability, mapping, cache, response format, logits and softening experiments completed | Native preference is not emotion intensity; calibration and downstream soft-target benefit remain unproven |
+| Decision-model candidates | Mammoth-1, Karpo 31B, GLiDE 27B, PPLX-Decider v1.2 and Gemma4 31B BF16 retained | Probability side study paused; no final ranking or probability-weight rule adopted |
+| Representativeness | 100-review / 379-segment embedding diagnostic; Qwen provisional main, MPNet robustness check | Length, position and self-match effects; no human gold representativeness benchmark |
+| Place Pulse | Actual archive tables, joins, image census and one-category human-vote replay verified | Local site groups, review crosswalk and a cleaned benchmark still need construction |
+| Older visual tooling | Existing image-feature ontology, extractors and fixture CLI preserved in the archive | Implements an earlier design; not an operational implementation of the November 30 method |
+
+The eligibility gate's **v0.4** and directional extractor's **v0.5** are separate components. They are not competing version numbers for one pipeline. The gate's current config is the authority for the preserved pilot settings.
+
+## What has not been demonstrated
+
+- A usable new cohort of local sites with Place Pulse images and associated reviews.
+- Six-category text extraction and aggregation operating as one validated pipeline.
+- An adopted shared evidence/attribute catalogue with measured cross-modal compatibility.
+- A trained attribute-based or CLIP-based place perception predictor.
+- Better predictions from native probabilities or representativeness weights.
+- Temporal/viewpoint stability, calibrated absolute emotion intensity, or causal attribute effects.
+
+## Next decisions
+
+1. Define the local spatial unit and measure the yield/quality of its review and image associations; resolve permitted data acquisition and reuse.
+2. Specify the six perception definitions and human-comparison processing, retaining missingness, uncertainty and ties.
+3. Specify representative text/image profiles and the role of the shared evidence catalogue.
+4. Run a small end-to-end place-level baseline with independent human evaluation and within-city shuffled-association controls.
+5. Compare explicit attributes with the retained CLIP route before selecting a primary architecture.
+
+The exact model, aggregation, loss and split design remain to be specified. These are next decisions, not completed experiments.
+
+## Evidence and code authority
+
+Use the [experiment guide](EXPERIMENTS.md) for the important evidence and its limitations. The [full preserved implementation](../archive/pre_milestone_2026-11-30/README.md) is a historical reproduction environment. Earlier documents that call a model or stage “current” describe their date; the milestone and this page govern the current conceptual scope.

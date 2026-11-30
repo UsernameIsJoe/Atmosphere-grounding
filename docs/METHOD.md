@@ -1,0 +1,53 @@
+# Method and research assumptions
+
+[Overview](../README.md) · [Milestone](MILESTONE.md) · [Current status](STATUS.md).
+
+## Unit and representations
+
+The location is the association and learning unit. It contains review segments and available images. These collections need shared spatial meaning, without requiring every segment to match a particular photograph.
+
+| Unit | Information to retain |
+|---|---|
+| Segment | Original span/context; evidence-category vector; perception vector; relevance/representativeness; eligibility, missingness and provenance |
+| Review | Membership of its segments, so segmentation does not create extra independent reviewers |
+| Image | Descriptive attributes and their scene context; optionally a learned visual representation |
+| Place | Representative profiles of its text and image collections, with evidence–emotion associations, coverage and disagreement retained |
+
+The evidence/attribute catalogue organizes the relationship between modalities. Its entries are not the six perception dimensions, confidence scores or causal contributions. Matching category names does not make text mention scores and visible measurements numerically interchangeable.
+
+Representative profiles need not be one undifferentiated mean. The earlier category-conditioned profile proposal remains relevant, but exact weights, pooling and targets are unselected. Unmentioned perceptions stay missing; out-of-scope service appraisal can retain people metadata while contributing zero eligibility.
+
+## Candidate learning routes
+
+| Route | Place-level learning | Inference implications |
+|---|---|---|
+| Explicit attributes | Predict review-grounded perception from aggregated measured image attributes, preserving the evidence-category structure in supervision | Can support the intended attribute-vector → perception interface |
+| CLIP image encoder | Encode available images, aggregate at place level, predict perception, and optionally update the encoder through the place-level loss | Operates on learned image representations; does not automatically preserve an explicit attribute-vector interface |
+
+CLIP is retained as a potential secondary training aid or primary route if comparisons support it. No hybrid mechanism is selected. The retained proposal does not assign the full place target to every individual image and does not require strong image–review pairs.
+
+If attributes are computed beforehand and fixed, training an attribute→perception model does not update CLIP. A trainable visual component would be needed. Place-level supervision also does not guarantee that every view contributes meaningfully or that individual-image predictions are valid.
+
+## Role of Place Pulse
+
+The six provisional outputs are safe, lively, beautiful, wealthy, boring and depressing. Treat them as separate perception dimensions. Human comparisons can be processed into statistical scores with uncertainty, or used directly for ranking-based learning/evaluation; precedents exist for both. The choice is not frozen.
+
+The release's location IDs refer to street-view samples, and its place IDs refer to cities. Neither gives the intended local review/image grouping automatically. That grouping and a review crosswalk must be built. See the [verified release structure](../evidence/placepulse/README.md).
+
+Human comparisons, human-vote-derived statistical ratings and model-synthetic scores have different evidential roles. The independent evaluation reference must be traced to actual human judgments.
+
+## What the experiments must establish
+
+1. The constructed place collections share enough relevant information for cross-modal learning.
+2. Genuine place associations and evidence categories add information beyond simple baselines and shuffled controls.
+3. Review-supervised predictions transfer to independent human perceptions on unseen locations/images.
+4. Any claimed individual-image prediction is evaluated separately from predicting a place collection.
+5. Any claim of stability across views/time is measured rather than inferred from aggregation alone.
+
+Prevent the same local place, reused review-bearing establishment, duplicate coordinates or nearby correlated observations from appearing across evaluation splits. Use a city holdout when claiming geographic transfer. Do not interpret accuracy against the text pipeline as independent human validation.
+
+## Scope of the contribution
+
+The proposed contribution is learning visual perception from review-grounded place profiles through a shared evidence/attribute structure. Learning from weak collections has existing precedents. The combination and its usefulness in this setting remain research questions.
+
+The project does not currently establish calibrated absolute emotion intensity or causal design effects. Existing pilots support component choices and expose failure modes; they do not validate the complete system.

@@ -1,0 +1,83 @@
+{
+  "verified_date": "2026-11-30",
+  "source_commit": "b58221adefb5f8383ff95fcf9646c8e119fb0088",
+  "preservation": {
+    "original_files_checked": 727,
+    "original_bytes": 39174584,
+    "sha256_and_size_all_match": true,
+    "unchanged_promoted_copies": 8,
+    "source_git_tree": "753499bc024911354a21ddfe75c024e345bb5b72",
+    "archived_git_tree": "753499bc024911354a21ddfe75c024e345bb5b72",
+    "archived_git_tree_equals_original_root": true
+  },
+  "offline_legacy_suite": {
+    "command": "python -m pytest -q",
+    "before_cleanup_working_directory": "original repository root",
+    "after_cleanup_working_directory": "archive/pre_milestone_2026-11-30",
+    "before": {
+      "passed": 183,
+      "failed": 5
+    },
+    "after": {
+      "passed": 183,
+      "failed": 5
+    },
+    "same_failure_ids_before_and_after": true,
+    "failure_ids": [
+      "tests/test_stage1a_absa_real_sentence_pipeline.py::test_existing_20_reviews_are_preserved_verbatim",
+      "tests/test_stage1a_absa_real_sentence_pipeline.py::test_sentence_segments_do_not_overlap",
+      "tests/test_stage1a_absa_real_sentence_pipeline.py::test_original_dataset_contains_no_generated_samples",
+      "tests/test_stage1a_gate_20261112_archive.py::test_canonical_frozen_segments_match_original_run",
+      "tests/test_stage1a_gate_20261112_archive.py::test_all_123_audit_rows_align_with_real_source_segments"
+    ],
+    "failure_causes": {
+      "missing_spacy": 3,
+      "frozen_2026_11_12_segment_expectations_precede_abbreviation_fix": 2
+    },
+    "abbreviation_and_source_offset_regressions": "Passed within the full suite",
+    "fixture_pipeline_tests": "Passed within the full suite",
+    "environment_note": "pytest 8.4.2; primary runtime dependencies plus isolated scratch dependency target; spaCy absent. No model inference, external collection, or paid compute."
+  },
+  "promoted_placepulse_helper": {
+    "command": "python tools/placepulse/audit_release.py /path/to/extracted/release --replay-wealthy",
+    "shared_saved_metrics_match": {
+      "tables": true,
+      "locations": true,
+      "wealthy_replay": true
+    },
+    "table_counts": {
+      "locations": 111390,
+      "scores": 668340,
+      "votes": 1555561
+    },
+    "wealthy_replay": {
+      "study_id": "50f62cb7a84ea7c5fdd2e458",
+      "human_vote_rows_replayed": 174089,
+      "rating_rows_compared": 111390,
+      "score_matches_1e_6": 110021,
+      "std_matches_1e_6": 110019,
+      "positive_vote_rating_rows": 107845,
+      "positive_vote_score_matches_1e_6": 106476,
+      "median_score_abs_error": 2.3248958314070478e-11,
+      "max_score_abs_error": 10.12472937280517
+    },
+    "scope_note": "Compares metrics emitted by the helper against the saved audit. The saved image census, additional location schema fields and per-image replay examples are outside this helper rerun."
+  },
+  "scope": "Repository preservation, current navigation, syntax and offline behavior only. This does not measure perception-model accuracy.",
+  "current_repository_checks": {
+    "original_files_preserved": 727,
+    "unchanged_promoted_copies": 8,
+    "current_documents": 11,
+    "local_links_checked": 113,
+    "current_python_files_parsed": 3,
+    "failures": []
+  },
+  "whitespace_check": {
+    "edited_current_files_pass": true,
+    "inherited_whitespace_preserved": [
+      "archive/pre_milestone_2026-11-30/README.md",
+      "tools/placepulse/trueskill_original.py"
+    ],
+    "note": "Existing Markdown hard-break spaces and original rating-code whitespace remain byte-for-byte unchanged."
+  }
+}
