@@ -2,6 +2,8 @@
 
 Date: November 30, 2026
 
+> **Release structure verified (November 30):** [Actual files, joins, human-vote score replay and methodological assessment](../research_audit/placepulse_release_verification_2026-11-30/README.md). Place Pulse's place_id identifies a city; local site groups and review associations must be constructed. The checked score table is largely reproducible from exported human votes; direct human judgments, derived ratings and model-synthetic scores must remain distinct.
+
 **Status:** Researcher's current conceptual direction, reconciled with prior discussions and repository records. The Place Pulse category choice is provisional ("for now"). This records a research milestone; it reports no newly executed data collection, inference, training or validation. Detailed implementation choices are deferred.
 
 ## 1. The conclusion being recorded
@@ -70,7 +72,7 @@ Place Pulse offers an external human reference for investigating whether the lea
 
 This milestone identifies that gap; it does not resolve it by assuming that one image label represents every view, every review or the location as a whole.
 
-Place Pulse's original observations are human pairwise comparisons. Any continuous image scores are derived representations of those judgments. Review-extracted emotion scores remain weak supervision; human authorship of a review does not turn an LLM's interpretation into a human emotion annotation.
+Place Pulse's original observations are human pairwise comparisons. Continuous scores must be traced to their actual inputs: the checked release's ratings are largely reproducible from human votes, while the paper also describes model-generated synthetic rankings. These are different sources of labels. The [release verification](../research_audit/placepulse_release_verification_2026-11-30/README.md#4-human-votes-estimated-ratings-and-synthetic-predictions) records the provenance check, sparse coverage and remaining export discrepancies. Review-extracted emotion scores remain weak supervision; human authorship of a review does not turn an LLM's interpretation into a human emotion annotation.
 
 The role of Place Pulse judgments in training, model selection and final testing, along with any aggregation of image judgments, remains to be specified.
 

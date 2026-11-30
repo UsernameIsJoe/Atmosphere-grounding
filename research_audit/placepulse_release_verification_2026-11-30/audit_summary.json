@@ -1,0 +1,238 @@
+{
+  "verified_date": "2026-11-30",
+  "source_page": "https://centerforcollectivelearning.org/urbanperception",
+  "archive_url": "https://www.dropbox.com/s/grzoiwsaeqrmc1l/place-pulse-2.0.zip?dl=0",
+  "archive_bytes": 2640932754,
+  "tables": {
+    "location_rows": 111390,
+    "score_rows": 668340,
+    "score_unique_study_location_keys": 668340,
+    "vote_rows": 1555561,
+    "self_pairs": 0,
+    "votes_with_unknown_location_id": 2,
+    "categories": [
+      {
+        "study_id": "50a68a51fdc9f05596000002",
+        "question": "safer",
+        "legacy_study_name": "safer_multicity",
+        "study_reported_num_votes": 511037,
+        "actual_vote_rows": 506165,
+        "choices": {
+          "left": 217781,
+          "right": 225271,
+          "equal": 63113
+        },
+        "score_rows": 111390,
+        "score_rows_with_zero_votes": 1,
+        "median_num_votes_all_scores": 9,
+        "median_num_votes_nonzero_scores": 9,
+        "max_num_votes": 87,
+        "score_rows_where_num_votes_matches_raw_endpoint_count": 102449,
+        "invalid_choice_rows": 0
+      },
+      {
+        "study_id": "50f62c41a84ea7c5fdd2e454",
+        "question": "livelier",
+        "legacy_study_name": "livelier_multicity",
+        "study_reported_num_votes": 367476,
+        "actual_vote_rows": 363692,
+        "choices": {
+          "left": 156783,
+          "right": 164020,
+          "equal": 42874
+        },
+        "score_rows": 111390,
+        "score_rows_with_zero_votes": 41,
+        "median_num_votes_all_scores": 6,
+        "median_num_votes_nonzero_scores": 6,
+        "max_num_votes": 397,
+        "score_rows_where_num_votes_matches_raw_endpoint_count": 104927,
+        "invalid_choice_rows": 15
+      },
+      {
+        "study_id": "50f62c68a84ea7c5fdd2e456",
+        "question": "more boring",
+        "legacy_study_name": "cleaner_multicity",
+        "study_reported_num_votes": 144068,
+        "actual_vote_rows": 143610,
+        "choices": {
+          "left": 60044,
+          "right": 60409,
+          "equal": 23154
+        },
+        "score_rows": 111390,
+        "score_rows_with_zero_votes": 4963,
+        "median_num_votes_all_scores": 2,
+        "median_num_votes_nonzero_scores": 2,
+        "max_num_votes": 30,
+        "score_rows_where_num_votes_matches_raw_endpoint_count": 110504,
+        "invalid_choice_rows": 3
+      },
+      {
+        "study_id": "50f62cb7a84ea7c5fdd2e458",
+        "question": "wealthier",
+        "legacy_study_name": "wealthy_multicity",
+        "study_reported_num_votes": 174784,
+        "actual_vote_rows": 174089,
+        "choices": {
+          "left": 74112,
+          "right": 76490,
+          "equal": 23487
+        },
+        "score_rows": 111390,
+        "score_rows_with_zero_votes": 3545,
+        "median_num_votes_all_scores": 3,
+        "median_num_votes_nonzero_scores": 3,
+        "max_num_votes": 51,
+        "score_rows_where_num_votes_matches_raw_endpoint_count": 110041,
+        "invalid_choice_rows": 0
+      },
+      {
+        "study_id": "50f62ccfa84ea7c5fdd2e459",
+        "question": "more depressing",
+        "legacy_study_name": "depressing_multicity",
+        "study_reported_num_votes": 149361,
+        "actual_vote_rows": 148902,
+        "choices": {
+          "left": 61979,
+          "right": 63051,
+          "equal": 23867
+        },
+        "score_rows": 111390,
+        "score_rows_with_zero_votes": 5842,
+        "median_num_votes_all_scores": 2,
+        "median_num_votes_nonzero_scores": 2,
+        "max_num_votes": 48,
+        "score_rows_where_num_votes_matches_raw_endpoint_count": 110478,
+        "invalid_choice_rows": 5
+      },
+      {
+        "study_id": "5217c351ad93a7d3e7b07a64",
+        "question": "more beautiful",
+        "legacy_study_name": "more beautiful",
+        "study_reported_num_votes": 220656,
+        "actual_vote_rows": 219103,
+        "choices": {
+          "left": 93479,
+          "right": 97127,
+          "equal": 28497
+        },
+        "score_rows": 111390,
+        "score_rows_with_zero_votes": 609,
+        "median_num_votes_all_scores": 4,
+        "median_num_votes_nonzero_scores": 4,
+        "max_num_votes": 49,
+        "score_rows_where_num_votes_matches_raw_endpoint_count": 108362,
+        "invalid_choice_rows": 0
+      }
+    ],
+    "invalid_choice_rows_total": 23,
+    "zero_vote_score_rows_total": 15001
+  },
+  "locations": {
+    "location_rows": 111390,
+    "unique_location_ids": 111390,
+    "unique_coordinate_pairs": 108820,
+    "duplicate_coordinate_groups": 2471,
+    "max_records_per_coordinate": 4,
+    "distinct_place_ids": 56,
+    "heading_counts": {
+      "0": 111390
+    },
+    "pitch_counts": {
+      "0": 111390
+    },
+    "types": {
+      "gsv": 111390
+    },
+    "schema": [
+      "_id",
+      "heading",
+      "loc.0",
+      "loc.1",
+      "owner",
+      "pitch",
+      "place_id",
+      "type",
+      "votes"
+    ]
+  },
+  "image_census": {
+    "real_image_files": 110988,
+    "unique_image_location_ids": 110988,
+    "metadata_location_rows": 111390,
+    "metadata_locations_missing_image": 402,
+    "images_without_location_metadata": 0,
+    "unique_image_coordinates": 108438,
+    "image_coordinate_groups_with_multiple_records": 2455,
+    "maximum_image_records_same_coordinate": 4,
+    "image_location_coordinate_mismatches": 0,
+    "note": "Multiple records at one coordinate do not establish distinct directional views. No image pixel-level or capture-time audit was performed."
+  },
+  "wealthy_replay": {
+    "study_id": "50f62cb7a84ea7c5fdd2e458",
+    "human_vote_rows_replayed": 174089,
+    "rating_rows_compared": 111390,
+    "score_matches_1e_6": 110021,
+    "std_matches_1e_6": 110019,
+    "median_score_abs_error": 2.3248958314070478e-11,
+    "max_score_abs_error": 10.12472937280517,
+    "examples": [
+      {
+        "location_id": "5185d46bfdc9f03fd50013d5",
+        "num_votes": 5,
+        "stored_score": 36.5027022794,
+        "replayed_human_vote_score": 34.051778868200266,
+        "absolute_error": 2.4509234111997316
+      },
+      {
+        "location_id": "513cbed8fdc9f035870011fe",
+        "num_votes": 2,
+        "stored_score": 32.7623422174,
+        "replayed_human_vote_score": 32.762342217391634,
+        "absolute_error": 8.363087999896379e-12
+      },
+      {
+        "location_id": "50f5ed6afdc9f065f0008d58",
+        "num_votes": 2,
+        "stored_score": 33.3234992829,
+        "replayed_human_vote_score": 33.32349928291725,
+        "absolute_error": 1.724487219689763e-11
+      },
+      {
+        "location_id": "50f563b4fdc9f065f0005dd6",
+        "num_votes": 3,
+        "stored_score": 26.8901800534,
+        "replayed_human_vote_score": 26.89018005338836,
+        "absolute_error": 1.1642242725429242e-11
+      },
+      {
+        "location_id": "5140d940fdc9f04926003b82",
+        "num_votes": 1,
+        "stored_score": 18.7999084866,
+        "replayed_human_vote_score": 18.799908486569855,
+        "absolute_error": 3.014477556462225e-11
+      }
+    ],
+    "seconds": 8.146002769470215,
+    "note": "Replayed exported row order using original platform TrueSkill implementation and its published defaults. Exact agreement is assessed; mismatches alone would not establish synthetic provenance.",
+    "positive_vote_rating_rows": 107845,
+    "positive_vote_score_matches_1e_6": 106476
+  },
+  "metadata_files": [
+    {
+      "file": "qscores.tsv",
+      "uncompressed_bytes": 86550323,
+      "compressed_bytes": 20478576,
+      "sha256": "6aa6ffc4b7888a6af4883bbf2abb0aa5d6ad03b458b49209fbaf850e4cdcb40d",
+      "seconds": 13.14
+    },
+    {
+      "file": "votes.tsv",
+      "uncompressed_bytes": 257549073,
+      "compressed_bytes": 47381296,
+      "sha256": "54b24e057dd6653391fbdbe4a03983bfd1479a84569bed3f17820c0ba0c1e5fd",
+      "seconds": 12.48
+    }
+  ]
+}
