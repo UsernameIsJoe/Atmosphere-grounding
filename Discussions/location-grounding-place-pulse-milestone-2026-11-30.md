@@ -12,9 +12,11 @@ Use **location as the base unit** to learn how descriptive visual attributes rel
 
 The intended representation brings together multiple observations of a location across descriptions, views and potentially times. The aim is a representative account of the location's perceived character. Whether the resulting representation is stable across time or viewpoints remains an empirical question.
 
-The intended prediction route is:
+The explicit-attribute candidate prediction route is:
 
 **Input attribute vector → learned model → emotion/perception vector.**
+
+The researcher also retained a CLIP image-encoder route as a candidate secondary training aid or potential primary approach, depending on comparative results; see Section 8.
 
 Images supply the descriptive attributes. Reviews supply emotional supervision during learning; new reviews are not required for the intended prediction route.
 
@@ -92,3 +94,22 @@ The current milestone develops the established location-based design by adding a
 The researcher explicitly deferred details. No final choice is recorded here for location boundaries, temporal handling, review association, shared catalogue, extractors, score meanings, representativeness weighting, pooling, matching, model architecture, training loss or evaluation protocol. Data access, image provenance and permitted reuse also remain implementation questions.
 
 The milestone fixes the conceptual direction and keeps the location-versus-image validation issue visible for the next discussion.
+
+## 8. Retained candidate: CLIP with place-level supervision
+
+**Researcher decision:** Keep the CLIP idea for later investigation. It may serve as a secondary training aid, or become the primary approach if it performs better. No final architecture or combination method is selected.
+
+| Candidate route | Representation | Current role |
+|---|---|---|
+| Explicit attributes | Measured image attributes aggregated into a place profile, followed by emotion prediction | Existing interpretable candidate |
+| CLIP image encoder | Image representations aggregated at place level, followed by emotion prediction | Retained candidate secondary aid or potential primary approach |
+
+The researcher's concern about strong pairs is twofold: producing reliable review–image correspondences would require a difficult additional pipeline, and supervision tied to individual observations would not directly express the desired collective place target.
+
+The retained CLIP proposal therefore uses **place-level supervision**: encode the available images of a place, aggregate their representations, predict the place emotion profile and compare that prediction with the review-derived place target. That loss could optionally update the image encoder as well as the aggregation and prediction components. This is a proposed architecture, not an executed experiment.
+
+This route does not require creating individual image–review pairs or assigning the full place emotion profile as the label for every image. Individual images remain inputs; supervision is attached to their collection. It does not automatically ensure that every view contributes equally or establish valid individual-image scores.
+
+CLIP tuning is not an automatic addition to a pipeline of precomputed fixed attribute vectors: it requires a trainable visual component. A learned CLIP representation also does not automatically preserve the explicit attribute route's interpretable dimensions or attribute-vector input interface.
+
+Keep both candidates within the location-based research framework. The choice of a secondary training mechanism, hybrid design or primary route remains contingent on meaningful comparisons using compatible data, targets and independent human evaluation. No new training, prompt change or production configuration change is adopted by this record.
