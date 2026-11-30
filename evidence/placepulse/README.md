@@ -156,3 +156,7 @@ The replay requires numpy and scipy. The original execution used Python's standa
 Image-count verification used the ZIP directory and filename/location joins, excluding __MACOSX. No capture-date, panorama-identity or image-content verification was performed. The raw vote and score data are not copied into this repository. Reviews, shared attributes, grouped-location profiles and the emotion model remain untested.
 
 This audit verifies the release structure and clarifies the research assumptions. It does not establish downstream model performance.
+
+## Image spacing follow-up
+
+[Measured image density and review-association implications](DENSITY.md): nearest-coordinate distances and radius counts for the available imagery, with all 56 city summaries and a reproducible script. This measures spatial sampling, not review availability.

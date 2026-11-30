@@ -1,0 +1,2802 @@
+{
+  "input": "ZIP image-index manifest joined to release metadata; available image records only",
+  "input_sha256": "4bc7836b146238111b186f96138dccea5f4828e87ea725760d7f8e62b8f831ab",
+  "images": 110988,
+  "unique_coordinates": 108438,
+  "method": "Spherical straight-line distances, Earth radius 6371008.8m; exact duplicate coordinates collapsed. Radius counts exclude the anchor. Global summary is coordinate-weighted. 100 nearest distances independently checked with haversine. Not a POI/review coverage survey.",
+  "global": {
+    "unique_coordinates": 108438,
+    "nearest_m_quantiles": {
+      "p10": 54.20630389888061,
+      "p25": 100.3699196957916,
+      "p50": 163.45111158009323,
+      "p75": 237.23038529048608,
+      "p90": 314.1409704389639,
+      "p95": 365.05053509702276
+    },
+    "fifth_nearest_m_median": 443.8665224748763,
+    "radii_m": {
+      "50": {
+        "pct_with_other_coordinate": 8.800420516793006,
+        "pct_with_at_least_4_other_coordinates": 0.0,
+        "median_other_coordinates": 0.0,
+        "mean_other_coordinates": 0.09275346280824065,
+        "p90_other_coordinates": 0.0
+      },
+      "100": {
+        "pct_with_other_coordinate": 24.86674413028643,
+        "pct_with_at_least_4_other_coordinates": 0.037809623932569765,
+        "median_other_coordinates": 0.0,
+        "mean_other_coordinates": 0.2873162544495472,
+        "p90_other_coordinates": 1.0
+      },
+      "200": {
+        "pct_with_other_coordinate": 63.341264132499674,
+        "pct_with_at_least_4_other_coordinates": 2.52678950183515,
+        "median_other_coordinates": 1.0,
+        "mean_other_coordinates": 1.0340471052583042,
+        "p90_other_coordinates": 2.0
+      },
+      "250": {
+        "pct_with_other_coordinate": 78.31203083789815,
+        "pct_with_at_least_4_other_coordinates": 8.507165384828197,
+        "median_other_coordinates": 1.0,
+        "mean_other_coordinates": 1.588483741861709,
+        "p90_other_coordinates": 3.0
+      },
+      "500": {
+        "pct_with_other_coordinate": 99.28622807502904,
+        "pct_with_at_least_4_other_coordinates": 80.56954204245744,
+        "median_other_coordinates": 6.0,
+        "mean_other_coordinates": 6.043084527564138,
+        "p90_other_coordinates": 10.0
+      }
+    }
+  },
+  "cities": {
+    "Amsterdam": {
+      "unique_coordinates": 622,
+      "nearest_m_quantiles": {
+        "p10": 54.94025778460382,
+        "p25": 110.4977559552342,
+        "p50": 176.34109776943586,
+        "p75": 256.9439716986018,
+        "p90": 345.32485749508845,
+        "p95": 382.3677708429713
+      },
+      "fifth_nearest_m_median": 488.86653574193423,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 9.485530546623794,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.09967845659163987,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 22.990353697749196,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.2572347266881029,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 59.0032154340836,
+          "pct_with_at_least_4_other_coordinates": 0.3215434083601286,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.8681672025723473,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 72.18649517684888,
+          "pct_with_at_least_4_other_coordinates": 2.572347266881029,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.2958199356913183,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 98.71382636655949,
+          "pct_with_at_least_4_other_coordinates": 73.79421221864952,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 4.803858520900322,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "Atlanta": {
+      "unique_coordinates": 3942,
+      "nearest_m_quantiles": {
+        "p10": 50.13345121355381,
+        "p25": 104.1316641793427,
+        "p50": 172.97419054680893,
+        "p75": 247.35219243544356,
+        "p90": 322.1587050621353,
+        "p95": 377.45847388377507
+      },
+      "fifth_nearest_m_median": 461.0930117748482,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 9.969558599695585,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.10400811770674784,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 24.099441907661085,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.26686960933536275,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 60.02029426686961,
+          "pct_with_at_least_4_other_coordinates": 1.2430238457635716,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.9259259259259259,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 75.84982242516489,
+          "pct_with_at_least_4_other_coordinates": 5.657026889903602,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.4332825976661594,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.39117199391173,
+          "pct_with_at_least_4_other_coordinates": 77.09284627092846,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.4520547945205475,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    },
+    "Bangkok": {
+      "unique_coordinates": 1542,
+      "nearest_m_quantiles": {
+        "p10": 52.677968787867,
+        "p25": 105.10558130541524,
+        "p50": 174.12621257825393,
+        "p75": 245.1316139746018,
+        "p90": 323.1548856796052,
+        "p95": 371.456083452658
+      },
+      "fifth_nearest_m_median": 470.4089902512719,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 9.208819714656292,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.0959792477302205,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 23.151750972762645,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.26588845654993515,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 60.76523994811932,
+          "pct_with_at_least_4_other_coordinates": 1.556420233463035,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.9156939040207522,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 75.74578469520104,
+          "pct_with_at_least_4_other_coordinates": 6.679636835278859,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.4072632944228276,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.15693904020753,
+          "pct_with_at_least_4_other_coordinates": 75.29182879377431,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.307392996108949,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    },
+    "Barcelona": {
+      "unique_coordinates": 1406,
+      "nearest_m_quantiles": {
+        "p10": 56.913046527528046,
+        "p25": 105.28005956093627,
+        "p50": 182.53016580823544,
+        "p75": 260.7285030452054,
+        "p90": 338.7875066671779,
+        "p95": 388.8657488845545
+      },
+      "fifth_nearest_m_median": 484.1423383156512,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 7.823613086770982,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.08108108108108109,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 23.32859174964438,
+          "pct_with_at_least_4_other_coordinates": 0.1422475106685633,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.26458036984352773,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 55.618776671408256,
+          "pct_with_at_least_4_other_coordinates": 2.275960170697013,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.8705547652916074,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 72.11948790896159,
+          "pct_with_at_least_4_other_coordinates": 5.547652916073969,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3669985775248934,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 98.93314366998578,
+          "pct_with_at_least_4_other_coordinates": 70.34139402560456,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 4.869132290184922,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "BeloHorizonte": {
+      "unique_coordinates": 1925,
+      "nearest_m_quantiles": {
+        "p10": 59.52484709867187,
+        "p25": 99.59656484924052,
+        "p50": 162.65928198660626,
+        "p75": 231.69688706932283,
+        "p90": 305.07907648413595,
+        "p95": 353.12423761706225
+      },
+      "fifth_nearest_m_median": 429.10695451929826,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 8.155844155844155,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.08311688311688312,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 25.09090909090909,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.2805194805194805,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 65.03896103896103,
+          "pct_with_at_least_4_other_coordinates": 2.2857142857142856,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.0316883116883118,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 79.63636363636364,
+          "pct_with_at_least_4_other_coordinates": 8.0,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.5916883116883116,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.42857142857143,
+          "pct_with_at_least_4_other_coordinates": 83.79220779220779,
+          "median_other_coordinates": 6.0,
+          "mean_other_coordinates": 6.114285714285714,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    },
+    "Berlin": {
+      "unique_coordinates": 3852,
+      "nearest_m_quantiles": {
+        "p10": 53.43660791928706,
+        "p25": 102.76089436379206,
+        "p50": 166.23202272735566,
+        "p75": 239.60381238362493,
+        "p90": 305.366058374085,
+        "p95": 354.05209280302165
+      },
+      "fifth_nearest_m_median": 447.3436067275312,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 8.878504672897195,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.09190031152647975,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 24.169262720664587,
+          "pct_with_at_least_4_other_coordinates": 0.02596053997923157,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.27466251298027,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 62.123572170301145,
+          "pct_with_at_least_4_other_coordinates": 1.8951194184839044,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.9787123572170301,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 78.24506749740394,
+          "pct_with_at_least_4_other_coordinates": 6.28245067497404,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.4948078920041536,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.5067497403946,
+          "pct_with_at_least_4_other_coordinates": 81.98338525441329,
+          "median_other_coordinates": 6.0,
+          "mean_other_coordinates": 5.71858774662513,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    },
+    "Boston": {
+      "unique_coordinates": 1301,
+      "nearest_m_quantiles": {
+        "p10": 58.158113899363286,
+        "p25": 110.52330740028268,
+        "p50": 182.95479944217252,
+        "p75": 251.77587799186975,
+        "p90": 337.5852066136409,
+        "p95": 388.4516104029641
+      },
+      "fifth_nearest_m_median": 465.00913460209665,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 7.455803228285935,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.07532667179093006,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 21.983089930822445,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.24135280553420446,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 56.57186779400462,
+          "pct_with_at_least_4_other_coordinates": 1.0760953112990008,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.8224442736356649,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 74.63489623366641,
+          "pct_with_at_least_4_other_coordinates": 3.5357417371252886,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3205226748654881,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 98.61644888547272,
+          "pct_with_at_least_4_other_coordinates": 76.01844734819369,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.391237509607993,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    },
+    "Bratislava": {
+      "unique_coordinates": 620,
+      "nearest_m_quantiles": {
+        "p10": 59.08204648124686,
+        "p25": 97.76670371799283,
+        "p50": 161.3548326930112,
+        "p75": 240.70700623718253,
+        "p90": 330.5041730199883,
+        "p95": 402.1630256261331
+      },
+      "fifth_nearest_m_median": 478.8010089148196,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 7.903225806451612,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.08064516129032258,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 25.161290322580644,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.27419354838709675,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 62.74193548387097,
+          "pct_with_at_least_4_other_coordinates": 0.3225806451612903,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.932258064516129,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 76.45161290322581,
+          "pct_with_at_least_4_other_coordinates": 3.870967741935484,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.4161290322580644,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.03225806451613,
+          "pct_with_at_least_4_other_coordinates": 71.61290322580646,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.2,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    },
+    "Bucharest": {
+      "unique_coordinates": 2094,
+      "nearest_m_quantiles": {
+        "p10": 36.650626116137964,
+        "p25": 80.65106071720369,
+        "p50": 139.9818028383078,
+        "p75": 209.34071495758806,
+        "p90": 277.3827287084104,
+        "p95": 337.07427103718805
+      },
+      "fifth_nearest_m_median": 418.47974981696257,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 13.84909264565425,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.1556829035339064,
+          "p90_other_coordinates": 1.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 32.56924546322827,
+          "pct_with_at_least_4_other_coordinates": 0.04775549188156638,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.40974212034383956,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 72.5883476599809,
+          "pct_with_at_least_4_other_coordinates": 3.5816618911174785,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.250238777459408,
+          "p90_other_coordinates": 3.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 85.57784145176696,
+          "pct_with_at_least_4_other_coordinates": 11.413562559694364,
+          "median_other_coordinates": 2.0,
+          "mean_other_coordinates": 1.839541547277937,
+          "p90_other_coordinates": 4.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.52244508118434,
+          "pct_with_at_least_4_other_coordinates": 85.05253104106973,
+          "median_other_coordinates": 6.0,
+          "mean_other_coordinates": 6.382043935052531,
+          "p90_other_coordinates": 10.0
+        }
+      }
+    },
+    "CapeTown": {
+      "unique_coordinates": 2473,
+      "nearest_m_quantiles": {
+        "p10": 61.509696316738555,
+        "p25": 111.63245648442019,
+        "p50": 188.14386412401876,
+        "p75": 269.86759148802213,
+        "p90": 361.5530509358888,
+        "p95": 417.15810002782354
+      },
+      "fifth_nearest_m_median": 521.39494928826,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 6.75293166194905,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.0703598867771937,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 21.027092600080874,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.22968054993934492,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 53.497775980590376,
+          "pct_with_at_least_4_other_coordinates": 0.6874241811564901,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.746461787302871,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 69.34896886372826,
+          "pct_with_at_least_4_other_coordinates": 3.03275374039628,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.1645774363121715,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 98.3420946219167,
+          "pct_with_at_least_4_other_coordinates": 61.05944197331177,
+          "median_other_coordinates": 4.0,
+          "mean_other_coordinates": 4.305701577031945,
+          "p90_other_coordinates": 7.0
+        }
+      }
+    },
+    "Chicago": {
+      "unique_coordinates": 3158,
+      "nearest_m_quantiles": {
+        "p10": 62.43420661968639,
+        "p25": 110.66535082736124,
+        "p50": 176.0514151848297,
+        "p75": 244.5867012763455,
+        "p90": 316.2519675166243,
+        "p95": 366.97905507794815
+      },
+      "fifth_nearest_m_median": 462.95820037365024,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 7.441418619379355,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.07536415452818239,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 19.727675744141862,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.21722609246358454,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 58.106396453451545,
+          "pct_with_at_least_4_other_coordinates": 0.7283090563647878,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.844205193160228,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 76.02913236225459,
+          "pct_with_at_least_4_other_coordinates": 4.306523115896137,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3698543381887271,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.55668144395187,
+          "pct_with_at_least_4_other_coordinates": 78.84737175427486,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.412286257124762,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    },
+    "Copenhagen": {
+      "unique_coordinates": 490,
+      "nearest_m_quantiles": {
+        "p10": 73.34718533495982,
+        "p25": 114.99716273721546,
+        "p50": 181.59778366063608,
+        "p75": 257.76481866934864,
+        "p90": 338.5618462101313,
+        "p95": 386.7025042728013
+      },
+      "fifth_nearest_m_median": 477.455118658276,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 6.938775510204081,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.06938775510204082,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 19.387755102040817,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.20816326530612245,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 57.75510204081633,
+          "pct_with_at_least_4_other_coordinates": 2.857142857142857,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.9224489795918367,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 71.83673469387755,
+          "pct_with_at_least_4_other_coordinates": 6.122448979591836,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3265306122448979,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 98.9795918367347,
+          "pct_with_at_least_4_other_coordinates": 73.67346938775509,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.1755102040816325,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    },
+    "Denver": {
+      "unique_coordinates": 2348,
+      "nearest_m_quantiles": {
+        "p10": 54.062322596945904,
+        "p25": 98.35377992733709,
+        "p50": 153.9407487128119,
+        "p75": 226.2298890808636,
+        "p90": 293.9063954284178,
+        "p95": 338.0281267247271
+      },
+      "fifth_nearest_m_median": 419.9684861563403,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 8.77342419080068,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.09540034071550256,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 26.19250425894378,
+          "pct_with_at_least_4_other_coordinates": 0.12776831345826234,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.3023850085178876,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 67.37649063032369,
+          "pct_with_at_least_4_other_coordinates": 2.597955706984668,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.100511073253833,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 81.68654173764907,
+          "pct_with_at_least_4_other_coordinates": 8.77342419080068,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.6669505962521294,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.78705281090289,
+          "pct_with_at_least_4_other_coordinates": 87.39352640545145,
+          "median_other_coordinates": 6.0,
+          "mean_other_coordinates": 6.3892674616695055,
+          "p90_other_coordinates": 10.0
+        }
+      }
+    },
+    "Dublin": {
+      "unique_coordinates": 1527,
+      "nearest_m_quantiles": {
+        "p10": 62.0199060867459,
+        "p25": 109.45671000998055,
+        "p50": 170.242740518394,
+        "p75": 241.48291404167483,
+        "p90": 323.19324476273715,
+        "p95": 373.78188374462735
+      },
+      "fifth_nearest_m_median": 460.8277237709919,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 8.120497707924033,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.08513425016371971,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 21.872953503601835,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.24492468893254749,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 60.11787819253438,
+          "pct_with_at_least_4_other_coordinates": 1.1132940406024885,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.899803536345776,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 76.75180091683038,
+          "pct_with_at_least_4_other_coordinates": 6.548788474132286,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.4472822527832352,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.21414538310412,
+          "pct_with_at_least_4_other_coordinates": 78.5199738048461,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.520628683693516,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    },
+    "Gaborone": {
+      "unique_coordinates": 679,
+      "nearest_m_quantiles": {
+        "p10": 49.053698752567364,
+        "p25": 115.18584442031168,
+        "p50": 178.94117285640937,
+        "p75": 266.57950108416964,
+        "p90": 353.37886293046324,
+        "p95": 411.5912224188666
+      },
+      "fifth_nearest_m_median": 496.22358894964026,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 10.309278350515463,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.11192930780559647,
+          "p90_other_coordinates": 1.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 20.765832106038292,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.25625920471281294,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 57.2901325478645,
+          "pct_with_at_least_4_other_coordinates": 1.1782032400589102,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.8483063328424153,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 71.42857142857143,
+          "pct_with_at_least_4_other_coordinates": 3.9764359351988214,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.281296023564065,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 98.8217967599411,
+          "pct_with_at_least_4_other_coordinates": 68.92488954344624,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 4.777614138438881,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "Glasgow": {
+      "unique_coordinates": 905,
+      "nearest_m_quantiles": {
+        "p10": 60.630594760940696,
+        "p25": 106.85596327793432,
+        "p50": 174.6520521942656,
+        "p75": 243.56784168882376,
+        "p90": 327.95100168593723,
+        "p95": 365.80944207268533
+      },
+      "fifth_nearest_m_median": 476.79609741956097,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 6.961325966850829,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.0707182320441989,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 22.430939226519335,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.25193370165745854,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 59.33701657458563,
+          "pct_with_at_least_4_other_coordinates": 0.8839779005524863,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.8773480662983425,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 76.68508287292818,
+          "pct_with_at_least_4_other_coordinates": 4.30939226519337,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3657458563535911,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.55801104972376,
+          "pct_with_at_least_4_other_coordinates": 77.90055248618785,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.253038674033149,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "Guadalajara": {
+      "unique_coordinates": 1494,
+      "nearest_m_quantiles": {
+        "p10": 75.00859422575273,
+        "p25": 121.25901183192762,
+        "p50": 183.78344838422143,
+        "p75": 257.6617675231733,
+        "p90": 324.6394510678785,
+        "p95": 378.65903347127806
+      },
+      "fifth_nearest_m_median": 474.03366353501303,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 5.35475234270415,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.05622489959839357,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 17.001338688085678,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.18607764390896922,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 56.62650602409639,
+          "pct_with_at_least_4_other_coordinates": 0.4016064257028112,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.7724230254350736,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 72.82463186077644,
+          "pct_with_at_least_4_other_coordinates": 2.677376171352075,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.215528781793842,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.19678714859438,
+          "pct_with_at_least_4_other_coordinates": 76.03748326639894,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.14859437751004,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "Helsinki": {
+      "unique_coordinates": 654,
+      "nearest_m_quantiles": {
+        "p10": 50.569603136080474,
+        "p25": 97.45311634465199,
+        "p50": 172.03350307371045,
+        "p75": 264.3512366150909,
+        "p90": 333.1312600518832,
+        "p95": 383.37359554221734
+      },
+      "fifth_nearest_m_median": 475.6788236414719,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 9.938837920489297,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.10703363914373089,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 25.535168195718654,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.3363914373088685,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 55.96330275229357,
+          "pct_with_at_least_4_other_coordinates": 1.9877675840978593,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.8868501529051988,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 71.86544342507645,
+          "pct_with_at_least_4_other_coordinates": 7.951070336391437,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.400611620795107,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 98.31804281345565,
+          "pct_with_at_least_4_other_coordinates": 73.85321100917432,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.003058103975535,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "HongKong": {
+      "unique_coordinates": 603,
+      "nearest_m_quantiles": {
+        "p10": 40.23599372130911,
+        "p25": 76.84998184383947,
+        "p50": 138.93654977807046,
+        "p75": 207.88868477237443,
+        "p90": 266.60767592067793,
+        "p95": 311.5065787471286
+      },
+      "fifth_nearest_m_median": 379.0046547084213,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 13.764510779436154,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.16583747927031509,
+          "p90_other_coordinates": 1.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 33.16749585406302,
+          "pct_with_at_least_4_other_coordinates": 0.16583747927031509,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.4444444444444444,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 71.80762852404644,
+          "pct_with_at_least_4_other_coordinates": 5.638474295190713,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3897180762852404,
+          "p90_other_coordinates": 3.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 87.23051409618574,
+          "pct_with_at_least_4_other_coordinates": 19.734660033167494,
+          "median_other_coordinates": 2.0,
+          "mean_other_coordinates": 2.1625207296849087,
+          "p90_other_coordinates": 4.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.83416252072969,
+          "pct_with_at_least_4_other_coordinates": 89.22056384742952,
+          "median_other_coordinates": 8.0,
+          "mean_other_coordinates": 7.678275290215589,
+          "p90_other_coordinates": 12.0
+        }
+      }
+    },
+    "Houston": {
+      "unique_coordinates": 3048,
+      "nearest_m_quantiles": {
+        "p10": 56.8136109892373,
+        "p25": 101.61754406108312,
+        "p50": 163.00294013663034,
+        "p75": 237.93601878196404,
+        "p90": 313.2684502008588,
+        "p95": 355.25104616564926
+      },
+      "fifth_nearest_m_median": 447.5636039713588,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 8.038057742782152,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.08398950131233596,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 24.343832020997375,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.27755905511811024,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 63.681102362204726,
+          "pct_with_at_least_4_other_coordinates": 1.5091863517060367,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.9980314960629921,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 77.7230971128609,
+          "pct_with_at_least_4_other_coordinates": 5.774278215223097,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.4822834645669292,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.63910761154857,
+          "pct_with_at_least_4_other_coordinates": 82.4475065616798,
+          "median_other_coordinates": 6.0,
+          "mean_other_coordinates": 5.794619422572178,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    },
+    "Johannesburg": {
+      "unique_coordinates": 1788,
+      "nearest_m_quantiles": {
+        "p10": 72.23635520279478,
+        "p25": 118.97667119213027,
+        "p50": 184.85363056720152,
+        "p75": 257.04783154162516,
+        "p90": 331.8766992669627,
+        "p95": 380.7858085641544
+      },
+      "fifth_nearest_m_median": 478.34002363354625,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 5.592841163310962,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.05592841163310962,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 18.90380313199105,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.203579418344519,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 55.14541387024609,
+          "pct_with_at_least_4_other_coordinates": 0.727069351230425,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.7919463087248322,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 72.37136465324386,
+          "pct_with_at_least_4_other_coordinates": 3.803131991051454,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.29082774049217,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.32885906040269,
+          "pct_with_at_least_4_other_coordinates": 73.76957494407159,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.143176733780761,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "Kiev": {
+      "unique_coordinates": 847,
+      "nearest_m_quantiles": {
+        "p10": 44.03206464759381,
+        "p25": 94.2011955776169,
+        "p50": 174.4794118245794,
+        "p75": 251.86020673843606,
+        "p90": 324.8195875733197,
+        "p95": 395.6292433781758
+      },
+      "fifth_nearest_m_median": 480.02834666249953,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 10.979929161747345,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.11570247933884298,
+          "p90_other_coordinates": 1.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 26.80047225501771,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.32113341204250295,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 58.67768595041323,
+          "pct_with_at_least_4_other_coordinates": 1.6528925619834711,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.8925619834710744,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 74.02597402597402,
+          "pct_with_at_least_4_other_coordinates": 6.257378984651712,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3482880755608029,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 98.8193624557261,
+          "pct_with_at_least_4_other_coordinates": 71.42857142857143,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.154663518299882,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    },
+    "Kyoto": {
+      "unique_coordinates": 714,
+      "nearest_m_quantiles": {
+        "p10": 53.80205690694298,
+        "p25": 91.51379842647728,
+        "p50": 155.60677185068488,
+        "p75": 223.2611205675932,
+        "p90": 285.21112014827617,
+        "p95": 318.22994320458355
+      },
+      "fifth_nearest_m_median": 400.9799886318925,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 8.403361344537815,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.09243697478991597,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 28.991596638655466,
+          "pct_with_at_least_4_other_coordinates": 0.2801120448179272,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.3473389355742297,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 66.80672268907563,
+          "pct_with_at_least_4_other_coordinates": 4.761904761904762,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.173669467787115,
+          "p90_other_coordinates": 3.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 82.07282913165265,
+          "pct_with_at_least_4_other_coordinates": 11.064425770308123,
+          "median_other_coordinates": 2.0,
+          "mean_other_coordinates": 1.7899159663865547,
+          "p90_other_coordinates": 4.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 100.0,
+          "pct_with_at_least_4_other_coordinates": 88.93557422969187,
+          "median_other_coordinates": 7.0,
+          "mean_other_coordinates": 6.8767507002801125,
+          "p90_other_coordinates": 10.0
+        }
+      }
+    },
+    "Lisbon": {
+      "unique_coordinates": 1818,
+      "nearest_m_quantiles": {
+        "p10": 51.16537853475914,
+        "p25": 102.74437422773778,
+        "p50": 160.96550681236909,
+        "p75": 236.73327452269172,
+        "p90": 308.49912371355936,
+        "p95": 359.6008305531066
+      },
+      "fifth_nearest_m_median": 446.2320012104435,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 9.625962596259626,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.10561056105610561,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 23.982398239823983,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.27502750275027504,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 63.47634763476348,
+          "pct_with_at_least_4_other_coordinates": 1.5951595159515952,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.9933993399339934,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 78.54785478547855,
+          "pct_with_at_least_4_other_coordinates": 5.500550055005501,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.4895489548954894,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.5049504950495,
+          "pct_with_at_least_4_other_coordinates": 83.33333333333334,
+          "median_other_coordinates": 6.0,
+          "mean_other_coordinates": 5.787678767876788,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    },
+    "London": {
+      "unique_coordinates": 2606,
+      "nearest_m_quantiles": {
+        "p10": 63.956370647382826,
+        "p25": 112.51486512011681,
+        "p50": 185.4520667803257,
+        "p75": 258.99419100104785,
+        "p90": 330.78628623930285,
+        "p95": 383.66173240088585
+      },
+      "fifth_nearest_m_median": 488.2234133939478,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 6.561780506523407,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.06753645433614736,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 20.83653108211819,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.22947045280122794,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 54.41289332310054,
+          "pct_with_at_least_4_other_coordinates": 0.920951650038373,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.7989255564082886,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 72.64006139677667,
+          "pct_with_at_least_4_other_coordinates": 3.837298541826554,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.251726784343822,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.19416730621641,
+          "pct_with_at_least_4_other_coordinates": 74.86569455103607,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 4.889485801995395,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "LosAngeles": {
+      "unique_coordinates": 1261,
+      "nearest_m_quantiles": {
+        "p10": 76.12980160946505,
+        "p25": 118.0284071606096,
+        "p50": 182.28925396691042,
+        "p75": 254.9929409943903,
+        "p90": 331.41831033433664,
+        "p95": 373.32493309761804
+      },
+      "fifth_nearest_m_median": 459.9339107416651,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 4.520222045995242,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.047581284694686754,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 16.098334655035686,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.176050753370341,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 57.01823949246629,
+          "pct_with_at_least_4_other_coordinates": 1.0309278350515463,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.8247422680412371,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 73.35448057097541,
+          "pct_with_at_least_4_other_coordinates": 5.233941316415543,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3132434575733545,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.2862807295797,
+          "pct_with_at_least_4_other_coordinates": 77.95400475812848,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.368754956383822,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "Madrid": {
+      "unique_coordinates": 2105,
+      "nearest_m_quantiles": {
+        "p10": 53.83068934140995,
+        "p25": 104.52065158929443,
+        "p50": 173.95889652485178,
+        "p75": 252.74437741955538,
+        "p90": 332.656089929917,
+        "p95": 394.6551861721425
+      },
+      "fifth_nearest_m_median": 473.09117646106773,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 9.121140142517815,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.09691211401425179,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 23.3729216152019,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.27268408551068885,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 59.61995249406176,
+          "pct_with_at_least_4_other_coordinates": 1.4726840855106889,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.9187648456057007,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 74.4893111638955,
+          "pct_with_at_least_4_other_coordinates": 6.270783847980997,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.4308788598574822,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 98.76484560570071,
+          "pct_with_at_least_4_other_coordinates": 74.86935866983373,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.1800475059382425,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "Melbourne": {
+      "unique_coordinates": 2610,
+      "nearest_m_quantiles": {
+        "p10": 66.93597806460946,
+        "p25": 112.67196777381946,
+        "p50": 179.67739100069082,
+        "p75": 251.96535454639246,
+        "p90": 330.2404559562032,
+        "p95": 380.7341899312056
+      },
+      "fifth_nearest_m_median": 465.5559985677488,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 6.475095785440613,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.06666666666666667,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 20.53639846743295,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.2260536398467433,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 58.50574712643678,
+          "pct_with_at_least_4_other_coordinates": 0.45977011494252873,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.8567049808429119,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 74.17624521072797,
+          "pct_with_at_least_4_other_coordinates": 3.601532567049808,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3103448275862069,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.3103448275862,
+          "pct_with_at_least_4_other_coordinates": 77.73946360153256,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.370114942528736,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "MexicoCity": {
+      "unique_coordinates": 2011,
+      "nearest_m_quantiles": {
+        "p10": 74.25843796258009,
+        "p25": 120.80653493139403,
+        "p50": 182.08473589591034,
+        "p75": 259.1096634346719,
+        "p90": 343.62452217021286,
+        "p95": 385.9858606417116
+      },
+      "fifth_nearest_m_median": 477.4492031528914,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 5.121829935355544,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.05271009448035803,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 18.29935355544505,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.19194430631526604,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 57.53356539035306,
+          "pct_with_at_least_4_other_coordinates": 1.4420686225758328,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.852312282446544,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 72.60069617105917,
+          "pct_with_at_least_4_other_coordinates": 6.066633515663849,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3306812531079064,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.40328194927896,
+          "pct_with_at_least_4_other_coordinates": 74.09249129786176,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.143709597215316,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "Milan": {
+      "unique_coordinates": 1611,
+      "nearest_m_quantiles": {
+        "p10": 67.71061199233964,
+        "p25": 121.15485462472024,
+        "p50": 183.66169395227575,
+        "p75": 261.28976015164744,
+        "p90": 336.7259627974164,
+        "p95": 374.7876786202953
+      },
+      "fifth_nearest_m_median": 485.09787755246845,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 5.58659217877095,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.057107386716325266,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 18.6219739292365,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.1961514587212911,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 56.79702048417133,
+          "pct_with_at_least_4_other_coordinates": 0.6207324643078833,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.7895716945996276,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 71.19801365611421,
+          "pct_with_at_least_4_other_coordinates": 3.2898820608317814,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.2513966480446927,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.25512104283054,
+          "pct_with_at_least_4_other_coordinates": 72.8119180633147,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 4.980757293606455,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "Minneapolis": {
+      "unique_coordinates": 794,
+      "nearest_m_quantiles": {
+        "p10": 74.62126072862739,
+        "p25": 123.1230673884665,
+        "p50": 185.8828452908193,
+        "p75": 254.24364732182096,
+        "p90": 337.26659510275726,
+        "p95": 394.90615269212094
+      },
+      "fifth_nearest_m_median": 484.19097440999303,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 6.297229219143577,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.0654911838790932,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 17.884130982367758,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.19899244332493704,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 54.53400503778337,
+          "pct_with_at_least_4_other_coordinates": 0.5037783375314862,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.7657430730478589,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 72.79596977329975,
+          "pct_with_at_least_4_other_coordinates": 3.400503778337532,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.2040302267002518,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.24433249370277,
+          "pct_with_at_least_4_other_coordinates": 74.18136020151134,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 4.876574307304786,
+          "p90_other_coordinates": 7.7000000000000455
+        }
+      }
+    },
+    "Montreal": {
+      "unique_coordinates": 2502,
+      "nearest_m_quantiles": {
+        "p10": 59.26883668748743,
+        "p25": 109.82129448262296,
+        "p50": 173.5854351498891,
+        "p75": 245.92591775048945,
+        "p90": 319.5120455398363,
+        "p95": 368.89140392388254
+      },
+      "fifth_nearest_m_median": 463.1473021254508,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 7.913669064748201,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.08233413269384493,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 21.70263788968825,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.24940047961630696,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 60.79136690647482,
+          "pct_with_at_least_4_other_coordinates": 1.518784972022382,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.9224620303756994,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 75.89928057553958,
+          "pct_with_at_least_4_other_coordinates": 5.075939248601119,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3964828137490009,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.6802557953637,
+          "pct_with_at_least_4_other_coordinates": 78.29736211031175,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.392486011191047,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "Moscow": {
+      "unique_coordinates": 2782,
+      "nearest_m_quantiles": {
+        "p10": 41.70820776619807,
+        "p25": 94.85885023263914,
+        "p50": 171.87518864359637,
+        "p75": 252.55304378436824,
+        "p90": 346.8788033134996,
+        "p95": 393.29375604755546
+      },
+      "fifth_nearest_m_median": 480.19156807714387,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 13.156002875629044,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.13803019410496045,
+          "p90_other_coordinates": 1.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 26.887131560028756,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.31560028756290437,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 59.23795830337887,
+          "pct_with_at_least_4_other_coordinates": 1.0783608914450036,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.9158878504672897,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 74.11933860531991,
+          "pct_with_at_least_4_other_coordinates": 4.277498202731848,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3623292595255212,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 98.8138030194105,
+          "pct_with_at_least_4_other_coordinates": 72.89719626168224,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 4.99352983465133,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "Munich": {
+      "unique_coordinates": 2131,
+      "nearest_m_quantiles": {
+        "p10": 48.886147290014996,
+        "p25": 95.56130090190773,
+        "p50": 156.83111761854596,
+        "p75": 223.7434390590176,
+        "p90": 299.66187606626204,
+        "p95": 349.6997960936312
+      },
+      "fifth_nearest_m_median": 446.53759630381944,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 10.746128578132334,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.11262318160488034,
+          "p90_other_coordinates": 1.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 26.18488972313468,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.2975129047395589,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 67.24542468324731,
+          "pct_with_at_least_4_other_coordinates": 1.1262318160488034,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.0323791647114031,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 81.65180666353824,
+          "pct_with_at_least_4_other_coordinates": 6.194274988268419,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.5391834819333645,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.4368840919756,
+          "pct_with_at_least_4_other_coordinates": 81.93336461755044,
+          "median_other_coordinates": 6.0,
+          "mean_other_coordinates": 5.755983106522759,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    },
+    "NewYork": {
+      "unique_coordinates": 3346,
+      "nearest_m_quantiles": {
+        "p10": 63.47902450940907,
+        "p25": 107.82808321252466,
+        "p50": 175.6158284814692,
+        "p75": 246.36481692612608,
+        "p90": 327.11220425536527,
+        "p95": 379.46590843628195
+      },
+      "fifth_nearest_m_median": 473.82134986552535,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 6.843992827256426,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.06993424985056784,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 22.32516437537358,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.25283921099820683,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 58.60729228930066,
+          "pct_with_at_least_4_other_coordinates": 0.5379557680812911,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.8451882845188284,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 76.03108188882247,
+          "pct_with_at_least_4_other_coordinates": 3.855349671249253,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3365212193664076,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.10340705319784,
+          "pct_with_at_least_4_other_coordinates": 76.06096832038254,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.184100418410042,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "Paris": {
+      "unique_coordinates": 2431,
+      "nearest_m_quantiles": {
+        "p10": 58.618313417045584,
+        "p25": 111.04089707054919,
+        "p50": 180.30946930854316,
+        "p75": 249.94872801012562,
+        "p90": 328.2719213668027,
+        "p95": 371.75055860334305
+      },
+      "fifth_nearest_m_median": 469.0692556333968,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 7.568901686548745,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.07897984368572604,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 21.390374331550802,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.2369395310571781,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 58.247634718222955,
+          "pct_with_at_least_4_other_coordinates": 0.781571369806664,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.8687782805429864,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 75.1131221719457,
+          "pct_with_at_least_4_other_coordinates": 4.401480872069107,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3434800493624024,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.3006993006993,
+          "pct_with_at_least_4_other_coordinates": 77.9103249691485,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.359934183463595,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    },
+    "Philadelphia": {
+      "unique_coordinates": 2684,
+      "nearest_m_quantiles": {
+        "p10": 42.48023272661361,
+        "p25": 78.8101832006951,
+        "p50": 122.04311976890301,
+        "p75": 177.7099486384139,
+        "p90": 234.6814877766278,
+        "p95": 272.7018024214879
+      },
+      "fifth_nearest_m_median": 328.1989991255163,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 12.630402384500744,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.14381520119225039,
+          "p90_other_coordinates": 1.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 39.232488822652755,
+          "pct_with_at_least_4_other_coordinates": 0.07451564828614009,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.4992548435171386,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 81.81818181818183,
+          "pct_with_at_least_4_other_coordinates": 10.842026825633383,
+          "median_other_coordinates": 2.0,
+          "mean_other_coordinates": 1.7928464977645306,
+          "p90_other_coordinates": 4.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 92.6602086438152,
+          "pct_with_at_least_4_other_coordinates": 29.582712369597612,
+          "median_other_coordinates": 3.0,
+          "mean_other_coordinates": 2.763785394932936,
+          "p90_other_coordinates": 5.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 100.0,
+          "pct_with_at_least_4_other_coordinates": 97.83904619970194,
+          "median_other_coordinates": 11.0,
+          "mean_other_coordinates": 10.738450074515649,
+          "p90_other_coordinates": 16.0
+        }
+      }
+    },
+    "Portland": {
+      "unique_coordinates": 1919,
+      "nearest_m_quantiles": {
+        "p10": 49.82973296228085,
+        "p25": 86.23499613604724,
+        "p50": 142.15022924853648,
+        "p75": 202.4891763318131,
+        "p90": 264.3649741873327,
+        "p95": 316.5762924066917
+      },
+      "fifth_nearest_m_median": 378.84197557118677,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 10.109431995831162,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.10526315789473684,
+          "p90_other_coordinates": 1.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 31.57894736842105,
+          "pct_with_at_least_4_other_coordinates": 0.05211047420531526,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.36685773840541946,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 74.46586763939553,
+          "pct_with_at_least_4_other_coordinates": 6.618030224075039,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.4330380406461698,
+          "p90_other_coordinates": 3.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 86.97238144867119,
+          "pct_with_at_least_4_other_coordinates": 19.38509640437728,
+          "median_other_coordinates": 2.0,
+          "mean_other_coordinates": 2.2032308494007293,
+          "p90_other_coordinates": 4.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.3225638353309,
+          "pct_with_at_least_4_other_coordinates": 89.16102136529443,
+          "median_other_coordinates": 8.0,
+          "mean_other_coordinates": 8.289734236581554,
+          "p90_other_coordinates": 13.0
+        }
+      }
+    },
+    "Prague": {
+      "unique_coordinates": 1723,
+      "nearest_m_quantiles": {
+        "p10": 51.9403833956029,
+        "p25": 95.41922919697942,
+        "p50": 147.2922616539684,
+        "p75": 219.9810939821612,
+        "p90": 304.60272062680787,
+        "p95": 359.29298388342914
+      },
+      "fifth_nearest_m_median": 413.95489418997664,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 9.576320371445155,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.1033081834010447,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 27.80034822983169,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.3226929773650609,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 69.87811955890888,
+          "pct_with_at_least_4_other_coordinates": 2.901915264074289,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.1897852582704584,
+          "p90_other_coordinates": 3.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 82.24027858386536,
+          "pct_with_at_least_4_other_coordinates": 10.911201392919327,
+          "median_other_coordinates": 2.0,
+          "mean_other_coordinates": 1.779454439930354,
+          "p90_other_coordinates": 4.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.24550203134068,
+          "pct_with_at_least_4_other_coordinates": 84.9100406268137,
+          "median_other_coordinates": 6.0,
+          "mean_other_coordinates": 6.5954730121880445,
+          "p90_other_coordinates": 10.0
+        }
+      }
+    },
+    "RioDeJaneiro": {
+      "unique_coordinates": 3644,
+      "nearest_m_quantiles": {
+        "p10": 46.39919842357996,
+        "p25": 88.93551486019753,
+        "p50": 142.10446666393193,
+        "p75": 208.45090033389525,
+        "p90": 275.6110848899978,
+        "p95": 331.4424580215529
+      },
+      "fifth_nearest_m_median": 372.1621951647974,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 10.757409440175632,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.1141602634467618,
+          "p90_other_coordinates": 1.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 30.159165751920963,
+          "pct_with_at_least_4_other_coordinates": 0.1646542261251372,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.36498353457738747,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 72.50274423710209,
+          "pct_with_at_least_4_other_coordinates": 5.92755214050494,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3968166849615806,
+          "p90_other_coordinates": 3.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 84.87925356750823,
+          "pct_with_at_least_4_other_coordinates": 17.618002195389682,
+          "median_other_coordinates": 2.0,
+          "mean_other_coordinates": 2.1306256860592754,
+          "p90_other_coordinates": 4.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.03951701427003,
+          "pct_with_at_least_4_other_coordinates": 88.0900109769484,
+          "median_other_coordinates": 8.0,
+          "mean_other_coordinates": 8.015916575192097,
+          "p90_other_coordinates": 13.0
+        }
+      }
+    },
+    "Rome": {
+      "unique_coordinates": 2120,
+      "nearest_m_quantiles": {
+        "p10": 48.040959601041706,
+        "p25": 92.56461240577147,
+        "p50": 165.24631946413285,
+        "p75": 252.19006999152222,
+        "p90": 334.852829731419,
+        "p95": 389.84780881497875
+      },
+      "fifth_nearest_m_median": 480.2700230076457,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 10.89622641509434,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.11415094339622642,
+          "p90_other_coordinates": 1.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 27.594339622641513,
+          "pct_with_at_least_4_other_coordinates": 0.04716981132075472,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.3169811320754717,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 60.66037735849057,
+          "pct_with_at_least_4_other_coordinates": 1.6037735849056605,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.9311320754716981,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 74.19811320754717,
+          "pct_with_at_least_4_other_coordinates": 5.047169811320755,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.368867924528302,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 98.86792452830188,
+          "pct_with_at_least_4_other_coordinates": 74.15094339622641,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.040566037735849,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "SanFrancisco": {
+      "unique_coordinates": 1014,
+      "nearest_m_quantiles": {
+        "p10": 61.85053575089184,
+        "p25": 103.45083611629674,
+        "p50": 166.86398801679448,
+        "p75": 227.65920299832823,
+        "p90": 299.23717961444595,
+        "p95": 334.3824435902445
+      },
+      "fifth_nearest_m_median": 426.6076635005644,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 7.396449704142012,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.08086785009861933,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 23.076923076923077,
+          "pct_with_at_least_4_other_coordinates": 0.4930966469428008,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.28994082840236685,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 62.82051282051282,
+          "pct_with_at_least_4_other_coordinates": 3.057199211045365,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.0532544378698225,
+          "p90_other_coordinates": 3.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 81.16370808678501,
+          "pct_with_at_least_4_other_coordinates": 10.355029585798817,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.708086785009862,
+          "p90_other_coordinates": 4.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 98.91518737672584,
+          "pct_with_at_least_4_other_coordinates": 83.62919132149902,
+          "median_other_coordinates": 6.0,
+          "mean_other_coordinates": 6.4733727810650885,
+          "p90_other_coordinates": 10.0
+        }
+      }
+    },
+    "Santiago": {
+      "unique_coordinates": 3362,
+      "nearest_m_quantiles": {
+        "p10": 50.06261152253376,
+        "p25": 99.04809228807208,
+        "p50": 164.38615101609733,
+        "p75": 242.96476546342876,
+        "p90": 326.7279431932064,
+        "p95": 375.81527714423237
+      },
+      "fifth_nearest_m_median": 452.1171468275172,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 9.934562760261748,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.10291493158834028,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 25.252825698988694,
+          "pct_with_at_least_4_other_coordinates": 0.1189767995240928,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.2950624628197501,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 62.61154074955384,
+          "pct_with_at_least_4_other_coordinates": 1.665675193337299,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.9964306960142773,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 76.97798929208804,
+          "pct_with_at_least_4_other_coordinates": 6.395002974419989,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.496133254015467,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.07792980368828,
+          "pct_with_at_least_4_other_coordinates": 79.20880428316478,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.592504461629982,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    },
+    "SaoPaulo": {
+      "unique_coordinates": 2970,
+      "nearest_m_quantiles": {
+        "p10": 70.9634904716005,
+        "p25": 115.3507151288294,
+        "p50": 183.40177350266987,
+        "p75": 250.7625162261836,
+        "p90": 329.57614569239405,
+        "p95": 380.86129164266504
+      },
+      "fifth_nearest_m_median": 467.18056077125857,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 5.69023569023569,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.05723905723905724,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 19.124579124579125,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.21077441077441078,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 56.73400673400673,
+          "pct_with_at_least_4_other_coordinates": 1.3468013468013467,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.8619528619528619,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 74.7138047138047,
+          "pct_with_at_least_4_other_coordinates": 4.983164983164983,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.387205387205387,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.0909090909091,
+          "pct_with_at_least_4_other_coordinates": 77.64309764309765,
+          "median_other_coordinates": 5.0,
+          "mean_other_coordinates": 5.317845117845118,
+          "p90_other_coordinates": 8.0
+        }
+      }
+    },
+    "Seattle": {
+      "unique_coordinates": 1504,
+      "nearest_m_quantiles": {
+        "p10": 69.45716529398301,
+        "p25": 102.41463199485658,
+        "p50": 162.0018500011551,
+        "p75": 236.26953065993987,
+        "p90": 307.365454281743,
+        "p95": 348.52373254127025
+      },
+      "fifth_nearest_m_median": 440.79102816211605,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 5.319148936170213,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.05452127659574468,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 23.0718085106383,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.2712765957446808,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 66.88829787234043,
+          "pct_with_at_least_4_other_coordinates": 3.0585106382978724,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.127659574468085,
+          "p90_other_coordinates": 3.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 78.72340425531915,
+          "pct_with_at_least_4_other_coordinates": 8.84308510638298,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.6515957446808511,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.33510638297872,
+          "pct_with_at_least_4_other_coordinates": 83.6436170212766,
+          "median_other_coordinates": 6.0,
+          "mean_other_coordinates": 6.152925531914893,
+          "p90_other_coordinates": 10.0
+        }
+      }
+    },
+    "Singapore": {
+      "unique_coordinates": 2585,
+      "nearest_m_quantiles": {
+        "p10": 42.052990385509574,
+        "p25": 83.97806512126321,
+        "p50": 139.7853250316526,
+        "p75": 208.456189293626,
+        "p90": 281.78599525006797,
+        "p95": 342.2677683244563
+      },
+      "fifth_nearest_m_median": 389.9493285670739,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 12.76595744680851,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.13539651837524178,
+          "p90_other_coordinates": 1.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 32.30174081237911,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.39226305609284334,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 72.1083172147002,
+          "pct_with_at_least_4_other_coordinates": 6.537717601547389,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3686653771760156,
+          "p90_other_coordinates": 3.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 84.10058027079303,
+          "pct_with_at_least_4_other_coordinates": 17.408123791102515,
+          "median_other_coordinates": 2.0,
+          "mean_other_coordinates": 2.0588007736943905,
+          "p90_other_coordinates": 4.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.3036750483559,
+          "pct_with_at_least_4_other_coordinates": 86.80851063829788,
+          "median_other_coordinates": 7.0,
+          "mean_other_coordinates": 7.596905222437138,
+          "p90_other_coordinates": 12.0
+        }
+      }
+    },
+    "Stockholm": {
+      "unique_coordinates": 1164,
+      "nearest_m_quantiles": {
+        "p10": 55.56601979442442,
+        "p25": 86.6351363755636,
+        "p50": 141.8234178715713,
+        "p75": 200.79746464150531,
+        "p90": 263.39005160659485,
+        "p95": 311.40783284416017
+      },
+      "fifth_nearest_m_median": 369.9905392065032,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 7.216494845360824,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.07560137457044673,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 30.756013745704468,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.36082474226804123,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 74.5704467353952,
+          "pct_with_at_least_4_other_coordinates": 6.099656357388316,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.3831615120274914,
+          "p90_other_coordinates": 3.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 87.54295532646049,
+          "pct_with_at_least_4_other_coordinates": 19.329896907216497,
+          "median_other_coordinates": 2.0,
+          "mean_other_coordinates": 2.1872852233676974,
+          "p90_other_coordinates": 4.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.22680412371135,
+          "pct_with_at_least_4_other_coordinates": 90.72164948453609,
+          "median_other_coordinates": 8.0,
+          "mean_other_coordinates": 8.128865979381443,
+          "p90_other_coordinates": 13.0
+        }
+      }
+    },
+    "Sydney": {
+      "unique_coordinates": 3344,
+      "nearest_m_quantiles": {
+        "p10": 53.381603255451864,
+        "p25": 97.696077466266,
+        "p50": 147.6037009664962,
+        "p75": 217.16825986474245,
+        "p90": 283.1489115436568,
+        "p95": 331.2963835723876
+      },
+      "fifth_nearest_m_median": 400.4624061897639,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 9.330143540669857,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.0950956937799043,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 26.166267942583733,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.2996411483253589,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 69.88636363636364,
+          "pct_with_at_least_4_other_coordinates": 3.8875598086124405,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.229665071770335,
+          "p90_other_coordinates": 3.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 84.00119617224881,
+          "pct_with_at_least_4_other_coordinates": 12.948564593301434,
+          "median_other_coordinates": 2.0,
+          "mean_other_coordinates": 1.895334928229665,
+          "p90_other_coordinates": 4.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.3421052631579,
+          "pct_with_at_least_4_other_coordinates": 88.90550239234449,
+          "median_other_coordinates": 7.0,
+          "mean_other_coordinates": 7.105861244019139,
+          "p90_other_coordinates": 11.0
+        }
+      }
+    },
+    "Taipei": {
+      "unique_coordinates": 1377,
+      "nearest_m_quantiles": {
+        "p10": 63.14635400345809,
+        "p25": 105.80378161599485,
+        "p50": 170.55516936463098,
+        "p75": 244.0448185709716,
+        "p90": 318.6205486316769,
+        "p95": 365.2825997978177
+      },
+      "fifth_nearest_m_median": 443.7470167090786,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 6.318082788671024,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.06390704429920116,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 22.004357298474943,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.24981844589687727,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 59.98547567175018,
+          "pct_with_at_least_4_other_coordinates": 1.3071895424836601,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 0.944081336238199,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 77.41466957153231,
+          "pct_with_at_least_4_other_coordinates": 8.061002178649238,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.4931009440813363,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.20116194625999,
+          "pct_with_at_least_4_other_coordinates": 80.61002178649237,
+          "median_other_coordinates": 6.0,
+          "mean_other_coordinates": 5.693536673928831,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    },
+    "TelAviv": {
+      "unique_coordinates": 636,
+      "nearest_m_quantiles": {
+        "p10": 46.03049032153928,
+        "p25": 82.19667750948952,
+        "p50": 125.23660346161805,
+        "p75": 178.187751763469,
+        "p90": 248.32002412058188,
+        "p95": 300.8525594000715
+      },
+      "fifth_nearest_m_median": 339.17775917415884,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 10.69182389937107,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.11006289308176101,
+          "p90_other_coordinates": 1.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 36.94968553459119,
+          "pct_with_at_least_4_other_coordinates": 0.3144654088050315,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.46540880503144655,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 81.76100628930818,
+          "pct_with_at_least_4_other_coordinates": 10.534591194968554,
+          "median_other_coordinates": 2.0,
+          "mean_other_coordinates": 1.7578616352201257,
+          "p90_other_coordinates": 4.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 90.25157232704403,
+          "pct_with_at_least_4_other_coordinates": 28.459119496855344,
+          "median_other_coordinates": 2.0,
+          "mean_other_coordinates": 2.7044025157232703,
+          "p90_other_coordinates": 5.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 100.0,
+          "pct_with_at_least_4_other_coordinates": 94.81132075471697,
+          "median_other_coordinates": 10.0,
+          "mean_other_coordinates": 10.047169811320755,
+          "p90_other_coordinates": 16.0
+        }
+      }
+    },
+    "Tokyo": {
+      "unique_coordinates": 3724,
+      "nearest_m_quantiles": {
+        "p10": 61.21437110577907,
+        "p25": 106.20098190974606,
+        "p50": 168.3172030239139,
+        "p75": 235.42864410268442,
+        "p90": 304.65668113716265,
+        "p95": 348.981170234188
+      },
+      "fifth_nearest_m_median": 433.67830805423733,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 6.981740064446831,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.07250268528464017,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 23.012889366272827,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.2561761546723953,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 63.34586466165414,
+          "pct_with_at_least_4_other_coordinates": 1.7991407089151452,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.0085929108485499,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 79.1890440386681,
+          "pct_with_at_least_4_other_coordinates": 7.196562835660581,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.5580021482277122,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.62406015037594,
+          "pct_with_at_least_4_other_coordinates": 85.71428571428571,
+          "median_other_coordinates": 6.0,
+          "mean_other_coordinates": 6.144468313641246,
+          "p90_other_coordinates": 10.0
+        }
+      }
+    },
+    "Toronto": {
+      "unique_coordinates": 3268,
+      "nearest_m_quantiles": {
+        "p10": 52.645325453929786,
+        "p25": 97.02012597968849,
+        "p50": 149.68801597789897,
+        "p75": 221.70071174507,
+        "p90": 294.6845737200698,
+        "p95": 343.90338731881553
+      },
+      "fifth_nearest_m_median": 412.1264834139598,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 9.057527539779683,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.09302325581395349,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 26.346389228886167,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.30416156670746636,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 68.35985312117504,
+          "pct_with_at_least_4_other_coordinates": 3.3047735618115053,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.189718482252142,
+          "p90_other_coordinates": 3.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 81.85434516523867,
+          "pct_with_at_least_4_other_coordinates": 12.48470012239902,
+          "median_other_coordinates": 2.0,
+          "mean_other_coordinates": 1.8206854345165238,
+          "p90_other_coordinates": 4.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.29620563035496,
+          "pct_with_at_least_4_other_coordinates": 85.9547123623011,
+          "median_other_coordinates": 7.0,
+          "mean_other_coordinates": 6.8531211750306,
+          "p90_other_coordinates": 11.0
+        }
+      }
+    },
+    "Valparaiso": {
+      "unique_coordinates": 417,
+      "nearest_m_quantiles": {
+        "p10": 50.03313297131261,
+        "p25": 94.82616817389876,
+        "p50": 151.62460868819852,
+        "p75": 220.02758844689998,
+        "p90": 278.72837914931824,
+        "p95": 324.8819300813328
+      },
+      "fifth_nearest_m_median": 383.24087107046125,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 10.071942446043165,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.11031175059952038,
+          "p90_other_coordinates": 0.4000000000000341
+        },
+        "100": {
+          "pct_with_other_coordinate": 29.73621103117506,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.354916067146283,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 67.14628297362111,
+          "pct_with_at_least_4_other_coordinates": 2.877697841726619,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.13189448441247,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 84.17266187050359,
+          "pct_with_at_least_4_other_coordinates": 11.031175059952037,
+          "median_other_coordinates": 2.0,
+          "mean_other_coordinates": 1.8896882494004796,
+          "p90_other_coordinates": 4.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.76019184652279,
+          "pct_with_at_least_4_other_coordinates": 90.64748201438849,
+          "median_other_coordinates": 7.0,
+          "mean_other_coordinates": 7.424460431654676,
+          "p90_other_coordinates": 11.0
+        }
+      }
+    },
+    "Warsaw": {
+      "unique_coordinates": 2963,
+      "nearest_m_quantiles": {
+        "p10": 36.23434470188816,
+        "p25": 74.47940605575417,
+        "p50": 132.05437285492147,
+        "p75": 201.3153495850354,
+        "p90": 275.7376345135052,
+        "p95": 341.1516869517948
+      },
+      "fifth_nearest_m_median": 378.106652811529,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 14.377320283496456,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.15997300033749579,
+          "p90_other_coordinates": 1.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 35.36955788052649,
+          "pct_with_at_least_4_other_coordinates": 0.20249746878164024,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.42996962537968275,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 74.3840701991225,
+          "pct_with_at_least_4_other_coordinates": 8.20114748565643,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.493081336483294,
+          "p90_other_coordinates": 3.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 86.50016874789065,
+          "pct_with_at_least_4_other_coordinates": 19.979750253121836,
+          "median_other_coordinates": 2.0,
+          "mean_other_coordinates": 2.2227472156598043,
+          "p90_other_coordinates": 5.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.35875801552481,
+          "pct_with_at_least_4_other_coordinates": 87.14141073236584,
+          "median_other_coordinates": 8.0,
+          "mean_other_coordinates": 8.020924738440769,
+          "p90_other_coordinates": 13.0
+        }
+      }
+    },
+    "WashingtonDC": {
+      "unique_coordinates": 928,
+      "nearest_m_quantiles": {
+        "p10": 57.19792256821625,
+        "p25": 97.89763803511127,
+        "p50": 157.6673003899598,
+        "p75": 229.5747467746101,
+        "p90": 301.9913925383567,
+        "p95": 364.1557544657956
+      },
+      "fifth_nearest_m_median": 420.88807840693005,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 8.081896551724139,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.08405172413793104,
+          "p90_other_coordinates": 0.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 25.646551724137932,
+          "pct_with_at_least_4_other_coordinates": 0.43103448275862066,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.3017241379310345,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 65.94827586206897,
+          "pct_with_at_least_4_other_coordinates": 3.556034482758621,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.1120689655172413,
+          "p90_other_coordinates": 3.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 80.49568965517241,
+          "pct_with_at_least_4_other_coordinates": 9.913793103448276,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.6767241379310345,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.46120689655173,
+          "pct_with_at_least_4_other_coordinates": 86.3146551724138,
+          "median_other_coordinates": 7.0,
+          "mean_other_coordinates": 6.549568965517241,
+          "p90_other_coordinates": 10.0
+        }
+      }
+    },
+    "Zagreb": {
+      "unique_coordinates": 1052,
+      "nearest_m_quantiles": {
+        "p10": 49.828064536777006,
+        "p25": 92.21115342801986,
+        "p50": 159.85619596720557,
+        "p75": 236.4733708442356,
+        "p90": 310.54246463888813,
+        "p95": 359.2146072672774
+      },
+      "fifth_nearest_m_median": 449.8697651345361,
+      "radii_m": {
+        "50": {
+          "pct_with_other_coordinate": 10.171102661596958,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.11406844106463879,
+          "p90_other_coordinates": 1.0
+        },
+        "100": {
+          "pct_with_other_coordinate": 27.851711026615973,
+          "pct_with_at_least_4_other_coordinates": 0.0,
+          "median_other_coordinates": 0.0,
+          "mean_other_coordinates": 0.31749049429657794,
+          "p90_other_coordinates": 1.0
+        },
+        "200": {
+          "pct_with_other_coordinate": 64.63878326996198,
+          "pct_with_at_least_4_other_coordinates": 2.5665399239543727,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.0247148288973384,
+          "p90_other_coordinates": 2.0
+        },
+        "250": {
+          "pct_with_other_coordinate": 79.08745247148289,
+          "pct_with_at_least_4_other_coordinates": 7.79467680608365,
+          "median_other_coordinates": 1.0,
+          "mean_other_coordinates": 1.5684410646387832,
+          "p90_other_coordinates": 3.0
+        },
+        "500": {
+          "pct_with_other_coordinate": 99.52471482889734,
+          "pct_with_at_least_4_other_coordinates": 79.65779467680608,
+          "median_other_coordinates": 6.0,
+          "mean_other_coordinates": 5.724334600760456,
+          "p90_other_coordinates": 9.0
+        }
+      }
+    }
+  }
+}
