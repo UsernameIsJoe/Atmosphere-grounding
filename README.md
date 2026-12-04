@@ -21,6 +21,7 @@ Both keep supervision at place level. Neither requires manufacturing individual 
 
 | What you want to understand | Start here |
 |---|---|
+| A visual introduction to the full project | [Project explained](docs/project_explained/README.md) |
 | The agreed direction and its boundaries | [Milestone](docs/MILESTONE.md) |
 | What exists, what was decided, and what is still open | [Current status](docs/STATUS.md) |
 | Working tasks, decisions and updateable notes | [Project checklist](docs/CHECKLIST.md) |
