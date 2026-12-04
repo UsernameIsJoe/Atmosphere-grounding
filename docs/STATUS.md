@@ -16,6 +16,8 @@ As of November 30, 2026. [Overview](../README.md) Â· [Milestone](MILESTONE.md) Â
 
 Evidence/attribute categories describe what is visible or discussed. They are different from the six perception outputs. The evidence vector replaces the earlier E/T scheme; E/T is historical and is not part of the current representation.
 
+The current [evidence/attribute design](SHARED_DIMENSIONS.md) retains the entity inventory, then derives descriptors of amount, shape, variation, distribution, grouping, spatial arrangement and overall structure. Optional depth and image appearance provide additional inputs. This is a design direction; the operations and their text counterparts have not yet been validated.
+
 ## What exists
 
 | Workstream | Verified state | Limits |

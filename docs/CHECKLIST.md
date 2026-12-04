@@ -23,8 +23,8 @@ This is the working checklist for planning, recording decisions and tracking pro
 | D1 | Construct a small Place Pulse–review cohort | Open: resolve permitted acquisition/reuse; record coordinates, place identities, dates and provenance; measure usable review/image yield and inspect association quality. Depends on L1. |
 | T1 | Finalize emotion-vector extraction | Candidates tested; settle model, six-category definitions, prompting, score meaning and missingness. Validate against independent human judgments. |
 | T2 | Finalize relevance/representativeness scoring | Embeddings tested; choose weighting role and handling of length, position and self-match. Rerun saved scores after the segmentation repair before claiming updated results. |
-| T3 | Define and validate evidence-vector judgments | Decision-LLM approach chosen; define shared categories, multi-category assignments, prompts and scoring. Audit category judgments on human-checked examples. |
-| I1 | Define image attribute vectors | Open: align category meanings with T3; specify measurements, extractors, scales, missingness and checks against visible content. Matching names alone does not make text and image scores comparable. |
+| T3 | Define and validate evidence-vector judgments | Decision-LLM approach chosen; use shared entity–descriptor meanings for evidence membership and stated conditions. Define propositions, missingness, prompts and scoring; audit on human-checked passages. |
+| I1 | Define image attribute vectors | Entity inventory retained; derive descriptors from regions/entity sets using geometry, optional depth and appearance. Define operations, scales, applicability and validity masks; validate measurements and align meanings with T3. |
 | A1 | Define representative text profiles | Open: aggregate segments/reviews while retaining evidence–emotion relationships, disagreement and coverage. Specify how relevance weights enter and how review/segment counts affect contribution. |
 | A2 | Define representative image profiles | Open: aggregate attributes or learned representations; specify handling of repeated views, variation, sparse coverage and missing attributes. |
 | P1 | Define Place Pulse statistical targets | Open: choose direct pairwise use or statistically derived ratings; handle ties, sparse votes, uncertainty, malformed rows and export discrepancies. Preserve human-label provenance. |
@@ -38,7 +38,7 @@ This is the working checklist for planning, recording decisions and tracking pro
 
 Location-definition proposals and references: [adaptive grouping discussion](LOCATION_GROUPING.md). L1 remains open.
 
-Candidate evidence/image dimensions for T3 and I1: [shared-dimension catalogue](SHARED_DIMENSIONS.md). These items remain open.
+Current evidence/image structure for T3 and I1: [entities and derived descriptors](SHARED_DIMENSIONS.md). These items remain open.
 
 ## Working notes
 
@@ -49,4 +49,4 @@ Add notes under the relevant ID so decisions remain traceable. Link supporting p
 | 2026-11-30 | T3 | Researcher confirmed decision LLMs as the evidence-vector approach. | Define categories and validate judgments; existing emotion-model tests are not evidence-vector validation. |
 | 2026-11-30 | L1 | Researcher identified location boundaries/radius as an unresolved dependency after adopting Place Pulse imagery. | Compare candidate spatial units on real association quality and data coverage; no radius chosen. |
 | 2026-11-30 | L1 | Discussed initial spatial neighbourhoods refined by descriptive vector similarity, possibly with overlap; no radius or algorithm adopted. | [Discussion and references](LOCATION_GROUPING.md): seeded region growing, SKATER and Max-p; compare with fixed-distance grouping. |
-| 2026-12-03 | T3 / I1 | Agreed four upper-level descriptor families; recorded 23 candidate dimensions and their text–image crosswalk. | [Draft catalogue](SHARED_DIMENSIONS.md). Define and audit dimensions before freezing the vectors. |
+| 2026-12-03 | T3 / I1 | Retain the entity inventory; derive properties/amounts, relationships and overall structure using reusable operations on entity regions/sets. | [Current design](SHARED_DIMENSIONS.md). Specify each entity–operation dimension, text meaning and validity before implementation. |

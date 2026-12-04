@@ -4,7 +4,7 @@
 
 See the [location-grouping discussion and references](LOCATION_GROUPING.md) for the adaptive spatial-boundary proposal and algorithm candidates. No grouping method or radius is selected.
 
-See the [draft shared-dimension catalogue](SHARED_DIMENSIONS.md) for the four descriptor families, candidate text–image crosswalk and interpretation rules. Individual dimensions are not finalized.
+The [shared evidence/attribute design](SHARED_DIMENSIONS.md) retains the entity inventory and derives properties/amounts, relationships and overall structure through reusable operations on detected regions and entity sets. Geometry, optional depth and image appearance supply different measurements. Text evidence uses the same descriptor meanings, with stated conditions and missingness preserved. Individual dimensions and extractors remain to be validated.
 
 ## Unit and representations
 

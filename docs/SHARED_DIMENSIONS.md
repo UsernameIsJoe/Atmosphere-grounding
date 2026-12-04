@@ -1,65 +1,110 @@
-# Shared evidence and image-attribute dimensions — candidate catalogue
+# Shared evidence and image attributes — entities and derived descriptors
 
-Discussion date: December 3, 2026. [Overview](../README.md) · [Method](METHOD.md) · [Checklist](CHECKLIST.md) · [Milestone](MILESTONE.md).
+Updated December 3, 2026. [Overview](../README.md) · [Method](METHOD.md) · [Checklist](CHECKLIST.md).
 
-**Status: working draft.** The researcher agreed with the four upper-level descriptor families. The 23 dimensions below are candidates for discussion and testing, not a frozen taxonomy or a validated extraction pipeline. Their final definitions, scales, extractors and aggregation remain open.
+**Current design direction:** identify the visible entities and regions first, then apply reusable descriptive operations to their geometry, arrangement and appearance. The retained entity inventory is below. Properties/amounts, relationships and overall structure are derived from this common representation. Individual dimensions, formulas, thresholds and extractors still need definition and validation; no new pipeline is implemented by this document.
 
-This catalogue aligns the meaning of text evidence and image attributes. A shared dimension identifies the subject of the evidence; it does not imply identical numerical values, complete observation in both modalities, or a verified segment–image pair. E/T is superseded and is not reintroduced here. Lighting is excluded from this proposed core catalogue.
+## 1. Retained entity and content inventory
 
-## Candidate crosswalk
+| Entity/content dimension | Image-side observation | Qualifying text evidence |
+|---|---|---|
+| Vegetation presence | Visible vegetation | Trees, grass, planting mentioned |
+| Water presence | Visible water body or feature | River, pond, fountain mentioned |
+| Buildings/frontage | Visible buildings and façades | Buildings, façades, storefronts discussed |
+| Pedestrian infrastructure | Paths, sidewalks, crossings | Walking routes or crossings discussed |
+| Furnishings/amenities | Seating, playgrounds, facilities | Benches, equipment or facilities discussed |
+| People presence | Visible people | People or groups mentioned |
+| Vehicles presence | Visible vehicles | Cars, buses or bicycles mentioned |
 
-Text phrases below are illustrative examples, not excerpts from the research corpus. They indicate possible evidence about a dimension, not automatic labels or measurements.
+These are semantic groups, not a claim that every group is one countable object class. Instance detections and semantic regions must remain distinguishable: a connected vegetation mask is not necessarily one tree. Retain finer labels, such as bench versus playground equipment, where the extractor supports them.
 
-| Upper category | Candidate dimension | Image-side attribute | Qualifying text evidence |
+Whole-scene measurements also need background regions such as sky, ground and road alongside the inventory. Their role and final label mapping must be specified before extraction. Lighting remains outside the proposed core catalogue.
+
+## 2. Common image representation
+
+For each detected instance or labelled region, retain:
+
+- Image ID, entity class and instance/region ID.
+- Bounding box and segmentation mask where available.
+- Detection/segmentation confidence and visibility limitations.
+- Optional depth information and its validity.
+- The original image region for appearance measurements such as material or condition.
+
+Normalize image-plane coordinates and areas when comparing images. Retain the original measurements and image dimensions so normalization is auditable. Boxes contain background; masks are preferable for visible coverage and shape. Overlapping boxes must not be summed as though they were disjoint object areas.
+
+## 3. Reusable descriptor bank
+
+The four upper categories remain **entities/content**, **properties/amounts**, **relationships**, and **overall structure**. They organize a computation: entities supply the observations; reusable operations derive the other categories. In this design, relationships includes within-set distribution/grouping as well as relations between different entities.
+
+| Upper category | Descriptor family | Candidate operations | Input level |
 |---|---|---|---|
-| **Entities/content** | Vegetation presence | Visible vegetation | Trees, grass, planting mentioned |
-| | Water presence | Visible water body or feature | River, pond, fountain mentioned |
-| | Buildings/frontage | Visible buildings and façades | Buildings, façades, storefronts discussed |
-| | Pedestrian infrastructure | Paths, sidewalks, crossings | Walking routes or crossings discussed |
-| | Furnishings/amenities | Seating, playgrounds, facilities | Benches, equipment or facilities discussed |
-| | People presence | Visible people | People or groups mentioned |
-| | Vehicles presence | Visible vehicles | Cars, buses or bicycles mentioned |
-| **Properties/amounts** | Vegetation amount | Vegetation coverage | “Very green,” “few trees,” “little planting” |
-| | People crowding | Visible concentration of people | “Packed,” “almost empty,” “crowded” |
-| | Vehicle concentration | Visible concentration of vehicles | “Lots of parked cars,” “few cars” |
-| | Relative building height | Apparent height/scale | “Tall buildings,” “low-rise buildings” |
-| | Material composition | Visible brick, stone, glass, wood, etc. | Explicit material descriptions |
-| | Physical condition | Visible damage, deterioration or upkeep | “Broken paving,” “well maintained” |
-| | Litter presence/amount | Visible litter | “Rubbish everywhere,” “no litter” |
-| **Relationships** | Pedestrian–vehicle separation | Barriers, buffers, separated routes | “Separated from traffic,” “cars share the path” |
-| | Route obstruction | Objects occupying pedestrian routes | “Cars block the sidewalk” |
-| | Canopy over seating/path | Visible canopy–amenity arrangement | “Benches beneath the trees” |
-| | Frontage–street connection | Entrances/openings adjoining public space | “Shops open directly onto the street” |
-| **Overall structure** | Openness/enclosure | Defined measures of visible spatial bounding | “Wide-open space,” “surrounded by buildings” |
-| | Vertical emphasis | Dominance of vertical built form | “Towering buildings around the square” |
-| | Frontage continuity | Continuous versus interrupted street edges | “An uninterrupted row of buildings” |
-| | Sightline extent | Visible depth and obstructions | “Long views,” “cannot see around the corner” |
-| | Visual complexity | Defined variety/detail measures | Explicit descriptions of visual intricacy or clutter |
+| Properties/amounts | Amount | Detected count; total visible mask coverage | Entity set |
+| Properties/amounts | Size and shape | Apparent area; elongation; orientation | Individual region |
+| Properties/amounts | Variation | Variation in apparent sizes, shapes and orientations | Entity set |
+| Properties/amounts | Appearance | Material composition; texture; visible condition | Image pixels within regions; requires appearance extraction |
+| Relationships | Distribution | Spread; concentration; alignment; edge-versus-centre placement | Entity set in image/scene context |
+| Relationships | Grouping | Clustering tendency; cluster count; cluster sizes and separation | Entity set |
+| Relationships | Spatial arrangement | Adjacency; separation; overlap; relative depth | Regions or pairs of entity sets |
+| Overall structure | Scene configuration | Openness/enclosure proxies; continuity; spatial balance; dominant orientation; depth arrangement | Multiple entity/background sets across the scene |
 
-These families are complementary, not mutually exclusive classes. One passage or image may describe entities, properties, relationships and overall structure simultaneously. Properties and relationships must retain the entities involved: vegetation amount is not an unspecified general density score.
+The same operation can be applied to vegetation, buildings or other suitable sets without inventing an unrelated procedure for each entity. Every retained dimension still needs its entity reference: vegetation clustering and vehicle clustering are different dimensions even if they reuse a calculation. Selected cross-class and whole-scene descriptors provide additional context.
 
-## Rules for sharing dimensions across modalities
+Choose meaningful entity–operation combinations. Do not automatically create every possible combination or assume that every image supports every operation. Geometry does not determine material or condition by itself. A geometric overlap does not automatically establish a physical or functional relationship.
 
-1. **Mention is separate from value.** “There are no trees” supplies vegetation evidence while reporting absence. Evidence membership, the expressed condition and emotion judgment must remain distinguishable.
-2. **Unmentioned means unknown.** No mention of vegetation is not evidence of zero vegetation. Occluded or out-of-frame image content is also not established as absent from the whole location.
-3. **Emotion cannot substitute for description.** “Peaceful” does not establish few people; “safe” does not establish pedestrian–vehicle separation. The model should learn their relationship rather than have it built into descriptive labels.
-4. **Preserve proposition-level associations.** Link the emotion judgment to the description that supports it rather than attaching every emotion to every mentioned dimension.
-5. **Retain eligibility and source context.** A descriptive label does not override the existing place-experience eligibility rules. Preserve the original span and review context for checking.
-6. **Specify the measurement and its limits.** Image coverage is not land-area coverage; visible concentration is not population density; apparent verticality is not building height in metres. Broad text wording may support a qualitative condition without supporting a precise image statistic.
+### Optional depth
 
-Illustrative passage:
+Depth estimates may support coarse near/middle/far arrangement, relative separation and structural layout. Define their normalization and uncertainty before comparing images. Relative depth does not automatically provide metric distances, actual building heights or perspective-corrected object sizes. Apparent size variation may reflect distance or occlusion rather than different physical sizes.
 
-> “The crowded square felt lively, but cars blocked the sidewalk.”
+Compute region/set descriptors **within each image first**. Do not pool raw box coordinates, masks or uncalibrated depth values across photographs as though they shared one viewpoint. Representative location profiles aggregate the resulting descriptors later; their pooling method remains open.
 
-This discusses people crowding and route obstruction. The lively judgment is explicitly associated with the crowded square; the second clause does not itself establish a particular emotion. Keep those propositions distinct rather than distributing one emotion over the entire evidence vector.
+## 4. Text evidence uses the same descriptive vocabulary
 
-## Items to resolve before freezing the catalogue
+For each retained dimension, specify both an image measurement and a text-readable proposition. The LLM asks whether a passage provides evidence about that dimension and, if so, what condition it describes. It need not reconstruct a numerical image statistic from ordinary language.
 
-- Define each dimension's inclusion/exclusion boundaries, score meaning and missingness.
-- Resolve overlap between relative building height and vertical emphasis, and between enclosure and sightline extent.
-- Define what counts as visual complexity and whether everyday text descriptions support that specific measurement. “Busy” alone does not establish visual complexity.
-- Specify entity references and relationship direction; an image-plane overlap does not automatically establish a physical relationship.
-- Audit text evidence labels and image measurements on real observations. Common categories may be feasible with pretrained CV tools; each dimension still needs its own check.
-- Decide whether to retain, merge, split or defer candidates after the audit. Do not assume all 23 will become permanent vector slots.
+| Shared dimension example | Image attribute candidate | Text evidence example |
+|---|---|---|
+| Vegetation amount | Visible vegetation coverage | Abundant, sparse, absent vegetation |
+| Vegetation grouping | Defined clustering measures | Trees grouped in clusters or scattered |
+| Vegetation alignment | Arrangement relative to a street/path | Two rows of trees line the avenue |
+| Building size variation | Variation in apparent building-region sizes | A mixture of small buildings and towers |
+| Pedestrian–vehicle separation | Arrangement of pedestrian/vehicle regions and relevant barriers | Separated routes, shared space or obstruction |
 
-The next task is operational definitions and a small cross-modal audit. Checklist items **T3** and **I1** remain open. No model selection, prompt change, new inference or training is adopted by this document.
+Examples are illustrative, not corpus excerpts or validated measurement definitions. “Several clusters” can support grouping and an approximate quantity without establishing an exact cluster count or clustering score. “Two rows of trees” requires identifying alignment relative to the street, not just counting trees. Tree alignment may require separate instances; it cannot always be recovered from one merged vegetation mask.
+
+The evidence vector records **which dimensions are discussed**. Keep the stated condition/value attached to each dimension, together with its source span, review context and related emotion proposition. Membership alone would collapse scattered trees and continuous rows into identical records.
+
+Shared dimension meanings do not make text and image values numerically interchangeable. Define whether text supports a qualitative state, direction, approximate amount or exact quantity; preserve unknowns instead of inventing precision.
+
+### Interpretation rules
+
+- Mention differs from value: “no trees” supplies vegetation evidence while describing absence.
+- Unmentioned text attributes remain unknown. Detection failure or out-of-frame content is not confirmed place-level absence.
+- Emotion is not descriptive evidence: “peaceful” does not establish low crowding, and “safe” does not establish traffic separation.
+- Preserve which emotional proposition accompanies which description; do not attach every emotion to every mentioned dimension.
+- Existing place-experience eligibility rules still apply. Service appraisal does not become eligible merely because its subject has an entity label.
+- E/T remains superseded; it is not an additional current field.
+
+## 5. Applicability and missingness
+
+| Observation state | Meaning for derived outputs |
+|---|---|
+| No detected instances | Detected count is zero; spacing, size variation and grouping structure are not thereby observed. Absence still depends on detection and visibility quality. |
+| One instance | Apparent size/shape may be measurable; between-instance size variation and spacing are undefined. |
+| Multiple instances | Variation, distribution and grouping can be considered, subject to sufficient observations and defined algorithms. |
+| A merged semantic region | Coverage and region geometry may be measurable; instance count and instance-size variation may not be. |
+| Poor visibility or uncertain depth | Keep uncertainty/invalidity rather than converting it to a physical measurement. |
+| No relevant text mention | Evidence about that dimension is unobserved; do not assign a zero environmental value. |
+
+A fixed schema can retain a slot for each approved descriptor while its validity mask records whether a measurement exists. Statistics with insufficient observations must not silently become zero.
+
+## 6. Next specification task
+
+For each proposed dimension, record: entity reference, operation, input representation, formula/scale, minimum observations, validity rules, perspective/depth limitations, text proposition and permissible text conditions. Then audit a small set of real images and passages for both measurement quality and cross-modal meaning.
+
+The design structure is recorded; individual dimensions are not frozen. Checklist items **T3** and **I1** remain open. No new inference, training, final model selection or location-aggregation rule is claimed.
+
+## References and precedents
+
+- **Blaschke, T., et al. (2014).** Geographic Object-Based Image Analysis – Towards a new paradigm. *ISPRS Journal of Photogrammetry and Remote Sensing, 87*, 180–191. [DOI](https://doi.org/10.1016/j.isprsjprs.2013.09.014). Supports analyzing image objects through geometry, patterns and context. Remote-sensing precedent; our street-image/text adaptation remains to be tested.
+- **scikit-image.** [Measure region properties](https://scikit-image.org/docs/stable/auto_examples/segmentation/plot_regionprops.html). Official implementation reference for region measurements such as centroid, orientation and shape. Availability of these operations does not validate their interpretation as place qualities.
+- **Yang, J., Lu, J., Lee, S., Batra, D., & Parikh, D. (2018).** Graph R-CNN for Scene Graph Generation. *ECCV*, 670–685. [Paper and publication record](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Jianwei_Yang_Graph_R-CNN_for_ECCV_2018_paper.php). Supports representing detected objects and relations with visual/contextual features; it does not establish that all relations are derivable from box geometry.
