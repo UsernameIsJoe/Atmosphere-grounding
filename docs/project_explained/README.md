@@ -61,30 +61,34 @@ flowchart LR
 
 Start with image-rich areas and search for nearby review-bearing places. The search distance is not necessarily the final training-location boundary.
 
-### 3B — Define the training location
+### 3B — How do we decide which images and reviews belong to the same location?
+
+The input is the nearby Place Pulse images and eligible Google reviews collected in 3A. We need to decide how large each training location should be and which data belong inside it.
 
 ```mermaid
 flowchart TB
- C["Candidate observations"] --> F["Fixed-distance grouping"]
- C --> S["Initial neighbourhood around a seed"]
- D["Descriptive evidence and attribute vectors"] --> R["Assess spatial coherence"]
- S --> R
- R --> A["Expand, shrink or split boundary"]
- C --> K["Spatial regionalization"]
- F --> Q["Check coverage and geographic coherence"]
+ C["Nearby Place Pulse images and Google reviews"] --> F["Option 1: Group within a fixed radius"]
+ C --> S["Option 2: Start with a radius around a map point"]
+ C --> K["Option 3: Divide the area into groups of neighbouring points"]
+ S --> R["Compare physical qualities of nearby places"]
+ D["Text evidence and image attribute vectors"] --> R
+ R --> A["Expand, shrink or split the area"]
+ F --> Q["Check for enough images and reviews from a coherent local setting"]
  A --> Q
  K --> Q
- Q --> L["Local image and review collections"]
+ Q --> L["Defined location with its own image and review collections"]
 ```
 
-Fixed distance is the baseline. Adaptive grouping starts with a provisional radius (e.g. 500 m), then adjusts the boundary using geography and descriptive similarity. Boundaries may be irregular or overlapping. Respect physical barriers and maximum extent; insufficient data need not force expansion.
+For example, start with a 500 m radius. If it includes both a quiet park and a busy commercial street, descriptive differences may suggest splitting it. If similar streets continue beyond the radius, consider expanding it. Boundaries may be irregular or overlapping. Respect physical barriers and a maximum extent.
 
-| Candidate | How it defines a location |
+| Candidate method | What it does |
 |---|---|
-| Fixed distance | Collect observations within a specified radius |
-| Seeded region growing | Expand from anchors toward adjacent, descriptively coherent observations; adapt with pruning or splitting |
-| SKATER | Partition a spatial connectivity graph into relatively homogeneous regions |
-| Max-p | Form contiguous regions that satisfy minimum coverage while favoring homogeneity |
+| Fixed distance | Uses a constant radius around a map point |
+| Seeded region growing | Starts at a map point and expands toward nearby areas with similar physical qualities; pruning or splitting is a proposed adaptation |
+| SKATER | Divides neighbouring points into groups with similar descriptive attributes |
+| Max-p | Forms neighbouring groups with enough data while favoring similar descriptive attributes |
+
+The 500 m radius is illustrative. No method has been selected.
 
 ### 3C — Weak pairing remains many-to-many
 
