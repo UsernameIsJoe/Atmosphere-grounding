@@ -207,9 +207,17 @@ flowchart TB
  I["New image"] --> V["Attribute vector"] --> F["Trained model"] --> O["Six perception predictions"]
  end
  M -. learned parameters .-> F
+ subgraph Support["Optional support / backup route"]
+ CI["Place image collection"] --> CL["CLIP image encoder"] --> CP["Aggregated CLIP embeddings"] --> CM["CLIP-based perception model"]
+ CM --> CY["Predicted place perception"]
+ end
+ CY -. compare with review-derived target .-> T
+ CM -. candidate support or alternative .-> M
+ classDef optional fill:#e8e8e8,stroke:#888,stroke-dasharray:5 4,color:#333
+ class CI,CL,CP,CM,CY optional
 ```
 
-The explicit-attribute route is a candidate, with CLIP-based place aggregation retained as an alternative. Training uses place-level supervision; transfer to individual images must be tested separately. No new review is required at intended inference.
+The explicit-attribute route remains the main illustrated approach. The dashed CLIP branch is a candidate support or backup: encode images, aggregate embeddings by location and learn from the same review-derived perception supervision. Its predictions can be compared with the main route. The dashed connection denotes a possible supporting role, not an established fusion mechanism or transfer of parameters. No hybrid architecture has been selected. Training uses place-level supervision; transfer to individual images must be tested separately. No new review is required at intended inference.
 
 ## 07 — Place Pulse validation and contribution
 
