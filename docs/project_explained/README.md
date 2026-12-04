@@ -109,23 +109,46 @@ No algorithm, radius, similarity metric or coverage threshold has been selected.
 
 ## 04 — Parallel information extraction
 
+### 4A — Text extraction
+
 ```mermaid
 flowchart TB
  R["Reviews"] --> S["Segments + context"] --> G["Eligibility gate"]
  G --> E["Evidence vector"]
  G --> P["Perception vector"]
  G --> W["Relevance / representativeness"]
- I["Images"] --> O["Entities and regions"]
- O --> A["Properties and amounts"]
- O --> B["Spatial relationships"]
- O --> C["Overall structure"]
- A --> V["Attribute vector"]
- B --> V
- C --> V
- O --> V
 ```
 
-Image descriptors reuse operations across entities: coverage, size variation, distribution, clustering and relative depth where valid. Text retains source spans and stated conditions. Relevance is a candidate weighting signal, not proof of visual correspondence.
+Text retains source spans and stated conditions. Relevance is a candidate weighting signal, not proof of visual correspondence.
+
+### 4B — Image attribute construction
+
+```mermaid
+flowchart TD
+ A["Original image"] --> B["Content acquisition"]
+ B --> C["Object classes + bounding boxes + masks"]
+ A --> D["Optional depth estimation"]
+ D --> E["Spatial information"]
+ C --> E
+ E --> F["Properties and amounts"]
+ F --> G["Relationships"]
+ F --> H["Overall spatial structure"]
+ F --> I["Image attribute vector"]
+ G --> I
+ H --> I
+```
+
+Identify objects and regions first, then measure their properties and amounts. These measurements support relationship and overall spatial structure analysis. All three descriptor families contribute to the final attribute vector.
+
+| Descriptor family | Examples |
+|---|---|
+| Properties and amounts | Count, coverage, apparent size, size variation, shape |
+| Relationships | Distribution, clustering, cluster count, spacing, alignment, relative depth |
+| Overall spatial structure | Openness, enclosure, continuity, spatial balance |
+
+Object identities are retained as the references for entity-specific attributes and content dimensions. Reuse analytical operations across object classes rather than inventing separate procedures for each. Depth is optional and supports approximate spatial relationships, not necessarily metric distances. The diagram expresses the conceptual dependency between descriptor families; individual formulas and extractors remain open.
+
+See [shared evidence and attribute design](../SHARED_DIMENSIONS.md) for details.
 
 ## 05 — Shared vectors and place profiles
 
