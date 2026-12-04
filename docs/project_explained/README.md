@@ -83,19 +83,46 @@ Image descriptors reuse operations across entities: coverage, size variation, di
 
 ## 05 — Shared vectors and place profiles
 
+### 5A — Shared vector dimensions
+
 ```mermaid
-flowchart TB
- T["Text: trees line the street"] --> E["Evidence: vegetation alignment"]
- I["Image: detected tree regions"] --> A["Attribute: measured alignment"]
- E -. shared descriptor meaning .- A
- E --> TP["Place text profile"]
- P["Perception + relevance"] --> TP
- A --> IP["Place visual profile"]
- TP --> L["One location-level training example"]
- IP --> L
+flowchart LR
+ T["Review: Rows of trees make this street beautiful"] --> E["Evidence: linear tree arrangement"]
+ T --> P["Perception: beauty"]
+ I["Street-view image"] --> A["Attribute: measured tree alignment"]
+ E -. same descriptive dimension .- A
 ```
 
-The shared vocabulary links what text discusses to what imagery measures; it does not equate numerical scales. Aggregate observations within each location while retaining evidence–perception links, disagreement, coverage and missingness. Pooling is not finalized.
+Text and images describe the same physical qualities using different measurements. Only the text branch extracts reported perceptions.
+
+| Shared dimension | Text evidence | Image attribute |
+|---|---|---|
+| Vegetation amount | Trees present; amount unspecified | 35% visible coverage |
+| Vegetation alignment | Linear arrangement | High alignment |
+| People density | Unknown | Low density |
+
+Illustrative example, not measured data. Shared dimensions do not imply identical numerical scales; unmentioned attributes remain unknown.
+
+### 5B — Representative location profiles
+
+```mermaid
+flowchart TB
+ subgraph L["One geographic location"]
+ direction TB
+ R1["Review 1"] --> T["Text aggregation"]
+ R2["Review 2"] --> T
+ R3["Review 3"] --> T
+ I1["Image 1"] --> V["Image aggregation"]
+ I2["Image 2"] --> V
+ I3["Image 3"] --> V
+ T --> E["Representative evidence and perception profile"]
+ V --> A["Representative visual attribute profile"]
+ E --> S["One location-level training sample"]
+ A --> S
+ end
+```
+
+Combine review segments and image attributes separately within the same location. Text aggregation can use segment relevance while preserving evidence–perception associations. Both profiles retain coverage, uncertainty and missingness. The exact aggregation method remains open; no individual review–image pair is required.
 
 ## 06 — Learning and prediction
 
