@@ -49,17 +49,59 @@ Place Pulse provides imagery and a human reference; Google reviews provide repor
 
 ## 03 — Geographic association and weak pairing
 
+### 3A — Find candidate observations
+
 ```mermaid
 flowchart LR
- R1["Review A"] --> L["Local area"]
- R2["Review B"] --> L
- R3["Review C"] --> L
- L --> I1["View 1"]
- L --> I2["View 2"]
- L --> I3["View 3"]
+ P["Place Pulse image density"] --> A["Identify promising areas"]
+ G["Google review-bearing places"] --> B["Find nearby eligible reviews"]
+ A --> B
+ B --> C["Candidate images and reviews"]
 ```
 
-Many reviews and views belong to a common local area, not to exact pairs. Coordinates guide grouping; boundaries and radius remain open. Shared geography does not guarantee shared content.
+Start with image-rich areas and search for nearby review-bearing places. The search distance is not necessarily the final training-location boundary.
+
+### 3B — Define the training location
+
+```mermaid
+flowchart TB
+ C["Candidate observations"] --> F["Fixed-distance grouping"]
+ C --> S["Initial neighbourhood around a seed"]
+ D["Descriptive evidence and attribute vectors"] --> R["Assess spatial coherence"]
+ S --> R
+ R --> A["Expand, shrink or split boundary"]
+ C --> K["Spatial regionalization"]
+ F --> Q["Check coverage and geographic coherence"]
+ A --> Q
+ K --> Q
+ Q --> L["Local image and review collections"]
+```
+
+Fixed distance is the baseline. Adaptive grouping starts with a provisional radius (e.g. 500 m), then adjusts the boundary using geography and descriptive similarity. Boundaries may be irregular or overlapping. Respect physical barriers and maximum extent; insufficient data need not force expansion.
+
+| Candidate | How it defines a location |
+|---|---|
+| Fixed distance | Collect observations within a specified radius |
+| Seeded region growing | Expand from anchors toward adjacent, descriptively coherent observations; adapt with pruning or splitting |
+| SKATER | Partition a spatial connectivity graph into relatively homogeneous regions |
+| Max-p | Form contiguous regions that satisfy minimum coverage while favoring homogeneity |
+
+### 3C — Weak pairing remains many-to-many
+
+```mermaid
+flowchart LR
+ R1["Review A"] --> L["Constructed local area"]
+ R2["Review B"] --> L
+ R3["Review C"] --> L
+ I1["View 1"] --> L
+ I2["View 2"] --> L
+ I3["View 3"] --> L
+ L --> T["One location-level association"]
+```
+
+Regardless of grouping method, no exact review–image pair is assumed. Use descriptive features, not emotion vectors or Place Pulse ratings, to define boundaries. Check image and eligible-review coverage separately; overlapping groups must not leak across evaluation splits.
+
+No algorithm, radius, similarity metric or coverage threshold has been selected. See [location-grouping discussion](../LOCATION_GROUPING.md) for the full proposals and references.
 
 ## 04 — Parallel information extraction
 
