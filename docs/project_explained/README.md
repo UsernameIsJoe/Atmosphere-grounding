@@ -1,0 +1,131 @@
+# Project explained
+
+[Repository overview](../../README.md) · [Technical method](../METHOD.md) · [Shared dimensions](../SHARED_DIMENSIONS.md)
+
+A visual introduction to the proposed research system. The end-to-end dataset and model are not yet built or validated. Diagrams show intended relationships, not completed implementation.
+
+## 00 — System overview
+
+```mermaid
+flowchart TB
+ R["Google reviews"] --> G["Geographic grouping"]
+ I["Place Pulse images + coordinates"] --> G
+ G --> T["Text processing"]
+ G --> V["Image processing"]
+ T --> TP["Place text profile"]
+ V --> VP["Place visual profile"]
+ TP --> M["Place-level learning"]
+ VP --> M
+ M --> O["Visual perception prediction"]
+ H["Place Pulse human judgments"] --> E["Human-reference evaluation"]
+ O --> E
+```
+
+## 01 — Research concept
+
+```mermaid
+flowchart LR
+ A["Urban image"] --> B["Visible qualities"] --> C["Learned model"] --> D["Predicted perceptions"]
+ T["Reported experiences"] -. training supervision .-> C
+```
+
+Can visible urban qualities predict how people perceive a place? The intended outputs are safe, lively, beautiful, wealthy, boring and depressing, treated as separate dimensions.
+
+## 02 — Data sources
+
+```mermaid
+flowchart TB
+ G["Google Places"] --> R["Review text"]
+ G --> X["Place coordinates"]
+ P["MIT Place Pulse"] --> I["Street-view images"]
+ P --> Y["Image coordinates"]
+ P --> H["Human pairwise judgments"]
+ X --> L["Geographic association"]
+ Y --> L
+ H --> V["Human perception reference"]
+```
+
+Place Pulse provides imagery and a human reference; Google reviews provide reported experiences. Human comparisons are not review labels.
+
+## 03 — Geographic association and weak pairing
+
+```mermaid
+flowchart LR
+ R1["Review A"] --> L["Local area"]
+ R2["Review B"] --> L
+ R3["Review C"] --> L
+ L --> I1["View 1"]
+ L --> I2["View 2"]
+ L --> I3["View 3"]
+```
+
+Many reviews and views belong to a common local area, not to exact pairs. Coordinates guide grouping; boundaries and radius remain open. Shared geography does not guarantee shared content.
+
+## 04 — Parallel information extraction
+
+```mermaid
+flowchart TB
+ R["Reviews"] --> S["Segments + context"] --> G["Eligibility gate"]
+ G --> E["Evidence vector"]
+ G --> P["Perception vector"]
+ G --> W["Relevance / representativeness"]
+ I["Images"] --> O["Entities and regions"]
+ O --> A["Properties and amounts"]
+ O --> B["Spatial relationships"]
+ O --> C["Overall structure"]
+ A --> V["Attribute vector"]
+ B --> V
+ C --> V
+ O --> V
+```
+
+Image descriptors reuse operations across entities: coverage, size variation, distribution, clustering and relative depth where valid. Text retains source spans and stated conditions. Relevance is a candidate weighting signal, not proof of visual correspondence.
+
+## 05 — Shared vectors and place profiles
+
+```mermaid
+flowchart TB
+ T["Text: trees line the street"] --> E["Evidence: vegetation alignment"]
+ I["Image: detected tree regions"] --> A["Attribute: measured alignment"]
+ E -. shared descriptor meaning .- A
+ E --> TP["Place text profile"]
+ P["Perception + relevance"] --> TP
+ A --> IP["Place visual profile"]
+ TP --> L["One location-level training example"]
+ IP --> L
+```
+
+The shared vocabulary links what text discusses to what imagery measures; it does not equate numerical scales. Aggregate observations within each location while retaining evidence–perception links, disagreement, coverage and missingness. Pooling is not finalized.
+
+## 06 — Learning and prediction
+
+```mermaid
+flowchart TB
+ subgraph Train["Training across locations"]
+ A["Place visual profile"] --> M["Attribute-to-perception model"] --> Y["Predicted place perception"]
+ T["Review-derived place perception"] --> Loss["Training objective"]
+ Y --> Loss
+ Loss -. model update .-> M
+ end
+ subgraph Infer["Intended inference"]
+ I["New image"] --> V["Attribute vector"] --> F["Trained model"] --> O["Six perception predictions"]
+ end
+ M -. learned parameters .-> F
+```
+
+The explicit-attribute route is a candidate, with CLIP-based place aggregation retained as an alternative. Training uses place-level supervision; transfer to individual images must be tested separately. No new review is required at intended inference.
+
+## 07 — Place Pulse validation and contribution
+
+```mermaid
+flowchart TB
+ I["Held-out Place Pulse images"] --> M["Trained model"] --> P["Predicted perceptions"]
+ H["Human pairwise judgments"] --> R["Human reference rankings or scores"]
+ P --> C["Compare predictions with human reference"]
+ R --> C
+ C --> Q["Assess visual perception transfer"]
+ B["Baselines and shuffled place links"] --> Q
+```
+
+Hold out geographically distinct locations and prevent overlap or review leakage. Human-vote-derived scores or comparisons are possible references; the final protocol is open. Image judgments do not establish the enduring character of an entire place. Test whether weak geographic links and shared evidence add value beyond baselines.
+
