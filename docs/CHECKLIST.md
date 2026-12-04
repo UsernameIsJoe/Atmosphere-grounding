@@ -1,6 +1,6 @@
 # Project checklist
 
-Last updated: November 30, 2026. [Overview](../README.md) · [Milestone](MILESTONE.md) · [Status](STATUS.md) · [Key experiments](EXPERIMENTS.md).
+Last updated: December 3, 2026. [Overview](../README.md) · [Milestone](MILESTONE.md) · [Status](STATUS.md) · [Key experiments](EXPERIMENTS.md).
 
 This is the working checklist for planning, recording decisions and tracking progress. A checked item means the specific activity named was completed—not that the whole component is validated. Earlier text tests used calm/inviting/safe; they do not establish performance on all six provisional Place Pulse dimensions.
 
@@ -38,6 +38,8 @@ This is the working checklist for planning, recording decisions and tracking pro
 
 Location-definition proposals and references: [adaptive grouping discussion](LOCATION_GROUPING.md). L1 remains open.
 
+Candidate evidence/image dimensions for T3 and I1: [shared-dimension catalogue](SHARED_DIMENSIONS.md). These items remain open.
+
 ## Working notes
 
 Add notes under the relevant ID so decisions remain traceable. Link supporting protocols, reports and results rather than overwriting earlier findings. When an item is completed, record the decision, evidence and remaining limitations here, then reconcile the status/method pages. Keep archived experiment files unchanged.
@@ -47,3 +49,4 @@ Add notes under the relevant ID so decisions remain traceable. Link supporting p
 | 2026-11-30 | T3 | Researcher confirmed decision LLMs as the evidence-vector approach. | Define categories and validate judgments; existing emotion-model tests are not evidence-vector validation. |
 | 2026-11-30 | L1 | Researcher identified location boundaries/radius as an unresolved dependency after adopting Place Pulse imagery. | Compare candidate spatial units on real association quality and data coverage; no radius chosen. |
 | 2026-11-30 | L1 | Discussed initial spatial neighbourhoods refined by descriptive vector similarity, possibly with overlap; no radius or algorithm adopted. | [Discussion and references](LOCATION_GROUPING.md): seeded region growing, SKATER and Max-p; compare with fixed-distance grouping. |
+| 2026-12-03 | T3 / I1 | Agreed four upper-level descriptor families; recorded 23 candidate dimensions and their text–image crosswalk. | [Draft catalogue](SHARED_DIMENSIONS.md). Define and audit dimensions before freezing the vectors. |
