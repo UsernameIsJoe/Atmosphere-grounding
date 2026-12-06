@@ -1,211 +1,162 @@
 # Model architecture and training discussion
 
-December 6, 2026 · [Method](METHOD.md) · [Visual guide](project_explained/README.md)
+December 6, 2026 · [Method](METHOD.md) · [Shared dimensions](SHARED_DIMENSIONS.md)
 
-**Status: revised candidate designs, not implemented or empirically validated.** A is the first transfer experiment, B is a location-level diagnostic comparison, and C is the preferred full candidate. These are proposals, not a finalized method.
+**Current proposal: reworked C with image-level and location-level training, both supervised only by Place Pulse-derived emotion vectors.** Not implemented or empirically validated.
 
-## 1. Project vectors and location representatives
+This revision supersedes the earlier diagrams that directly trained an output against review-derived emotion vectors. Calling such a loss auxiliary or reducing its weight does not meet the project's ground-truth requirement.
 
-| Project term | Meaning in these diagrams |
+## 1. Governing assumptions
+
+- Assume a firm conversion from human Place Pulse comparisons into image emotion vectors. Comparison processing is not reopened here.
+- Place Pulse human-derived emotion vectors are the only ground-truth source for the emotion task. They remain estimates with uncertainty and are image-conditioned.
+- Review-derived emotion vectors are observations used as supporting inputs, not emotion labels or validation truth.
+- Reviews and images are associated by membership in a constructed local location, not by individual segment–image pairing. Local boundaries remain unselected; Place Pulse city IDs are not these locations.
+- Location representatives aggregate descriptive image attributes before prediction. Do not construct them by averaging predicted image emotions.
+- Final intended inference uses image attributes without requiring reviews.
+- CLIP is optional and is not included in the initial proposed architecture.
+
+## 2. Existing vectors and their use
+
+| Established name | Source and meaning | Role in revised C |
+|---|---|---|
+| Image attribute vector | Measured descriptors of one image | Input to individual-image training |
+| Representative location attribute vector | Aggregated image attribute vectors within one defined location | Visual input to location training |
+| Representative location evidence vectors | Eligible review-segment evidence aggregated within a location, retaining stated conditions and associations | Supporting location input |
+| Associated representative review-derived emotion vectors | Reported emotion observations associated with the evidence dimensions, retaining missingness and disagreement | Supporting location input, never the target |
+| Place Pulse image emotion vector | Existing vector derived from human judgments of an identified image | Individual-image target |
+| Representative location Place Pulse emotion vector | Explicit aggregation of Place Pulse image emotion vectors from the rated views representing that location | Location target, with coverage/uncertainty qualifications |
+
+The image attributes follow the entity/region proposal: identify visible entities, then derive properties/amounts, relationships and overall structure. Candidate descriptors include coverage, size variation, distribution, clustering, alignment, pedestrian–vehicle separation, openness/enclosure and optional relative depth. Appearance measurements require image-region information. Undefined measurements remain missing.
+
+Evidence vectors identify descriptive dimensions discussed in text; they are not numeric image measurements. Preserve stated conditions and their linked emotion observations when constructing the representative inputs. Separate evidence and emotion means would lose those links. Do not silently replace this information with two undifferentiated vectors.
+
+A proposed numerical encoding is one record per supported descriptive dimension and stated condition, containing its associated six emotion entries and support/missingness information. Pooling across reviewers, condition encoding and disagreement handling need auditing. This is an input encoding proposal, not a new ground-truth source or a finalized aggregation.
+
+## 3. Reference model — image and location training without reviews
+
+Train a shared MLP on both:
+1. Individual image attribute vectors, predicting their Place Pulse image emotion vectors.
+2. Representative location attribute vectors, predicting representative location Place Pulse emotion vectors.
+
+This is the necessary comparison for revised C: it tests whether reviews add value beyond merely introducing location training. Also retain an image-only Place Pulse baseline.
+
+The shared MLP requires compatible attribute slots, units, normalization and validity handling at both levels. Location-only counts/variances cannot be appended without explicitly handling the image input schema.
+
+## 4. Revised C — review vectors as supporting location inputs
+
+### C image-level training
+
+```mermaid
+flowchart TD
+ X["Individual image attribute vector"] --> M["Shared MLP"]
+ M --> H["Image emotion output layers"]
+ H --> P["Predicted image emotion vector"]
+ P --> L["Compare with this image's Place Pulse emotion vector"]
+ Y["Place Pulse emotion vector for this image"] --> L
+ L -. update MLP and image output layers .-> M
+```
+
+### C location-level training
+
+```mermaid
+flowchart TD
+ X["Representative location attribute vector"] --> M["Same shared MLP"]
+ M --> H["Location emotion output layers"]
+ E["Representative location evidence vectors with stated conditions"] --> R["Encode linked review evidence and emotion inputs"]
+ T["Associated representative review-derived emotion vectors"] --> R
+ R --> H
+ H --> P["Predicted location emotion vector"]
+ P --> L["Compare with representative location Place Pulse emotion vector"]
+ Y["Representative location Place Pulse emotion vector"] --> L
+ L -. update MLP, review input encoder and location output layers .-> M
+```
+
+Both losses update all their participating trainable components; the update arrow is shorthand. Location and individual-image batches alternate. Balance normalized image/location losses using held-out Place Pulse performance, not agreement with reviews.
+
+**What changed:** the old review-derived targets move to the input side. There is no loss requiring a prediction to equal a review-derived emotion vector.
+
+**How support can work:** evidence dimensions organize which review observations enter the location predictor, alongside the visual representation. The model must learn from Place Pulse whether and how those observations are useful. Matching dimension names does not justify equating their numeric values or fixing an attribute–emotion effect.
+
+For example, review-derived safety observations associated with pedestrian separation enter as data. If they systematically disagree with Place Pulse, the predictor is not rewarded for copying them; it is rewarded for predicting the Place Pulse target. This is not a guarantee against overfitting or bias.
+
+### Constructing the location target
+
+Use a defined representative aggregation of existing Place Pulse image emotion vectors. Start with a fixed, auditable rule such as a mean on the assumed common scale, with missingness handled per emotion. This defines a target for the sampled views; it is not independently labeled ground truth for all experiences of the whole location.
+
+For the first controlled experiment, construct the representative location attribute vector and the location Place Pulse target from the same rated image set. Retain the wider location image collection separately until a coverage-aware extension is specified. Do not combine an all-image visual representative with a tiny labeled subset without checking representativeness.
+
+Choose aggregation weights without using review emotion values or prediction errors. Keep sparse coverage and target uncertainty explicit.
+
+### Inference
+
+Use the trained shared MLP and image emotion output layers:
+new image attribute vector → predicted image emotion vector.
+
+Remove the review input encoder and the location output layers. Their only intended benefit to deployed predictions is what they helped the shared MLP learn. Review-assisted location accuracy alone does not demonstrate that benefit.
+
+### Main failure mode and first mitigation
+
+The location predictor may rely on the review inputs and barely use the visual MLP. Start with a small review encoder and randomly mask the entire review input on some training batches, supplying an explicit availability flag. Tune that probability on Place Pulse validation. This encourages visual use but does not guarantee useful transfer.
+
+Do not feed location IDs, Place Pulse targets, target-derived quantities or validation/test reviews into training. Missing review observations are not zero emotion.
+
+## 5. Optional later route — validated location teacher and visual-only student
+
+If the joint design improves location predictions but not image predictions, investigate a separate transfer method:
+
+1. Train a model using representative location attributes and associated representative review evidence/emotion vectors to predict only the representative location Place Pulse target.
+2. Verify that this review-assisted model beats the corresponding attribute-only location model on held-out geographic training folds.
+3. Use out-of-fold teacher predictions as optional supporting targets for a visual-only location student, retaining direct Place Pulse supervision. The student shares its visual MLP with individual-image Place Pulse training.
+4. Test the student's individual-image predictions on independent Place Pulse data.
+
+This is a proposed method for deriving checked model guidance from review inputs; raw review emotion vectors are still never targets. Teacher predictions are model estimates, not new ground truth. They can fail to help when the student cannot infer information available only in reviews.
+
+Do not transfer a location teacher's emotion vector to every image in that location. Distillation stays at location level; individual-image targets remain their own Place Pulse vectors.
+
+Generalized distillation provides a precedent for training-only additional information, not validation of this project-specific design. This route is optional and is not required for the first C experiment.
+
+## 6. Treatment of A and B
+
+A and B remain possible schedule/level comparisons, but their previous review-regression diagrams are superseded:
+- A can transfer representations learned by a Place Pulse-supervised, review-assisted location model, then adapt to image Place Pulse prediction. Reusing representation weights alone is not guaranteed to transfer review information.
+- B can train location-level attribute-only and review-assisted predictions against the same representative location Place Pulse target. It does not have a review-derived ground-truth output.
+- C adds direct individual-image Place Pulse training to the shared visual MLP and is the current focus.
+
+These are updated interpretations, not completed experiments or a claim that reviews have been validated.
+
+## 7. Required comparisons and acceptance criteria
+
+| Comparison | What it establishes |
 |---|---|
-| Image attribute vector | Measured descriptive dimensions of one image: entity/content, properties/amounts, relationships and overall structure. Validity is retained separately from measured values. |
-| Segment evidence vector | Which shared descriptive dimensions the segment discusses. Keep stated conditions/values and the related emotion propositions attached; mention is not a measured environmental value. |
-| Segment emotion vector | The six reported perceptions, with unsupported entries missing: safe, lively, beautiful, wealthy, boring, depressing. This is also called the perception vector in the method. |
-| Representative location attribute vector | An aggregation of the image attribute vectors belonging to one constructed location, before any emotion prediction. Preserve coverage, missingness and variation. The aggregation formula remains open. |
-| Representative location evidence–emotion profile | Linked evidence and emotion information aggregated from eligible segments in that location, retaining stated conditions, review membership, representativeness, disagreement and coverage. Not two independently averaged vectors. |
-| Human image comparison | A Place Pulse judgment about which of two identified images expresses more of one perception dimension. It is not an absolute six-dimensional emotion vector. |
-| Representative location human emotion vector | A B-only proposed target, constructed from human-vote-derived image ratings within a location. It needs an explicit rating, aggregation and uncertainty method. |
-| Learned internal vector | Intermediate numbers computed by the MLP from an attribute vector. Unlike image attributes and text evidence, these dimensions have no predefined descriptive meanings. |
+| Image-only Place Pulse baseline | Reference individual-image performance |
+| Image + location Place Pulse training without reviews | Value of adding the location objective |
+| Revised C with linked review evidence/emotion inputs | Added value of reviews to final individual-image predictions |
+| C with shuffled location review associations | Whether correct geographic association matters |
+| C with emotion-only review inputs, removing evidence links | Whether evidence structure adds value |
+| Teacher/student route, only if justified | Whether explicit transfer improves over joint C |
 
-A representative profile may contain several vectors and metadata. Calling it a profile avoids implying that all source information has already been flattened into one vector.
+Use matched geographic splits, comparable capacity and tuning budgets. No benefit is established merely by lower location error when reviews are available.
 
-### Shared preparation — before A, B or C
+Split geographic groups before aggregation, model fitting and calibration. Keep overlapping locations, repeated review-bearing establishments and near-duplicate imagery together. Converting comparison data into emotion vectors must not introduce held-out human-judgment leakage under the evaluation protocol.
 
-```mermaid
-flowchart TD
- subgraph V["Image branch within one defined location"]
- I["Images assigned to this location"] --> X["One image attribute vector per image"]
- X --> A["Construct representative location attribute vector"]
- end
- subgraph T["Text branch within the same location"]
- R["Eligible review segments with review membership"] --> E["Segment evidence vectors with stated conditions"]
- R --> Y["Segment emotion vectors"]
- E --> P["Construct representative location evidence–emotion profile"]
- Y --> P
- W["Segment representativeness and eligibility"] --> P
- end
- A --> S["One location-level training sample"]
- P --> S
-```
-
-Evidence–emotion links must be preserved from extraction into aggregation. An emotion must not be assigned to every descriptive dimension merely because they occur in the same segment. Weighting must respect review membership so splitting a review does not create additional independent reviewers.
-
-No individual review–image pair is manufactured. No individual predicted emotion vectors are averaged to construct the location attribute vector.
-
-## 2. Common text-training branch
-
-This branch makes the evidence vector operational rather than reducing the location text profile to six overall scores.
-
-```mermaid
-flowchart TD
- A["Representative location attribute vector with validity information"] --> M["MLP computes learned internal vector"]
- M --> H["Text prediction layers"]
- D["Shared descriptive dimension being queried"] --> H
- H --> P["Predicted location emotion vector for this descriptive dimension"]
- T["Representative location evidence–emotion profile"] --> S["Select supported emotion targets for this descriptive dimension"]
- P --> L["Compare predicted and text-derived emotion entries"]
- S --> L
- L -. update parameters .-> M
- L -. update parameters .-> H
-```
-
-**Proposed first target:** for each approved descriptive dimension, aggregate only emotion propositions explicitly associated with evidence about that dimension. The target is a category-conditioned six-dimensional emotion vector with missing entries retained. Pooling and reliability weighting still need specification. Descriptive dimensions refer to entries such as vegetation alignment or pedestrian–vehicle separation, not merely a broad object label such as trees.
-
-The dimension query is a fixed schema identifier, not new review content at inference. The final human image prediction branch does not require it.
-
-The MLP receives the full visual attribute vector so interactions between attributes remain learnable. An evidence mask selects supported text targets; it does not automatically zero every unmentioned visual attribute or establish which feature caused an emotion.
-
-**Stated conditions remain attached.** The first category-conditioned emotion target does not fully encode distinctions such as abundant versus sparse vegetation. Do not present it as complete use of the text evidence. Condition-specific targets or an auxiliary condition-prediction objective are further candidates, requiring audited mappings between qualitative text and visual measurements. Never directly regress a numeric image measurement onto a text mention score. Audit whether opposing conditions are being pooled before forming each representative target.
-
-## 3. A — Sequential training with transfer
-
-```mermaid
-flowchart TD
- subgraph S1["Stage 1: learn from location representatives"]
- A["Representative location attribute vectors"] --> M["MLP and text prediction layers"]
- M --> P["Predicted location emotion vectors by descriptive dimension"]
- T["Representative location evidence–emotion profiles"] --> L["Compare supported text targets with predictions"]
- P --> L
- L -. update .-> M
- end
- M -. copy learned MLP parameters .-> N
- subgraph S2["Stage 2: learn from individual human comparisons"]
- I["Image attribute vectors for Place Pulse images A and B"] --> N["Transferred MLP with new human prediction layers"]
- N --> Q["Predicted six-dimensional image emotion vectors for A and B"]
- Q --> C["Compare score difference with human preference"]
- H["Human comparison for images A and B on one emotion"] --> C
- C -. update .-> N
- end
-```
-
-Transfer the learned MLP parameters, not the location attribute vectors or the text targets. The human prediction layers are new. Initially freeze the transferred MLP and train those layers; permit fine-tuning only if validation supports it. Text training ends in pure A; continuing it produces the joint design C.
-
-**Why retain A:** a simple test of whether text-trained attribute relationships improve human image prediction over the same MLP trained from scratch.
-
-**Limitation:** location-to-image transfer remains an assumption to test. Human fine-tuning may erase text-learned information.
-
-## 4. B — Separate text and human objectives at location level
-
-```mermaid
-flowchart TD
- A["Representative location attribute vector"] --> M["Shared MLP computes learned internal vector"]
- M --> T["Text prediction layers"]
- T --> TP["Predicted location emotion vectors by descriptive dimension"]
- TP --> TL["Compare supported text targets with predictions"]
- E["Representative location evidence–emotion profile"] --> TL
- M --> H["Human prediction layers"]
- H --> HP["Predicted location human emotion vector"]
- P["Human comparisons among training images"] --> R["Estimate human image ratings with uncertainty"]
- R --> V["Construct representative location human emotion vector"]
- V --> HL["Compare location human target with prediction"]
- HP --> HL
- TL -. weighted update .-> M
- HL -. weighted update .-> M
-```
-
-Each loss also updates its own prediction layers. Do not merge text emotion targets and human ratings into one averaged target.
-
-Estimate human-derived image ratings using training judgments only, on a defensible common scale; then aggregate rated images within the constructed locations. Sparse or disconnected comparison coverage may prevent a reliable location target. Do not average pairwise win counts as though all opponents were equally difficult.
-
-**Why retain B:** tests whether the same location attribute representative supports both reported place experience and aggregated visual judgment.
-
-**Limitation:** aggregation loses individual-view information. A human rating representative describes the available rated views, not automatically the enduring character of the place. B alone does not establish individual-image prediction.
-
-## 5. C — Shared MLP with location text and individual-image human training
-
-```mermaid
-flowchart TD
- A["Representative location attribute vectors"] --> M["Shared MLP computes learned internal vectors"]
- I["Individual image attribute vectors for Place Pulse images A and B"] --> M
- M --> T["Text prediction layers on location samples"]
- T --> TP["Predicted location emotion vectors by descriptive dimension"]
- TP --> TL["Compare supported text targets with predictions"]
- E["Representative location evidence–emotion profiles"] --> TL
- M --> H["Human prediction layers on individual-image samples"]
- H --> HP["Predicted six-dimensional image emotion vectors for A and B"]
- HP --> HL["Compare score difference with human preference"]
- P["Human comparison for images A and B on one emotion"] --> HL
- TL -. weighted update .-> M
- HL -. weighted update .-> M
-```
-
-Only location samples enter the text prediction branch; only individual-image samples enter the human prediction branch. Both use the same MLP parameters. Each comparison also updates its own prediction layers. The text profile is supervision, not an additional visual inference input.
-
-Start with A's text pretraining, then alternate location-text batches and human-comparison batches while continuing both objectives. Tune their relative weights on geographically separated validation data. A Place Pulse pair may span different locations; retain the original comparison rather than requiring a matched review or same-location pair.
-
-**Why prefer C:** it preserves location-based review learning, retains original human image comparisons and gives each source its own output mapping. Human comparisons directly train the intended individual-image prediction branch.
-
-**Limitations:** separate prediction layers do not guarantee useful transfer or prevent conflicting gradients. Category-conditioned text can still reflect what reviewers choose to mention. Compare against Place Pulse-only training and monitor both objectives.
-
-### Required compatibility between location and image inputs
-
-The shared MLP needs the same input schema and numerical meanings in both branches. Use descriptor-wise representative values in the same units as the corresponding individual-image attributes, with the same normalization fitted on training data. Do not append location-only variances or sample counts to the shared input without defining corresponding image inputs or an explicit adapter.
-
-Retain location variation, image coverage and uncertainty in the profile for eligibility and loss weighting. This compatibility requirement narrows the proposed aggregation but does not prove that representative locations and single images have identical distributions. Validate that difference.
-
-## 6. Inference
-
-### A and C — intended individual-image route
-
-```mermaid
-flowchart TD
- I["New image attribute vector with validity information"] --> M["Trained MLP"]
- M --> V["Learned internal vector"]
- V --> H["Trained human prediction layers"]
- H --> E["Six-dimensional predicted image emotion vector"]
-```
-
-No review, evidence vector or location representative is required at inference. Pairwise human training gives relative perception scores, not calibrated absolute emotion intensity.
-
-B uses its human layers on a representative location attribute vector. Applying B directly to an individual image is an additional transfer experiment, not an established inference route.
-
-## 7. Model options and experiments
-
-| Model | Proposed role | Main consideration |
-|---|---|---|
-| Ridge regression | Linear baseline | Limited interactions |
-| GAM / EBM | Interpretable nonlinear baseline | Joint training requires a separate formulation |
-| CatBoost / XGBoost | Structured-data performance baseline | Do not assume the neural transfer design applies unchanged |
-| MLP | First neural candidate for A/B/C | Flexible objectives; needs regularization and validation |
-| Residual MLP / TabM | Later neural comparison | Additional complexity must improve results |
-
-| Design | Research purpose | Proposed priority |
-|---|---|---|
-| A | Test transfer from location text training to human image prediction | First implementation |
-| B | Test both sources at location level | Diagnostic comparison |
-| C | Jointly preserve text learning and human image grounding | Preferred full candidate |
-
-Required comparisons include human-only training with the same visual inputs and model capacity, A versus C, text-only prediction as a separate transfer test, removal of evidence conditioning, and shuffled location links. A/B/C must use consistent geographic splits and comparable training/tuning budgets.
-
-Keep geographically held-out human evaluation outside rating construction, training and model selection. A human comparison is eligible for training only when both endpoint images are in the training partition. Prevent overlapping locations, reused review-bearing establishments and near-duplicate images from leaking across splits.
+The image and location targets reuse human annotations; they are not independent new labels. Balance and report both objectives accordingly. A location with reviews but no usable Place Pulse target cannot provide supervised location emotion training in this first design.
 
 ## 8. Open decisions
 
-- Definition and auditing of each descriptive dimension and its text conditions.
-- Construction of representative image attributes and category-conditioned text emotion targets.
-- Handling contradictory conditions, review dependence, missingness, coverage and uncertainty.
-- Loss functions and weights, including treatment of ties or conflicting human votes.
-- B's human rating estimation and location aggregation.
-- Whether text-conditioned learning improves human predictions on unseen geographic areas.
-- Whether internal feature sharing helps despite the difference between location and image inputs.
-- CLIP remains a separate potential supporting or alternative route; no integration is selected.
+- Local boundary definition and usable image/review yield.
+- Review evidence/emotion input encoding, including opposing conditions and missingness.
+- Compatible representative location attributes and target aggregation.
+- Loss normalization, relative weights, review masking and model capacity.
+- Whether reviews improve the final visual-only image predictions.
+- Optional validated teacher transfer; no teacher-generated target is treated as ground truth.
+- CLIP remains optional and should be added only for an independently motivated comparison.
 
-## 9. Research precedents
+## References
 
-- [Deep Learning the City: Quantifying Urban Perception at a Global Scale](https://arxiv.org/abs/1608.01769) — urban perception and human comparisons.
-- [Learning to Rank using Gradient Descent](https://www.microsoft.com/en-us/research/publication/learning-to-rank-using-gradient-descent/) — pairwise neural ranking.
-- [Learning from Aggregate Observations](https://proceedings.neurips.cc/paper_files/paper/2020/hash/5b0fa0e4c041548bb6289e15d865a696-Abstract.html) — aggregate supervision and individual prediction; does not validate our review/image association.
+- [Unifying distillation and privileged information](https://arxiv.org/abs/1511.03643) — training-only additional information and generalized distillation.
+- [Learning from Aggregate Observations](https://proceedings.neurips.cc/paper_files/paper/2020/hash/5b0fa0e4c041548bb6289e15d865a696-Abstract.html) — aggregate supervision; not evidence that reviewed experience equals a visual location average.
 - [Revisiting Deep Learning Models for Tabular Data](https://arxiv.org/abs/2106.11959) — neural and tree-based comparisons.
-- [TabM: Advancing Tabular Deep Learning with Parameter-Efficient Ensembling](https://arxiv.org/abs/2410.24210) — MLP-based tabular candidate.
+- [TabM](https://arxiv.org/abs/2410.24210) — later MLP-based model candidate.
 
-These precedents motivate components. None validates the proposed cross-source mapping, category-conditioned targets or location-to-image transfer on this project.
+All architectures here are proposals. No newly matched dataset, model training or performance validation is claimed.
