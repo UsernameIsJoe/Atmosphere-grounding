@@ -26,6 +26,7 @@ Both keep supervision at place level. Neither requires manufacturing individual 
 | What exists, what was decided, and what is still open | [Current status](docs/STATUS.md) |
 | Working tasks, decisions and updateable notes | [Project checklist](docs/CHECKLIST.md) |
 | Representations, supervision and evaluation | [Method](docs/METHOD.md) |
+| Candidate prediction models and training architectures | [Model architecture discussion](docs/MODEL_ARCHITECTURE.md) |
 | Entity inventory, derived visual descriptors and shared text meanings | [Evidence and attribute design](docs/SHARED_DIMENSIONS.md) |
 | Which tests matter and why earlier approaches changed | [Key experiments and past attempts](docs/EXPERIMENTS.md) |
 | Original figures, reports and result data | [Evidence guide](evidence/README.md) |
