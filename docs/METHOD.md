@@ -27,16 +27,18 @@ Representative profiles need not be one undifferentiated mean. The earlier categ
 
 | Route | Place-level learning | Inference implications |
 |---|---|---|
-| Explicit attributes | Predict review-grounded perception from aggregated measured image attributes, preserving the evidence-category structure in supervision | Can support the intended attribute-vector → perception interface |
-| CLIP image encoder | Encode available images, aggregate at place level, predict perception, and optionally update the encoder through the place-level loss | Operates on learned image representations; does not automatically preserve an explicit attribute-vector interface |
+| Explicit attributes | Predict Place Pulse-grounded perception from representative location attributes; associated review evidence and emotion vectors are supporting training inputs, not ground-truth targets | Representative location attribute vector → location emotion vector without new reviews |
+| CLIP image encoder | Encode available images, aggregate at location level, and investigate support for or an alternative to explicit-attribute learning | Valued optional channel; integration is deferred, not restricted to a baseline |
 
 CLIP is retained as a potential secondary training aid or primary route if comparisons support it. No hybrid mechanism is selected. The retained proposal does not assign the full place target to every individual image and does not require strong image–review pairs.
 
 If attributes are computed beforehand and fixed, training an attribute→perception model does not update CLIP. A trainable visual component would be needed. Place-level supervision also does not guarantee that every view contributes meaningfully or that individual-image predictions are valid.
 
+Final intended inference uses a **representative location attribute vector**, not an attribute vector from one image. Candidate C also uses individual-image training as a supporting objective. See the [current architecture discussion](MODEL_ARCHITECTURE.md). Review-derived emotions are supporting observations; they are not ground-truth emotion targets. Preserve meaningful local and cultural variation while testing robustness to image sampling.
+
 ## Role of Place Pulse
 
-The six provisional outputs are safe, lively, beautiful, wealthy, boring and depressing. Treat them as separate perception dimensions. Human comparisons can be processed into statistical scores with uncertainty, or used directly for ranking-based learning/evaluation; precedents exist for both. The choice is not frozen.
+The six provisional outputs are safe, lively, beautiful, wealthy, boring and depressing. Treat them as separate perception dimensions. Human comparisons can be processed into statistical scores with uncertainty, or used directly for ranking-based learning/evaluation; precedents exist for both. For the current architecture discussion, assume a firm conversion to image emotion vectors; comparison processing is not the current design question.
 
 The release's location IDs refer to street-view samples, and its place IDs refer to cities. Neither gives the intended local review/image grouping automatically. That grouping and a review crosswalk must be built. See the [verified release structure](../evidence/placepulse/README.md).
 
@@ -46,7 +48,7 @@ Human comparisons, human-vote-derived statistical ratings and model-synthetic sc
 
 1. The constructed place collections share enough relevant information for cross-modal learning.
 2. Genuine place associations and evidence categories add information beyond simple baselines and shuffled controls.
-3. Review-supervised predictions transfer to independent human perceptions on unseen locations/images.
+3. Review-supported learning improves review-free location predictions against geographically held-out Place Pulse-derived human targets.
 4. Any claimed individual-image prediction is evaluated separately from predicting a place collection.
 5. Any claim of stability across views/time is measured rather than inferred from aggregation alone.
 
