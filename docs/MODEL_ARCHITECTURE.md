@@ -157,7 +157,7 @@ Generalized distillation provides a precedent for training-only additional infor
 ## 6. Treatment of A and B
 
 A and B remain possible schedule/level comparisons, but their previous review-regression diagrams are superseded:
-- A can transfer representations learned by a Place Pulse-supervised, review-assisted location model, then adapt to image Place Pulse prediction. Reusing representation weights alone is not guaranteed to transfer review information.
+- A remains a sequential training comparison: learn a Place Pulse-supervised, review-assisted location model first, then adapt to review-free location prediction, optionally using the individual-image Place Pulse objective as additional support. Final inference remains representative-location based; parameter transfer alone is not guaranteed to transfer review information.
 - B can train location-level attribute-only and review-assisted predictions against the same representative location Place Pulse target. It does not have a review-derived ground-truth output.
 - C adds direct individual-image Place Pulse training to the shared visual MLP and is the current focus.
 
