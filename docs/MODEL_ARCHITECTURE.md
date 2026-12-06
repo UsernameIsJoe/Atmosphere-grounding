@@ -2,7 +2,7 @@
 
 December 6, 2026 · [Method](METHOD.md) · [Shared dimensions](SHARED_DIMENSIONS.md)
 
-**Current proposal: C with visual attributes and optional review vectors entering the shared MLP, one shared emotion output, and image/location objectives supervised only by Place Pulse-derived emotion vectors.** Not implemented or empirically validated.
+**Current proposal: C with visual attributes and optional review vectors entering the shared MLP, candidate image/location output mappings, and image/location objectives supervised only by Place Pulse-derived emotion vectors.** Not implemented or empirically validated.
 
 This revision supersedes the earlier diagrams that directly trained an output against review-derived emotion vectors. Calling such a loss auxiliary or reducing its weight does not meet the project's ground-truth requirement.
 
@@ -13,8 +13,8 @@ This revision supersedes the earlier diagrams that directly trained an output ag
 - Review-derived emotion vectors are observations used as supporting inputs, not emotion labels or validation truth.
 - Reviews and images are associated by membership in a constructed local location, not by individual segment–image pairing. Local boundaries remain unselected; Place Pulse city IDs are not these locations.
 - Location representatives aggregate descriptive image attributes before prediction. Do not construct them by averaging predicted image emotions.
-- Final intended inference uses image attributes without requiring reviews.
-- CLIP is optional and is not included in the initial proposed architecture.
+- Final intended inference is representative location attribute vector → trained model → location emotion vector, without requiring reviews. Individual-image training is a supporting activity, not the final inference unit.
+- CLIP remains a valued optional supporting or alternative channel, not restricted to a baseline. Current discussion prioritizes unresolved explicit-attribute/review/location components; no CLIP integration is selected.
 
 ## 2. Existing vectors and their use
 
@@ -45,7 +45,7 @@ The shared MLP requires compatible attribute slots, units, normalization and val
 
 ## 4. Revised C — review vectors enter the shared MLP
 
-The previous late-input design fed reviews only to the location output layers. Replace it with a shared MLP that receives visual attributes and optional review inputs together, followed by one shared six-emotion output layer. This is a testable proposal, not an established improvement.
+The previous late-input design fed reviews only to the location output layers. Replace it with a shared MLP that receives visual attributes and optional review inputs together, with image-level and location-level emotion output mappings as candidates. Compare a shared output layer against separate image/location output layers; the distinction is spatial level, never review-derived versus human-derived ground truth. This is a testable proposal, not an established improvement.
 
 ### Location-level training
 
@@ -55,7 +55,7 @@ flowchart TD
  E["Representative location evidence vectors with stated conditions"] --> R["Arrange linked evidence and emotion values in fixed input slots"]
  T["Associated representative review-derived emotion vectors"] --> R
  R --> J
- J --> M["Shared MLP and six-emotion output layer"]
+ J --> M["Shared MLP and location emotion output layers"]
  M --> P["Predicted location emotion vector"]
  P --> L["Compare with representative location Place Pulse emotion vector"]
  Y["Representative location Place Pulse emotion vector"] --> L
@@ -68,14 +68,14 @@ flowchart TD
 flowchart TD
  X["Individual image attribute vector"] --> J["Same input layout"]
  R["Review slots unavailable with explicit masks"] --> J
- J --> M["Same shared MLP and six-emotion output layer"]
+ J --> M["Same shared MLP and image emotion output layers"]
  M --> P["Predicted image emotion vector"]
  P --> L["Compare with this image's Place Pulse emotion vector"]
  Y["Place Pulse emotion vector for this image"] --> L
  L -. update MLP and output layer .-> M
 ```
 
-The input length is identical for image and location samples. Both include visual attribute slots and validity indicators, review slots and validity indicators, and a review-availability indicator. For image samples and final image inference, review values use a neutral placeholder and their masks mark them unavailable; the placeholder is not interpreted as a measured zero emotion.
+The input length is identical for image and location samples. Both include visual attribute slots and validity indicators, review slots and validity indicators, and a review-availability indicator. For image training samples, and final location inference without reviews, review values use a neutral placeholder and their masks mark them unavailable; the placeholder is not interpreted as a measured zero emotion. Final inference uses the representative location attribute vector, not one image.
 
 ### Exactly what arranging review inputs means
 
@@ -96,7 +96,7 @@ Alternate:
 2. Location samples with both attribute and review inputs, supervised by representative location Place Pulse vectors.
 3. Location samples with all review inputs masked, supervised by those same location Place Pulse vectors.
 
-The third case trains the shared model to predict at location level without relying on reviews. It uses a subset of location training batches; it does not create additional independent labels. Select the masking probability and relative image/location loss weights using review-free Place Pulse validation performance, not review agreement. Normalize losses and batch sampling so duplicated image/location supervision does not silently dominate.
+The third case trains the shared model to predict at location level without relying on reviews. It uses a subset of location training batches; it does not create additional independent labels. Select the masking probability and relative image/location loss weights primarily using review-free location predictions against geographically held-out representative location Place Pulse emotion vectors, not review agreement. Image performance is a supporting diagnostic. Normalize losses and batch sampling so duplicated image/location supervision does not silently dominate.
 
 Do not mask the entire visual input in the initial experiment. Keep review inputs limited to the audited evidence/emotion representation and avoid raw place identifiers.
 
@@ -110,20 +110,43 @@ Choose aggregation weights without using review emotion values or prediction err
 
 ### Inference and acceptance
 
-New image attributes + unavailable review slots/masks → trained shared MLP and shared output layer → six-dimensional predicted image emotion vector.
+```mermaid
+flowchart TD
+ I["Images belonging to a new defined location"] --> X["Compute one attribute vector per image"]
+ X --> A["Construct representative location attribute vector"]
+ A --> M["Trained MLP and location emotion output layers"]
+ R["Review input slots marked unavailable"] --> M
+ M --> Y["Predicted location emotion vector"]
+```
 
-The model is not given reviews at final image inference. Do not remove its review input slots or change its dimensions; mark them unavailable exactly as in image training.
+The representative location attribute vector is the externally meaningful inference input. Missing-review slots/masks are internal input handling, not a requirement for new reviews. Do not describe this as single-image inference.
 
-Shared parameters, joint inputs and review masking do not guarantee improvement. Accept review support only if final review-free image predictions improve against both an image-only baseline and the same image/location model trained without reviews.
+Location aggregation occurs before prediction. Never replace it with an average of individual predicted emotion vectors. Individual-image training remains a candidate way to learn from original Place Pulse image labels; its final benefit is judged by location predictions.
+
+Accept review support only if review-free location predictions improve against comparable location models without reviews. Include stability under changes in the input view sample, not only accuracy on one fixed representative.
+
+### Image and location outputs: structural comparison
+
+Use the same core MLP as a candidate while comparing shared versus separate image/location output layers. One fixed shared output is not a project requirement. Predicting from aggregated attributes need not equal averaging image predictions for a nonlinear model, and locations with equal attribute means can have different variability. Test central values against summaries preserving variation/co-occurrence rather than assuming that a mean is sufficient.
+
+Separate output layers would both be trained exclusively against Place Pulse-derived emotion vectors. They do not reintroduce a review-emotion ground-truth branch. Location-only summary statistics may require an explicit location input adapter; do not force invalid single-image equivalents merely to retain a shared input layout.
+
+### Local context and cultural variation
+
+The intended robustness goal is reduced sensitivity to arbitrary image sampling while preserving genuine differences between places, including locally expressed meanings and cultural perceptions. Location-associated reviews may contribute contextual information not recoverable from one view. Do not describe all location sensitivity as nuisance or assume that reviewers are necessarily local residents.
+
+This remains a hypothesis: review information must show geographically held-out benefit and its interpretation must be audited. Place Pulse remains the sole emotion target; agreement with it cannot independently establish correction of its cultural biases.
+
+A structural open question is whether representative visual attributes contain enough information to retain cultural distinctions after reviews are removed at inference. Identical attribute inputs cannot produce systematically different culture-specific predictions in a deterministic attribute-only model. Do not assume that training-time reviews resolve information absent from the final input. Investigate this before proposing any additional inference input.
 
 ## 5. Optional later route — validated location teacher and visual-only student
 
-If direct joint-input C improves location predictions with reviews but not review-free image predictions, investigate a separate transfer method:
+If direct joint-input C improves location predictions with reviews but not review-free location predictions, investigate a separate transfer method:
 
 1. Train a model using representative location attributes and associated representative review evidence/emotion vectors to predict only the representative location Place Pulse target.
 2. Verify that this review-assisted model beats the corresponding attribute-only location model on held-out geographic training folds.
 3. Use out-of-fold teacher predictions as optional supporting targets for a visual-only location student, retaining direct Place Pulse supervision. The student shares its visual MLP with individual-image Place Pulse training.
-4. Test the student's individual-image predictions on independent Place Pulse data.
+4. Test the student's review-free location predictions against independent representative location Place Pulse targets; image prediction is a supporting diagnostic.
 
 This is a proposed method for deriving checked model guidance from review inputs; raw review emotion vectors are still never targets. Teacher predictions are model estimates, not new ground truth. They can fail to help when the student cannot infer information available only in reviews.
 
@@ -144,14 +167,17 @@ These are updated interpretations, not completed experiments or a claim that rev
 
 | Comparison | What it establishes |
 |---|---|
-| Image-only Place Pulse baseline | Reference individual-image performance |
+| Image-only Place Pulse training, applied to location representatives as a transfer baseline | Whether explicit location training adds value; also report original image accuracy |
 | Image + location Place Pulse training without reviews | Value of adding the location objective |
-| Revised C with linked review evidence/emotion inputs | Added value of reviews to final individual-image predictions |
+| Revised C with linked review evidence/emotion inputs | Added value of reviews to final review-free location predictions |
 | C with shuffled location review associations | Whether correct geographic association matters |
 | C with emotion-only review inputs, removing evidence links | Whether evidence structure adds value |
+| C with disrupted within-location evidence–emotion associations | Whether the actual associations, rather than mere input size, add value |
+| Location representatives from resampled/disjoint view subsets | Accuracy and sensitivity to view selection, preserving genuine between-location differences |
+| Shared versus separate image/location output layers | Whether spatial levels need distinct output mappings |
 | Teacher/student route, only if justified | Whether explicit transfer improves over joint C |
 
-Use matched geographic splits, comparable capacity and tuning budgets. No benefit is established merely by lower location error when reviews are available.
+Use matched geographic splits, comparable capacity and tuning budgets. No deployment benefit is established merely by lower location error when reviews are available. Primary evaluation uses representative location attributes with reviews unavailable; image metrics are secondary.
 
 Split geographic groups before aggregation, model fitting and calibration. Keep overlapping locations, repeated review-bearing establishments and near-duplicate imagery together. Converting comparison data into emotion vectors must not introduce held-out human-judgment leakage under the evaluation protocol.
 
@@ -163,9 +189,10 @@ The image and location targets reuse human annotations; they are not independent
 - Review evidence/emotion input encoding, including opposing conditions and missingness.
 - Compatible representative location attributes and target aggregation.
 - Loss normalization, relative weights, review masking, the fixed review input schema and model capacity.
-- Whether reviews improve the final visual-only image predictions.
+- Whether reviews improve final review-free location predictions and preserve meaningful local/cultural variation.
+- Shared versus separate image/location output mappings and sufficient location representatives.
 - Optional validated teacher transfer; no teacher-generated target is treated as ground truth.
-- CLIP remains optional and should be added only for an independently motivated comparison.
+- CLIP remains a valued optional support or alternative route; selection of fusion, teacher support or other integration is deferred, not ruled out.
 
 ## References
 
@@ -175,3 +202,16 @@ The image and location targets reuse human annotations; they are not independent
 - [TabM](https://arxiv.org/abs/2410.24210) — later MLP-based model candidate.
 
 All architectures here are proposals. No newly matched dataset, model training or performance validation is claimed.
+
+
+## Research follow-up — R-ECoT and deferred lessons
+
+[Fu et al., Evaluating urban street views through collective emotional perception from multimodal social media cityscape posts](https://doi.org/10.1016/j.landurbplan.2026.105822), online in 2026, volume dated 2027. [Authors' university summary and graphical abstract](https://sekilab.csis.u-tokyo.ac.jp/news/2026/6886).
+
+Verified from the publisher abstract and authors' summary: 1,078 Facebook/Instagram cityscape posts and 20,546 associated comments were obtained through SOMAR. Comment-derived eight-dimensional Plutchik labels underwent human validation and robustness tests and were then used as weak supervision for a visual model predicting emotions and grounding maps. The authors report correlation 0.818 for comment-derived labels against an independent post-level human reference, versus 0.751 for an image-only estimate. This is not a verified per-comment annotation accuracy or proof that all review emotions are valid targets. Predictions on other street imagery were aggregated to 10 m road segments after image prediction, unlike our representative-attribute-before-prediction design.
+
+Access limitation: full article methods and supplements were not retrieved. Annotator counts, annotation instructions, blinding, exact filtering/aggregation, LLM identity/prompt, split protocol and detailed robustness tests remain unverified. Do not reconstruct them from an abstract or claim a complete methodological audit.
+
+Lessons proposed for this project: separately validate text extraction and agreement of aggregate emotions with an independent human reference; test sensitivity to which comments/reviews are sampled; assess whether alleged visual evidence actually affects prediction using controlled masking. These are our follow-up proposals, not verified descriptions of the paper's complete protocol. It uses comments associated with specific posts; our association is geographic membership of many reviews and images, which requires its own validation.
+
+Detailed evidence–attribute bridge tests are recorded in [Shared dimensions, deferred validation](SHARED_DIMENSIONS.md#7-deferred-validation-of-the-evidenceattribute-bridge).
