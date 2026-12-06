@@ -1,6 +1,6 @@
 # Shared evidence and image attributes — entities and derived descriptors
 
-Updated December 3, 2026. [Overview](../README.md) · [Method](METHOD.md) · [Checklist](CHECKLIST.md).
+Updated December 6, 2026. [Overview](../README.md) · [Method](METHOD.md) · [Checklist](CHECKLIST.md).
 
 **Current design direction:** identify the visible entities and regions first, then apply reusable descriptive operations to their geometry, arrangement and appearance. The retained entity inventory is below. Properties/amounts, relationships and overall structure are derived from this common representation. Individual dimensions, formulas, thresholds and extractors still need definition and validation; no new pipeline is implemented by this document.
 
@@ -102,6 +102,30 @@ A fixed schema can retain a slot for each approved descriptor while its validity
 For each proposed dimension, record: entity reference, operation, input representation, formula/scale, minimum observations, validity rules, perspective/depth limitations, text proposition and permissible text conditions. Then audit a small set of real images and passages for both measurement quality and cross-modal meaning.
 
 The design structure is recorded; individual dimensions are not frozen. Checklist items **T3** and **I1** remain open. No new inference, training, final model selection or location-aggregation rule is claimed.
+
+## 7. Deferred validation of the evidence–attribute bridge
+
+Recorded December 6, 2026 for later specification; no new attribute dimensions, formulas or tests are implemented here.
+
+The aim is to establish whether correctly associated review evidence and emotion vectors improve location perception prediction beyond image attributes and undifferentiated review emotions. Matching input names or concatenating vectors is not evidence that the intended cross-modal bridge is learned.
+
+| Later comparison or audit | Question |
+|---|---|
+| Image attribute representatives without review inputs | What can measured visual attributes predict alone? |
+| Add representative review-derived emotion vectors without evidence associations | Does overall review emotion information help? |
+| Add evidence vectors with stated conditions and associated emotions | Does the proposed descriptive structure add value? |
+| Shuffle complete review information between locations | Does correct geographic association matter? |
+| Disrupt evidence–emotion associations within locations while preserving marginal values, coverage and model capacity as far as possible | Do the actual associations matter beyond the amount of input information? |
+| Audit human-checked text passages and location image collections | Do text propositions and image measurements refer to compatible physical qualities, conditions and spatial extents? |
+| Mask a specific descriptor family or associated review inputs | Does the predictor use the proposed evidence connection? This is predictive sensitivity, not causal proof. |
+
+Retain evidence membership, stated condition, linked emotion, source span, review membership, missingness and disagreement. Do not manufacture every evidence–emotion combination from co-occurrence or assume numeric equality of text and image measurements.
+
+Final inference is representative location attribute vector → predicted location emotion vector. Primary evaluation must therefore test location predictions with new review inputs unavailable. Construct representatives before emotion prediction. Assess view-sampling stability with repeated image subsets, while preserving genuine between-location and culturally contextual differences.
+
+Location-associated reviews may supply cultural and experiential context; this is an intended contribution to test, not permission to use their emotions as ground truth. Reviewers cannot automatically be called local residents. Place Pulse remains the only emotion ground-truth source unless a separate method for validating other labels is explicitly proposed and accepted.
+
+CLIP remains a valued optional supporting or alternative channel. Its exact role is deferred while the explicit attributes, evidence associations and location representatives are specified.
 
 ## References and precedents
 
