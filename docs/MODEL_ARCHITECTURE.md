@@ -2,7 +2,7 @@
 
 December 6, 2026 · [Method](METHOD.md) · [Shared dimensions](SHARED_DIMENSIONS.md)
 
-**Current proposal: reworked C with image-level and location-level training, both supervised only by Place Pulse-derived emotion vectors.** Not implemented or empirically validated.
+**Current proposal: C with visual attributes and optional review vectors entering the shared MLP, one shared emotion output, and image/location objectives supervised only by Place Pulse-derived emotion vectors.** Not implemented or empirically validated.
 
 This revision supersedes the earlier diagrams that directly trained an output against review-derived emotion vectors. Calling such a loss auxiliary or reducing its weight does not meet the project's ground-truth requirement.
 
@@ -43,42 +43,62 @@ This is the necessary comparison for revised C: it tests whether reviews add val
 
 The shared MLP requires compatible attribute slots, units, normalization and validity handling at both levels. Location-only counts/variances cannot be appended without explicitly handling the image input schema.
 
-## 4. Revised C — review vectors as supporting location inputs
+## 4. Revised C — review vectors enter the shared MLP
 
-### C image-level training
+The previous late-input design fed reviews only to the location output layers. Replace it with a shared MLP that receives visual attributes and optional review inputs together, followed by one shared six-emotion output layer. This is a testable proposal, not an established improvement.
 
-```mermaid
-flowchart TD
- X["Individual image attribute vector"] --> M["Shared MLP"]
- M --> H["Image emotion output layers"]
- H --> P["Predicted image emotion vector"]
- P --> L["Compare with this image's Place Pulse emotion vector"]
- Y["Place Pulse emotion vector for this image"] --> L
- L -. update MLP and image output layers .-> M
-```
-
-### C location-level training
+### Location-level training
 
 ```mermaid
 flowchart TD
- X["Representative location attribute vector"] --> M["Same shared MLP"]
- M --> H["Location emotion output layers"]
- E["Representative location evidence vectors with stated conditions"] --> R["Encode linked review evidence and emotion inputs"]
+ X["Representative location attribute vector"] --> J["Join attribute and review input slots with validity masks"]
+ E["Representative location evidence vectors with stated conditions"] --> R["Arrange linked evidence and emotion values in fixed input slots"]
  T["Associated representative review-derived emotion vectors"] --> R
- R --> H
- H --> P["Predicted location emotion vector"]
+ R --> J
+ J --> M["Shared MLP and six-emotion output layer"]
+ M --> P["Predicted location emotion vector"]
  P --> L["Compare with representative location Place Pulse emotion vector"]
  Y["Representative location Place Pulse emotion vector"] --> L
- L -. update MLP, review input encoder and location output layers .-> M
+ L -. update MLP and output layer .-> M
 ```
 
-Both losses update all their participating trainable components; the update arrow is shorthand. Location and individual-image batches alternate. Balance normalized image/location losses using held-out Place Pulse performance, not agreement with reviews.
+### Individual-image training
 
-**What changed:** the old review-derived targets move to the input side. There is no loss requiring a prediction to equal a review-derived emotion vector.
+```mermaid
+flowchart TD
+ X["Individual image attribute vector"] --> J["Same input layout"]
+ R["Review slots unavailable with explicit masks"] --> J
+ J --> M["Same shared MLP and six-emotion output layer"]
+ M --> P["Predicted image emotion vector"]
+ P --> L["Compare with this image's Place Pulse emotion vector"]
+ Y["Place Pulse emotion vector for this image"] --> L
+ L -. update MLP and output layer .-> M
+```
 
-**How support can work:** evidence dimensions organize which review observations enter the location predictor, alongside the visual representation. The model must learn from Place Pulse whether and how those observations are useful. Matching dimension names does not justify equating their numeric values or fixing an attribute–emotion effect.
+The input length is identical for image and location samples. Both include visual attribute slots and validity indicators, review slots and validity indicators, and a review-availability indicator. For image samples and final image inference, review values use a neutral placeholder and their masks mark them unavailable; the placeholder is not interpreted as a measured zero emotion.
 
-For example, review-derived safety observations associated with pedestrian separation enter as data. If they systematically disagree with Place Pulse, the predictor is not rewarded for copying them; it is rewarded for predicting the Place Pulse target. This is not a guarantee against overfitting or bias.
+### Exactly what arranging review inputs means
+
+Use the existing representative location evidence vectors and associated emotion vectors. Arrange their linked values in fixed slots indexed by approved descriptive dimension and stated condition. Include observed emotion entries, evidence/support information and missingness indicators. For example, pedestrian–vehicle separation / separated routes / reported safety remains distinguishable from shared routes / reported safety.
+
+A first implementation can flatten this fixed arrangement into numerical input slots; a separate learned review encoder is not necessary. The condition vocabulary, pooling and support encoding must be specified and audited before this layout is implementable. Do not invent exact numeric visual values from qualitative text or compute an outer product that attaches every emotion to every mentioned dimension.
+
+### What learning it enables
+
+Review inputs and measured visual attributes now enter the same hidden layers. The MLP can learn interactions between their values rather than combining reviews only after a visual representation is complete. Which interactions are useful is learned from Place Pulse prediction errors.
+
+There is still no loss requiring a prediction to equal any review-derived emotion vector. Reviews are explanatory inputs, not verified explanations, causal effects or emotion labels. Putting them inside the MLP creates an opportunity for transfer, not a guarantee.
+
+### Train explicitly with and without review inputs
+
+Alternate:
+1. Individual image samples with reviews unavailable, supervised by their image Place Pulse vectors.
+2. Location samples with both attribute and review inputs, supervised by representative location Place Pulse vectors.
+3. Location samples with all review inputs masked, supervised by those same location Place Pulse vectors.
+
+The third case trains the shared model to predict at location level without relying on reviews. It uses a subset of location training batches; it does not create additional independent labels. Select the masking probability and relative image/location loss weights using review-free Place Pulse validation performance, not review agreement. Normalize losses and batch sampling so duplicated image/location supervision does not silently dominate.
+
+Do not mask the entire visual input in the initial experiment. Keep review inputs limited to the audited evidence/emotion representation and avoid raw place identifiers.
 
 ### Constructing the location target
 
@@ -88,22 +108,17 @@ For the first controlled experiment, construct the representative location attri
 
 Choose aggregation weights without using review emotion values or prediction errors. Keep sparse coverage and target uncertainty explicit.
 
-### Inference
+### Inference and acceptance
 
-Use the trained shared MLP and image emotion output layers:
-new image attribute vector → predicted image emotion vector.
+New image attributes + unavailable review slots/masks → trained shared MLP and shared output layer → six-dimensional predicted image emotion vector.
 
-Remove the review input encoder and the location output layers. Their only intended benefit to deployed predictions is what they helped the shared MLP learn. Review-assisted location accuracy alone does not demonstrate that benefit.
+The model is not given reviews at final image inference. Do not remove its review input slots or change its dimensions; mark them unavailable exactly as in image training.
 
-### Main failure mode and first mitigation
-
-The location predictor may rely on the review inputs and barely use the visual MLP. Start with a small review encoder and randomly mask the entire review input on some training batches, supplying an explicit availability flag. Tune that probability on Place Pulse validation. This encourages visual use but does not guarantee useful transfer.
-
-Do not feed location IDs, Place Pulse targets, target-derived quantities or validation/test reviews into training. Missing review observations are not zero emotion.
+Shared parameters, joint inputs and review masking do not guarantee improvement. Accept review support only if final review-free image predictions improve against both an image-only baseline and the same image/location model trained without reviews.
 
 ## 5. Optional later route — validated location teacher and visual-only student
 
-If the joint design improves location predictions but not image predictions, investigate a separate transfer method:
+If direct joint-input C improves location predictions with reviews but not review-free image predictions, investigate a separate transfer method:
 
 1. Train a model using representative location attributes and associated representative review evidence/emotion vectors to predict only the representative location Place Pulse target.
 2. Verify that this review-assisted model beats the corresponding attribute-only location model on held-out geographic training folds.
@@ -147,7 +162,7 @@ The image and location targets reuse human annotations; they are not independent
 - Local boundary definition and usable image/review yield.
 - Review evidence/emotion input encoding, including opposing conditions and missingness.
 - Compatible representative location attributes and target aggregation.
-- Loss normalization, relative weights, review masking and model capacity.
+- Loss normalization, relative weights, review masking, the fixed review input schema and model capacity.
 - Whether reviews improve the final visual-only image predictions.
 - Optional validated teacher transfer; no teacher-generated target is treated as ground truth.
 - CLIP remains optional and should be added only for an independently motivated comparison.
