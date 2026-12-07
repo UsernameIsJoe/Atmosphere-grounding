@@ -8,14 +8,16 @@ Learn how the visible qualities of a place relate to people's reported perceptio
 
 Text extraction, review eligibility, probability stability and segment representativeness have been investigated. The released Place Pulse files and human-rating provenance have been audited. **The new location-linked review/Place Pulse dataset and end-to-end perception model have not been built or validated.**
 
-Two learning routes remain candidates:
+**December 7 data update:** [100-image Place Pulse vector pilot](evidence/placepulse/pilot_2026-12-07/README.md) executed for all six dimensions: 86 complete vectors, 14 partial, with human-vote provenance, uncertainty and validated masks/counts. This prepares image targets for later location aggregation; it does not create local review/image groups.
+
+Current visual components:
 
 | Route | Proposed role |
 |---|---|
-| Explicit visual attributes → place profile → perception | Interpretable attribute-based candidate |
-| CLIP image encoder → place aggregation → perception | Candidate secondary training aid, or primary approach if comparative results support it |
+| Explicit visual attributes → location representative → perception | Descriptive bridge to review evidence; not an exhaustive visual bottleneck |
+| CLIP image encoder → location aggregation → perception | Favored complementary visual channel; exact fusion and training role remain unselected |
 
-Both keep supervision at place level. Neither requires manufacturing individual image–review pairs.
+Final inference remains location-based. Candidate C combines supporting image-level and location-level training, using Place Pulse-derived emotion targets only. Reviews supply supporting evidence/emotion inputs. No individual image–review pairing is assumed. See the [architecture discussion](docs/MODEL_ARCHITECTURE.md).
 
 ## Read the project
 

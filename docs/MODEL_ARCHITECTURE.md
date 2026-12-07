@@ -1,8 +1,10 @@
 # Model architecture and training discussion
 
-December 6, 2026 · [Method](METHOD.md) · [Shared dimensions](SHARED_DIMENSIONS.md)
+Updated December 7, 2026 · [Method](METHOD.md) · [Shared dimensions](SHARED_DIMENSIONS.md)
 
 **Current proposal: C with visual attributes and optional review vectors entering the shared MLP, candidate image/location output mappings, and image/location objectives supervised only by Place Pulse-derived emotion vectors.** Not implemented or empirically validated.
+
+**December 7 clarification:** CLIP is now favored as complementary visual information. Attributes provide an explicit bridge to text evidence; they do not limit everything the predictor may learn from images. The diagrams below specify the attribute/review branch of C. A complementary CLIP branch, its fusion point and whether its encoder is frozen or trained are still open implementation decisions; the diagrams do not yet specify that expanded model. Representative visual information must still be aggregated before location emotion prediction.
 
 This revision supersedes the earlier diagrams that directly trained an output against review-derived emotion vectors. Calling such a loss auxiliary or reducing its weight does not meet the project's ground-truth requirement.
 
@@ -14,7 +16,7 @@ This revision supersedes the earlier diagrams that directly trained an output ag
 - Reviews and images are associated by membership in a constructed local location, not by individual segment–image pairing. Local boundaries remain unselected; Place Pulse city IDs are not these locations.
 - Location representatives aggregate descriptive image attributes before prediction. Do not construct them by averaging predicted image emotions.
 - Final intended inference is representative location attribute vector → trained model → location emotion vector, without requiring reviews. Individual-image training is a supporting activity, not the final inference unit.
-- CLIP remains a valued optional supporting or alternative channel, not restricted to a baseline. Current discussion prioritizes unresolved explicit-attribute/review/location components; no CLIP integration is selected.
+- CLIP is favored as a complementary visual channel, not restricted to a baseline. No fusion mechanism is selected. Attribute-only inference below describes the explicit-attribute branch; retaining a complementary location CLIP representation at inference remains an open option.
 
 ## 2. Existing vectors and their use
 
@@ -192,7 +194,7 @@ The image and location targets reuse human annotations; they are not independent
 - Whether reviews improve final review-free location predictions and preserve meaningful local/cultural variation.
 - Shared versus separate image/location output mappings and sufficient location representatives.
 - Optional validated teacher transfer; no teacher-generated target is treated as ground truth.
-- CLIP remains a valued optional support or alternative route; selection of fusion, teacher support or other integration is deferred, not ruled out.
+- Complementary CLIP fusion, training/frozen status and inference role remain unselected; explicit attributes are not intended as an exhaustive bottleneck.
 
 ## References
 

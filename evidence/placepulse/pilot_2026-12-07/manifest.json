@@ -1,0 +1,90 @@
+{
+  "source": {
+    "source_url": "https://www.dropbox.com/s/grzoiwsaeqrmc1l/place-pulse-2.0.zip?dl=1",
+    "archive_bytes": 2640932754,
+    "files": [
+      {
+        "name": "studies.tsv",
+        "bytes": 600,
+        "sha256": "156f69bc2b0a4d575d3c8ecfe0cfe08e3e026e4f970a4c2a12b25f4d3bee41bd"
+      },
+      {
+        "name": "places.tsv",
+        "bytes": 41005,
+        "sha256": "b97089e2ee058c005bf03144cea0269354512c44c3e3f442bdf32c2fea28ec54"
+      },
+      {
+        "name": "locations.tsv",
+        "bytes": 12582464,
+        "sha256": "fa5c60c9fb739ded9ddc2133f5a7036796c43afa37ec825aeeb5b448cc8313d7"
+      },
+      {
+        "name": "votes.tsv",
+        "bytes": 257549073,
+        "sha256": "54b24e057dd6653391fbdbe4a03983bfd1479a84569bed3f17820c0ba0c1e5fd"
+      },
+      {
+        "name": "qscores.tsv",
+        "bytes": 86550323,
+        "sha256": "6aa6ffc4b7888a6af4883bbf2abb0aa5d6ad03b458b49209fbaf850e4cdcb40d"
+      }
+    ],
+    "image_entries": 110988,
+    "downloaded_bytes": 97990063,
+    "image_pixels_downloaded": false
+  },
+  "selection": {
+    "size": 100,
+    "seed": "placepulse-rating-pilot-2026-12-07",
+    "rule": "one distinct-coordinate image per city, then SHA256-ranked fill; no label/coverage filtering"
+  },
+  "rating": {
+    "implementation": "tools/placepulse/trueskill_original.py",
+    "implementation_sha256": "6221b55e8eaaba59b477404086d79b3c3059ffb3b1a6d66d190a9176312ad784",
+    "mu0": 25.0,
+    "std0": 8.333333333333334,
+    "beta2": 17.361111111111114,
+    "tau2": 0.006944444444444446,
+    "draw_probability": 0.13,
+    "std_factor": 0.0,
+    "order": "exported file order",
+    "scope": "all accepted human comparisons and all opponents before sample export"
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "processing_code_sha256": "22d3b40f6ff3547004ae902694384f7fba6e134fcc7a5d0f1e9e8b247a3af5d0",
+  "outputs": [
+    {
+      "name": "image_emotion_vectors.csv",
+      "sha256": "631527b6c7ce48c54d7d31ecfedea03bd6cc709614ff3975feb9d2f88e9c7d65"
+    },
+    {
+      "name": "image_emotion_vectors.jsonl",
+      "sha256": "4a1aed8809e36bc91f1246e3caf2af5d4452214233b3c73c074a5ac6950f21a0"
+    },
+    {
+      "name": "rating_provenance.csv",
+      "sha256": "5e63bde964c3cd4f4908c0ae0c4aa59df6a2c9b95d80418f33363b5ce87523f1"
+    },
+    {
+      "name": "excluded_comparisons.jsonl",
+      "sha256": "a7ca8ee627f29192a7737b0c6f032f63610fc47d6e0c28966db5a25cd89d6e4b"
+    },
+    {
+      "name": "summary.json",
+      "sha256": "1d1c5a1f27ddf9523b7af0cb230250c9791276d720a63d94890592677299f18b"
+    }
+  ],
+  "elapsed_seconds": 43.998,
+  "limits": [
+    "data preparation only; no perception predictor trained",
+    "no train/validation/test benchmark split",
+    "no location representatives, attributes, CLIP vectors or reviews created",
+    "raw TrueSkill scores are relative, not probabilities or absolute intensities",
+    "single exported replay order; order sensitivity not yet tested",
+    "stored mismatches do not establish synthetic provenance"
+  ]
+}

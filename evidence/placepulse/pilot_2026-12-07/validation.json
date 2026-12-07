@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "images_checked": 100,
+  "city_coverage": 56,
+  "filename_coordinate_absolute_tolerance_degrees": 1e-09,
+  "emotion_entries_checked": 600,
+  "independently_recounted_clean_comparisons": 1546009,
+  "checks": [
+    "unique IDs and distinct coordinates",
+    "source image/coordinate joins",
+    "all city coverage",
+    "question mapping (boring is not clean)",
+    "independent raw-vote counts",
+    "missing values and masks",
+    "finite ratings and positive uncertainty",
+    "CSV/JSONL equality",
+    "artifact SHA256 integrity"
+  ],
+  "not_checked": [
+    "human perceptual validity",
+    "prediction accuracy",
+    "rating order sensitivity",
+    "image pixel contents"
+  ]
+}

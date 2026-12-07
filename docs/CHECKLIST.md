@@ -1,6 +1,6 @@
 # Project checklist
 
-Last updated: December 3, 2026. [Overview](../README.md) · [Milestone](MILESTONE.md) · [Status](STATUS.md) · [Key experiments](EXPERIMENTS.md).
+Last updated: December 7, 2026. [Overview](../README.md) · [Milestone](MILESTONE.md) · [Status](STATUS.md) · [Key experiments](EXPERIMENTS.md).
 
 This is the working checklist for planning, recording decisions and tracking progress. A checked item means the specific activity named was completed—not that the whole component is validated. Earlier text tests used calm/inviting/safe; they do not establish performance on all six provisional Place Pulse dimensions.
 
@@ -14,6 +14,7 @@ This is the working checklist for planning, recording decisions and tracking pro
 - [x] Provisionally adopt safe, lively, beautiful, wealthy, boring and depressing as perception outputs.
 - [x] Audit the Place Pulse release structure and human-vote rating provenance. See [release audit](../evidence/placepulse/README.md).
 - [x] Retain explicit-attribute learning and place-supervised CLIP as candidates; neither is selected as the final primary route.
+- [x] Prepare and validate 100 six-dimensional Place Pulse image vectors with human-vote provenance, uncertainty, counts and missingness. See [pilot](../evidence/placepulse/pilot_2026-12-07/README.md); this is not M1.
 
 ## Remaining work
 
@@ -27,7 +28,7 @@ This is the working checklist for planning, recording decisions and tracking pro
 | I1 | Define image attribute vectors | Entity inventory retained; derive descriptors from regions/entity sets using geometry, optional depth and appearance. Define operations, scales, applicability and validity masks; validate measurements and align meanings with T3. |
 | A1 | Define representative text profiles | Open: aggregate segments/reviews while retaining evidence–emotion relationships, disagreement and coverage. Specify how relevance weights enter and how review/segment counts affect contribution. |
 | A2 | Define representative image profiles | Open: aggregate attributes or learned representations; specify handling of repeated views, variation, sparse coverage and missing attributes. |
-| P1 | Define Place Pulse statistical targets | Open: choose direct pairwise use or statistically derived ratings; handle ties, sparse votes, uncertainty, malformed rows and export discrepancies. Preserve human-label provenance. |
+| P1 | Define Place Pulse statistical targets | Partly executed: 100-image TrueSkill export from cleaned human comparisons, all-six replay, masks/counts/uncertainty and independent data checks completed. Still open: adopted rating/aggregation rule, order robustness and split-aware fitting; stored-rating discrepancies remain. |
 | V1 | Define independent evaluation | Open: distinguish image-level perception evaluation from place-level claims. Set geographic/place splits and prevent shared reviews, sites or nearby correlated observations leaking across splits. |
 | M1 | Train a small end-to-end baseline | Not started: use a fixed cohort and protocol, simple baselines, and shuffled-association controls to test whether correct place associations add useful information. |
 | M2 | Compare learning routes | Not started: compare explicit attributes and place-supervised CLIP on compatible data/targets and independent human evaluation; select primary/secondary roles from results. |
@@ -50,3 +51,5 @@ Add notes under the relevant ID so decisions remain traceable. Link supporting p
 | 2026-11-30 | L1 | Researcher identified location boundaries/radius as an unresolved dependency after adopting Place Pulse imagery. | Compare candidate spatial units on real association quality and data coverage; no radius chosen. |
 | 2026-11-30 | L1 | Discussed initial spatial neighbourhoods refined by descriptive vector similarity, possibly with overlap; no radius or algorithm adopted. | [Discussion and references](LOCATION_GROUPING.md): seeded region growing, SKATER and Max-p; compare with fixed-distance grouping. |
 | 2026-12-03 | T3 / I1 | Retain the entity inventory; derive properties/amounts, relationships and overall structure using reusable operations on entity regions/sets. | [Current design](SHARED_DIMENSIONS.md). Specify each entity–operation dimension, text meaning and validity before implementation. |
+| 2026-12-07 | P1 | Executed all-six human-vote replay and exported 100 image vectors across 56 cities: 86 complete, 14 partial. Independent counts, masks and joins passed. | [Pilot report and reproducible tools](../evidence/placepulse/pilot_2026-12-07/README.md). M1 remains not started; no local groups or reviews created. |
+| 2026-12-07 | I1 / M2 | CLIP is now favored as complementary visual information. Attributes provide the bridge to text evidence rather than restrict all learned visual information. | Fusion, training/frozen status and inference use remain open; no hybrid trained. |

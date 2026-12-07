@@ -160,3 +160,9 @@ This audit verifies the release structure and clarifies the research assumptions
 ## Image spacing follow-up
 
 [Measured image density and review-association implications](DENSITY.md): nearest-coordinate distances and radius counts for the available imagery, with all 56 city summaries and a reproducible script. This measures spatial sampling, not review availability.
+
+## Six-dimensional data preparation follow-up — December 7
+
+The [executed 100-image rating pilot](pilot_2026-12-07/README.md) extends the one-category replay above to all six questions and exports cleaned human-derived vectors with uncertainty, counts and missingness. It retains full comparison context before exporting the sample: 86 vectors are fully observed and 14 are partial. An independent vote-count/join check passed.
+
+The follow-up reproduces the wealth provenance finding but finds lower exact stored-rating agreement for safety and lively; discrepancies are explicitly logged. It uses documented recomputation rather than treating the stored export as automatically authoritative. These preparation outputs are not a location-linked review cohort or an independent evaluation benchmark. The November 30 audit and its original saved summary remain unchanged.

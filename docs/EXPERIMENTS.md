@@ -19,6 +19,7 @@ This is a curated reading guide, not a count of independent validation datasets.
 | **T09 — Five model candidates, Nov 24** | Three new native decision models: 2,340 calls on 12 targets, compared with saved Gemma/Decider results | All five agree on 9/12 aggregate verdicts; semantic attribution and sensitivity tradeoffs remain | Retain Mammoth, Karpo, GLiDE, Decider and Gemma as candidates. Agreement and color-coded probabilities are not accuracy/calibration rankings. [Report](../archive/pre_milestone_2026-11-30/research_audit/stage1a_three_decision_models_12_2026-11-24/README.md) · [Decision wrap](../archive/pre_milestone_2026-11-30/Discussions/three-native-decision-models-probability-comparison-2026-11-24.md#temporary-probability-wrap-for-november-24-2026) |
 | **T10 — Segment representativeness, Nov 24** | 100 reviews / 379 segments / 43 places; Qwen embeddings and MPNet | Median within-review cross-model rank correlation 0.743; median weight–length correlation 0.50; position and self-match effects also present | Promising topic-representativeness proxy, not emotion importance or correctness. The abbreviation fix is now in code; saved scores have not been rerun after it. [Report](../archive/pre_milestone_2026-11-30/research_audit/embedding_representativeness_2026-11-24/README.md) |
 | **T11 — Place Pulse release, Nov 30** | Count actual tables/images; trace rating code; replay 174,089 human wealthier votes | 110,988 images, 1,555,561 vote rows; 98.77% of checked stored wealthier scores reproduced | Confirms structure and largely human-derived rating provenance, not prediction accuracy. Local site groups/review mapping still needed. [Current report](../evidence/placepulse/README.md) |
+| **T12 — Six-dimensional data preparation, Dec 7** | Replay all six human comparison histories; apply explicit exclusions; export 100 images across 56 cities and independently recount observations | 1,546,009 accepted comparisons; 86 fully observed vectors, 14 partial; masks/counts/joins validated | Data preparation only. No model, local grouping, reviews or benchmark split; lower safety/lively stored-score reproduction is logged. [Report and data](../evidence/placepulse/pilot_2026-12-07/README.md) |
 
 ## Why the direction changed
 
@@ -30,7 +31,7 @@ This is a curated reading guide, not a count of independent validation datasets.
 
 **Native probabilities:** Repeats, code mapping, order, wording and softening answer different questions. Stable numbers can confidently encode an attribution error. Keep them as candidate soft signals until downstream usefulness is demonstrated.
 
-**Current milestone:** Representative place profiles and a shared evidence/attribute catalogue organize supervision. Place Pulse adds a human evaluation reference and a provisional target vocabulary. Attribute-based learning and CLIP with place-level supervision remain alternatives to compare.
+**Current direction:** Representative place profiles and a shared evidence/attribute catalogue organize learning. Place Pulse supplies the only adopted emotion targets; review-derived emotion/evidence vectors are supporting inputs. CLIP is now favored as complementary visual information alongside explicit attributes, with fusion still unselected. Earlier experiments did not test this combined architecture.
 
 ## What these tests do not establish
 

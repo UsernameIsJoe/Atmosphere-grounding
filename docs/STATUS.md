@@ -1,18 +1,18 @@
 # Current status
 
-As of November 30, 2026. [Overview](../README.md) · [Milestone](MILESTONE.md) · [Key experiments](EXPERIMENTS.md) · [Working checklist](CHECKLIST.md).
+As of December 7, 2026. [Overview](../README.md) · [Milestone](MILESTONE.md) · [Key experiments](EXPERIMENTS.md) · [Working checklist](CHECKLIST.md).
 
 ## Agreed direction
 
 | Decision | Current meaning |
 |---|---|
 | Base unit | A local place containing collections of review segments and images |
-| Pairing | Weak association through place identity; exact segment–photo pairs are optional refinements |
+| Pairing | Weak association through local location membership; no individual segment–photo pairing is assumed |
 | Text representation | Evidence-category vector, emotion vector, relevance/representativeness information and source context |
 | Image representation | Descriptive visual attributes organized through a shared evidence/attribute catalogue |
 | Provisional perception outputs | Safe, lively, beautiful, wealthy, boring and depressing |
-| Learning routes | Explicit attributes and CLIP with place-level supervision remain candidates; no final primary model selected |
-| Human reference | Place Pulse comparisons, or statistical ratings traced to human votes; image-conditioned judgments do not automatically establish full place-level validity |
+| Learning routes | Candidate C shares image/location learning; CLIP is favored as complementary visual information, with fusion unselected; attributes bridge to text rather than limit the visual representation |
+| Human reference | Only Place Pulse comparisons or ratings traced to human votes are adopted emotion targets; review emotions are supporting inputs; image judgments do not automatically establish whole-place validity |
 
 Evidence/attribute categories describe what is visible or discussed. They are different from the six perception outputs. The evidence vector replaces the earlier E/T scheme; E/T is historical and is not part of the current representation.
 
@@ -29,7 +29,7 @@ The current [evidence/attribute design](SHARED_DIMENSIONS.md) retains the entity
 | Native probabilities | Repeatability, mapping, cache, response format, logits and softening experiments completed | Native preference is not emotion intensity; calibration and downstream soft-target benefit remain unproven |
 | Decision-model candidates | Mammoth-1, Karpo 31B, GLiDE 27B, PPLX-Decider v1.2 and Gemma4 31B BF16 retained | Probability side study paused; no final ranking or probability-weight rule adopted |
 | Representativeness | 100-review / 379-segment embedding diagnostic; Qwen provisional main, MPNet robustness check | Length, position and self-match effects; no human gold representativeness benchmark |
-| Place Pulse | Actual archive tables, joins, image census and one-category human-vote replay verified | Local site groups, review crosswalk and a cleaned benchmark still need construction |
+| Place Pulse | Archive audit plus all-six human-vote replay and a validated 100-image vector export: 86 complete, 14 partial | Data preparation only; stored-score discrepancies remain; local site groups, review crosswalk and a split benchmark still need construction. [Pilot](../evidence/placepulse/pilot_2026-12-07/README.md) |
 | Older visual tooling | Existing image-feature ontology, extractors and fixture CLI preserved in the archive | Implements an earlier design; not an operational implementation of the November 30 method |
 
 The eligibility gate's **v0.4** and directional extractor's **v0.5** are separate components. They are not competing version numbers for one pipeline. The gate's current config is the authority for the preserved pilot settings.
@@ -46,10 +46,10 @@ The eligibility gate's **v0.4** and directional extractor's **v0.5** are separat
 ## Next decisions
 
 1. Define the local spatial unit and measure the yield/quality of its review and image associations; resolve permitted data acquisition and reuse.
-2. Specify the six perception definitions and human-comparison processing, retaining missingness, uncertainty and ties.
+2. Build on the executed six-dimensional rating pilot; settle perception definitions, rating robustness and split-aware target fitting, retaining missingness, uncertainty and ties.
 3. Specify representative text/image profiles and the role of the shared evidence catalogue.
 4. Run a small end-to-end place-level baseline with independent human evaluation and within-city shuffled-association controls.
-5. Compare explicit attributes with the retained CLIP route before selecting a primary architecture.
+5. Test complementary CLIP information alongside explicit attributes; select fusion and training roles through controlled comparisons.
 
 The exact model, aggregation, loss and split design remain to be specified. These are next decisions, not completed experiments.
 
