@@ -2,7 +2,7 @@
 
 Learn how the visible qualities of a place relate to people's reported perceptions, using images and reviews **weakly associated by location**. The intended result is a model that predicts perception from visual information without requiring a new review at inference.
 
-**Current milestone: November 30, 2026.** The provisional targets are **safe, lively, beautiful, wealthy, boring and depressing**, following Place Pulse. Earlier calm/inviting/safe experiments are component pilots; they do not define the new project's full scope.
+**Current design: December 7, 2026.** See the [current guide](docs/README.md); November 30 is a dated milestone. The provisional targets are **safe, lively, beautiful, wealthy, boring and depressing**, following Place Pulse. Earlier calm/inviting/safe experiments are component pilots; they do not define the new project's full scope.
 
 ## Where the project is
 
@@ -17,24 +17,25 @@ Current visual components:
 | Explicit visual attributes → location representative → perception | Descriptive bridge to review evidence; not an exhaustive visual bottleneck |
 | CLIP image encoder → location aggregation → perception | Favored complementary visual channel; exact fusion and training role remain unselected |
 
-Final inference remains location-based. Candidate C combines supporting image-level and location-level training, using Place Pulse-derived emotion targets only. Reviews supply supporting evidence/emotion inputs. No individual image–review pairing is assumed. See the [architecture discussion](docs/MODEL_ARCHITECTURE.md).
+Final inference remains location-based. Candidate C combines supporting image-level and location-level training, using Place Pulse-derived emotion targets only. Reviews supply supporting evidence/emotion inputs. No individual image–review pairing is assumed. See the [architecture discussion](docs/topics/MODEL_ARCHITECTURE.md).
 
-## Read the project
+## Short reading guide
 
-| What you want to understand | Start here |
+1. Start with the [current project guide](docs/README.md) and [status](docs/STATUS.md).
+2. Follow [current topics](docs/topics/README.md) for attributes/evidence, the CLIP-inclusive architecture, location grouping and data.
+3. Before suggesting new experiments, read the [completed-experiment index](docs/experiments/README.md) and its linked original reports.
+4. Use the [checklist](docs/CHECKLIST.md) for ongoing tasks. [Milestones](docs/milestones/README.md) are dated snapshots; the [archive](archive/README.md) preserves original proposals, code and experimental evidence.
+
+| Area | Purpose |
 |---|---|
-| A visual introduction to the full project | [Project explained](docs/project_explained/README.md) |
-| The agreed direction and its boundaries | [Milestone](docs/MILESTONE.md) |
-| What exists, what was decided, and what is still open | [Current status](docs/STATUS.md) |
-| Working tasks, decisions and updateable notes | [Project checklist](docs/CHECKLIST.md) |
-| Representations, supervision and evaluation | [Method](docs/METHOD.md) |
-| Candidate prediction models and training architectures | [Model architecture discussion](docs/MODEL_ARCHITECTURE.md) |
-| Entity inventory, derived visual descriptors and shared text meanings | [Evidence and attribute design](docs/SHARED_DIMENSIONS.md) |
-| Which tests matter and why earlier approaches changed | [Key experiments and past attempts](docs/EXPERIMENTS.md) |
-| Original figures, reports and result data | [Evidence guide](evidence/README.md) |
-| How to run checks or reproduce archived work | [Reproduction guide](docs/REPRODUCING.md) |
-| Every original file, including older code and remarks | [Archive](archive/README.md) |
-| What the cleanup changed and how preservation was checked | [Cleanup record](docs/CLEANUP.md) |
+| `docs/topics/` | Current design, definitions and open technical choices |
+| `docs/experiments/` | Completed studies and links to full protocols/results |
+| `docs/milestones/` | Dated project decisions; superseded where current topics differ |
+| `evidence/` | Reports, figures and processed pilot data |
+| `tools/` | Runnable current processing and verification tools |
+| `archive/` | Preserved historical files; relevant findings remain linked from the experiment index |
+
+[Updated diagrams](docs/project_explained/README.md) · [Reproduce work](docs/REPRODUCING.md)
 
 ## Research question
 

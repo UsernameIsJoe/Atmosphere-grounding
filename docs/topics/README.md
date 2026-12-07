@@ -1,0 +1,13 @@
+# Current working topics
+
+[Reading guide](../README.md) · [Status](../STATUS.md) · [Checklist](../CHECKLIST.md)
+
+| Topic | Owns | Current work | Existing evidence to read |
+|---|---|---|---|
+| [Method](METHOD.md) | Units, information roles and evaluation principles | Maintain consistent project constraints | [Experiment guide](../experiments/README.md) |
+| [Attributes and evidence vectors](SHARED_DIMENSIONS.md) | Entity inventory, descriptor meanings, text conditions and bridge validation | Define operations and validate cross-modal meanings; T3/I1 | [Directional and embedding studies T05/T10](../experiments/README.md) |
+| [Model architecture](MODEL_ARCHITECTURE.md) | C, CLIP/attribute/review inputs, training targets and inference | Fusion, aggregation, masking and losses; A1/A2/M1/M2 | [Completed LLM studies T04–T10](../experiments/README.md) |
+| [Location grouping](LOCATION_GROUPING.md) | Local boundaries and geographic association | Define and inspect usable local groups; L1/D1 | [Measured image density](../../evidence/placepulse/DENSITY.md) |
+| [Data and human targets](DATA.md) | Available corpora, processing tools, provenance and missingness | Split-aware targets and location aggregation; P1/V1 | [Rating pilot T12](../../evidence/placepulse/pilot_2026-12-07/README.md) |
+
+These documents own the current design. A completed component test does not validate the full system. Full protocols and raw results remain in their original preserved locations, linked by the experiment index.

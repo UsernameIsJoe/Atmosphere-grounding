@@ -24,4 +24,8 @@ The archived suite retains the same 183 passes and five baseline failures. The p
 
 ## What did not change
 
-The scientific decisions remain those recorded in the milestone. No review was relabeled, no historical result was overwritten, no prompt/model configuration was migrated to six categories, and no new model inference or paid computation was launched.
+At the November 30 cleanup, scientific decisions remained those recorded in that dated milestone. No review was relabeled, no historical result was overwritten, no prompt/model configuration was migrated to six categories, and no new model inference or paid computation was launched.
+
+## December 7 navigation and design reconciliation
+
+Current work now lives in `docs/topics/`, completed-study navigation in `docs/experiments/`, and dated snapshots in `docs/milestones/`. The root README and current guide specify reading order and authority. The old milestone path redirects readers to the dated record. Current diagrams include complementary CLIP, linked evidence/conditions/emotions as supporting inputs, and Place Pulse-only emotion targets. Original archived files remain unchanged; relevant experiments remain linked from the current index. This documentation update performs no new training.

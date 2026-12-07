@@ -1,9 +1,9 @@
 # Working on Atmosphere Grounding
 
-Before proposing research changes, read `README.md`, `docs/STATUS.md`,
-`docs/METHOD.md`, `docs/MODEL_ARCHITECTURE.md`, `docs/SHARED_DIMENSIONS.md`,
-`docs/EXPERIMENTS.md` and the specific archived reports linked by the experiment
-index. Read `evidence/placepulse/README.md` and `DENSITY.md` before processing
+Before proposing research changes, read `README.md`, `docs/README.md`, `docs/topics/README.md`, `docs/STATUS.md`,
+`docs/topics/METHOD.md`, `docs/topics/MODEL_ARCHITECTURE.md`, `docs/topics/SHARED_DIMENSIONS.md`,
+`docs/experiments/README.md` and the specific archived reports linked by the experiment
+index. Read `evidence/placepulse/README.md` and `evidence/placepulse/DENSITY.md` before processing
 Place Pulse. Do not replace existing project findings with a generic literature
 survey or propose already completed experiments as new work.
 
@@ -14,8 +14,8 @@ Current discussion decisions (December 7, 2026):
   representative location visual information, aggregated before prediction.
 - CLIP is now favored as a complementary training channel. Explicit attribute
   vectors provide the descriptive bridge to text evidence, not a restriction on
-  all visual information the predictor may use. CLIP fusion and inference use
-  remain implementation choices rather than tested results.
+  all visual information the predictor may use. The combined proposal retains representative CLIP vectors at inference. Fusion
+  and encoder training remain open choices rather than tested results.
 - The attribute proposal retains the entity inventory, then derives properties,
   amounts, relationships (including clustering/distribution) and overall spatial
   structure from regions/sets; optional depth and appearance are distinct inputs.

@@ -1,6 +1,6 @@
 # Method and research assumptions
 
-[Overview](../README.md) · [Milestone](MILESTONE.md) · [Current status](STATUS.md).
+[Overview](../../README.md) · [Milestone](../milestones/2026-11-30.md) · [Current status](../STATUS.md).
 
 See the [location-grouping discussion and references](LOCATION_GROUPING.md) for the adaptive spatial-boundary proposal and algorithm candidates. No grouping method or radius is selected.
 
@@ -27,22 +27,22 @@ Representative profiles need not be one undifferentiated mean. The earlier categ
 
 | Route | Place-level learning | Inference implications |
 |---|---|---|
-| Explicit attributes | Predict Place Pulse-grounded perception from representative location attributes; associated review evidence and emotion vectors are supporting training inputs, not ground-truth targets | Representative location attribute vector → location emotion vector without new reviews |
-| CLIP image encoder | Encode available images and aggregate at location level, supplying complementary information alongside explicit attributes | Favored complementary channel; fusion, encoder training and inference role remain unselected |
+| Explicit attributes | Predict Place Pulse-grounded perception from representative location attributes; associated review evidence and emotion vectors are supporting training inputs, not ground-truth targets | Representative location attributes plus CLIP → location emotion vector without new reviews |
+| CLIP image encoder | Encode available images and aggregate at location level, supplying complementary information alongside explicit attributes | Complementary input in the combined training/inference proposal; encoder training and fusion remain unselected |
 
 CLIP is now favored as complementary visual information. Explicit attributes create the descriptive bridge to text evidence; they do not restrict all information the model may learn from images. No hybrid mechanism is selected. The retained proposal does not assign the full place target to every individual image and does not require strong image–review pairs.
 
 If attributes are computed beforehand and fixed, training an attribute→perception model does not update CLIP. A trainable visual component would be needed. Place-level supervision also does not guarantee that every view contributes meaningfully or that individual-image predictions are valid.
 
-Final intended inference uses a **representative location attribute vector**, not an attribute vector from one image. Candidate C also uses individual-image training as a supporting objective. See the [current architecture discussion](MODEL_ARCHITECTURE.md). Review-derived emotions are supporting observations; they are not ground-truth emotion targets. Preserve meaningful local and cultural variation while testing robustness to image sampling.
+Final intended inference uses a **representative location attribute vector together with a representative location CLIP vector**. Aggregate both before emotion prediction. Candidate C also uses individual-image training as a supporting objective. See the [current architecture discussion](MODEL_ARCHITECTURE.md). Review-derived emotions are supporting observations; they are not ground-truth emotion targets. Preserve meaningful local and cultural variation while testing robustness to image sampling.
 
 ## Role of Place Pulse
 
 The six provisional outputs are safe, lively, beautiful, wealthy, boring and depressing. Treat them as separate perception dimensions. Human comparisons can be processed into statistical scores with uncertainty, or used directly for ranking-based learning/evaluation; precedents exist for both. For the current architecture discussion, assume a firm conversion to image emotion vectors; comparison processing is not the current design question.
 
-The release's location IDs refer to street-view samples, and its place IDs refer to cities. Neither gives the intended local review/image grouping automatically. That grouping and a review crosswalk must be built. See the [verified release structure](../evidence/placepulse/README.md).
+The release's location IDs refer to street-view samples, and its place IDs refer to cities. Neither gives the intended local review/image grouping automatically. That grouping and a review crosswalk must be built. See the [verified release structure](../../evidence/placepulse/README.md).
 
-The [December 7 preparation pilot](../evidence/placepulse/pilot_2026-12-07/README.md) now exports 100 image vectors from a documented all-six human-vote replay, with uncertainty and missingness. It demonstrates a reproducible conversion, not a final choice of rating method or an independent benchmark. Location aggregation, rating robustness and split-aware fitting remain open.
+The [December 7 preparation pilot](../../evidence/placepulse/pilot_2026-12-07/README.md) now exports 100 image vectors from a documented all-six human-vote replay, with uncertainty and missingness. It demonstrates a reproducible conversion, not a final choice of rating method or an independent benchmark. Location aggregation, rating robustness and split-aware fitting remain open.
 
 Human comparisons, human-vote-derived statistical ratings and model-synthetic scores have different evidential roles. The independent evaluation reference must be traced to actual human judgments.
 

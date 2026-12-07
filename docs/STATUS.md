@@ -1,6 +1,6 @@
 # Current status
 
-As of December 7, 2026. [Overview](../README.md) · [Milestone](MILESTONE.md) · [Key experiments](EXPERIMENTS.md) · [Working checklist](CHECKLIST.md).
+As of December 7, 2026. [Overview](../README.md) · [Milestone](milestones/2026-11-30.md) · [Key experiments](experiments/README.md) · [Working checklist](CHECKLIST.md).
 
 ## Agreed direction
 
@@ -11,12 +11,12 @@ As of December 7, 2026. [Overview](../README.md) · [Milestone](MILESTONE.md) ·
 | Text representation | Evidence-category vector, emotion vector, relevance/representativeness information and source context |
 | Image representation | Descriptive visual attributes organized through a shared evidence/attribute catalogue |
 | Provisional perception outputs | Safe, lively, beautiful, wealthy, boring and depressing |
-| Learning routes | Candidate C shares image/location learning; CLIP is favored as complementary visual information, with fusion unselected; attributes bridge to text rather than limit the visual representation |
+| Learning routes | Candidate C shares image/location learning; the combined proposal includes CLIP in training and inference, with fusion unselected; attributes bridge to text rather than limit the visual representation |
 | Human reference | Only Place Pulse comparisons or ratings traced to human votes are adopted emotion targets; review emotions are supporting inputs; image judgments do not automatically establish whole-place validity |
 
 Evidence/attribute categories describe what is visible or discussed. They are different from the six perception outputs. The evidence vector replaces the earlier E/T scheme; E/T is historical and is not part of the current representation.
 
-The current [evidence/attribute design](SHARED_DIMENSIONS.md) retains the entity inventory, then derives descriptors of amount, shape, variation, distribution, grouping, spatial arrangement and overall structure. Optional depth and image appearance provide additional inputs. This is a design direction; the operations and their text counterparts have not yet been validated.
+The current [evidence/attribute design](topics/SHARED_DIMENSIONS.md) retains the entity inventory, then derives descriptors of amount, shape, variation, distribution, grouping, spatial arrangement and overall structure. Optional depth and image appearance provide additional inputs. This is a design direction; the operations and their text counterparts have not yet been validated.
 
 ## What exists
 
@@ -55,4 +55,4 @@ The exact model, aggregation, loss and split design remain to be specified. Thes
 
 ## Evidence and code authority
 
-Use the [experiment guide](EXPERIMENTS.md) for the important evidence and its limitations. The [full preserved implementation](../archive/pre_milestone_2026-11-30/README.md) is a historical reproduction environment. Earlier documents that call a model or stage “current” describe their date; the milestone and this page govern the current conceptual scope.
+Use the [experiment guide](experiments/README.md) for the important evidence and its limitations. The [full preserved implementation](../archive/pre_milestone_2026-11-30/README.md) is a historical reproduction environment. Earlier documents that call a model or stage “current” describe their date; the [current topic documents](topics/README.md) govern the design and this page records progress. Dated milestones are historical snapshots.

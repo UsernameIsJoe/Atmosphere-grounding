@@ -1,6 +1,6 @@
 # Place Pulse: 100-image emotion-vector preparation pilot
 
-Executed December 7, 2026. [Release audit](../README.md) · [Existing experiments](../../../docs/EXPERIMENTS.md) · [Processing tools](../../../tools/placepulse/README.md).
+Executed December 7, 2026. [Release audit](../README.md) · [Existing experiments](../../../docs/experiments/README.md) · [Processing tools](../../../tools/placepulse/README.md).
 
 **Result:** prepared 100 image-level perception vectors across all 56 release cities, with six ordered dimensions, uncertainty, vote counts and observation masks. **86 vectors are fully observed; 14 have missing dimensions.** There are 585 observed entries out of 600. These are recomputed human-comparison-derived ratings, not LLM emotions or computer-vision predictions.
 

@@ -1,6 +1,6 @@
 # Place Pulse release verification and project-method assessment
 
-Verified November 30, 2026. [Current evidence guide](../README.md) · [Reproduce this audit](../../tools/placepulse/README.md). This follows the [project milestone](../../docs/MILESTONE.md).
+Verified November 30, 2026. [Current evidence guide](../README.md) · [Reproduce this audit](../../tools/placepulse/README.md). This follows the [project milestone](../../docs/milestones/2026-11-30.md).
 
 ## Scope and verdict
 

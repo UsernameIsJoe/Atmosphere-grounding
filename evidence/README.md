@@ -1,6 +1,6 @@
 # Evidence guide
 
-[Overview](../README.md) · [Key experiments](../docs/EXPERIMENTS.md) · [Current status](../docs/STATUS.md).
+[Overview](../README.md) · [Key experiments](../docs/experiments/README.md) · [Current status](../docs/STATUS.md).
 
 The figures below are original outputs copied unchanged from the preserved experiments. They are selected for reading the project; all protocols, raw bundles and result tables remain in the complete archive.
 

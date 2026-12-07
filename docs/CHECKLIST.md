@@ -1,12 +1,12 @@
 # Project checklist
 
-Last updated: December 7, 2026. [Overview](../README.md) · [Milestone](MILESTONE.md) · [Status](STATUS.md) · [Key experiments](EXPERIMENTS.md).
+Last updated: December 7, 2026. [Overview](../README.md) · [Milestone](milestones/2026-11-30.md) · [Status](STATUS.md) · [Key experiments](experiments/README.md).
 
 This is the working checklist for planning, recording decisions and tracking progress. A checked item means the specific activity named was completed—not that the whole component is validated. Earlier text tests used calm/inviting/safe; they do not establish performance on all six provisional Place Pulse dimensions.
 
 ## Completed investigations and agreed direction
 
-- [x] Test LLM candidates for review-derived emotion judgments, including repeatability and response sensitivity. See experiments T04–T09 in the [experiment guide](EXPERIMENTS.md).
+- [x] Test LLM candidates for review-derived emotion judgments, including repeatability and response sensitivity. See experiments T04–T09 in the [experiment guide](experiments/README.md).
 - [x] Test embedding similarity as a segment-to-full-review representativeness score: 100 reviews / 379 segments. See T10. This is not an image-correspondence or location-relevance score; saved embeddings predate the subsequent segmentation fix.
 - [x] Adopt decision LLMs as the intended approach for judging the evidence vector. This is an approach decision, not a completed evidence-vector validation experiment.
 - [x] Replace the earlier E/T scheme with the evidence vector in the current method.
@@ -37,9 +37,9 @@ This is the working checklist for planning, recording decisions and tracking pro
 
 **Start with L1: define and inspect the location unit.** It determines which reviews and images belong together and what their representative profiles should summarize. Category definitions and statistical-target design can proceed alongside it. No radius or aggregation method is selected by this checklist.
 
-Location-definition proposals and references: [adaptive grouping discussion](LOCATION_GROUPING.md). L1 remains open.
+Location-definition proposals and references: [adaptive grouping discussion](topics/LOCATION_GROUPING.md). L1 remains open.
 
-Current evidence/image structure for T3 and I1: [entities and derived descriptors](SHARED_DIMENSIONS.md). These items remain open.
+Current evidence/image structure for T3 and I1: [entities and derived descriptors](topics/SHARED_DIMENSIONS.md). These items remain open.
 
 ## Working notes
 
@@ -49,7 +49,7 @@ Add notes under the relevant ID so decisions remain traceable. Link supporting p
 |---|---|---|---|
 | 2026-11-30 | T3 | Researcher confirmed decision LLMs as the evidence-vector approach. | Define categories and validate judgments; existing emotion-model tests are not evidence-vector validation. |
 | 2026-11-30 | L1 | Researcher identified location boundaries/radius as an unresolved dependency after adopting Place Pulse imagery. | Compare candidate spatial units on real association quality and data coverage; no radius chosen. |
-| 2026-11-30 | L1 | Discussed initial spatial neighbourhoods refined by descriptive vector similarity, possibly with overlap; no radius or algorithm adopted. | [Discussion and references](LOCATION_GROUPING.md): seeded region growing, SKATER and Max-p; compare with fixed-distance grouping. |
-| 2026-12-03 | T3 / I1 | Retain the entity inventory; derive properties/amounts, relationships and overall structure using reusable operations on entity regions/sets. | [Current design](SHARED_DIMENSIONS.md). Specify each entity–operation dimension, text meaning and validity before implementation. |
+| 2026-11-30 | L1 | Discussed initial spatial neighbourhoods refined by descriptive vector similarity, possibly with overlap; no radius or algorithm adopted. | [Discussion and references](topics/LOCATION_GROUPING.md): seeded region growing, SKATER and Max-p; compare with fixed-distance grouping. |
+| 2026-12-03 | T3 / I1 | Retain the entity inventory; derive properties/amounts, relationships and overall structure using reusable operations on entity regions/sets. | [Current design](topics/SHARED_DIMENSIONS.md). Specify each entity–operation dimension, text meaning and validity before implementation. |
 | 2026-12-07 | P1 | Executed all-six human-vote replay and exported 100 image vectors across 56 cities: 86 complete, 14 partial. Independent counts, masks and joins passed. | [Pilot report and reproducible tools](../evidence/placepulse/pilot_2026-12-07/README.md). M1 remains not started; no local groups or reviews created. |
-| 2026-12-07 | I1 / M2 | CLIP is now favored as complementary visual information. Attributes provide the bridge to text evidence rather than restrict all learned visual information. | Fusion, training/frozen status and inference use remain open; no hybrid trained. |
+| 2026-12-07 | I1 / M2 | CLIP is now favored as complementary visual information. Attributes provide the bridge to text evidence rather than restrict all learned visual information. | The combined proposal now retains CLIP at inference; fusion and encoder training remain open, with no hybrid trained. |

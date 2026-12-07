@@ -1,6 +1,6 @@
 # Reproduction and working with the archive
 
-[Overview](../README.md) · [Current status](STATUS.md) · [Experiment guide](EXPERIMENTS.md).
+[Overview](../README.md) · [Current status](STATUS.md) · [Experiment guide](experiments/README.md).
 
 ## Check the reorganized repository
 
@@ -25,7 +25,7 @@ Counts and the wealthy rating replay can be compared with [saved results](../evi
 
 ## Run earlier code in its preserved layout
 
-The complete original repository layout lives at [archive/pre_milestone_2026-11-30](../archive/pre_milestone_2026-11-30/). Its scripts commonly resolve files relative to their own repository root or the current directory. Enter that directory first:
+The complete original repository layout lives at [archive/pre_milestone_2026-11-30](../archive/pre_milestone_2026-11-30). Its scripts commonly resolve files relative to their own repository root or the current directory. Enter that directory first:
 
 ```bash
 cd archive/pre_milestone_2026-11-30
@@ -45,7 +45,7 @@ The 52 historical experimental workflow definitions are preserved inside the sna
 
 ## Experiment-specific artifacts
 
-The [key-experiment guide](EXPERIMENTS.md) links the relevant original reports. Follow each report's frozen protocol, model revisions, source hashes, raw-archive extraction instructions and runtime assumptions. Some original reports explicitly note external Actions artifacts or local ZIPs not committed to the repo; preserving the repo cannot recover those external bytes.
+The [key-experiment guide](experiments/README.md) links the relevant original reports. Follow each report's frozen protocol, model revisions, source hashes, raw-archive extraction instructions and runtime assumptions. Some original reports explicitly note external Actions artifacts or local ZIPs not committed to the repo; preserving the repo cannot recover those external bytes.
 
 The embedding report and analysis inputs precede the abbreviation fix. The corrected segmenter is preserved, but regeneration of embedding scores is still pending. Do not overwrite the recorded results while re-running a changed protocol.
 

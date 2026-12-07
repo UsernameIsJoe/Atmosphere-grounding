@@ -1,227 +1,86 @@
-# Project explained
+# Current project diagrams
 
-[Repository overview](../../README.md) · [Technical method](../METHOD.md) · [Shared dimensions](../SHARED_DIMENSIONS.md)
+Updated December 7, 2026. [Reading guide](../README.md) · [Model specification](../topics/MODEL_ARCHITECTURE.md) · [Vector definitions](../topics/SHARED_DIMENSIONS.md)
 
-A visual introduction to the proposed research system. The end-to-end dataset and model are not yet built or validated. Diagrams show intended relationships, not completed implementation.
+These diagrams describe the combined C proposal, not a trained model. Local boundaries, exact vector schemas, pooling, CLIP configuration and losses remain to be specified.
 
-## 00 — System overview
+## Location association and representations
 
-```mermaid
-flowchart TB
- R["Google reviews"] --> G["Geographic grouping"]
- I["Place Pulse images + coordinates"] --> G
- G --> T["Text processing"]
- G --> V["Image processing"]
- T --> TP["Place text profile"]
- V --> VP["Place visual profile"]
- TP --> M["Place-level learning"]
- VP --> M
- M --> O["Visual perception prediction"]
- H["Place Pulse human judgments"] --> E["Human-reference evaluation"]
- O --> E
-```
+A defined local location contains many images and many reviews. Membership supplies weak association; no individual review–image pairing is manufactured. Place Pulse city IDs do not define these local locations.
 
-## 01 — Research concept
+| Representation | Comes from | Meaning and role |
+|---|---|---|
+| Image attribute vector | Entities/regions, then measured properties/amounts, relationships and overall structure | Explicit descriptive visual information |
+| CLIP image vector | CLIP image encoder | Complementary visual information beyond the attribute catalogue |
+| Representative location attribute vector | Aggregate image attributes within the location | Descriptive location input; preserve variation, coverage and masks |
+| Representative location CLIP vector | Aggregate CLIP vectors of the same selected images | Complementary location input |
+| Review evidence vector | LLM interpretation of eligible passages | Descriptive dimensions discussed, with stated conditions and source spans retained |
+| Review emotion vector | LLM interpretation of reported perceptions | Supporting observations linked to the relevant evidence and conditions; never an adopted target |
+| Place Pulse image emotion vector | Statistical processing of human comparisons | Image training target, with uncertainty and missingness |
+| Representative location Place Pulse emotion vector | Defined aggregation of rated views in the location | Location target for those views; does not establish every experience of the whole place |
 
-```mermaid
-flowchart LR
- A["Urban image"] --> B["Visible qualities"] --> C["Learned model"] --> D["Predicted perceptions"]
- T["Reported experiences"] -. training supervision .-> C
-```
+Attributes and evidence share descriptive meanings, not necessarily numeric scales. Preserve review membership and which emotion proposition accompanies which stated condition. Do not form every possible evidence–emotion combination. Attributes are a bridge to reviews, not a restriction on everything the visual model learns.
 
-Can visible urban qualities predict how people perceive a place? The intended outputs are safe, lively, beautiful, wealthy, boring and depressing, treated as separate dimensions.
-
-## 02 — Data sources
-
-```mermaid
-flowchart TB
- G["Google Places"] --> R["Review text"]
- G --> X["Place coordinates"]
- P["MIT Place Pulse"] --> I["Street-view images"]
- P --> Y["Image coordinates"]
- P --> H["Human pairwise judgments"]
- X --> L["Geographic association"]
- Y --> L
- H --> V["Human perception reference"]
-```
-
-Place Pulse provides imagery and a human reference; Google reviews provide reported experiences. Human comparisons are not review labels.
-
-## 03 — Geographic association and weak pairing
-
-### 3A — Find candidate observations
-
-```mermaid
-flowchart LR
- P["Place Pulse image density"] --> A["Identify promising areas"]
- G["Google review-bearing places"] --> B["Find nearby eligible reviews"]
- A --> B
- B --> C["Candidate images and reviews"]
-```
-
-Start with image-rich areas and search for nearby review-bearing places. The search distance is not necessarily the final training-location boundary.
-
-### 3B — How do we decide which images and reviews belong to the same location?
-
-The input is the nearby Place Pulse images and eligible Google reviews collected in 3A. We need to decide how large each training location should be and which data belong inside it.
-
-```mermaid
-flowchart TB
- C["Nearby Place Pulse images and Google reviews"] --> F["Option 1: Group within a fixed radius"]
- C --> S["Option 2: Start with a radius around a map point"]
- C --> K["Option 3: Divide the area into groups of neighbouring points"]
- S --> R["Compare physical qualities of nearby places"]
- D["Text evidence and image attribute vectors"] --> R
- R --> A["Expand, shrink or split the area"]
- F --> Q["Check for enough images and reviews from a coherent local setting"]
- A --> Q
- K --> Q
- Q --> L["Defined location with its own image and review collections"]
-```
-
-For example, start with a 500 m radius. If it includes both a quiet park and a busy commercial street, descriptive differences may suggest splitting it. If similar streets continue beyond the radius, consider expanding it. Boundaries may be irregular or overlapping. Respect physical barriers and a maximum extent.
-
-| Candidate method | What it does |
-|---|---|
-| Fixed distance | Uses a constant radius around a map point |
-| Seeded region growing | Starts at a map point and expands toward nearby areas with similar physical qualities; pruning or splitting is a proposed adaptation |
-| SKATER | Divides neighbouring points into groups with similar descriptive attributes |
-| Max-p | Forms neighbouring groups with enough data while favoring similar descriptive attributes |
-
-The 500 m radius is illustrative. No method has been selected.
-
-### 3C — Weak pairing remains many-to-many
-
-```mermaid
-flowchart LR
- R1["Review A"] --> L["Constructed local area"]
- R2["Review B"] --> L
- R3["Review C"] --> L
- I1["View 1"] --> L
- I2["View 2"] --> L
- I3["View 3"] --> L
- L --> T["One location-level association"]
-```
-
-Regardless of grouping method, no exact review–image pair is assumed. Use descriptive features, not emotion vectors or Place Pulse ratings, to define boundaries. Check image and eligible-review coverage separately; overlapping groups must not leak across evaluation splits.
-
-No algorithm, radius, similarity metric or coverage threshold has been selected. See [location-grouping discussion](../LOCATION_GROUPING.md) for the full proposals and references.
-
-## 04 — Parallel information extraction
-
-### 4A — Text extraction
-
-```mermaid
-flowchart TB
- R["Reviews"] --> S["Segments + context"] --> G["Eligibility gate"]
- G --> E["Evidence vector"]
- G --> P["Perception vector"]
- G --> W["Relevance / representativeness"]
-```
-
-Text retains source spans and stated conditions. Relevance is a candidate weighting signal, not proof of visual correspondence.
-
-### 4B — Image attribute construction
+## Location training with complementary CLIP information
 
 ```mermaid
 flowchart TD
- A["Original image"] --> B["Content acquisition"]
- B --> C["Object classes + bounding boxes + masks"]
- A --> D["Optional depth estimation"]
- D --> E["Spatial information"]
- C --> E
- E --> F["Properties and amounts"]
- F --> G["Relationships"]
- F --> H["Overall spatial structure"]
- F --> I["Image attribute vector"]
- G --> I
- H --> I
+ I["Location image collection"] --> A["Image attributes"]
+ I --> C["CLIP image vectors"]
+ A --> AR["Representative location attributes"]
+ C --> CR["Representative location CLIP vector"]
+ R["Location reviews"] --> T["Linked evidence, conditions and emotion observations"]
+ T --> TR["Representative review inputs with masks"]
+ AR --> J["Join visual and optional review inputs"]
+ CR --> J
+ TR --> J
+ J --> M["Shared MLP and location output layers"]
+ M --> P["Predicted location emotion vector"]
+ H["Human Place Pulse comparisons"] --> Y["Image ratings then location target aggregation"]
+ P --> L["Emotion loss against Place Pulse target only"]
+ Y --> L
+ L -. update trainable components .-> M
 ```
 
-Identify objects and regions first, then measure their properties and amounts. These measurements support relationship and overall spatial structure analysis. All three descriptor families contribute to the final attribute vector.
+Train location batches both with review inputs and with those inputs masked. Both use the same human-derived location targets. Masking trains the intended review-free prediction route; it does not guarantee that review information transfers. Compare against the same attribute-plus-CLIP model trained without reviews.
 
-| Descriptor family | Examples |
-|---|---|
-| Properties and amounts | Count, coverage, apparent size, size variation, shape |
-| Relationships | Distribution, clustering, cluster count, spacing, alignment, relative depth |
-| Overall spatial structure | Openness, enclosure, continuity, spatial balance |
+Concatenation after separate normalization/projection is a first fusion candidate. A frozen CLIP encoder is a first implementation candidate; fine-tuning requires an explicit gradient path and a separate comparison. No ordinary CLIP contrastive loss or exact image–review pairing is assumed here.
 
-Object identities are retained as the references for entity-specific attributes and content dimensions. Reuse analytical operations across object classes rather than inventing separate procedures for each. Depth is optional and supports approximate spatial relationships, not necessarily metric distances. The diagram expresses the conceptual dependency between descriptor families; individual formulas and extractors remain open.
-
-See [shared evidence and attribute design](../SHARED_DIMENSIONS.md) for details.
-
-## 05 — Shared vectors and place profiles
-
-### 5A — Shared vector dimensions
+## Supporting image training
 
 ```mermaid
-flowchart LR
- T["Review: Rows of trees make this street beautiful"] --> E["Evidence: linear tree arrangement"]
- T --> P["Perception: beauty"]
- I["Street-view image"] --> A["Attribute: measured tree alignment"]
- E -. same descriptive dimension .- A
+flowchart TD
+ I["One Place Pulse image"] --> A["Image attribute vector"]
+ I --> C["CLIP vector of this image"]
+ A --> J["Compatible visual slots; review slots masked"]
+ C --> J
+ J --> M["Same shared MLP; candidate image output layers"]
+ M --> P["Predicted image emotion vector"]
+ Y["This image's human-derived Place Pulse vector"] --> L["Masked image emotion loss"]
+ P --> L
+ L -. update shared MLP and image output layers .-> M
 ```
 
-Text and images describe the same physical qualities using different measurements. Only the text branch extracts reported perceptions.
+Image training is supporting; final inference remains location-based. Image labels belong to their own images. Never copy the whole location target onto every image. Compatible schemas or explicit adapters are needed for image and location inputs; output-layer sharing remains a comparison. Image and location losses reuse human annotations and must not be counted as independent labels.
 
-| Shared dimension | Text evidence | Image attribute |
-|---|---|---|
-| Vegetation amount | Trees present; amount unspecified | 35% visible coverage |
-| Vegetation alignment | Linear arrangement | High alignment |
-| People density | Unknown | Low density |
-
-Illustrative example, not measured data. Shared dimensions do not imply identical numerical scales; unmentioned attributes remain unknown.
-
-### 5B — Representative location profiles
+## Intended location inference
 
 ```mermaid
-flowchart TB
- subgraph L["One geographic location"]
- direction TB
- R1["Review 1"] --> T["Text aggregation"]
- R2["Review 2"] --> T
- R3["Review 3"] --> T
- I1["Image 1"] --> V["Image aggregation"]
- I2["Image 2"] --> V
- I3["Image 3"] --> V
- T --> E["Representative evidence and perception profile"]
- V --> A["Representative visual attribute profile"]
- E --> S["One location-level training sample"]
- A --> S
- end
+flowchart TD
+ I["Images of a new defined location"] --> A["Compute image attributes"]
+ I --> C["Compute CLIP image vectors"]
+ A --> AR["Representative location attribute vector"]
+ C --> CR["Representative location CLIP vector"]
+ AR --> J["Join visual inputs; review slots masked"]
+ CR --> J
+ J --> M["Trained MLP and location output layers"]
+ M --> Y["Location emotion vector"]
 ```
 
-Combine review segments and image attributes separately within the same location. Text aggregation can use segment relevance while preserving evidence–perception associations. Both profiles retain coverage, uncertainty and missingness. The exact aggregation method remains open; no individual review–image pair is required.
+Construct location representatives before emotion prediction. Averaging predicted image emotions is not this inference route. No new reviews are required. Outputs are safe, lively, beautiful, wealthy, boring and depressing: six separate dimensions, not probabilities summing to one.
 
-## 06 — Learning and prediction
+## Evaluation and present progress
 
-```mermaid
-flowchart TB
- subgraph Train["Training across locations"]
- A["Place visual profile"] --> M["Attribute-to-perception model"] --> Y["Predicted place perception"]
- T["Review-derived place perception"] --> Loss["Training objective"]
- Y --> Loss
- Loss -. model update .-> M
- end
- subgraph Infer["Intended inference"]
- I["New image"] --> V["Attribute vector"] --> F["Trained model"] --> O["Six perception predictions"]
- end
- M -. learned parameters .-> F
-```
+Evaluate review-free location predictions against geographically held-out human-derived targets. Keep overlapping locations, shared establishments and nearby correlated images together across splits. Compare attributes alone, CLIP alone, combined visual inputs, and added linked review inputs. Shuffle location associations and disrupt evidence–emotion links to test whether the intended bridge helps. Measure sensitivity to sampled views while preserving meaningful local differences.
 
-The explicit-attribute route is a candidate, with CLIP-based place aggregation retained as an alternative. Training uses place-level supervision; transfer to individual images must be tested separately. No new review is required at intended inference.
-
-## 07 — Place Pulse validation and contribution
-
-```mermaid
-flowchart TB
- I["Held-out Place Pulse images"] --> M["Trained model"] --> P["Predicted perceptions"]
- H["Human pairwise judgments"] --> R["Human reference rankings or scores"]
- P --> C["Compare predictions with human reference"]
- R --> C
- C --> Q["Assess visual perception transfer"]
- B["Baselines and shuffled place links"] --> Q
-```
-
-Hold out geographically distinct locations and prevent overlap or review leakage. Human-vote-derived scores or comparisons are possible references; the final protocol is open. Image judgments do not establish the enduring character of an entire place. Test whether weak geographic links and shared evidence add value beyond baselines.
-
+The [100-image rating preparation pilot](../../evidence/placepulse/pilot_2026-12-07/README.md) is complete: 86 fully observed and 14 partial vectors. Local review/image cohorts, attribute/CLIP extraction and end-to-end model training have not been executed. The [completed LLM experiments](../experiments/README.md) remain relevant evidence; they do not validate this combined architecture.

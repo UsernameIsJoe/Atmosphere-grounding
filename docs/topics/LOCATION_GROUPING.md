@@ -1,6 +1,6 @@
 # Defining training locations: spatial grouping and descriptive similarity
 
-Discussion date: November 30, 2026. [Milestone](MILESTONE.md) · [Method](METHOD.md) · [Checklist: L1](CHECKLIST.md) · [Image spacing audit](../evidence/placepulse/DENSITY.md).
+Discussion date: November 30, 2026. [Milestone](../milestones/2026-11-30.md) · [Method](METHOD.md) · [Checklist: L1](../CHECKLIST.md) · [Image spacing audit](../../evidence/placepulse/DENSITY.md).
 
 **Status: discussion and candidate methods, not an adopted algorithm or radius.** This note preserves the researcher's adaptive-grouping proposal, its motivation, and relevant literature for later method development and paper writing. No grouping model has been implemented or validated by this note.
 
