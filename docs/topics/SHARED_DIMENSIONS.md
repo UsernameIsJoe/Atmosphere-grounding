@@ -1,6 +1,6 @@
 # Shared evidence and image attributes — entities and derived descriptors
 
-Updated December 7, 2026. [Overview](../../README.md) · [Method](METHOD.md) · [Checklist](../CHECKLIST.md).
+Updated December 8, 2026. [Overview](../../README.md) · [Method](METHOD.md) · [Checklist](../CHECKLIST.md).
 
 **Current design direction:** identify the visible entities and regions first, then apply reusable descriptive operations to their geometry, arrangement and appearance. The retained entity inventory is below. Properties/amounts, relationships and overall structure are derived from this common representation. Individual dimensions, formulas, thresholds and extractors still need definition and validation; no new pipeline is implemented by this document.
 
@@ -126,6 +126,10 @@ The combined proposal uses representative location attribute and CLIP vectors �
 Location-associated reviews may supply cultural and experiential context; this is an intended contribution to test, not permission to use their emotions as ground truth. Reviewers cannot automatically be called local residents. Place Pulse remains the only emotion ground-truth source unless a separate method for validating other labels is explicitly proposed and accepted.
 
 CLIP is included as complementary visual information in the [combined architecture](MODEL_ARCHITECTURE.md). Attributes provide the descriptive bridge to text evidence; they are not an exhaustive visual bottleneck. Evidence records retain dimension membership, stated conditions and linked review emotions as supporting inputs. Shared meanings do not imply equal numeric values or justify a direct attribute–evidence equality loss. Fusion and bridge benefit require controlled testing.
+
+## Relationship to the larger research program
+
+The [review-validation and emotion-expansion discussion](REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) carries forward these descriptive definitions. It distinguishes correct text interpretation from visual predictability and proposes testing whether the evidence–attribute bridge helps extend human-grounded learning into additional emotions. Dimension-specific conditioning is a candidate mechanism; neither this mechanism nor new emotion targets are finalized.
 
 ## References and precedents
 

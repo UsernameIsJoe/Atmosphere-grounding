@@ -4,6 +4,7 @@
 
 | Topic | Owns | Current work | Existing evidence to read |
 |---|---|---|---|
+| [Review validation and emotion expansion](REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) | Larger research ambition and the roles of the two emotion sources | Clarify validation, separate-model comparison and expansion protocols; proposed, not executed | [Prior LLM findings](../experiments/README.md) |
 | [Method](METHOD.md) | Units, information roles and evaluation principles | Maintain consistent project constraints | [Experiment guide](../experiments/README.md) |
 | [Attributes and evidence vectors](SHARED_DIMENSIONS.md) | Entity inventory, descriptor meanings, text conditions and bridge validation | Define operations and validate cross-modal meanings; T3/I1 | [Directional and embedding studies T05/T10](../experiments/README.md) |
 | [Model architecture](MODEL_ARCHITECTURE.md) | C, CLIP/attribute/review inputs, training targets and inference | Fusion, aggregation, masking and losses; A1/A2/M1/M2 | [Completed LLM studies T04–T10](../experiments/README.md) |

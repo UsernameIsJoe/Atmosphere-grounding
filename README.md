@@ -19,6 +19,8 @@ Current visual components:
 
 Final inference remains location-based. Candidate C combines supporting image-level and location-level training, using Place Pulse-derived emotion targets only. Reviews supply supporting evidence/emotion inputs. No individual image–review pairing is assumed. See the [architecture discussion](docs/topics/MODEL_ARCHITECTURE.md).
 
+**Latest research discussion:** [Review validation and expansion beyond human-annotated emotions](docs/topics/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) records the larger ambition: start from human-grounded learning, use review evidence to extend emotional coverage, and independently validate the extension. The six-dimensional architecture remains the working candidate; an expansion protocol has not been adopted.
+
 ## Short reading guide
 
 1. Start with the [current project guide](docs/README.md) and [status](docs/STATUS.md).

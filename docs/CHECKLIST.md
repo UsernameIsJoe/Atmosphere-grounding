@@ -1,6 +1,6 @@
 # Project checklist
 
-Last updated: December 7, 2026. [Overview](../README.md) · [Milestone](milestones/2026-11-30.md) · [Status](STATUS.md) · [Key experiments](experiments/README.md).
+Last updated: December 8, 2026. [Overview](../README.md) · [Milestone](milestones/2026-11-30.md) · [Status](STATUS.md) · [Key experiments](experiments/README.md).
 
 This is the working checklist for planning, recording decisions and tracking progress. A checked item means the specific activity named was completed—not that the whole component is validated. Earlier text tests used calm/inviting/safe; they do not establish performance on all six provisional Place Pulse dimensions.
 
@@ -32,6 +32,16 @@ This is the working checklist for planning, recording decisions and tracking pro
 | V1 | Define independent evaluation | Open: distinguish image-level perception evaluation from place-level claims. Set geographic/place splits and prevent shared reviews, sites or nearby correlated observations leaking across splits. |
 | M1 | Train a small end-to-end baseline | Not started: use a fixed cohort and protocol, simple baselines, and shuffled-association controls to test whether correct place associations add useful information. |
 | M2 | Compare learning routes | Not started: compare explicit attributes and place-supervised CLIP on compatible data/targets and independent human evaluation; select primary/secondary roles from results. |
+
+## Proposed research program from the latest discussion
+
+Read [review validation and emotion expansion](topics/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md). These proposals are not completed tasks or finalized protocols:
+
+- [ ] Establish independent references for review interpretation, attribution and aggregation; compare existing prompted extraction with human-supervised adaptation where justified (T1/T3/A1).
+- [ ] Specify a matched comparison of Place Pulse-target and review-target MLPs, with identical visual inputs/splits, explicit weak-target provenance and independent evaluation (D1/V1/M2).
+- [ ] Specify human-grounded extension into additional emotion categories; compare against review-only learning and check retention of the original six (M2/V1).
+
+The assistant suggested validation → source comparison → expansion. The final sequence, new categories and weak-supervision method remain open. The matched-cohort dependency below still applies.
 
 ## Next dependency
 

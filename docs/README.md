@@ -1,6 +1,6 @@
 # Current project guide
 
-Updated December 7, 2026. [Repository](../README.md) · [Status](STATUS.md) · [Checklist](CHECKLIST.md)
+Updated December 8, 2026. [Repository](../README.md) · [Status](STATUS.md) · [Checklist](CHECKLIST.md)
 
 ## Reading order and authority
 
@@ -10,6 +10,10 @@ Updated December 7, 2026. [Repository](../README.md) · [Status](STATUS.md) · [
 4. Use the [checklist](CHECKLIST.md) to identify the next unresolved work.
 
 Current topic documents specify the design. Status summarizes progress; the checklist tracks tasks. [Milestones](milestones/README.md) are dated snapshots. [Archived proposals](../archive/README.md) describe their own date; archived experiment evidence remains relevant with its original limitations. User decisions supersede documents; reconcile affected current pages together when a decision changes.
+
+## Latest discussion to read
+
+[Review validation and emotion expansion](topics/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) explains the clarified research ambition and three proposed routes: validate/improve extraction, compare separate models, and extend beyond the original human-labeled categories. Read it alongside the current architecture. It records proposals and open decisions, not new experiments or permission to treat LLM outputs as human ground truth.
 
 ## Agreed constraints
 

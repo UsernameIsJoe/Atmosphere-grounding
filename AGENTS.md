@@ -7,7 +7,9 @@ index. Read `evidence/placepulse/README.md` and `evidence/placepulse/DENSITY.md`
 Place Pulse. Do not replace existing project findings with a generic literature
 survey or propose already completed experiments as new work.
 
-Current discussion decisions (December 7, 2026):
+Also read `docs/topics/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md` before discussing review supervision or additional emotions. It records the larger ambition: human-annotated foundation, review-supported extension, and independent validation beyond the original labeled categories. Keep that ambition distinct from an adopted training protocol. Do not reduce the contribution to category count or present the proposed research sequence as a finalized schedule.
+
+Current discussion decisions (December 7, 2026), with the December 8 discussion clarification above:
 
 - Location is the weak image/review association unit. No manufactured individual
   image–review pairs. Final inference predicts a location emotion vector from

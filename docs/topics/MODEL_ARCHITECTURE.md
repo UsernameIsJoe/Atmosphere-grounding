@@ -1,6 +1,6 @@
 # Model architecture and training discussion
 
-Updated December 7, 2026 · [Method](METHOD.md) · [Shared dimensions](SHARED_DIMENSIONS.md)
+Updated December 8, 2026 · [Method](METHOD.md) · [Shared dimensions](SHARED_DIMENSIONS.md)
 
 **Current proposal: C with visual attributes, complementary CLIP vectors and optional review vectors entering the shared MLP, candidate image/location output mappings, and image/location objectives supervised only by Place Pulse-derived emotion vectors.** Not implemented or empirically validated.
 
@@ -9,6 +9,10 @@ Updated December 7, 2026 · [Method](METHOD.md) · [Shared dimensions](SHARED_DI
 For a first implementation, propose separate normalization/projection of attribute and CLIP vectors followed by concatenation into the MLP input. This is an implementation candidate, not a selected final fusion mechanism. Starting with a frozen CLIP encoder limits trainable parameters; later fine-tuning is a separate comparison. Fixed CLIP vectors do not update the encoder during MLP training.
 
 This revision supersedes the earlier diagrams that directly trained an output against review-derived emotion vectors. Calling such a loss auxiliary or reducing its weight does not meet the project's ground-truth requirement.
+
+## Scope and latest discussion
+
+Read [review validation and expansion beyond human-annotated emotions](REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) before interpreting this page as the whole research program. This page specifies the initial six-dimensional C candidate. The larger ambition is to use a human-annotated foundation to learn and independently validate additional review-supported emotions. Extractor validation, separate-model comparisons and an expansion protocol remain proposals. The Place Pulse-only target rule below governs the existing candidate; it does not establish that future validated extensions are impossible.
 
 ## 1. Governing assumptions
 

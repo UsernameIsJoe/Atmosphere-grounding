@@ -1,6 +1,6 @@
 # Current status
 
-As of December 7, 2026. [Overview](../README.md) · [Milestone](milestones/2026-11-30.md) · [Key experiments](experiments/README.md) · [Working checklist](CHECKLIST.md).
+As of December 8, 2026. [Overview](../README.md) · [Milestone](milestones/2026-11-30.md) · [Key experiments](experiments/README.md) · [Working checklist](CHECKLIST.md).
 
 ## Agreed direction
 
@@ -17,6 +17,10 @@ As of December 7, 2026. [Overview](../README.md) · [Milestone](milestones/2026-
 Evidence/attribute categories describe what is visible or discussed. They are different from the six perception outputs. The evidence vector replaces the earlier E/T scheme; E/T is historical and is not part of the current representation.
 
 The current [evidence/attribute design](topics/SHARED_DIMENSIONS.md) retains the entity inventory, then derives descriptors of amount, shape, variation, distribution, grouping, spatial arrangement and overall structure. Optional depth and image appearance provide additional inputs. This is a design direction; the operations and their text counterparts have not yet been validated.
+
+## Larger research ambition and proposal status
+
+The [latest discussion](topics/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) clarifies the ambition: establish a human-annotated foundation, extend emotional coverage with location-associated review evidence, and independently validate predictions for categories absent from the original human dataset. This is the larger research direction, not an implemented extension or a claim of novelty from category count. The current six-dimensional C remains a candidate. Extractor validation/improvement and separate-model comparisons are proposed steps; their schedule, references and acceptance criteria remain open.
 
 ## What exists
 
