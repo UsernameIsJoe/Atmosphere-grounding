@@ -4,7 +4,7 @@ As of December 19, 2026 (America/New_York). [Overview](../README.md) · [Milesto
 
 ## Execution roadmap established
 
-The [December 19 project plan](plan/README.md) defines P0–P12, checkpoint gates and milestones from source feasibility through image-only transfer and category extension. [Execution register](plan/EXECUTION_REGISTER.md) is the task/gate ledger. Plan documentation is published; collection, the matched cohort, codebook implementation and model training remain unexecuted. No new human annotation/validation campaign is included. Existing PP judgments remain the human reference.
+The [December 19 project plan](<../12-19 execution plan/README.md>) defines P0–P12, checkpoint gates and milestones from source feasibility through image-only transfer and category extension. [Execution register](<../12-19 execution plan/EXECUTION_REGISTER.md>) is the task/gate ledger. Plan documentation is published; collection, the matched cohort, codebook implementation and model training remain unexecuted. No new human annotation/validation campaign is included. Existing PP judgments remain the human reference.
 
 ## Fresh development
 

@@ -1,10 +1,12 @@
-# Project execution plan
+# 12/19 execution plan
 
 Established December 19, 2026 (America/New_York). Planning baseline: repository commit `ec95eac0236586e6360dd0a93043502490a628da`.
 
-[Current guide](../README.md) · [Status](../STATUS.md) · [Architecture](../topics/MODEL_ARCHITECTURE.md) · [Checklist](../CHECKLIST.md)
+[Current guide](../docs/README.md) · [Status](../docs/STATUS.md) · [Architecture](../docs/topics/MODEL_ARCHITECTURE.md) · [Checklist](../docs/CHECKLIST.md)
 
 **This is the execution roadmap, not evidence that its stages are completed.** It preserves the current images-plus-reviews training structure and prepares two later extensions: image-only transfer and emotion-category expansion. No new human annotation or human validation campaign is part of this plan. Existing Place Pulse judgments remain the adopted human reference. Planning sample sizes and engineering thresholds below are proposals, not measured adequacy or a guaranteed timeline.
+
+**Primary working entry point:** follow this plan and its execution register before the repository README or older topic discussions. It governs stage order, dependencies, checkpoints and milestone evidence; topic documents supply the linked definitions. Resolve inconsistencies explicitly rather than silently following older instructions.
 
 ## Use this documentation
 
@@ -16,7 +18,7 @@ Established December 19, 2026 (America/New_York). Planning baseline: repository 
 | [Long-term extensions](LONG_TERM_EXTENSIONS.md) | Plug-in preparation, image-only student and expansion without new annotation |
 | [Execution register and templates](EXECUTION_REGISTER.md) | Next tasks, decision records, experiment manifests and milestone receipts |
 
-Read the [completed-study index](../experiments/README.md) before executing any stage. Existing T01–T12 are inputs to the plan, not tasks to redo without justification. Current topic pages own definitions; this plan owns execution sequence. Amend both when a decision changes a definition.
+Read the [completed-study index](../docs/experiments/README.md) before executing any stage. Existing T01–T12 are inputs to the plan, not tasks to redo without justification. Current topic pages own definitions; this plan owns execution sequence. Amend both when a decision changes a definition.
 
 ## Fixed foundation and open choices
 

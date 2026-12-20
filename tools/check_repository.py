@@ -54,7 +54,7 @@ def check():
             failures.append('Changed promoted copy: ' + record['current_path'])
 
     documents = [ROOT / 'README.md', ROOT / 'archive/README.md']
-    for directory in ('docs', 'evidence', 'tools'):
+    for directory in ('docs', 'evidence', 'tools', '12-19 execution plan'):
         documents.extend((ROOT / directory).rglob('*.md'))
     link_count = 0
     for document in documents:
@@ -94,3 +94,4 @@ def check():
 
 if __name__ == '__main__':
     sys.exit(check())
+

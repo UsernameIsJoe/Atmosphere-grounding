@@ -4,7 +4,7 @@ Updated December 19, 2026 (America/New_York). [Repository](../README.md) · [Sta
 
 ## Execution plan
 
-Start with the [full project roadmap](plan/README.md), [data/codebook contract](plan/DATA_AND_CODEBOOK.md), [evaluation protocol](plan/EXPERIMENT_PROTOCOL.md), [later extensions](plan/LONG_TERM_EXTENSIONS.md) and [execution register](plan/EXECUTION_REGISTER.md). The plan sequences work and defines evidence gates; it does not record completed training. No new human labeling or validation campaign is assumed. Existing human references and automatic diagnostic limitations are explicit.
+Start with the [full project roadmap](<../12-19 execution plan/README.md>), [data/codebook contract](<../12-19 execution plan/DATA_AND_CODEBOOK.md>), [evaluation protocol](<../12-19 execution plan/EXPERIMENT_PROTOCOL.md>), [later extensions](<../12-19 execution plan/LONG_TERM_EXTENSIONS.md>) and [execution register](<../12-19 execution plan/EXECUTION_REGISTER.md>). The plan sequences work and defines evidence gates; it does not record completed training. No new human labeling or validation campaign is assumed. Existing human references and automatic diagnostic limitations are explicit.
 
 ## Read the fresh development first
 

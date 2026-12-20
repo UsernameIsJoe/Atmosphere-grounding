@@ -2,7 +2,7 @@
 
 Updated December 19, 2026 (America/New_York).
 
-Execution: [staged project plan](../plan/README.md), [data/codebook specification](../plan/DATA_AND_CODEBOOK.md), [experiment protocol](../plan/EXPERIMENT_PROTOCOL.md) and [long-term plug-in preparation](../plan/LONG_TERM_EXTENSIONS.md). No new human annotation/validation campaign is planned; existing PP references remain usable.
+Execution: [staged project plan](<../../12-19 execution plan/README.md>), [data/codebook specification](<../../12-19 execution plan/DATA_AND_CODEBOOK.md>), [experiment protocol](<../../12-19 execution plan/EXPERIMENT_PROTOCOL.md>) and [long-term plug-in preparation](<../../12-19 execution plan/LONG_TERM_EXTENSIONS.md>). No new human annotation/validation campaign is planned; existing PP references remain usable.
 
 [Today's development](../milestones/2026-12-19.md) · [Architecture](MODEL_ARCHITECTURE.md) · [Attributes/evidence](SHARED_DIMENSIONS.md) · [Existing experiments](../experiments/README.md)
 

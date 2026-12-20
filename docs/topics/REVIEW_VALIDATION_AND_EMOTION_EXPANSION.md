@@ -8,7 +8,7 @@ Discussion recorded December 8, 2026 (America/New_York).
 
 **Status:** discussion record and proposed research program. The research ambition is clarified; the extension's training method, validation protocol, additional categories and experimental schedule are not finalized. This records no new training or validation result. The six-dimension C architecture was the working candidate at this discussion date; the December 19 candidates now supersede its review-free premise.
 
-**Later planning clarification, December 19:** the [execution plan](../plan/README.md) keeps the current multimodal model and prepares optional image-only transfer and category expansion as later branches. New human annotation/validation is off the table; earlier human-supervised adaptation proposals here are historical, not the active work program. See [extension protocol and claim limits](../plan/LONG_TERM_EXTENSIONS.md).
+**Later planning clarification, December 19:** the [execution plan](<../../12-19 execution plan/README.md>) keeps the current multimodal model and prepares optional image-only transfer and category expansion as later branches. New human annotation/validation is off the table; earlier human-supervised adaptation proposals here are historical, not the active work program. See [extension protocol and claim limits](<../../12-19 execution plan/LONG_TERM_EXTENSIONS.md>).
 
 ## Read this conclusion first
 

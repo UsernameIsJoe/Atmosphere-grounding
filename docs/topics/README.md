@@ -2,7 +2,7 @@
 
 Updated December 19, 2026 (America/New_York). [Today's development](../milestones/2026-12-19.md) · [Reading guide](../README.md) · [Status](../STATUS.md) · [Checklist](../CHECKLIST.md)
 
-Execution order and milestone gates: [project plan](../plan/README.md) · [live register](../plan/EXECUTION_REGISTER.md). Definitions below remain authoritative for their topics.
+Execution order and milestone gates: [project plan](<../../12-19 execution plan/README.md>) · [live register](<../../12-19 execution plan/EXECUTION_REGISTER.md>). Definitions below remain authoritative for their topics.
 
 | Topic | Owns | Current work | Existing evidence to read |
 |---|---|---|---|

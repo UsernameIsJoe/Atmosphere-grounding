@@ -6,7 +6,7 @@ This is the working checklist for planning, recording decisions and tracking pro
 
 ## Follow the staged execution plan
 
-The [roadmap](plan/README.md) and [execution register](plan/EXECUTION_REGISTER.md) now govern stage order and checkpoint evidence. Existing task IDs below remain topic cross-references. No new human annotation/validation campaign is scheduled; independent existing PP references, mechanical checks and explicitly limited automatic diagnostics replace new annotation tasks. Historical human-labeling proposals below are superseded for the active plan. Future extension preparation preserves the current model rather than adding extra objectives now.
+The [roadmap](<../12-19 execution plan/README.md>) and [execution register](<../12-19 execution plan/EXECUTION_REGISTER.md>) now govern stage order and checkpoint evidence. Existing task IDs below remain topic cross-references. No new human annotation/validation campaign is scheduled; independent existing PP references, mechanical checks and explicitly limited automatic diagnostics replace new annotation tasks. Historical human-labeling proposals below are superseded for the active plan. Future extension preparation preserves the current model rather than adding extra objectives now.
 
 ## Completed investigations and agreed direction
 
@@ -50,7 +50,7 @@ The [roadmap](plan/README.md) and [execution register](plan/EXECUTION_REGISTER.m
 
 Read [review validation and emotion expansion](topics/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md). These proposals are not completed tasks or finalized protocols:
 
-- Historical, inactive under the no-new-annotation constraint: a new human-reference/extractor-adaptation campaign. Use the [active codebook assessment protocol](plan/DATA_AND_CODEBOOK.md#6-no-new-annotation-quality-assessment); do not claim automatic checks measure semantic accuracy.
+- Historical, inactive under the no-new-annotation constraint: a new human-reference/extractor-adaptation campaign. Use the [active codebook assessment protocol](<../12-19 execution plan/DATA_AND_CODEBOOK.md#6-no-new-annotation-quality-assessment>); do not claim automatic checks measure semantic accuracy.
 - [ ] Specify a matched comparison of Place Pulse-target and review-target MLPs, with identical visual inputs/splits, explicit weak-target provenance and independent evaluation (D1/V1/M2).
 - [ ] Specify human-grounded extension into additional emotion categories; compare against review-only learning and check retention of the original six (M2/V1).
 

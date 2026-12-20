@@ -2,11 +2,11 @@
 
 Established December 19, 2026. [Roadmap](README.md) · [Protocol](EXPERIMENT_PROTOCOL.md) · [Register](EXECUTION_REGISTER.md)
 
-This specifies what to build and verify in P0–P6. Table names and fields below are proposed contracts, not existing dataset files or an implemented schema. Freeze exact machine-readable schemas during execution. Definitions follow [review processing](../topics/REVIEW_PROCESSING.md), [attributes](../topics/SHARED_DIMENSIONS.md), [location grouping](../topics/LOCATION_GROUPING.md) and [data](../topics/DATA.md).
+This specifies what to build and verify in P0–P6. Table names and fields below are proposed contracts, not existing dataset files or an implemented schema. Freeze exact machine-readable schemas during execution. Definitions follow [review processing](../docs/topics/REVIEW_PROCESSING.md), [attributes](../docs/topics/SHARED_DIMENSIONS.md), [location grouping](../docs/topics/LOCATION_GROUPING.md) and [data](../docs/topics/DATA.md).
 
 ## 1. Source and artifact register
 
-For each source record: source name/version and URL, access date, acquisition mechanism, applicable reuse basis, intended train/test/storage/redistribution uses, unresolved restrictions, local availability, content hash and retention policy. Record review/image permissions separately. Existing pilot access is not evidence of permission for future ML use. The [official Maps Platform terms](https://cloud.google.com/maps-platform/terms) and the [repo release audit](../../evidence/placepulse/README.md) are starting points; determine which agreement actually applies before acquisition. No new acquisition is authorized by a planning artifact alone.
+For each source record: source name/version and URL, access date, acquisition mechanism, applicable reuse basis, intended train/test/storage/redistribution uses, unresolved restrictions, local availability, content hash and retention policy. Record review/image permissions separately. Existing pilot access is not evidence of permission for future ML use. The [official Maps Platform terms](https://cloud.google.com/maps-platform/terms) and the [repo release audit](../evidence/placepulse/README.md) are starting points; determine which agreement actually applies before acquisition. No new acquisition is authorized by a planning artifact alone.
 
 Inventory completed T01–T12 and point to their exact reports. Keep original source/config/results unchanged. New schema versions live outside the historical snapshot. A repaired segmenter does not update previously saved embedding results until rerun and re-versioned.
 

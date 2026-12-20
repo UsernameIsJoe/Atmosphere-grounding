@@ -1,6 +1,6 @@
 # Preparing the foundation for two long-term ambitions
 
-Established December 19, 2026. [Roadmap P10–P12](README.md) · [Evaluation protocol](EXPERIMENT_PROTOCOL.md) · [Current architecture](../topics/MODEL_ARCHITECTURE.md)
+Established December 19, 2026. [Roadmap P10–P12](README.md) · [Evaluation protocol](EXPERIMENT_PROTOCOL.md) · [Current architecture](../docs/topics/MODEL_ARCHITECTURE.md)
 
 **The initial training model remains images-plus-reviews.** These are later plug-in investigations, not a replacement of candidate 1/2 or extra mandatory losses now. Existing PP references remain available; no new human annotation/validation campaign is assumed.
 
@@ -80,4 +80,4 @@ Only after separate evidence is available, consider distilling an expanded multi
 - [Aytar et al., SoundNet, NeurIPS 2016](https://arxiv.org/abs/1610.09001): transfers visual supervision to sound using synchronized unlabeled video; strong association differs from our geographic collections. No newly annotated pretraining collection does not mean no inherited labeled models or benchmark labels.
 - [Zhang et al., EmotionCLIP, CVPR 2023](https://wang.ist.psu.edu/project/imsearch/Aesthetics/Emotion/CVPR23/): learns from naturally occurring video/dialogue and pretrained sentiment guidance. Downstream labeled evaluation and human-expression domain prevent claiming a directly annotation-free urban validation recipe.
 - [Chu and Zhou, domain-adapted urban CLIP, 2026](https://www.mdpi.com/2075-5309/16/5/980): generated descriptions and emotion prompts support semantic scoring beyond PP categories. The study included manual checking and explicitly distinguishes structural coherence from direct perceptual accuracy. It is a mechanism precedent, not a complete fit to our no-new-validation constraint.
-- [Current fusion references](../topics/MODEL_ARCHITECTURE.md#research-basis-and-limits) support component choices; [review processing references](../topics/REVIEW_PROCESSING.md#research-basis) support structured interpretation. No cited work validates the complete combination.
+- [Current fusion references](../docs/topics/MODEL_ARCHITECTURE.md#research-basis-and-limits) support component choices; [review processing references](../docs/topics/REVIEW_PROCESSING.md#research-basis) support structured interpretation. No cited work validates the complete combination.

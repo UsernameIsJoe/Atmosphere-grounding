@@ -1,10 +1,12 @@
 # Atmosphere Grounding
 
+**Start here:** [12/19 execution plan](<12-19 execution plan/README.md>) is the highest-level working entry point for this project. Follow its stages and [execution register](<12-19 execution plan/EXECUTION_REGISTER.md>); this README is background and navigation.
+
 Learn how visible environmental qualities and people's reported experiences jointly inform perception, using images and reviews **weakly associated by a defined local location**.
 
 **Fresh development — December 19, 2026:** reviews now remain inputs during training **and final inference**. The previous requirement to predict without new reviews is superseded. Read [today's discussion record](docs/milestones/2026-12-19.md), then the [updated architecture](docs/topics/MODEL_ARCHITECTURE.md) and [GitHub Mermaid diagrams](docs/project_explained/README.md).
 
-**Execution roadmap:** [Project plan, milestones and decision gates](docs/plan/README.md) covers data access, location definition, codebook, CLIP/attributes, the first model and both later ambitions. Start with its [execution register](docs/plan/EXECUTION_REGISTER.md). No new human annotation/validation campaign is required by the plan; existing Place Pulse references remain in use.
+**Execution roadmap:** [Project plan, milestones and decision gates](<12-19 execution plan/README.md>) covers data access, location definition, codebook, CLIP/attributes, the first model and both later ambitions. Start with its [execution register](<12-19 execution plan/EXECUTION_REGISTER.md>). No new human annotation/validation campaign is required by the plan; existing Place Pulse references remain in use.
 
 ## Current direction
 
