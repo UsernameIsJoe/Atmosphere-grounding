@@ -1,5 +1,7 @@
 # Working on Atmosphere Grounding
 
+Read `docs/plan/README.md` and `docs/plan/EXECUTION_REGISTER.md` before planning or executing new work. The staged plan owns dependencies and gate receipts; current topics own definitions. Do not mark planned milestones or experiments complete. No new human annotation/validation campaign is in scope. Reuse existing Place Pulse judgments and report automatic semantic-validation limits. Keep the current images-plus-reviews model; image-only transfer and category expansion are later plug-in branches. Save modules, pre-output representations, clean base checkpoints, provenance and configurable dimension masks for them.
+
 Before proposing research changes, read `README.md`, `docs/README.md`, `docs/topics/README.md`, `docs/STATUS.md`,
 `docs/topics/METHOD.md`, `docs/topics/MODEL_ARCHITECTURE.md`, `docs/topics/SHARED_DIMENSIONS.md`, `docs/topics/REVIEW_PROCESSING.md`,
 `docs/milestones/2026-12-19.md`,

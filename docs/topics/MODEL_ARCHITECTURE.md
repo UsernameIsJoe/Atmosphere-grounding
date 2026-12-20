@@ -2,6 +2,8 @@
 
 Updated December 19, 2026 (America/New_York).
 
+Execution: [staged project plan](../plan/README.md), [data/codebook specification](../plan/DATA_AND_CODEBOOK.md), [experiment protocol](../plan/EXPERIMENT_PROTOCOL.md) and [long-term plug-in preparation](../plan/LONG_TERM_EXTENSIONS.md). No new human annotation/validation campaign is planned; existing PP references remain usable.
+
 [Today's development](../milestones/2026-12-19.md) · [Review processing](REVIEW_PROCESSING.md) · [Diagrams](../project_explained/README.md) · [Method](METHOD.md) · [Status](../STATUS.md)
 
 **Current premise:** predict a defined location's emotion vector using both visual information and its associated reviews during training and final inference. **Candidate 1 is the recommended starting model; candidate 2 is a proposed bridge experiment. Neither has been trained or selected as a final architecture.**

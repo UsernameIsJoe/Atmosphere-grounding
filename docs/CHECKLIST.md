@@ -4,6 +4,10 @@ Last updated: December 19, 2026 (America/New_York). [Overview](../README.md) · 
 
 This is the working checklist for planning, recording decisions and tracking progress. A checked item means the specific activity named was completed—not that the whole component is validated. Earlier text tests used calm/inviting/safe; they do not establish performance on all six provisional Place Pulse dimensions.
 
+## Follow the staged execution plan
+
+The [roadmap](plan/README.md) and [execution register](plan/EXECUTION_REGISTER.md) now govern stage order and checkpoint evidence. Existing task IDs below remain topic cross-references. No new human annotation/validation campaign is scheduled; independent existing PP references, mechanical checks and explicitly limited automatic diagnostics replace new annotation tasks. Historical human-labeling proposals below are superseded for the active plan. Future extension preparation preserves the current model rather than adding extra objectives now.
+
 ## Completed investigations and agreed direction
 
 - [x] Test LLM candidates for review-derived emotion judgments, including repeatability and response sensitivity. See experiments T04–T09 in the [experiment guide](experiments/README.md).
@@ -46,7 +50,7 @@ This is the working checklist for planning, recording decisions and tracking pro
 
 Read [review validation and emotion expansion](topics/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md). These proposals are not completed tasks or finalized protocols:
 
-- [ ] Establish independent references for review interpretation, attribution and aggregation; compare existing prompted extraction with human-supervised adaptation where justified (T1/T3/A1).
+- Historical, inactive under the no-new-annotation constraint: a new human-reference/extractor-adaptation campaign. Use the [active codebook assessment protocol](plan/DATA_AND_CODEBOOK.md#6-no-new-annotation-quality-assessment); do not claim automatic checks measure semantic accuracy.
 - [ ] Specify a matched comparison of Place Pulse-target and review-target MLPs, with identical visual inputs/splits, explicit weak-target provenance and independent evaluation (D1/V1/M2).
 - [ ] Specify human-grounded extension into additional emotion categories; compare against review-only learning and check retention of the original six (M2/V1).
 
@@ -54,7 +58,7 @@ The assistant suggested validation → source comparison → expansion. The fina
 
 ## Next dependency
 
-**Start with L1: define and inspect the location unit.** It determines which reviews and images belong together and what their representative profiles should summarize. Category definitions and statistical-target design can proceed alongside it. No radius or aggregation method is selected by this checklist.
+**Start with plan P0/P1 (inventory and source feasibility), then L1/P2: define and inspect the location unit.** It determines which reviews and images belong together and what their representative profiles should summarize. Category definitions and statistical-target design can proceed alongside it. No radius or aggregation method is selected by this checklist.
 
 Location-definition proposals and references: [adaptive grouping discussion](topics/LOCATION_GROUPING.md). L1 remains open.
 

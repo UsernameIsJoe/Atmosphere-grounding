@@ -4,6 +4,8 @@ Learn how visible environmental qualities and people's reported experiences join
 
 **Fresh development — December 19, 2026:** reviews now remain inputs during training **and final inference**. The previous requirement to predict without new reviews is superseded. Read [today's discussion record](docs/milestones/2026-12-19.md), then the [updated architecture](docs/topics/MODEL_ARCHITECTURE.md) and [GitHub Mermaid diagrams](docs/project_explained/README.md).
 
+**Execution roadmap:** [Project plan, milestones and decision gates](docs/plan/README.md) covers data access, location definition, codebook, CLIP/attributes, the first model and both later ambitions. Start with its [execution register](docs/plan/EXECUTION_REGISTER.md). No new human annotation/validation campaign is required by the plan; existing Place Pulse references remain in use.
+
 ## Current direction
 
 | Component | Proposed role |

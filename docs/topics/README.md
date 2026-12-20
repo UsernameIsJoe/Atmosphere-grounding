@@ -2,6 +2,8 @@
 
 Updated December 19, 2026 (America/New_York). [Today's development](../milestones/2026-12-19.md) · [Reading guide](../README.md) · [Status](../STATUS.md) · [Checklist](../CHECKLIST.md)
 
+Execution order and milestone gates: [project plan](../plan/README.md) · [live register](../plan/EXECUTION_REGISTER.md). Definitions below remain authoritative for their topics.
+
 | Topic | Owns | Current work | Existing evidence to read |
 |---|---|---|---|
 | [Review processing](REVIEW_PROCESSING.md) | Original and linked-statement text representations | Preserve evidence–experience/emotion relationships and explain embeddings/projections; proposed, not run | [Directional and embedding studies T05/T10](../experiments/README.md) |

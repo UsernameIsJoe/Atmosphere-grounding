@@ -2,6 +2,10 @@
 
 Updated December 19, 2026 (America/New_York). [Repository](../README.md) · [Status](STATUS.md) · [Checklist](CHECKLIST.md)
 
+## Execution plan
+
+Start with the [full project roadmap](plan/README.md), [data/codebook contract](plan/DATA_AND_CODEBOOK.md), [evaluation protocol](plan/EXPERIMENT_PROTOCOL.md), [later extensions](plan/LONG_TERM_EXTENSIONS.md) and [execution register](plan/EXECUTION_REGISTER.md). The plan sequences work and defines evidence gates; it does not record completed training. No new human labeling or validation campaign is assumed. Existing human references and automatic diagnostic limitations are explicit.
+
 ## Read the fresh development first
 
 [December 19: reviews become final model inputs](milestones/2026-12-19.md) records the change from the December 7–8 review-free C proposal. Images and reviews now remain available at final prediction. Compact fusion and attribute-conditioned fusion are research candidates, not implemented results or a final selection.

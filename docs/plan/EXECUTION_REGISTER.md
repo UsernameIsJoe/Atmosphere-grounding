@@ -1,0 +1,139 @@
+# Execution register and milestone templates
+
+Established December 19, 2026. [Roadmap](README.md) · [Data/codebook](DATA_AND_CODEBOOK.md) · [Experiment protocol](EXPERIMENT_PROTOCOL.md) · [Extensions](LONG_TERM_EXTENSIONS.md)
+
+This is a living task/decision register. A stage is complete only when its linked receipt records the evidence, scope and remaining limitations. Publication of this plan does not mark any experimental stage complete.
+
+## Initial stage status
+
+| Stage | State at establishment | Required next receipt |
+|---|---|---|
+| P0 / MS0 | Plan published; execution inventory not yet revalidated | Verified artifact/source inventory and research contract |
+| P1 / MS1 | Open; existing source restrictions unresolved | Source-use matrix and acquisition feasibility |
+| P2 / MS2 | Open; location ideas and measured PP spacing exist | Real association pilot and chosen initial grouping/split envelope |
+| P3 / MS3 | Partly supported by T11/T12; benchmark protocol open | Split-aware target construction and recount |
+| P4 / MS4 | Earlier component trials complete; new linked pipeline unbuilt | Codebook/prompt/schema, caches and engineering diagnostic report |
+| P5 / MS5 | Inventory/proposal and older tooling exist | Small executable descriptor bank and frozen CLIP caches |
+| P6 / MS6 | Not started | Frozen matched release and leakage/coverage receipt |
+| P7 / MS7 | Not started | First end-to-end model and source-only baselines |
+| P8 / MS8 | Not started | Contribution, bridge and robustness decision report |
+| P9 / MS9 | Conditional | Evidence-led scale-up or documented adequacy waiver |
+| P10 / MS10 | Future branch | Teacher/student comparison on existing PP references |
+| P11 / MS11 | Future branch | Clean withheld-category extension comparison |
+| P12 / MS12 | Future branch | Operational new-category evidence with claim limits |
+
+## First work packets
+
+| Packet | Output | Prerequisite | Stop condition |
+|---|---|---|---|
+| WP01 | Source/artifact inventory; prior experiment reuse map | Read current guide and T01–T12 | Missing provenance or disputed source access |
+| WP02 | Feasibility protocol: sampling frame, candidate groups and protected evaluation geography | WP01 and permitted source path | No defensible matched source/yield |
+| WP03 | Codebook draft, machine schema and authentic regression examples | Existing permitted reviews; no need to wait for full collection | Misattribution/untraceable outputs; simplify rather than scale |
+| WP04 | Minimal descriptor dictionary and CLIP cache configuration | Permitted images; agreed inventory | Undefined measurement semantics or incompatible visibility |
+| WP05 | Costed extraction/collection and benchmark-freeze proposal | WP02–WP04 | Budget/source/split ambiguity |
+
+No calendar dates, staffing commitments or GPU purchases are assumed. Record measured throughput before estimating schedules. Documentation planning does not authorize unlimited paid calls.
+
+## Decision record template
+
+```yaml
+decision_id: D-YYYYMMDD-NN
+status: proposed  # proposed / adopted / superseded / rejected
+question: ""
+options_and_tradeoffs: []
+existing_evidence_paths: []
+chosen_option: null
+reason_and_claim_limits: ""
+affected_definitions_and_configs: []
+validation_or_revisit_trigger: ""
+responsible_contributor: null
+recorded_at_with_timezone: ""
+```
+
+A contributor records a routine implementation choice within the agreed scope; this is not an automatic user-approval gate. Escalate genuinely unresolved scientific preferences or consequential scope/budget changes with a concrete proposal. Preserve superseded decisions and their reasons.
+
+## Experiment manifest template
+
+```yaml
+run_id: E00-YYYYMMDD-NN
+stage: P7
+status: planned
+hypothesis: ""
+comparison_and_controls: []
+code_commit: null
+dataset_version_and_hash: null
+split_version_and_hash: null
+target_fit_version_and_hash: null
+source_permission_record: null
+codebook_prompt_schema_hashes: []
+encoder_checkpoint_revisions: []
+feature_cache_hashes: []
+model_config_and_initialization: {}
+seeds: []
+optimizer_and_stop_rule: {}
+primary_metric_and_evaluable_unit: ""
+practical_effect_and_degradation_margins: null
+selection_partition_and_tuning_budget: ""
+final_test_access_policy: ""
+resource_caps_and_estimated_cost: {}
+retry_and_failure_policy: ""
+artifact_paths_and_reproduction_command: []
+measured_cost_and_cleanup: null
+known_limitations: []
+```
+
+Fill fields before execution; use explicit `not_applicable` where appropriate. A missing practical-effect margin permits exploratory reporting, not a confirmatory superiority/non-inferiority declaration. Record every failed or abandoned run, not only favorable results. One source review remains one review regardless of repeat count.
+
+## Milestone receipt template
+
+```markdown
+# MSxx receipt — title
+Date and timezone:
+Responsible contributor:
+State: passed / engineering-only / unresolved / failed / deferred
+Prerequisite receipts:
+Artifacts and hashes:
+Executed work and commands:
+Dataset counts by independent group and dimension:
+Mechanical checks and exclusions:
+Primary results and uncertainty:
+Evidence supporting the gate decision:
+What has NOT been established:
+Costs and cleanup:
+Definition/configuration changes:
+Next permitted work packet:
+```
+
+Store future run artifacts under a clearly dated evidence directory, and register completed experiments in `docs/experiments/README.md`. Store scientific definition changes in their owning topic, milestone decisions in `docs/milestones/`, and next-work state in this register plus `docs/STATUS.md`/`docs/CHECKLIST.md`. Do not create empty result files that look like completed evidence.
+
+## Open decisions to resolve through execution
+
+| ID | Question | Resolve at | Current position |
+|---|---|---|---|
+| D01 | Which review/image sources permit the intended use? | P1 | Unresolved; no presumed permission |
+| D02 | What geography, extent and coverage define a location? | P2 | Fixed candidate versus bounded adaptive comparison |
+| D03 | What rating fit and evaluation scale avoid leakage? | P3 | Conservative partitioned-vote proposal; verify connectivity |
+| D04 | What linked-statement schema and model are adequate? | P4 | Existing candidates; no broad capacity rerun or calibrated-confidence claim |
+| D05 | Which descriptors are operationally defensible? | P5 | Small measured subset of agreed inventory |
+| D06 | Is the matched cohort adequate for a research comparison? | P6 | Decide using independent groups, learning curves and interval precision |
+| D07 | Which compact widths/loss/pooling work? | P7 | Frozen-feature, small-budget development search |
+| D08 | Do attributes, structuring and conditioning add value? | P8 | Retain only evidence-backed components |
+| D09 | What teacher guidance transfers visually? | P10 | Optional out-of-fold distillation with direct PP anchor |
+| D10 | Does grounding support withheld-category extension? | P11 | Clean-base simulation, no category leakage |
+| D11 | What can new-category scores validly claim? | P12 | Independently expressed reports or exploratory semantics; no new annotation |
+
+## Research risk register
+
+| Risk | Detection | Response |
+|---|---|---|
+| No usable matched cohort | Low permissible yield or setting mismatch | Change source/geography or narrow scope before modeling |
+| Leakage / pseudo-replication | Membership graph, duplicates, evaluation overlap | Rebuild split; invalidate contaminated claims |
+| Extraction confidently wrong | Prior disputed cases, contradictory transformations, ablation failures | Abstain/simplify; keep original text; no automatic confidence-as-truth |
+| Descriptor errors / view dependence | Invalid geometry, perturbation sensitivity, missingness | Correct measurement or remove unsupported descriptor |
+| Text shortcut dominates | Review-only baseline matches fusion | Report scope; test visual increment and link controls |
+| Overfitting | Train/development gap, unstable seeds/groups | Reduce trainable capacity; add independent data if justified |
+| Uninformative uncertainty | Too few independent groups | Engineering result only; collect more or limit claim |
+| Non-transferable context | Teacher/student gap by condition | Preserve multimodal use; bound image-only objective |
+| Circular expansion evaluation | Labeling model is the sole reference | Independent held-out reports/existing references, or exploratory label |
+| Repeated final-test reuse | Selection history | New untouched evaluation release for confirmation |
+| Resource creep | Run ledger exceeds cap | Stop, cache partial results and revise scope explicitly |

@@ -6,6 +6,8 @@ Updated December 19, 2026 (America/New_York). [Overview](../../README.md) · [Me
 
 **Current design direction:** identify the visible entities and regions first, then apply reusable descriptive operations to their geometry, arrangement and appearance. The retained entity inventory is below. Properties/amounts, relationships and overall structure are derived from this common representation. Individual dimensions, formulas, thresholds and extractors still need definition and validation; no new pipeline is implemented by this document.
 
+Execution and validation: [P5 descriptor preparation](../plan/README.md#p5--clip-and-attribute-preparation) and [data contracts](../plan/DATA_AND_CODEBOOK.md). No new human-labeling campaign is required; earlier references below to human-checked audits apply only to already available compatible references or historical proposals. Automated geometry/stability checks do not establish semantic detection accuracy.
+
 ## 1. Retained entity and content inventory
 
 | Entity/content dimension | Image-side observation | Qualifying text evidence |

@@ -2,6 +2,8 @@
 
 Updated December 19, 2026 (America/New_York).
 
+Execution: [staged project plan](../plan/README.md), [data/codebook specification](../plan/DATA_AND_CODEBOOK.md), [experiment protocol](../plan/EXPERIMENT_PROTOCOL.md) and [long-term plug-in preparation](../plan/LONG_TERM_EXTENSIONS.md). No new human annotation/validation campaign is planned; existing PP references remain usable.
+
 [Today's development](../milestones/2026-12-19.md) · [Architecture](MODEL_ARCHITECTURE.md) · [Attributes/evidence](SHARED_DIMENSIONS.md) · [Existing experiments](../experiments/README.md)
 
 **Status: proposed processing design, not a new extraction run or validated feature set.** Reviews now remain available to the final model. Their useful content need not first become ground-truth emotion scores.
