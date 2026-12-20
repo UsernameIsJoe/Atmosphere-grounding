@@ -1,17 +1,21 @@
 # Current status
 
-As of December 8, 2026. [Overview](../README.md) · [Milestone](milestones/2026-11-30.md) · [Key experiments](experiments/README.md) · [Working checklist](CHECKLIST.md).
+As of December 19, 2026 (America/New_York). [Overview](../README.md) · [Milestone](milestones/2026-11-30.md) · [Key experiments](experiments/README.md) · [Working checklist](CHECKLIST.md).
 
-## Agreed direction
+## Fresh development
+
+[December 19 discussion](milestones/2026-12-19.md): images and reviews now remain inputs at final prediction. [Review processing](topics/REVIEW_PROCESSING.md) proposes original-text plus linked-statement embeddings. [Compact fusion and attribute-conditioned fusion](topics/MODEL_ARCHITECTURE.md) are candidate models; the first is recommended to start, neither is implemented or finally selected. This supersedes review-free C inference. No new experimental result is claimed.
+
+## Agreed direction and current proposals
 
 | Decision | Current meaning |
 |---|---|
 | Base unit | A local place containing collections of review segments and images |
 | Pairing | Weak association through local location membership; no individual segment–photo pairing is assumed |
-| Text representation | Evidence-category vector, emotion vector, relevance/representativeness information and source context |
+| Text representation | Proposed original-review embeddings plus linked-statement embeddings preserving evidence, activity/experience, atmosphere/emotion, conditions and source context |
 | Image representation | Descriptive visual attributes organized through a shared evidence/attribute catalogue |
 | Provisional perception outputs | Safe, lively, beautiful, wealthy, boring and depressing |
-| Learning routes | Candidate C shares image/location learning; the combined proposal includes CLIP in training and inference, with fusion unselected; attributes bridge to text rather than limit the visual representation |
+| Learning routes | Compact fusion is the recommended starting candidate; attribute-conditioned fusion is a bridge experiment. Both retain reviews at inference. Image-level visual training can initialize location learning; identical shared MLP/output layouts are not required |
 | Human reference | Only Place Pulse comparisons or ratings traced to human votes are adopted emotion targets; review emotions are supporting inputs; image judgments do not automatically establish whole-place validity |
 
 Evidence/attribute categories describe what is visible or discussed. They are different from the six perception outputs. The evidence vector replaces the earlier E/T scheme; E/T is historical and is not part of the current representation.
@@ -20,7 +24,7 @@ The current [evidence/attribute design](topics/SHARED_DIMENSIONS.md) retains the
 
 ## Larger research ambition and proposal status
 
-The [latest discussion](topics/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) clarifies the ambition: establish a human-annotated foundation, extend emotional coverage with location-associated review evidence, and independently validate predictions for categories absent from the original human dataset. This is the larger research direction, not an implemented extension or a claim of novelty from category count. The current six-dimensional C remains a candidate. Extractor validation/improvement and separate-model comparisons are proposed steps; their schedule, references and acceptance criteria remain open.
+The [December 8 expansion discussion](topics/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) clarifies the ambition: establish a human-annotated foundation, extend emotional coverage with location-associated review evidence, and independently validate predictions for categories absent from the original human dataset. This is the larger research direction, not an implemented extension or a claim of novelty from category count. The December 8 review-free C schedule is superseded by the December 19 multimodal-input candidates. Extractor validation/improvement and separate-model comparisons are proposed steps; their schedule, references and acceptance criteria remain open.
 
 ## What exists
 
@@ -41,7 +45,7 @@ The eligibility gate's **v0.4** and directional extractor's **v0.5** are separat
 ## What has not been demonstrated
 
 - A usable new cohort of local sites with Place Pulse images and associated reviews.
-- Six-category text extraction and aggregation operating as one validated pipeline.
+- The proposed original-text/linked-statement input pipeline operating as a validated system; six-score extraction is not required for that design.
 - An adopted shared evidence/attribute catalogue with measured cross-modal compatibility.
 - A trained attribute-based or CLIP-based place perception predictor.
 - Better predictions from native probabilities or representativeness weights.
@@ -51,12 +55,13 @@ The eligibility gate's **v0.4** and directional extractor's **v0.5** are separat
 
 1. Define the local spatial unit and measure the yield/quality of its review and image associations; resolve permitted data acquisition and reuse.
 2. Build on the executed six-dimensional rating pilot; settle perception definitions, rating robustness and split-aware target fitting, retaining missingness, uncertainty and ties.
-3. Specify representative text/image profiles and the role of the shared evidence catalogue.
-4. Run a small end-to-end place-level baseline with independent human evaluation and within-city shuffled-association controls.
-5. Test complementary CLIP information alongside explicit attributes; select fusion and training roles through controlled comparisons.
+3. Specify the two review encodings, source-aware linked-statement extraction and representative text/image inputs; retain descriptor membership for candidate 2.
+4. Run compact multimodal fusion with visual-only/review-only comparisons and independent held-out human references; test shuffled associations and actual evidence–experience links.
+5. Compare attribute-conditioned fusion with compact fusion; test attributes alongside CLIP and any benefit from individual-image visual pretraining.
 
 The exact model, aggregation, loss and split design remain to be specified. These are next decisions, not completed experiments.
 
 ## Evidence and code authority
 
 Use the [experiment guide](experiments/README.md) for the important evidence and its limitations. The [full preserved implementation](../archive/pre_milestone_2026-11-30/README.md) is a historical reproduction environment. Earlier documents that call a model or stage “current” describe their date; the [current topic documents](topics/README.md) govern the design and this page records progress. Dated milestones are historical snapshots.
+

@@ -31,10 +31,11 @@ This is a curated reading guide, not a count of independent validation datasets.
 
 **Native probabilities:** Repeats, code mapping, order, wording and softening answer different questions. Stable numbers can confidently encode an attribution error. Keep them as candidate soft signals until downstream usefulness is demonstrated.
 
-**Current direction:** Representative place profiles and a shared evidence/attribute catalogue organize learning. Place Pulse supplies the only adopted emotion targets; review-derived emotion/evidence vectors are supporting inputs. CLIP is now favored as complementary visual information alongside explicit attributes, with fusion still unselected. Earlier experiments did not test this combined architecture.
+**Current direction, December 19:** [Images and reviews remain final inputs](../milestones/2026-12-19.md). Original-text and linked-statement embeddings complement representative attributes/CLIP. Compact fusion is recommended first; explicit attribute conditioning is a candidate bridge experiment. Place Pulse supplies the only adopted emotion targets. These proposals have not been tested by T01–T12; the measured results above remain unchanged. Read [review processing](../topics/REVIEW_PROCESSING.md) and [architecture](../topics/MODEL_ARCHITECTURE.md).
 
 ## What these tests do not establish
 
 There is no final production emotion model, independent six-category text benchmark, trained image-to-perception predictor, validated probability weighting rule or established location-level ground truth. The same twelve review targets recur across several studies; repeated calls do not create new independent examples.
 
 For every original attempt, including superseded prompts, failed runs, data and implementation repairs, use the [archive index](../../archive/README.md). The retained historical reports preserve their original qualifications and references.
+

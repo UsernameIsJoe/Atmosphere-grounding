@@ -1,6 +1,6 @@
 # Project checklist
 
-Last updated: December 8, 2026. [Overview](../README.md) · [Milestone](milestones/2026-11-30.md) · [Status](STATUS.md) · [Key experiments](experiments/README.md).
+Last updated: December 19, 2026 (America/New_York). [Overview](../README.md) · [Milestone](milestones/2026-11-30.md) · [Status](STATUS.md) · [Key experiments](experiments/README.md).
 
 This is the working checklist for planning, recording decisions and tracking progress. A checked item means the specific activity named was completed—not that the whole component is validated. Earlier text tests used calm/inviting/safe; they do not establish performance on all six provisional Place Pulse dimensions.
 
@@ -16,24 +16,33 @@ This is the working checklist for planning, recording decisions and tracking pro
 - [x] Retain explicit-attribute learning and place-supervised CLIP as candidates; neither is selected as the final primary route.
 - [x] Prepare and validate 100 six-dimensional Place Pulse image vectors with human-vote provenance, uncertainty, counts and missingness. See [pilot](../evidence/placepulse/pilot_2026-12-07/README.md); this is not M1.
 
+## December 19 development
+
+[Today's discussion](milestones/2026-12-19.md) retains reviews during training and inference. [Original-text plus linked-statement embeddings](topics/REVIEW_PROCESSING.md) are proposed inputs. Compact fusion is the recommended starting candidate; attribute-conditioned fusion is a second research candidate. No new extraction or model training is complete.
+
+- [ ] Specify source-aware linked statements and their encoding; compare original-only versus additional linked representations.
+- [ ] Specify compact fusion, optional visual initialization from image-level Place Pulse learning and a distinct location output mapping.
+- [ ] Specify descriptor routing/conditioning only for the bridge comparison; do not assume shared names or embeddings establish correspondence.
+- [ ] Evaluate images-plus-reviews on held-out human references; review-free deployment is no longer a required acceptance criterion.
+
 ## Remaining work
 
 | ID | Work item | Current state / completion criterion |
 |---|---|---|
 | L1 | Define “location” | Open: choose spatial unit, radius or boundaries, image grouping and review-bearing-place association rules. Check coverage, shared spatial meaning, overlapping groups and repeated establishments. |
 | D1 | Construct a small Place Pulse–review cohort | Open: resolve permitted acquisition/reuse; record coordinates, place identities, dates and provenance; measure usable review/image yield and inspect association quality. Depends on L1. |
-| T1 | Finalize emotion-vector extraction | Candidates tested; settle model, six-category definitions, prompting, score meaning and missingness. Validate against independent human judgments. |
+| T1 | Define emotional information in review inputs | Preserve stated atmosphere/personal emotion, referent and conditions in linked statements. Existing models are candidates; validate interpretation independently. Six extracted emotion scores are optional, not a prerequisite. |
 | T2 | Finalize relevance/representativeness scoring | Embeddings tested; choose weighting role and handling of length, position and self-match. Rerun saved scores after the segmentation repair before claiming updated results. |
-| T3 | Define and validate evidence-vector judgments | Decision-LLM approach chosen; use shared entity–descriptor meanings for evidence membership and stated conditions. Define propositions, missingness, prompts and scoring; audit on human-checked passages. |
+| T3 | Validate evidence and linked-statement extraction | Retain shared descriptor membership, stated conditions, source spans and supported evidence–experience/emotion links. Define LLM prompts/schema and audit semantic correctness; do not invent causal links. |
 | I1 | Define image attribute vectors | Entity inventory retained; derive descriptors from regions/entity sets using geometry, optional depth and appearance. Define operations, scales, applicability and validity masks; validate measurements and align meanings with T3. |
 | A1 | Define representative text profiles | Open: aggregate segments/reviews while retaining evidence–emotion relationships, disagreement and coverage. Specify how relevance weights enter and how review/segment counts affect contribution. |
 | A2 | Define representative image profiles | Open: aggregate attributes or learned representations; specify handling of repeated views, variation, sparse coverage and missing attributes. |
 | P1 | Define Place Pulse statistical targets | Partly executed: 100-image TrueSkill export from cleaned human comparisons, all-six replay, masks/counts/uncertainty and independent data checks completed. Still open: adopted rating/aggregation rule, order robustness and split-aware fitting; stored-rating discrepancies remain. |
 | V1 | Define independent evaluation | Open: distinguish image-level perception evaluation from place-level claims. Set geographic/place splits and prevent shared reviews, sites or nearby correlated observations leaking across splits. |
 | M1 | Train a small end-to-end baseline | Not started: use a fixed cohort and protocol, simple baselines, and shuffled-association controls to test whether correct place associations add useful information. |
-| M2 | Compare learning routes | Not started: compare explicit attributes and place-supervised CLIP on compatible data/targets and independent human evaluation; select primary/secondary roles from results. |
+| M2 | Compare learning routes | Not started: compare compact fusion and attribute-conditioned fusion, source-only and attribute/CLIP ablations, original/linked text inputs and image-to-location transfer on matched splits. |
 
-## Proposed research program from the latest discussion
+## December 8 expansion proposals retained for later research
 
 Read [review validation and emotion expansion](topics/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md). These proposals are not completed tasks or finalized protocols:
 
@@ -57,9 +66,11 @@ Add notes under the relevant ID so decisions remain traceable. Link supporting p
 
 | Date | Item | Note / decision | Evidence / next action |
 |---|---|---|---|
+| 2026-12-19 | T1 / T3 / A1 / M1 / M2 | Reviews remain final inputs; propose original-text and linked-statement embeddings, compact fusion and attribute-conditioned fusion. | [Dated development](milestones/2026-12-19.md), [processing](topics/REVIEW_PROCESSING.md), [architecture/diagrams](topics/MODEL_ARCHITECTURE.md). Recommendations and open choices are not implemented results. |
 | 2026-11-30 | T3 | Researcher confirmed decision LLMs as the evidence-vector approach. | Define categories and validate judgments; existing emotion-model tests are not evidence-vector validation. |
 | 2026-11-30 | L1 | Researcher identified location boundaries/radius as an unresolved dependency after adopting Place Pulse imagery. | Compare candidate spatial units on real association quality and data coverage; no radius chosen. |
 | 2026-11-30 | L1 | Discussed initial spatial neighbourhoods refined by descriptive vector similarity, possibly with overlap; no radius or algorithm adopted. | [Discussion and references](topics/LOCATION_GROUPING.md): seeded region growing, SKATER and Max-p; compare with fixed-distance grouping. |
 | 2026-12-03 | T3 / I1 | Retain the entity inventory; derive properties/amounts, relationships and overall structure using reusable operations on entity regions/sets. | [Current design](topics/SHARED_DIMENSIONS.md). Specify each entity–operation dimension, text meaning and validity before implementation. |
 | 2026-12-07 | P1 | Executed all-six human-vote replay and exported 100 image vectors across 56 cities: 86 complete, 14 partial. Independent counts, masks and joins passed. | [Pilot report and reproducible tools](../evidence/placepulse/pilot_2026-12-07/README.md). M1 remains not started; no local groups or reviews created. |
 | 2026-12-07 | I1 / M2 | CLIP is now favored as complementary visual information. Attributes provide the bridge to text evidence rather than restrict all learned visual information. | The combined proposal now retains CLIP at inference; fusion and encoder training remain open, with no hybrid trained. |
+

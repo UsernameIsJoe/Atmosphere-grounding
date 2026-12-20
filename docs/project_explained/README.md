@@ -1,86 +1,82 @@
 # Current project diagrams
 
-Updated December 7, 2026. [Reading guide](../README.md) · [Model specification](../topics/MODEL_ARCHITECTURE.md) · [Vector definitions](../topics/SHARED_DIMENSIONS.md)
+Updated December 19, 2026 (America/New_York).
 
-These diagrams describe the combined C proposal, not a trained model. Local boundaries, exact vector schemas, pooling, CLIP configuration and losses remain to be specified.
+[Today's development](../milestones/2026-12-19.md) · [Model specification](../topics/MODEL_ARCHITECTURE.md) · [Review processing](../topics/REVIEW_PROCESSING.md) · [Vector definitions](../topics/SHARED_DIMENSIONS.md)
 
-## Location association and representations
+**New premise: images and reviews remain inputs during training and final inference.** These diagrams show two research candidates, not a trained model or a final architecture selection. The earlier review-free C diagrams are superseded.
 
-A defined local location contains many images and many reviews. Membership supplies weak association; no individual review–image pairing is manufactured. Place Pulse city IDs do not define these local locations.
+## Inputs and their meaning
 
-| Representation | Comes from | Meaning and role |
-|---|---|---|
-| Image attribute vector | Entities/regions, then measured properties/amounts, relationships and overall structure | Explicit descriptive visual information |
-| CLIP image vector | CLIP image encoder | Complementary visual information beyond the attribute catalogue |
-| Representative location attribute vector | Aggregate image attributes within the location | Descriptive location input; preserve variation, coverage and masks |
-| Representative location CLIP vector | Aggregate CLIP vectors of the same selected images | Complementary location input |
-| Review evidence vector | LLM interpretation of eligible passages | Descriptive dimensions discussed, with stated conditions and source spans retained |
-| Review emotion vector | LLM interpretation of reported perceptions | Supporting observations linked to the relevant evidence and conditions; never an adopted target |
-| Place Pulse image emotion vector | Statistical processing of human comparisons | Image training target, with uncertainty and missingness |
-| Representative location Place Pulse emotion vector | Defined aggregation of rated views in the location | Location target for those views; does not establish every experience of the whole place |
+| Input | Meaning |
+|---|---|
+| Location CLIP vector | Representative broad visual information |
+| Location attribute vector | Representative measured environmental descriptors; a bridge to evidence, not an exhaustive visual bottleneck |
+| Original-review embeddings | Numerical representations of original relevant review wording and context |
+| Linked-statement embeddings | Numerical representations preserving supported evidence–activity/experience–atmosphere/emotion relationships |
+| Descriptor membership | Explicit statement tags for candidate 2; retained alongside embeddings |
+| Location Place Pulse emotion vector | Human-derived target for the selected rated views, with uncertainty and missingness |
 
-Attributes and evidence share descriptive meanings, not necessarily numeric scales. Preserve review membership and which emotion proposition accompanies which stated condition. Do not form every possible evidence–emotion combination. Attributes are a bridge to reviews, not a restriction on everything the visual model learns.
+Location is our constructed local association unit; there is no manufactured individual review–image pair. Form representative visual information before location emotion prediction. The original and linked text routes are two embeddings, not separate compulsory experience and emotion embeddings.
 
-## Location training with complementary CLIP information
+## Candidate 1 — compact fusion MLP
 
-```mermaid
-flowchart TD
- I["Location image collection"] --> A["Image attributes"]
- I --> C["CLIP image vectors"]
- A --> AR["Representative location attributes"]
- C --> CR["Representative location CLIP vector"]
- R["Location reviews"] --> T["Linked evidence, conditions and emotion observations"]
- T --> TR["Representative review inputs with masks"]
- AR --> J["Join visual and optional review inputs"]
- CR --> J
- TR --> J
- J --> M["Shared MLP and location output layers"]
- M --> P["Predicted location emotion vector"]
- H["Human Place Pulse comparisons"] --> Y["Image ratings then location target aggregation"]
- P --> L["Emotion loss against Place Pulse target only"]
- Y --> L
- L -. update trainable components .-> M
-```
-
-Train location batches both with review inputs and with those inputs masked. Both use the same human-derived location targets. Masking trains the intended review-free prediction route; it does not guarantee that review information transfers. Compare against the same attribute-plus-CLIP model trained without reviews.
-
-Concatenation after separate normalization/projection is a first fusion candidate. A frozen CLIP encoder is a first implementation candidate; fine-tuning requires an explicit gradient path and a separate comparison. No ordinary CLIP contrastive loss or exact image–review pairing is assumed here.
-
-## Supporting image training
+Recommended starting model; not yet selected or tested.
 
 ```mermaid
 flowchart TD
- I["One Place Pulse image"] --> A["Image attribute vector"]
- I --> C["CLIP vector of this image"]
- A --> J["Compatible visual slots; review slots masked"]
- C --> J
- J --> M["Same shared MLP; candidate image output layers"]
- M --> P["Predicted image emotion vector"]
- Y["This image's human-derived Place Pulse vector"] --> L["Masked image emotion loss"]
- P --> L
- L -. update shared MLP and image output layers .-> M
+    C["Location CLIP vector"] --> V["Visual projection"]
+    A["Location attribute vector"] --> V
+    O["Original-review embeddings"] --> R["Review projection"]
+    S["Linked-statement embeddings"] --> R
+    V --> F["Concatenate features"]
+    R --> F
+    F --> M["Location MLP"]
+    M --> P["Predicted location emotion vector"]
+    P --> L["Place Pulse prediction loss"]
+    G["Location Place Pulse emotion vector"] --> L
+    L -. "Update trainable modules" .-> M
 ```
 
-Image training is supporting; final inference remains location-based. Image labels belong to their own images. Never copy the whole location target onto every image. Compatible schemas or explicit adapters are needed for image and location inputs; output-layer sharing remains a comparison. Image and location losses reuse human annotations and must not be counted as independent labels.
+## Candidate 2 — attribute-conditioned fusion
 
-## Intended location inference
+Proposed test of whether explicit evidence–attribute interaction adds value beyond simple fusion.
 
 ```mermaid
 flowchart TD
- I["Images of a new defined location"] --> A["Compute image attributes"]
- I --> C["Compute CLIP image vectors"]
- A --> AR["Representative location attribute vector"]
- C --> CR["Representative location CLIP vector"]
- AR --> J["Join visual inputs; review slots masked"]
- CR --> J
- J --> M["Trained MLP and location output layers"]
- M --> Y["Location emotion vector"]
+    A["Location attribute vector"] --> B["Attribute-review interaction module"]
+    S["Linked statements and descriptor membership"] --> B
+    C["Location CLIP vector"] --> V["Visual projection"]
+    O["Original-review embeddings"] --> R["Review projection"]
+    S --> R
+    B --> F["Concatenate features"]
+    V --> F
+    R --> F
+    F --> M["Location MLP"]
+    M --> P["Predicted location emotion vector"]
+    P --> L["Place Pulse prediction loss"]
+    G["Location Place Pulse emotion vector"] --> L
+    L -. "Update trainable modules" .-> B
+    L -. "Update trainable modules" .-> M
 ```
 
-Construct location representatives before emotion prediction. Averaging predicted image emotions is not this inference route. No new reviews are required. Outputs are safe, lively, beautiful, wealthy, boring and depressing: six separate dimensions, not probabilities summing to one.
+Court-related statements can address amenities; children-playing statements can address people/activity, with the associated liveliness appraisal preserved. The module conditions visual features rather than rewriting the measured attributes. Keep unmatched sensory/contextual information in the broader review route.
 
-## Evaluation and present progress
+## Training and final prediction
 
-Evaluate review-free location predictions against geographically held-out human-derived targets. Keep overlapping locations, shared establishments and nearby correlated images together across splits. Compare attributes alone, CLIP alone, combined visual inputs, and added linked review inputs. Shuffle location associations and disrupt evidence–emotion links to test whether the intended bridge helps. Measure sensitivity to sampled views while preserving meaningful local differences.
+A visual branch can first learn from individual Place Pulse images using each image's own human target, then transfer compatible visual features into the location model. Separate image/location output mappings are allowed; identical shared MLP layouts are not required. Never copy a location target to every image.
 
-The [100-image rating preparation pilot](../../evidence/placepulse/pilot_2026-12-07/README.md) is complete: 86 fully observed and 14 partial vectors. Local review/image cohorts, attribute/CLIP extraction and end-to-end model training have not been executed. The [completed LLM experiments](../experiments/README.md) remain relevant evidence; they do not validate this combined architecture.
+Initially freeze the CLIP and text encoders. Train the projections, interaction module where present, and MLP/output layers against Place Pulse-derived targets. Dashed edges summarize learning, not an exhaustive list of trainable layers.
+
+At inference, use the same input paths and omit the target/loss nodes. Reviews remain available. A missing-review fallback is optional, not the main objective.
+
+A **projection** is a learned numerical vector conversion, often to fewer dimensions. Example dimensions such as 4,096 to 128 are illustrative, not selected model sizes.
+
+Outputs are **safe, lively, beautiful, wealthy, boring and depressing** as separate dimensions, not a softmax. Reviews can express broader emotions as inputs without those becoming automatically validated new outputs.
+
+## Current evidence and next comparisons
+
+Compare visual-only, review-only, compact fusion and conditioned fusion, then test original versus additional linked text and disrupted associations. Evaluate on geographically held-out human references, preserving overlap/reused-source boundaries and target missingness.
+
+The existing 214-review corpus and 100-image target pilot are not a matched cohort. No new extraction or model training was executed by this diagram update. See [status](../STATUS.md) and the [completed studies](../experiments/README.md).
+

@@ -1,49 +1,47 @@
 # Atmosphere Grounding
 
-Learn how the visible qualities of a place relate to people's reported perceptions, using images and reviews **weakly associated by location**. The intended result is a model that predicts perception from visual information without requiring a new review at inference.
+Learn how visible environmental qualities and people's reported experiences jointly inform perception, using images and reviews **weakly associated by a defined local location**.
 
-**Current design: December 7, 2026.** See the [current guide](docs/README.md); November 30 is a dated milestone. The provisional targets are **safe, lively, beautiful, wealthy, boring and depressing**, following Place Pulse. Earlier calm/inviting/safe experiments are component pilots; they do not define the new project's full scope.
+**Fresh development — December 19, 2026:** reviews now remain inputs during training **and final inference**. The previous requirement to predict without new reviews is superseded. Read [today's discussion record](docs/milestones/2026-12-19.md), then the [updated architecture](docs/topics/MODEL_ARCHITECTURE.md) and [GitHub Mermaid diagrams](docs/project_explained/README.md).
 
-## Where the project is
+## Current direction
 
-Text extraction, review eligibility, probability stability and segment representativeness have been investigated. The released Place Pulse files and human-rating provenance have been audited. **The new location-linked review/Place Pulse dataset and end-to-end perception model have not been built or validated.**
-
-**December 7 data update:** [100-image Place Pulse vector pilot](evidence/placepulse/pilot_2026-12-07/README.md) executed for all six dimensions: 86 complete vectors, 14 partial, with human-vote provenance, uncertainty and validated masks/counts. This prepares image targets for later location aggregation; it does not create local review/image groups.
-
-Current visual components:
-
-| Route | Proposed role |
+| Component | Proposed role |
 |---|---|
-| Explicit visual attributes → location representative → perception | Descriptive bridge to review evidence; not an exhaustive visual bottleneck |
-| CLIP image encoder → location aggregation → perception | Favored complementary visual channel; exact fusion and training role remain unselected |
+| CLIP visual representations | Broad visual information alongside explicit attributes |
+| Image attribute vectors | Environmental entities, properties/amounts, relationships and structure; a descriptive bridge to review evidence |
+| Original-review embeddings | Preserve original language and context |
+| Linked-statement embeddings | Preserve supported evidence–activity/experience–atmosphere/emotion relationships |
+| Compact fusion MLP | Recommended starting candidate; train small modules with initially frozen encoders |
+| Attribute-conditioned fusion | Candidate experiment connecting relevant review statements to corresponding attribute groups |
 
-Final inference remains location-based. Candidate C combines supporting image-level and location-level training, using Place Pulse-derived emotion targets only. Reviews supply supporting evidence/emotion inputs. No individual image–review pairing is assumed. See the [architecture discussion](docs/topics/MODEL_ARCHITECTURE.md).
+The two review representations are **not** three compulsory original/experience/emotion embeddings. Emotional language is included when present, without first requiring six extracted scores. See [review processing and an authentic example](docs/topics/REVIEW_PROCESSING.md).
 
-**Latest research discussion:** [Review validation and expansion beyond human-annotated emotions](docs/topics/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) records the larger ambition: start from human-grounded learning, use review evidence to extend emotional coverage, and independently validate the extension. The six-dimensional architecture remains the working candidate; an expansion protocol has not been adopted.
+The provisional outputs remain **safe, lively, beautiful, wealthy, boring and depressing**. Place Pulse supplies the only adopted human-derived emotion targets. Reviews supply predictive observations, not ground-truth labels. Both candidate architectures and the image-to-location transfer schedule remain unimplemented research proposals.
+
+## What exists
+
+- **214 authentic reviews across 43 places**, with earlier component experiments.
+- A [100-image Place Pulse target-preparation pilot](evidence/placepulse/pilot_2026-12-07/README.md): **86 complete and 14 partial** vectors, with human-vote provenance, uncertainty and missingness.
+- **No matched location–review training cohort or end-to-end model yet.** The much larger Place Pulse release does not automatically provide matched multimodal training examples.
 
 ## Short reading guide
 
-1. Start with the [current project guide](docs/README.md) and [status](docs/STATUS.md).
-2. Follow [current topics](docs/topics/README.md) for attributes/evidence, the CLIP-inclusive architecture, location grouping and data.
-3. Before suggesting new experiments, read the [completed-experiment index](docs/experiments/README.md) and its linked original reports.
-4. Use the [checklist](docs/CHECKLIST.md) for ongoing tasks. [Milestones](docs/milestones/README.md) are dated snapshots; the [archive](archive/README.md) preserves original proposals, code and experimental evidence.
+1. Read [today's development](docs/milestones/2026-12-19.md), the [current guide](docs/README.md) and [status](docs/STATUS.md).
+2. Read [review processing](docs/topics/REVIEW_PROCESSING.md), [architecture](docs/topics/MODEL_ARCHITECTURE.md), [diagrams](docs/project_explained/README.md) and [attributes/evidence definitions](docs/topics/SHARED_DIMENSIONS.md).
+3. Before proposing experiments, consult the [completed-study index](docs/experiments/README.md) and linked original reports. Earlier experiments remain evidence, not discarded history.
+4. Use the [checklist](docs/CHECKLIST.md) for open work. [Milestones](docs/milestones/README.md) are dated records; [archives](archive/README.md) preserve original artifacts.
 
-| Area | Purpose |
+| Directory | Purpose |
 |---|---|
-| `docs/topics/` | Current design, definitions and open technical choices |
-| `docs/experiments/` | Completed studies and links to full protocols/results |
-| `docs/milestones/` | Dated project decisions; superseded where current topics differ |
+| `docs/topics/` | Current definitions and research candidates |
+| `docs/experiments/` | Completed studies and their limits |
+| `docs/milestones/` | Dated developments and decisions |
 | `evidence/` | Reports, figures and processed pilot data |
-| `tools/` | Runnable current processing and verification tools |
-| `archive/` | Preserved historical files; relevant findings remain linked from the experiment index |
+| `tools/` | Current processing and verification tools |
+| `archive/` | Preserved original implementation and experiments |
 
-[Updated diagrams](docs/project_explained/README.md) · [Reproduce work](docs/REPRODUCING.md)
-
-## Research question
-
-Does the emotional information extracted from reviews correspond sufficiently to the visual information available for the same locations to support useful prediction on unseen places and images?
-
-Place Pulse supplies human comparisons of **particular images**. Processing comparisons into statistical targets has established precedents; the remaining project-specific question is how well that image-level reference validates a representation learned from place-level observations.
+The [larger emotion-expansion ambition](docs/topics/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) remains: build from a human-annotated foundation, investigate review-supported extension, and independently validate new outputs. More varied emotional inputs do not themselves validate new output categories.
 
 ## Repository checks
 
@@ -51,4 +49,4 @@ Place Pulse supplies human comparisons of **particular images**. Processing comp
 python tools/check_repository.py
 ```
 
-This checks current navigation and verifies that every original tracked file is preserved unchanged in the archive. It performs no model inference or data collection.
+This verifies original-file preservation, current navigation and helper syntax; it does not validate scientific claims. [Reproduce existing work](docs/REPRODUCING.md).

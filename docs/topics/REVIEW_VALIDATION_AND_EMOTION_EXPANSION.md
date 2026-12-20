@@ -4,7 +4,9 @@ Discussion recorded December 8, 2026 (America/New_York).
 
 [Current guide](../README.md) · [Topic index](README.md) · [Current architecture](MODEL_ARCHITECTURE.md) · [Attribute/evidence definitions](SHARED_DIMENSIONS.md) · [Completed experiments](../experiments/README.md) · [Checklist](../CHECKLIST.md)
 
-**Status:** discussion record and proposed research program. The research ambition is clarified; the extension's training method, validation protocol, additional categories and experimental schedule are not finalized. This records no new training or validation result. The existing six-dimension C architecture remains a working candidate.
+**December 19 scope update:** [today's development](../milestones/2026-12-19.md) supersedes the review-free inference premise and C schedule described below. Reviews now remain final inputs; [review processing](REVIEW_PROCESSING.md) and [architecture](MODEL_ARCHITECTURE.md) own the current candidates. This December 8 discussion retains the larger expansion ambition and historical proposals. It records no new result.
+
+**Status:** discussion record and proposed research program. The research ambition is clarified; the extension's training method, validation protocol, additional categories and experimental schedule are not finalized. This records no new training or validation result. The six-dimension C architecture was the working candidate at this discussion date; the December 19 candidates now supersede its review-free premise.
 
 ## Read this conclusion first
 
@@ -27,9 +29,9 @@ Location is the association and intended final prediction unit. A defined local 
 
 Attributes create a descriptive bridge to text evidence rather than restrict all visual information the predictor can learn. Shared meanings do not imply identical numerical measurements. Preserve review membership, disagreement and the actual evidence–condition–emotion associations. E/T remains historical.
 
-## 2. Current C and the unresolved role of reviews
+## 2. December 8 C and the then-unresolved role of reviews — superseded premise
 
-The [working C proposal](MODEL_ARCHITECTURE.md) combines supporting individual-image training and location training through a shared MLP, with attributes and complementary CLIP information. Reviews supply optional linked evidence/emotion inputs during location training. Review-masked location batches train the intended visual-only inference route. All adopted emotion targets in this initial candidate are Place Pulse-derived.
+The [December 8 C proposal](https://github.com/UsernameIsJoe/Atmosphere-grounding/blob/e15e64515361cf542b7be5c3564d330f49751966/docs/topics/MODEL_ARCHITECTURE.md) combined supporting individual-image training and location training through a shared MLP, with attributes and complementary CLIP information. Reviews supply optional linked evidence/emotion inputs during location training. Review-masked location batches train the intended visual-only inference route. All adopted emotion targets in this initial candidate are Place Pulse-derived.
 
 A dimension-specific conditioning mechanism, inspired by FiLM, was proposed to let review evidence/conditions/emotions interact with the corresponding visual attribute groups before fusion with CLIP. It is a candidate to compare with simple concatenation, not a selected or validated mechanism. Its merit depends on what useful information reviews actually contribute.
 
@@ -95,7 +97,7 @@ The research bottleneck is establishing interpretation quality and the informati
 |---|---|
 | Established design foundation | Location association; attributes bridging to evidence; complementary CLIP; visual aggregation before final location prediction |
 | Clarified larger ambition | Human-annotated foundation → review-supported extension → independent validation beyond the original labeled categories |
-| Existing working candidate | Six-dimensional C, with Place Pulse-only adopted targets and reviews as supporting inputs |
+| Historical December 8 candidate | Six-dimensional C with review-free inference; superseded by December 19 image-plus-review input candidates |
 | Proposed research routes | Extractor validation/improvement, separate-model comparison and emotion expansion; these can form one research program |
 | Suggested sequence | Establish interpretation quality, compare source-specific learning, then investigate expansion; this is a recommendation, not a finalized schedule |
 | Still open | Matched cohort and boundaries, additional categories, target scales, weak-supervision method, references, splits, loss/fusion and acceptance criteria |
@@ -111,3 +113,4 @@ These support component methods, not the exact proposed combination:
 - [Schroeder et al., 2025](https://aclanthology.org/2025.findings-acl.1323/): LLM suggestions can influence human annotation and inflate apparent model agreement.
 - [FiLM](https://arxiv.org/abs/1709.07871): feature conditioning as a candidate mechanism for review–attribute interaction.
 - [Fu et al., R-ECoT authors' summary](https://sekilab.csis.u-tokyo.ac.jp/news/2026/6886): human-validated comment-derived emotions used as weak supervision. Our reading did not retrieve the full methods or supplements; exact annotation and robustness procedures remain unverified.
+

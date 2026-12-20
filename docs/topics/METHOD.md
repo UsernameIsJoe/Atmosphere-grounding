@@ -1,63 +1,64 @@
 # Method and research assumptions
 
-[Overview](../../README.md) · [Milestone](../milestones/2026-11-30.md) · [Current status](../STATUS.md).
+Updated December 19, 2026 (America/New_York).
 
-See the [location-grouping discussion and references](LOCATION_GROUPING.md) for the adaptive spatial-boundary proposal and algorithm candidates. No grouping method or radius is selected.
+[Today's development](../milestones/2026-12-19.md) · [Status](../STATUS.md) · [Architecture](MODEL_ARCHITECTURE.md) · [Review processing](REVIEW_PROCESSING.md)
 
-The [shared evidence/attribute design](SHARED_DIMENSIONS.md) retains the entity inventory and derives properties/amounts, relationships and overall structure through reusable operations on detected regions and entity sets. Geometry, optional depth and image appearance supply different measurements. Text evidence uses the same descriptor meanings, with stated conditions and missingness preserved. Individual dimensions and extractors remain to be validated.
+## Unit and association
 
-## Unit and representations
+The association and final prediction unit is a constructed local location containing multiple images and reviews. It is not a Place Pulse city ID, a single image record or automatically one Google establishment. Geography constrains membership; descriptive image attributes/text evidence can assess coherence. The [boundary algorithm and radius](LOCATION_GROUPING.md) remain open. Do not use emotion labels or prediction agreement to construct favorable boundaries.
 
-The location is the association and learning unit. It contains review segments and available images. These collections need shared spatial meaning, without requiring every segment to match a particular photograph.
+No individual segment–image pair is assumed. Keep review/image identities, source membership and overlap so correlated observations do not become apparently independent examples.
 
-| Unit | Information to retain |
+## Current input premise
+
+**Images and reviews remain available during training and final inference.** This supersedes the December 7–8 requirement to remove reviews after training.
+
+| Representation | Meaning |
 |---|---|
-| Segment | Original span/context; evidence-category vector; perception vector; relevance/representativeness; eligibility, missingness and source traceability |
-| Review | Membership of its segments, so segmentation does not create extra independent reviewers |
-| Image | Descriptive attributes and their scene context; optionally a learned visual representation |
-| Place | Representative profiles of its text and image collections, with evidence–emotion associations, coverage and disagreement retained |
+| Image attribute vector | Measured entities/content, properties/amounts, relationships and overall structure; geometry, optional depth and appearance are distinct sources |
+| Location attribute and CLIP representatives | Descriptive and broad learned visual information formed before emotion prediction |
+| Original-review embeddings | Original relevant wording with context retained |
+| Linked-statement embeddings | Supported environmental evidence, activity/experience, atmosphere/personal emotion and their stated relationships/conditions |
+| Descriptor membership where needed | Explicit correspondence to attribute groups for the conditioned candidate, not inferred from one undifferentiated embedding |
 
-The evidence-category vector replaces the earlier E/T representation. E/T is not an additional annotation axis or training requirement in the current method. Source traceability means retaining the original review, passage and offsets so an interpretation can be checked.
+The two text representations are proposals. Original wording protects information omitted by the schema; linked statements make selected relationships more explicit. Neither guarantees predictive benefit or correct interpretation. Fixed six-emotion scores, element counts and emotion-observation flags are not mandatory inputs. Real measurement/input missingness still needs explicit handling.
 
-The evidence/attribute catalogue organizes the relationship between modalities. Its entries are not the six perception dimensions, confidence scores or causal contributions. Matching category names does not make text mention scores and visible measurements numerically interchangeable.
+The [shared descriptor catalogue](SHARED_DIMENSIONS.md) organizes a bridge, not an exhaustive information bottleneck. Matching meanings do not make text claims and image measurements numerically interchangeable. Preserve statements such as absence, uncertainty and conditional experience without converting unmentioned information to measured zero.
 
-Representative profiles need not be one undifferentiated mean. The earlier category-conditioned profile proposal remains relevant, but exact weights, pooling and targets are unselected. Unmentioned perceptions stay missing; out-of-scope service appraisal can retain people metadata while contributing zero eligibility.
+## Emotion and evidence roles
 
-## Candidate learning routes
+A scene described as lively is not proof that the reviewer feels happy. Personal feelings, perceived atmosphere and descriptions of environmental conditions are distinguishable. Keep only relationships supported by the text; explicitly stated causes are reported explanations, not established causal effects.
 
-| Route | Place-level learning | Inference implications |
-|---|---|---|
-| Explicit attributes | Predict Place Pulse-grounded perception from representative location attributes; associated review evidence and emotion vectors are supporting training inputs, not ground-truth targets | Representative location attributes plus CLIP → location emotion vector without new reviews |
-| CLIP image encoder | Encode available images and aggregate at location level, supplying complementary information alongside explicit attributes | Complementary input in the combined training/inference proposal; encoder training and fusion remain unselected |
+Reviews and LLM outputs are predictive observations. Place Pulse human comparisons or ratings traced to those votes remain the only adopted emotion targets. More emotional language can be used as input without declaring it ground truth or adding automatically validated outputs.
 
-CLIP is now favored as complementary visual information. Explicit attributes create the descriptive bridge to text evidence; they do not restrict all information the model may learn from images. No hybrid mechanism is selected. The retained proposal does not assign the full place target to every individual image and does not require strong image–review pairs.
+Earlier E/T is historical. Existing gate/extraction/probability/embedding experiments are component evidence, not validation of the new representation. Source offsets, quotes and original review context remain important for auditing.
 
-If attributes are computed beforehand and fixed, training an attribute→perception model does not update CLIP. A trainable visual component would be needed. Place-level supervision also does not guarantee that every view contributes meaningfully or that individual-image predictions are valid.
+## Training candidates
 
-Final intended inference uses a **representative location attribute vector together with a representative location CLIP vector**. Aggregate both before emotion prediction. Candidate C also uses individual-image training as a supporting objective. See the [current architecture discussion](MODEL_ARCHITECTURE.md). Review-derived emotions are supporting observations; they are not ground-truth emotion targets. Preserve meaningful local and cultural variation while testing robustness to image sampling.
+1. **Compact fusion MLP:** normalize/project the visual and two review representations, concatenate, and train a small location predictor. Recommended first candidate.
+2. **Attribute-conditioned fusion:** add explicit interaction between descriptor-linked statements and corresponding visual attribute features, retaining CLIP and broader review inputs. Proposed bridge experiment.
 
-## Role of Place Pulse
+Start with frozen pretrained encoders and small trainable modules as a data-conscious proposal. Individual-image Place Pulse learning can initialize visual features before location learning. Image and location output mappings need not be identical; do not force incompatible summaries into a shared schema. Detailed choices remain open in the [architecture](MODEL_ARCHITECTURE.md).
 
-The six provisional outputs are safe, lively, beautiful, wealthy, boring and depressing. Treat them as separate perception dimensions. Human comparisons can be processed into statistical scores with uncertainty, or used directly for ranking-based learning/evaluation; precedents exist for both. For the current architecture discussion, assume a firm conversion to image emotion vectors; comparison processing is not the current design question.
+A projection is a trainable numerical vector conversion. A fixed precomputed CLIP/text vector does not train its encoder; it can still feed trainable projections/MLPs.
 
-The release's location IDs refer to street-view samples, and its place IDs refer to cities. Neither gives the intended local review/image grouping automatically. That grouping and a review crosswalk must be built. See the [verified release structure](../../evidence/placepulse/README.md).
+## Place Pulse and validation
 
-The [December 7 preparation pilot](../../evidence/placepulse/pilot_2026-12-07/README.md) now exports 100 image vectors from a documented all-six human-vote replay, with uncertainty and missingness. It demonstrates a reproducible conversion, not a final choice of rating method or an independent benchmark. Location aggregation, rating robustness and split-aware fitting remain open.
+The initial output order is safe, lively, beautiful, wealthy, boring and depressing. These are separate comparative perception dimensions, not six exclusive classes or absolute intensity probabilities. Missing dimensions stay masked.
 
-Human comparisons, human-vote-derived statistical ratings and model-synthetic scores have different evidential roles. The independent evaluation reference must be traced to actual human judgments.
+Assume a workable conversion from human comparisons to image vectors for the architecture discussion. The [100-image preparation pilot](../../evidence/placepulse/pilot_2026-12-07/README.md) demonstrates reproducible processing with uncertainty/missingness, not a final split benchmark or matched location cohort. Rating robustness, split-aware fitting and location target construction remain open.
 
-## What the experiments must establish
+Place Pulse supplies proposed training supervision and independent held-out evaluation partitions. A location target summarizes the selected rated views; it does not validate every lived experience or all conditions described in reviews. Never give a whole-location target to each constituent image.
 
-1. The constructed place collections share enough relevant information for cross-modal learning.
-2. Genuine place associations and evidence categories add information beyond simple baselines and shuffled controls.
-3. Review-supported learning improves review-free location predictions against geographically held-out Place Pulse-derived human targets.
-4. Any claimed individual-image prediction is evaluated separately from predicting a place collection.
-5. Any claim of stability across views/time is measured rather than inferred from aggregation alone.
+Keep overlapping locations, shared review-bearing establishments, duplicates and correlated nearby observations together across splits. Claim geographic transfer only with suitable geographic holdouts. Prevent held-out human judgments from influencing training target fitting or model selection under the chosen protocol.
 
-Prevent the same local place, reused review-bearing establishment, duplicate coordinates or nearby correlated observations from appearing across evaluation splits. Use a city holdout when claiming geographic transfer. Do not interpret accuracy against the text pipeline as independent human validation.
+## What the research must establish
 
-## Scope of the contribution
+- The image/review collections share enough relevant spatial meaning for learning.
+- Reviews improve on matched visual-only and review-only comparisons.
+- Linked statements add value beyond original-review embeddings where retained.
+- Attribute-conditioned interactions and actual evidence–experience links contribute beyond marginal information or extra model capacity.
+- Performance and stability transfer across held-out places and source selections, while preserving genuine local variation.
 
-The proposed contribution is learning visual perception from review-grounded place profiles through a shared evidence/attribute structure. Learning from weak collections has existing precedents. The combination and its usefulness in this setting remain research questions.
-
-The project does not currently establish calibrated absolute emotion intensity or causal design effects. Existing pilots support component choices and expose failure modes; they do not validate the complete system.
+The larger [human-grounded emotion-expansion ambition](REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) remains. New output emotions need their own learning signal and independent reference; accuracy on six dimensions cannot validate a seventh. No causal environmental effects, calibrated absolute intensity or successful end-to-end model are currently established.

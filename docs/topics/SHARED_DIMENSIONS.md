@@ -1,6 +1,8 @@
 # Shared evidence and image attributes — entities and derived descriptors
 
-Updated December 8, 2026. [Overview](../../README.md) · [Method](METHOD.md) · [Checklist](../CHECKLIST.md).
+Updated December 19, 2026 (America/New_York). [Overview](../../README.md) · [Method](METHOD.md) · [Checklist](../CHECKLIST.md).
+
+**December 19 development:** [reviews remain final inputs](../milestones/2026-12-19.md). The [review-processing proposal](REVIEW_PROCESSING.md) uses original-text and linked-statement embeddings; this catalogue retains descriptor membership and stated conditions for an explicit bridge. Fixed counts and six-emotion slots are not mandatory review inputs. The descriptor inventory below remains a measurement proposal, not a newly validated extractor.
 
 **Current design direction:** identify the visible entities and regions first, then apply reusable descriptive operations to their geometry, arrangement and appearance. The retained entity inventory is below. Properties/amounts, relationships and overall structure are derived from this common representation. Individual dimensions, formulas, thresholds and extractors still need definition and validation; no new pipeline is implemented by this document.
 
@@ -121,11 +123,11 @@ The aim is to establish whether correctly associated review evidence and emotion
 
 Retain evidence membership, stated condition, linked emotion, source span, review membership, missingness and disagreement. Do not manufacture every evidence–emotion combination from co-occurrence or assume numeric equality of text and image measurements.
 
-The combined proposal uses representative location attribute and CLIP vectors → predicted location emotion vector. Primary evaluation must therefore test location predictions with new review inputs unavailable. Construct representatives before emotion prediction. Assess view-sampling stability with repeated image subsets, while preserving genuine between-location and culturally contextual differences.
+The current combined proposal uses representative location attributes and CLIP together with original-review and linked-statement information → predicted location emotion vector. Primary evaluation uses images and reviews, matching final inference. Review-free prediction is an optional comparison, not the deployment requirement. Construct representatives before emotion prediction. Assess view-sampling stability with repeated image subsets, while preserving genuine between-location and culturally contextual differences.
 
 Location-associated reviews may supply cultural and experiential context; this is an intended contribution to test, not permission to use their emotions as ground truth. Reviewers cannot automatically be called local residents. Place Pulse remains the only emotion ground-truth source unless a separate method for validating other labels is explicitly proposed and accepted.
 
-CLIP is included as complementary visual information in the [combined architecture](MODEL_ARCHITECTURE.md). Attributes provide the descriptive bridge to text evidence; they are not an exhaustive visual bottleneck. Evidence records retain dimension membership, stated conditions and linked review emotions as supporting inputs. Shared meanings do not imply equal numeric values or justify a direct attribute–evidence equality loss. Fusion and bridge benefit require controlled testing.
+CLIP is included as complementary visual information in the [combined architecture](MODEL_ARCHITECTURE.md). Attributes provide the descriptive bridge to text evidence; they are not an exhaustive visual bottleneck. Evidence records retain dimension membership, stated conditions and linked review emotions as predictive inputs. Candidate 2 uses membership to route relevant statements to corresponding attribute features; a single pooled embedding alone does not establish that correspondence. Shared meanings do not imply equal numeric values or justify a direct attribute–evidence equality loss. Fusion and bridge benefit require controlled testing.
 
 ## Relationship to the larger research program
 
@@ -136,3 +138,4 @@ The [review-validation and emotion-expansion discussion](REVIEW_VALIDATION_AND_E
 - **Blaschke, T., et al. (2014).** Geographic Object-Based Image Analysis – Towards a new paradigm. *ISPRS Journal of Photogrammetry and Remote Sensing, 87*, 180–191. [DOI](https://doi.org/10.1016/j.isprsjprs.2013.09.014). Supports analyzing image objects through geometry, patterns and context. Remote-sensing precedent; our street-image/text adaptation remains to be tested.
 - **scikit-image.** [Measure region properties](https://scikit-image.org/docs/stable/auto_examples/segmentation/plot_regionprops.html). Official implementation reference for region measurements such as centroid, orientation and shape. Availability of these operations does not validate their interpretation as place qualities.
 - **Yang, J., Lu, J., Lee, S., Batra, D., & Parikh, D. (2018).** Graph R-CNN for Scene Graph Generation. *ECCV*, 670–685. [Paper and publication record](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Jianwei_Yang_Graph_R-CNN_for_ECCV_2018_paper.php). Supports representing detected objects and relations with visual/contextual features; it does not establish that all relations are derivable from box geometry.
+

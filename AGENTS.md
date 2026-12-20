@@ -1,7 +1,8 @@
 # Working on Atmosphere Grounding
 
 Before proposing research changes, read `README.md`, `docs/README.md`, `docs/topics/README.md`, `docs/STATUS.md`,
-`docs/topics/METHOD.md`, `docs/topics/MODEL_ARCHITECTURE.md`, `docs/topics/SHARED_DIMENSIONS.md`,
+`docs/topics/METHOD.md`, `docs/topics/MODEL_ARCHITECTURE.md`, `docs/topics/SHARED_DIMENSIONS.md`, `docs/topics/REVIEW_PROCESSING.md`,
+`docs/milestones/2026-12-19.md`,
 `docs/experiments/README.md` and the specific archived reports linked by the experiment
 index. Read `evidence/placepulse/README.md` and `evidence/placepulse/DENSITY.md` before processing
 Place Pulse. Do not replace existing project findings with a generic literature
@@ -9,11 +10,12 @@ survey or propose already completed experiments as new work.
 
 Also read `docs/topics/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md` before discussing review supervision or additional emotions. It records the larger ambition: human-annotated foundation, review-supported extension, and independent validation beyond the original labeled categories. Keep that ambition distinct from an adopted training protocol. Do not reduce the contribution to category count or present the proposed research sequence as a finalized schedule.
 
-Current discussion decisions (December 7, 2026), with the December 8 discussion clarification above:
+Current development: December 19, 2026. Read the dated note before older proposals. The December 7–8 review-free C design is superseded; its original revision remains linked for history:
 
 - Location is the weak image/review association unit. No manufactured individual
   image–review pairs. Final inference predicts a location emotion vector from
-  representative location visual information, aggregated before prediction.
+  representative location visual information, aggregated before prediction, together
+  with location-associated review information at training and final inference.
 - CLIP is now favored as a complementary training channel. Explicit attribute
   vectors provide the descriptive bridge to text evidence, not a restriction on
   all visual information the predictor may use. The combined proposal retains representative CLIP vectors at inference. Fusion
@@ -22,12 +24,23 @@ Current discussion decisions (December 7, 2026), with the December 8 discussion 
   amounts, relationships (including clustering/distribution) and overall spatial
   structure from regions/sets; optional depth and appearance are distinct inputs.
   Do not present this agreed structure as a new proposal.
+- Proposed review inputs are original-text embeddings and linked-statement embeddings,
+  not three separate original/experience/emotion embeddings. Retain evidence–activity/
+  experience–atmosphere/emotion relationships; do not require six extracted emotion
+  scores or element counts. Keep descriptor membership for explicit attribute routing.
+- Compact fusion is the recommended first candidate; attribute-conditioned fusion
+  is a proposed bridge experiment. Neither is a final selection or trained model.
+  Initially frozen encoders and image-to-location visual transfer are proposals;
+  a shared image/location MLP or review-free distillation is not required.
 - Preserve evidence membership, stated conditions, associated emotion claims,
   review membership and missingness. Evidence, relevance, eligibility, emotion
   and visual correspondence are different quantities. E/T is historical.
 - Place Pulse human-derived ratings are the only adopted emotion ground-truth
   source. Review-derived emotion vectors are supporting observations; using them
-  as training targets needs a separately proposed and accepted method.
+  as training targets needs a separately proposed and accepted method. Review emotion
+  content is allowed as input. Broader emotional inputs do not automatically validate
+  additional output categories. Place Pulse is both the proposed training reference
+  and a separately held-out evaluation reference, limited to sampled-view perception.
 - LLM capacity/context, directional extraction, probability repeatability,
   mapping/order, cache behavior, Gemma logits/softening, five decision candidates
   and embedding representativeness have already been investigated. Read T01–T10
@@ -44,3 +57,4 @@ Current discussion decisions (December 7, 2026), with the December 8 discussion 
 The user's current instructions take precedence over older documents. When
 documents conflict, identify their dates and reconcile the current editable
 documentation without changing historical experiment artifacts.
+
