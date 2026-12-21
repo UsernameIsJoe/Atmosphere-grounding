@@ -1,5 +1,9 @@
 # Initial pilot scope and city selection
 
+## December 21 local validation follow-up
+
+The [executed Philadelphia feasibility audit](../evidence/placepulse/philadelphia_feasibility_2026-12-21/README.md) checks actual coordinates, park footprints, raw vote coverage, overlap and nine diagnostic images. All 15 candidates have at least three coordinates at 500 m, but their shared images form only three connected components; none has a camera coordinate inside its park footprint. Philadelphia remains provisional. Review yield, setting correspondence, source permissions and split-aware targets remain unresolved.
+
 Recorded December 21, 2026 (America/New_York). [Primary plan](README.md) · [Register](EXECUTION_REGISTER.md) · [Location definition](../docs/topics/LOCATION_GROUPING.md)
 
 **Scope:** the user accepted the bounded pilot quantities below. **City status:** Philadelphia is the recommended first city to investigate, Portland the primary backup, and Cambridge/Boston a reuse comparator. This is a completed desk screening of existing PP spacing statistics plus public-place discovery, not a completed local PP–review crosswalk or final city acceptance. No new reviews/images were collected for model training and no new LLM/model run was performed.

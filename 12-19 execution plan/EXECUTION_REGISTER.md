@@ -1,5 +1,9 @@
 # Execution register and milestone templates
 
+## December 21 local feasibility receipt
+
+[Executed local audit](../evidence/placepulse/philadelphia_feasibility_2026-12-21/README.md): 15 candidates, two provisional windows, 250/500 m membership, footprint and human-vote checks; nine diagnostic images inspected. Thirty independent geodesic checks agree. At 500 m the candidates share images in three connected components; park review-to-scene correspondence is unproven. State: engineering-only; P1/P2/P3 remain open. Next bounded work: permitted-source and setting-level yield checks; do not scale review collection or train a model yet.
+
 Established December 19, 2026. [Roadmap](README.md) · [Data/codebook](DATA_AND_CODEBOOK.md) · [Experiment protocol](EXPERIMENT_PROTOCOL.md) · [Extensions](LONG_TERM_EXTENSIONS.md)
 
 This is a living task/decision register. A stage is complete only when its linked receipt records the evidence, scope and remaining limitations. Publication of this plan does not mark any experimental stage complete.

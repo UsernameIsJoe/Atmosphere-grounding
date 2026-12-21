@@ -1,5 +1,9 @@
 # Current status
 
+## December 21 executed Philadelphia audit
+
+[Local feasibility results](../evidence/placepulse/philadelphia_feasibility_2026-12-21/README.md): actual PP coordinates/votes and official park footprints were checked, with nine diagnostic image views. The 15 candidate groups reduce to three shared-image components at 500 m; all park footprints lack PP camera coordinates. Philadelphia stays provisional; no review cohort, final benchmark or model exists. Next: permitted-source and scene-correspondence checks before collection.
+
 As of December 19, 2026 (America/New_York). [Overview](../README.md) · [Milestone](milestones/2026-11-30.md) · [Key experiments](experiments/README.md) · [Working checklist](CHECKLIST.md).
 
 ## December 21 pilot scope and city screening

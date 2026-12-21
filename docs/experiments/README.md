@@ -1,5 +1,9 @@
 # Key experiments and important past attempts
 
+## T13 — Philadelphia feasibility, December 21
+
+[Report and reproducible evidence](../../evidence/placepulse/philadelphia_feasibility_2026-12-21/README.md): actual metadata/vote recount, 15 park-anchored groups, 250/500 m overlap, official footprints, nine image diagnostics and 30 independent geodesic checks. Engineering feasibility only; no matched review cohort, target fitting or model validation.
+
 [Overview](../../README.md) · [Current status](../STATUS.md) · [Figures and evidence](../../evidence/README.md) · [Complete archive](../../archive/README.md).
 
 This is a curated reading guide, not a count of independent validation datasets. Most language-model studies reused small development sets and calm/inviting/safe targets. They do not establish performance on the new six-category Place Pulse task.

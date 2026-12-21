@@ -1,0 +1,123 @@
+{
+  "selection": "3 nearest distinct image records to each of 3 predefined named park footprints; inspect-only, not random representative sample",
+  "source": "https://www.dropbox.com/s/grzoiwsaeqrmc1l/place-pulse-2.0.zip?dl=1",
+  "images": [
+    {
+      "site_name": "Rittenhouse Square",
+      "distance_to_footprint_m": 97.30365563089285,
+      "image_id": "514226d2fdc9f049260085d9",
+      "latitude": "39.948864",
+      "longitude": "-75.169842",
+      "city_filename": "Philadelphia",
+      "archive_path": "images/39.948864_-75.169842_514226d2fdc9f049260085d9_Philadelphia.JPG",
+      "image_bytes": "27717",
+      "zip_crc32": "b996e432",
+      "sha256": "9ebdc05b116ec2b974c4a54bbea692af0651e591a65098e46286b46588995d5a",
+      "local_file": "514226d2fdc9f049260085d9.jpg"
+    },
+    {
+      "site_name": "Rittenhouse Square",
+      "distance_to_footprint_m": 124.64820559166044,
+      "image_id": "514227bdfdc9f049260086ba",
+      "latitude": "39.948811",
+      "longitude": "-75.174481",
+      "city_filename": "Philadelphia",
+      "archive_path": "images/39.948811_-75.174481_514227bdfdc9f049260086ba_Philadelphia.JPG",
+      "image_bytes": "24539",
+      "zip_crc32": "e56f2994",
+      "sha256": "9265cf42a01c7067e9bf515aa86876c8761cacb85e8342014226843d9ff5ea7d",
+      "local_file": "514227bdfdc9f049260086ba.jpg"
+    },
+    {
+      "site_name": "Rittenhouse Square",
+      "distance_to_footprint_m": 139.80981606265155,
+      "image_id": "50f6166ebeb2fed910000833",
+      "latitude": "39.949661",
+      "longitude": "-75.169164",
+      "city_filename": "Philadelphia",
+      "archive_path": "images/39.949661_-75.169164_50f6166ebeb2fed910000833_Philadelphia.JPG",
+      "image_bytes": "29857",
+      "zip_crc32": "bd527e82",
+      "sha256": "2f30eab338a6cac861088d2456a23a0f17ed06ba62c193d03b157597edfaa3b9",
+      "local_file": "50f6166ebeb2fed910000833.jpg"
+    },
+    {
+      "site_name": "Fitler Square",
+      "distance_to_footprint_m": 99.75763411877757,
+      "image_id": "51422b2afdc9f049260089fe",
+      "latitude": "39.947120",
+      "longitude": "-75.181314",
+      "city_filename": "Philadelphia",
+      "archive_path": "images/39.947120_-75.181314_51422b2afdc9f049260089fe_Philadelphia.JPG",
+      "image_bytes": "33211",
+      "zip_crc32": "e2bd4da3",
+      "sha256": "f3f3ab60747316c618906ccfc786eeaf91f464abeac62da7e2ce07779245c1ea",
+      "local_file": "51422b2afdc9f049260089fe.jpg"
+    },
+    {
+      "site_name": "Fitler Square",
+      "distance_to_footprint_m": 136.4161930637731,
+      "image_id": "51422c34fdc9f04926008aef",
+      "latitude": "39.948764",
+      "longitude": "-75.181188",
+      "city_filename": "Philadelphia",
+      "archive_path": "images/39.948764_-75.181188_51422c34fdc9f04926008aef_Philadelphia.JPG",
+      "image_bytes": "24401",
+      "zip_crc32": "84ef11f5",
+      "sha256": "fe196475b8c1e01c4e48181fb71e9415cf348574a0e04dde8e29843fd94d4ef1",
+      "local_file": "51422c34fdc9f04926008aef.jpg"
+    },
+    {
+      "site_name": "Fitler Square",
+      "distance_to_footprint_m": 180.82453980824525,
+      "image_id": "51422cedfdc9f04926008ba0",
+      "latitude": "39.949430",
+      "longitude": "-75.179901",
+      "city_filename": "Philadelphia",
+      "archive_path": "images/39.949430_-75.179901_51422cedfdc9f04926008ba0_Philadelphia.JPG",
+      "image_bytes": "21774",
+      "zip_crc32": "d9625010",
+      "sha256": "5548ed90decc92abcc4dbd054b492111f2ec3d541af6944e4f6549796f6aa7f8",
+      "local_file": "51422cedfdc9f04926008ba0.jpg"
+    },
+    {
+      "site_name": "Clarence H Clark Park",
+      "distance_to_footprint_m": 5.921298615135232,
+      "image_id": "50f6167ebeb2fed91000093a",
+      "latitude": "39.947493",
+      "longitude": "-75.211024",
+      "city_filename": "Philadelphia",
+      "archive_path": "images/39.947493_-75.211024_50f6167ebeb2fed91000093a_Philadelphia.JPG",
+      "image_bytes": "31329",
+      "zip_crc32": "8003cfd9",
+      "sha256": "691aa6fca9a4e3c5ea8d85709d609fdbaa5d587099614b7a895c4801e3f687f6",
+      "local_file": "50f6167ebeb2fed91000093a.jpg"
+    },
+    {
+      "site_name": "Clarence H Clark Park",
+      "distance_to_footprint_m": 63.438279324928054,
+      "image_id": "50f61673beb2fed910000895",
+      "latitude": "39.946367",
+      "longitude": "-75.210599",
+      "city_filename": "Philadelphia",
+      "archive_path": "images/39.946367_-75.210599_50f61673beb2fed910000895_Philadelphia.JPG",
+      "image_bytes": "21790",
+      "zip_crc32": "178a780e",
+      "sha256": "5b4b6eaa77de679724ef6389168ad150f3570386a945727592f0f88c55bba499",
+      "local_file": "50f61673beb2fed910000895.jpg"
+    },
+    {
+      "site_name": "Clarence H Clark Park",
+      "distance_to_footprint_m": 124.36139977869337,
+      "image_id": "51422cc1fdc9f04926008b77",
+      "latitude": "39.946591",
+      "longitude": "-75.207288",
+      "city_filename": "Philadelphia",
+      "archive_path": "images/39.946591_-75.207288_51422cc1fdc9f04926008b77_Philadelphia.JPG",
+      "image_bytes": "23436",
+      "zip_crc32": "f645bf3a",
+      "sha256": "77eca0d405ff9b9e807184b9ea16c5071dc1ef7a973f6719a551fcaaad0630c2",
+      "local_file": "51422cc1fdc9f04926008b77.jpg"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "independent_geodesic_membership_checks": 30,
+  "mismatches": [],
+  "coordinate_overlap_extra_pairs": {
+    "250": 0,
+    "500": 0
+  }
+}

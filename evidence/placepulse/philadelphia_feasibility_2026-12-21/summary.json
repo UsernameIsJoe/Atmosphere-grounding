@@ -1,0 +1,318 @@
+{
+  "status": "coordinate/footprint/vote-coverage feasibility only; no reviews or perception validation",
+  "city": "Philadelphia",
+  "metadata_records": 2790,
+  "available_images": 2782,
+  "distinct_coordinates": 2684,
+  "candidate_frame_size": 15,
+  "candidate_count": 15,
+  "per_window": {
+    "Center_City": 10,
+    "West_Philadelphia": 5
+  },
+  "sampling": "top 10 stable ID hashes per window, no emotion or image-yield selection",
+  "window_size_m": 2000,
+  "window_center_sources": {
+    "Center_City": "Rittenhouse Square",
+    "West_Philadelphia": "Clarence H Clark Park"
+  },
+  "vote_coverage": {
+    "safe": {
+      "images_observed": 2781,
+      "median_appearances": 9.0,
+      "within_city_comparisons": 315,
+      "cross_city_comparisons_involving_city": 24752
+    },
+    "lively": {
+      "images_observed": 2778,
+      "median_appearances": 6.0,
+      "within_city_comparisons": 246,
+      "cross_city_comparisons_involving_city": 17859
+    },
+    "beautiful": {
+      "images_observed": 2763,
+      "median_appearances": 4.0,
+      "within_city_comparisons": 133,
+      "cross_city_comparisons_involving_city": 10521
+    },
+    "wealthy": {
+      "images_observed": 2689,
+      "median_appearances": 3.0,
+      "within_city_comparisons": 107,
+      "cross_city_comparisons_involving_city": 8510
+    },
+    "boring": {
+      "images_observed": 2658,
+      "median_appearances": 2.0,
+      "within_city_comparisons": 86,
+      "cross_city_comparisons_involving_city": 6913
+    },
+    "depressing": {
+      "images_observed": 2635,
+      "median_appearances": 2.0,
+      "within_city_comparisons": 94,
+      "cross_city_comparisons_involving_city": 7285
+    }
+  },
+  "accepted_global_comparisons": {
+    "wealthy": 173033,
+    "depressing": 147887,
+    "safe": 503291,
+    "lively": 361400,
+    "boring": 142650,
+    "beautiful": 217748
+  },
+  "excluded_global_comparisons": {
+    "invalid_or_missing_image": 9552
+  },
+  "overlap": {
+    "250": {
+      "components": [
+        [
+          "P0365-S0000",
+          "P0367-S0000"
+        ],
+        [
+          "P0100-S0000"
+        ],
+        [
+          "P0273-S0000"
+        ],
+        [
+          "P0095-S0000",
+          "P0289-S0000"
+        ],
+        [
+          "P0182-S0000"
+        ],
+        [
+          "P0049-S0000"
+        ],
+        [
+          "P0330-S0000",
+          "P0380-S0000"
+        ],
+        [
+          "P0079-S0000"
+        ],
+        [
+          "P0145-S0000"
+        ],
+        [
+          "P0299-S0000"
+        ],
+        [
+          "P0063-S0000"
+        ],
+        [
+          "P0053-S0000"
+        ]
+      ],
+      "component_count": 12,
+      "largest_component_size": 2,
+      "pairs": [
+        {
+          "a": "P0367-S0000",
+          "b": "P0365-S0000",
+          "shared_images": 1,
+          "cross_window": false
+        },
+        {
+          "a": "P0095-S0000",
+          "b": "P0289-S0000",
+          "shared_images": 3,
+          "cross_window": false
+        },
+        {
+          "a": "P0330-S0000",
+          "b": "P0380-S0000",
+          "shared_images": 2,
+          "cross_window": false
+        }
+      ],
+      "cross_window_pairs": 0
+    },
+    "500": {
+      "components": [
+        [
+          "P0049-S0000",
+          "P0095-S0000",
+          "P0100-S0000",
+          "P0182-S0000",
+          "P0289-S0000",
+          "P0330-S0000",
+          "P0365-S0000",
+          "P0367-S0000",
+          "P0380-S0000"
+        ],
+        [
+          "P0273-S0000"
+        ],
+        [
+          "P0053-S0000",
+          "P0063-S0000",
+          "P0079-S0000",
+          "P0145-S0000",
+          "P0299-S0000"
+        ]
+      ],
+      "component_count": 3,
+      "largest_component_size": 9,
+      "pairs": [
+        {
+          "a": "P0367-S0000",
+          "b": "P0365-S0000",
+          "shared_images": 9,
+          "cross_window": false
+        },
+        {
+          "a": "P0367-S0000",
+          "b": "P0049-S0000",
+          "shared_images": 4,
+          "cross_window": false
+        },
+        {
+          "a": "P0100-S0000",
+          "b": "P0095-S0000",
+          "shared_images": 2,
+          "cross_window": false
+        },
+        {
+          "a": "P0100-S0000",
+          "b": "P0289-S0000",
+          "shared_images": 4,
+          "cross_window": false
+        },
+        {
+          "a": "P0100-S0000",
+          "b": "P0365-S0000",
+          "shared_images": 1,
+          "cross_window": false
+        },
+        {
+          "a": "P0095-S0000",
+          "b": "P0289-S0000",
+          "shared_images": 13,
+          "cross_window": false
+        },
+        {
+          "a": "P0095-S0000",
+          "b": "P0365-S0000",
+          "shared_images": 3,
+          "cross_window": false
+        },
+        {
+          "a": "P0095-S0000",
+          "b": "P0049-S0000",
+          "shared_images": 3,
+          "cross_window": false
+        },
+        {
+          "a": "P0095-S0000",
+          "b": "P0330-S0000",
+          "shared_images": 1,
+          "cross_window": false
+        },
+        {
+          "a": "P0095-S0000",
+          "b": "P0380-S0000",
+          "shared_images": 1,
+          "cross_window": false
+        },
+        {
+          "a": "P0289-S0000",
+          "b": "P0365-S0000",
+          "shared_images": 3,
+          "cross_window": false
+        },
+        {
+          "a": "P0289-S0000",
+          "b": "P0049-S0000",
+          "shared_images": 3,
+          "cross_window": false
+        },
+        {
+          "a": "P0289-S0000",
+          "b": "P0330-S0000",
+          "shared_images": 2,
+          "cross_window": false
+        },
+        {
+          "a": "P0289-S0000",
+          "b": "P0380-S0000",
+          "shared_images": 5,
+          "cross_window": false
+        },
+        {
+          "a": "P0365-S0000",
+          "b": "P0049-S0000",
+          "shared_images": 5,
+          "cross_window": false
+        },
+        {
+          "a": "P0182-S0000",
+          "b": "P0330-S0000",
+          "shared_images": 2,
+          "cross_window": false
+        },
+        {
+          "a": "P0330-S0000",
+          "b": "P0380-S0000",
+          "shared_images": 6,
+          "cross_window": false
+        },
+        {
+          "a": "P0079-S0000",
+          "b": "P0145-S0000",
+          "shared_images": 3,
+          "cross_window": false
+        },
+        {
+          "a": "P0145-S0000",
+          "b": "P0063-S0000",
+          "shared_images": 3,
+          "cross_window": false
+        },
+        {
+          "a": "P0145-S0000",
+          "b": "P0053-S0000",
+          "shared_images": 2,
+          "cross_window": false
+        },
+        {
+          "a": "P0299-S0000",
+          "b": "P0063-S0000",
+          "shared_images": 2,
+          "cross_window": false
+        }
+      ],
+      "cross_window_pairs": 0
+    }
+  },
+  "candidate_counts": {
+    "250": {
+      "at_least3_coordinates": 8,
+      "at_least3_all6_observed_coordinates": 7
+    },
+    "500": {
+      "at_least3_coordinates": 15,
+      "at_least3_all6_observed_coordinates": 15
+    }
+  },
+  "footprint": {
+    "zero_coordinates_inside": 15,
+    "fewer_than3_coordinates_within50m": 14
+  },
+  "geometry_runtime": {
+    "shapely": "2.2.0",
+    "projected_crs": "EPSG:26918"
+  },
+  "limitations": [
+    "PPR boundary is not a Google review footprint",
+    "coordinate proximity does not show camera direction/visible park",
+    "metadata capture dates unknown",
+    "observed vote count does not establish precise target",
+    "no final split or benchmark ratings fitted",
+    "no review eligibility, rights, language or yield measured"
+  ]
+}

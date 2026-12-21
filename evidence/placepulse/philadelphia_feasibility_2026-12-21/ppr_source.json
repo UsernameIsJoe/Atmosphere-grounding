@@ -1,0 +1,5 @@
+{
+  "url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PPR_Properties/FeatureServer/0/query?where=1%3D1&outFields=objectid%2Csite_name%2Cpark_name%2Clabel%2Cproperty_classification%2Cppr_use%2Cacreage%2Cnested%2Cppr_site_id&returnGeometry=true&outSR=4326&f=geojson&resultRecordCount=2000",
+  "sha256": "ba9f81e4d4401cec15f2f4c83fbfef8ddfed2b84413fc9fb9ed7253b97cd3b23",
+  "features": 507
+}
