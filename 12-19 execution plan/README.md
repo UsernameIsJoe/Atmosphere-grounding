@@ -10,11 +10,14 @@ Established December 19, 2026 (America/New_York). Planning baseline: repository 
 
 **December 21 scoped pilot:** follow [initial scope and city selection](PILOT_SCOPE_AND_CITY_SELECTION.md): 20 candidates in one city/two districts, a 600-raw-review cap, 250/500 m neighborhood comparisons, six PP outputs retained. Philadelphia is the evidence-based first city to investigate, Portland the backup; final local PP–review yield and source feasibility remain unverified.
 
+**December 21 owner instruction:** the user authorizes the bounded small-scale nonprofit school pilot. Follow [current execution decisions](DECISIONS.md) alongside this plan; earlier blanket workflow holds are superseded for pilot continuation, without claiming a verified platform exception. [WP03 implementation receipt](../evidence/placepulse/linked_review_contract_2026-12-21/README.md): codebook/contract v0.1, sixty prepared requests, twenty mechanical checks, no model/encoder calls.
+
 ## Use this documentation
 
 | Document | Use |
 |---|---|
 | This roadmap | Stage order, dependencies, milestones and stop/go decisions |
+| [Current execution decisions](DECISIONS.md) | Latest owner instructions and adopted scope; reconcile earlier holds |
 | [Data and codebook specification](DATA_AND_CODEBOOK.md) | Data contracts, location construction, LLM interpretation and feature preparation |
 | [Experiment and evaluation protocol](EXPERIMENT_PROTOCOL.md) | Splits, targets, losses, comparisons, evidence standards and reproducibility |
 | [Long-term extensions](LONG_TERM_EXTENSIONS.md) | Plug-in preparation, image-only student and expansion without new annotation |

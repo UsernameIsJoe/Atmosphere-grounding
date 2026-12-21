@@ -1,5 +1,9 @@
 # Execution register and milestone templates
 
+## December 21 owner authorization and resumed WP03
+
+The user expressly authorizes proceeding with the small-scale nonprofit school pilot: [adopted decision](DECISIONS.md). This supersedes the earlier blanket workflow hold; owner authorization and independently verified platform permission remain distinct. Do not ask for the same permission or an API key again. [WP03 engineering receipt](../evidence/placepulse/linked_review_contract_2026-12-21/README.md): linked codebook/schema/validator/serializer v0.1 implemented, 60 requests prepared, 20 mechanical checks passed, zero extraction/embedding/model calls. Next packet: pinned-model small-subset extraction, raw-output validation and explicit v0.4 gate handling; no broader model search or final benchmark claim.
+
 ## December 21 review-source follow-up
 
 [Bounded review/source receipt](../evidence/placepulse/review_source_feasibility_2026-12-21/README.md): sixty published review records inspected for two candidates; all sixty hashes/name joins pass mechanical checks, all dates are relative. Original collector traced to Places API (New), with 42×5 + 1×4 reviews; the documented API limit is five relevance-sorted reviews/place. User confirms no existing data-use permission. G1 remains blocked for corpus acquisition/model fitting; no reviews admitted to training. Resolve an explicit permitted source path; source-independent schema work can continue. Inquiry draft prepared, not sent.
@@ -26,7 +30,7 @@ Next packet: WP02 local Philadelphia coordinate/target crosswalk and permitted r
 | P1 / MS1 | Open; existing source restrictions unresolved | Source-use matrix and acquisition feasibility |
 | P2 / MS2 | Open; location ideas and measured PP spacing exist | Real association pilot and chosen initial grouping/split envelope |
 | P3 / MS3 | Partly supported by T11/T12; benchmark protocol open | Split-aware target construction and recount |
-| P4 / MS4 | Earlier component trials complete; new linked pipeline unbuilt | Codebook/prompt/schema, caches and engineering diagnostic report |
+| P4 / MS4 | Earlier trials plus v0.1 schema/validator/serializer and 60 requests; extraction unrun | Codebook/prompt/schema, caches and engineering diagnostic report |
 | P5 / MS5 | Inventory/proposal and older tooling exist | Small executable descriptor bank and frozen CLIP caches |
 | P6 / MS6 | Not started | Frozen matched release and leakage/coverage receipt |
 | P7 / MS7 | Not started | First end-to-end model and source-only baselines |

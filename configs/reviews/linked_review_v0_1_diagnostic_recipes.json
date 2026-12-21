@@ -1,0 +1,252 @@
+{
+  "codebook_version": "linked-reviews-0.1.0",
+  "purpose": "Four assistant-authored structural illustrations derived from real reviewed records; no human annotation, expected semantic verdict, extraction accuracy or training target",
+  "offset_convention": "Python Unicode code points, end-exclusive; quotes loaded locally from unchanged source text",
+  "cases": [
+    {
+      "case": "description_atmosphere_distinct",
+      "source_record_hash": "0c53fcabb49963cf1e3055768861da36fd6a905a3ef07007b77406d5c8532136",
+      "status": "assistant_authored_contract_fixture_not_semantic_gold",
+      "statement": {
+        "id": "s0",
+        "scope": "place_environment",
+        "passage": {
+          "start": 0,
+          "end": 69
+        },
+        "referents": [
+          {
+            "id": "r0",
+            "relation_to_anchor": "source_setting",
+            "name_evidence": null,
+            "setting_kind": "unspecified"
+          }
+        ],
+        "claims": [
+          {
+            "id": "c0",
+            "referent_id": "r0",
+            "kind": "environmental_description",
+            "evidence": {
+              "start": 0,
+              "end": 5
+            },
+            "experiencer_evidence": null,
+            "descriptor_tags": []
+          },
+          {
+            "id": "c1",
+            "referent_id": "r0",
+            "kind": "atmosphere",
+            "evidence": {
+              "start": 10,
+              "end": 18
+            },
+            "experiencer_evidence": null,
+            "descriptor_tags": []
+          },
+          {
+            "id": "c2",
+            "referent_id": "r0",
+            "kind": "environmental_description",
+            "evidence": {
+              "start": 32,
+              "end": 69
+            },
+            "experiencer_evidence": null,
+            "descriptor_tags": [
+              "furnishings_amenities"
+            ]
+          }
+        ],
+        "relations": [
+          {
+            "from_claim": "c0",
+            "to_claim": "c1",
+            "type": "descriptive_association",
+            "evidence": {
+              "start": 0,
+              "end": 69
+            }
+          }
+        ]
+      }
+    },
+    {
+      "case": "weekend_condition_preserved",
+      "source_record_hash": "020a71d7e36c966368ed5b01c3b978788c2311d4e52dedc6a2e48b03a964335b",
+      "status": "assistant_authored_contract_fixture_not_semantic_gold",
+      "statement": {
+        "id": "s0",
+        "scope": "place_environment",
+        "passage": {
+          "start": 0,
+          "end": 34
+        },
+        "referents": [
+          {
+            "id": "r0",
+            "relation_to_anchor": "source_setting",
+            "name_evidence": null,
+            "setting_kind": "unspecified"
+          }
+        ],
+        "claims": [
+          {
+            "id": "c0",
+            "referent_id": "r0",
+            "kind": "activity",
+            "evidence": {
+              "start": 6,
+              "end": 17
+            },
+            "experiencer_evidence": null,
+            "descriptor_tags": []
+          },
+          {
+            "id": "c1",
+            "referent_id": "r0",
+            "kind": "condition",
+            "evidence": {
+              "start": 18,
+              "end": 33
+            },
+            "experiencer_evidence": null,
+            "descriptor_tags": []
+          }
+        ],
+        "relations": [
+          {
+            "from_claim": "c1",
+            "to_claim": "c0",
+            "type": "qualifies",
+            "evidence": {
+              "start": 0,
+              "end": 34
+            }
+          }
+        ]
+      }
+    },
+    {
+      "case": "comparison_other_target_kept",
+      "source_record_hash": "c7c82359f1b69a90035cfde8a58349ae55398da3ec00eb3b6d9ae33475da7d33",
+      "status": "assistant_authored_contract_fixture_not_semantic_gold",
+      "statement": {
+        "id": "s0",
+        "scope": "place_environment",
+        "passage": {
+          "start": 0,
+          "end": 211
+        },
+        "referents": [
+          {
+            "id": "r0",
+            "relation_to_anchor": "source_setting",
+            "name_evidence": null,
+            "setting_kind": "unspecified"
+          },
+          {
+            "id": "r1",
+            "relation_to_anchor": "explicit_other_setting",
+            "name_evidence": {
+              "start": 99,
+              "end": 109
+            },
+            "setting_kind": "unspecified"
+          }
+        ],
+        "claims": [
+          {
+            "id": "c0",
+            "referent_id": "r0",
+            "kind": "environmental_description",
+            "evidence": {
+              "start": 64,
+              "end": 97
+            },
+            "experiencer_evidence": null,
+            "descriptor_tags": []
+          },
+          {
+            "id": "c1",
+            "referent_id": "r0",
+            "kind": "condition",
+            "evidence": {
+              "start": 47,
+              "end": 63
+            },
+            "experiencer_evidence": null,
+            "descriptor_tags": []
+          },
+          {
+            "id": "c2",
+            "referent_id": "r1",
+            "kind": "environmental_description",
+            "evidence": {
+              "start": 155,
+              "end": 179
+            },
+            "experiencer_evidence": null,
+            "descriptor_tags": []
+          }
+        ],
+        "relations": [
+          {
+            "from_claim": "c1",
+            "to_claim": "c0",
+            "type": "qualifies",
+            "evidence": {
+              "start": 47,
+              "end": 98
+            }
+          },
+          {
+            "from_claim": "c0",
+            "to_claim": "c2",
+            "type": "comparison",
+            "evidence": {
+              "start": 0,
+              "end": 211
+            }
+          }
+        ]
+      }
+    },
+    {
+      "case": "unresolved_setting_withheld",
+      "source_record_hash": "060d2dbdfc8217e2e17f999ba11c857aba0de2d58f2d9cd693b8243068b005e4",
+      "status": "assistant_authored_contract_fixture_not_semantic_gold",
+      "statement": {
+        "id": "s0",
+        "scope": "unresolved",
+        "passage": {
+          "start": 0,
+          "end": 37
+        },
+        "referents": [
+          {
+            "id": "r0",
+            "relation_to_anchor": "unresolved",
+            "name_evidence": null,
+            "setting_kind": "unspecified"
+          }
+        ],
+        "claims": [
+          {
+            "id": "c0",
+            "referent_id": "r0",
+            "kind": "environmental_description",
+            "evidence": {
+              "start": 0,
+              "end": 37
+            },
+            "experiencer_evidence": null,
+            "descriptor_tags": []
+          }
+        ],
+        "relations": []
+      }
+    }
+  ]
+}

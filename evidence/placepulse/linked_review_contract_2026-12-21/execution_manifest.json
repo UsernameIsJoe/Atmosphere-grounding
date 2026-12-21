@@ -1,0 +1,14 @@
+{
+  "as_of": "2026-12-21 America/New_York",
+  "owner_authorization": "User expressly authorizes proceeding with bounded small-scale nonprofit school pilot",
+  "scope": "Owner instruction, not independently verified third-party/platform permission",
+  "decision_path": "12-19 execution plan/DECISIONS.md#d-2026-12-21-01--owner-authorization-for-the-bounded-research-pilot",
+  "runtime": {
+    "jsonschema": "4.26.0"
+  },
+  "research_gates": "No final location/target/benchmark or trained-model gate passed",
+  "model_calls": 0,
+  "gpu_launched": false,
+  "new_review_acquisition": false,
+  "raw_review_redistribution": false
+}

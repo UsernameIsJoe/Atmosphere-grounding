@@ -1,0 +1,20 @@
+{
+  "codebook_version": "linked-reviews-0.1.0",
+  "review_count": 60,
+  "candidate_count": 2,
+  "schema_sha256": "fede14d5e3a73ddfb228ebdf90c8a09e2efedea2233b3c7449682b2bdb2832f1",
+  "prompt_sha256": "d2fe2d5f672f101dbf6b5eed57a20a8731fd6755452620301445251ae598495b",
+  "request_file_sha256": "7b68a8ef0b849ee0af43c129a9900e41c7a4c05f0b91fad70289a2d0585636c6",
+  "source_sample_sha256": "b3708b26fae7d085359d9218c94f5f443655c2f3dcf941dbcad88e55b6e56565",
+  "character_length_range": [
+    13,
+    290
+  ],
+  "review_identity_feature": false,
+  "star_ratings_or_pp_targets_in_requests": false,
+  "calls_executed": 0,
+  "embeddings_computed": 0,
+  "training_admitted": 0,
+  "token_lengths": "not_measured; tokenizer/context budget must be checked before inference",
+  "scope": "User-authorized local pilot request preparation, not an executed extraction batch"
+}

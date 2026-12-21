@@ -1,5 +1,9 @@
 # Project checklist
 
+## December 21 owner instruction and review contract
+
+Follow [the recorded owner authorization](<../12-19 execution plan/DECISIONS.md>) and [WP03 receipt](../evidence/placepulse/linked_review_contract_2026-12-21/README.md). Codebook/schema/validator/serializer v0.1 and sixty requests exist; twenty mechanical checks pass. The extraction batch, text embeddings, final membership and benchmark remain unexecuted/unfrozen. Prior blanket-hold wording is superseded for bounded pilot continuation; do not reopen owner permission.
+
 Last updated: December 19, 2026 (America/New_York). [Overview](../README.md) · [Milestone](milestones/2026-11-30.md) · [Status](STATUS.md) · [Key experiments](experiments/README.md).
 
 This is the working checklist for planning, recording decisions and tracking progress. A checked item means the specific activity named was completed—not that the whole component is validated. Earlier text tests used calm/inviting/safe; they do not establish performance on all six provisional Place Pulse dimensions.

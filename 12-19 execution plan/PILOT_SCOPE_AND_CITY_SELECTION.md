@@ -1,5 +1,9 @@
 # Initial pilot scope and city selection
 
+## December 21 resumed-pilot instruction
+
+[Owner authorization](DECISIONS.md) permits proceeding with the bounded small-scale nonprofit school pilot and supersedes earlier blanket workflow-hold wording. The [next engineering packet](../evidence/placepulse/linked_review_contract_2026-12-21/README.md) implements the review contract and prepares 60 requests with 20 mechanical checks passed. This does not verify an external contractual exception, choose final locations/city, create emotion targets, or enlarge the agreed data/compute scope.
+
 ## December 21 review-source and setting follow-up
 
 [Executed follow-up](../evidence/placepulse/review_source_feasibility_2026-12-21/README.md) inspects thirty Clark and thirty Woodland reviews from a published research table, with no training admission or eligibility-accuracy claim. Examples expose time conditions, indoor/outdoor referents and cross-place comparisons. The original Places API returns at most five relevance-sorted reviews per establishment: our thirty-review cap applies to constructed locations, not guaranteed acquisition from one POI. User has no existing reuse agreement; source feasibility remains a blocking gate, city acceptance remains provisional.

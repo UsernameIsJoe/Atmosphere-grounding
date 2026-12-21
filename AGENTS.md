@@ -60,3 +60,7 @@ The user's current instructions take precedence over older documents. When
 documents conflict, identify their dates and reconcile the current editable
 documentation without changing historical experiment artifacts.
 
+
+## December 21 owner authorization and resumed processing
+
+Read `12-19 execution plan/DECISIONS.md`: the owner explicitly authorizes the bounded small-scale nonprofit school pilot. This supersedes the earlier blanket workflow hold for pilot continuation. Do not ask again for the same project permission or confuse it with an API key; independently verified external rights remain a separate record, not an invented exemption. Review codebook/contract v0.1 is implemented in `docs/topics/REVIEW_CODEBOOK_V0_1.md`; sixty requests and twenty mechanical checks are documented in `evidence/placepulse/linked_review_contract_2026-12-21/README.md`. No extraction or embedding run has occurred. Update this execution state after later runs.

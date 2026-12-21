@@ -4,6 +4,8 @@
 
 **State: bounded public-source inspection and mechanical validation only. G1 source-use permission and G2 location correspondence remain unresolved; no reviews are admitted to training.** The user confirmed there is no existing permission or data-use agreement. The current multimodal model remains unchanged.
 
+**Later owner instruction, December 21:** [the bounded research pilot is authorized to proceed](<../../../12-19 execution plan/DECISIONS.md>). The blanket workflow hold in this earlier receipt is superseded for pilot continuation. Its source-access findings and lack of an independently verified external permission remain historical facts. [Resumed WP03 receipt](../linked_review_contract_2026-12-21/README.md).
+
 ## What was executed
 
 1. Traced the archived collector and recounted its 214 reviews across 43 establishments. The code identifies Google Places API (New), with 42 establishments contributing five records and one contributing four. All 214 records retain a publish-time field; no new training rights follow from their possession.

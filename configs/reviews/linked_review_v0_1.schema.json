@@ -1,0 +1,254 @@
+{
+  "type": "object",
+  "properties": {
+    "codebook_version": {
+      "const": "linked-reviews-0.1.0"
+    },
+    "review_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "review_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "statements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^s[0-9]+$"
+          },
+          "scope": {
+            "type": "string",
+            "enum": [
+              "place_environment",
+              "unrelated_service_event",
+              "unresolved"
+            ]
+          },
+          "passage": {
+            "$ref": "#/$defs/quote"
+          },
+          "referents": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^r[0-9]+$"
+                },
+                "relation_to_anchor": {
+                  "type": "string",
+                  "enum": [
+                    "source_setting",
+                    "explicit_other_setting",
+                    "unresolved"
+                  ]
+                },
+                "name_evidence": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/$defs/quote"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "setting_kind": {
+                  "type": "string",
+                  "enum": [
+                    "outdoor",
+                    "indoor",
+                    "mixed",
+                    "unspecified"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "relation_to_anchor",
+                "name_evidence",
+                "setting_kind"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 8,
+            "minItems": 1
+          },
+          "claims": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^c[0-9]+$"
+                },
+                "referent_id": {
+                  "type": "string",
+                  "pattern": "^r[0-9]+$"
+                },
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "environmental_description",
+                    "activity",
+                    "atmosphere",
+                    "personal_emotion",
+                    "condition",
+                    "comparison"
+                  ]
+                },
+                "evidence": {
+                  "$ref": "#/$defs/quote"
+                },
+                "experiencer_evidence": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/$defs/quote"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "descriptor_tags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "vegetation",
+                      "water",
+                      "buildings_frontage",
+                      "pedestrian_infrastructure",
+                      "furnishings_amenities",
+                      "people",
+                      "vehicles"
+                    ]
+                  },
+                  "maxItems": 7,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "id",
+                "referent_id",
+                "kind",
+                "evidence",
+                "experiencer_evidence",
+                "descriptor_tags"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 24,
+            "minItems": 1
+          },
+          "relations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "from_claim": {
+                  "type": "string",
+                  "pattern": "^c[0-9]+$"
+                },
+                "to_claim": {
+                  "type": "string",
+                  "pattern": "^c[0-9]+$"
+                },
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "reported_explanation",
+                    "descriptive_association",
+                    "qualifies",
+                    "comparison",
+                    "unresolved"
+                  ]
+                },
+                "evidence": {
+                  "$ref": "#/$defs/quote"
+                }
+              },
+              "required": [
+                "from_claim",
+                "to_claim",
+                "type",
+                "evidence"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 24
+          }
+        },
+        "required": [
+          "id",
+          "scope",
+          "passage",
+          "referents",
+          "claims",
+          "relations"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 24
+    },
+    "abstention_reason": {
+      "anyOf": [
+        {
+          "type": "string",
+          "enum": [
+            "no_place_environment_statement",
+            "unresolved_referent_or_scope",
+            "insufficient_context"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "codebook_version",
+    "review_id",
+    "review_sha256",
+    "statements",
+    "abstention_reason"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/atmosphere-grounding/linked-reviews-0.1.0.schema.json",
+  "$defs": {
+    "quote": {
+      "type": "object",
+      "properties": {
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "occurrence": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "integer",
+              "minimum": 0
+            }
+          ]
+        }
+      },
+      "required": [
+        "quote",
+        "occurrence"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

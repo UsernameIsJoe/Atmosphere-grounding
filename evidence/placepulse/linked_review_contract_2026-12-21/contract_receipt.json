@@ -1,0 +1,120 @@
+{
+  "codebook_version": "linked-reviews-0.1.0",
+  "sample_file_sha256": "b3708b26fae7d085359d9218c94f5f443655c2f3dcf941dbcad88e55b6e56565",
+  "recipe_file_sha256": "066def09cac6706ef1081f24bb158cc00f863000e003bf2a965c0f4aaf72167f",
+  "checks": [
+    {
+      "check": "description_atmosphere_distinct",
+      "passed": true,
+      "source_record_hash": "0c53fcabb49963cf1e3055768861da36fd6a905a3ef07007b77406d5c8532136",
+      "candidate_passages": 1,
+      "candidate_linked_texts": 1
+    },
+    {
+      "check": "weekend_condition_preserved",
+      "passed": true,
+      "source_record_hash": "020a71d7e36c966368ed5b01c3b978788c2311d4e52dedc6a2e48b03a964335b",
+      "candidate_passages": 1,
+      "candidate_linked_texts": 1
+    },
+    {
+      "check": "comparison_other_target_kept",
+      "passed": true,
+      "source_record_hash": "c7c82359f1b69a90035cfde8a58349ae55398da3ec00eb3b6d9ae33475da7d33",
+      "candidate_passages": 1,
+      "candidate_linked_texts": 1
+    },
+    {
+      "check": "unresolved_setting_withheld",
+      "passed": true,
+      "source_record_hash": "060d2dbdfc8217e2e17f999ba11c857aba0de2d58f2d9cd693b8243068b005e4",
+      "candidate_passages": 0,
+      "candidate_linked_texts": 0
+    },
+    {
+      "check": "invented_quote",
+      "passed": true,
+      "result": "rejected"
+    },
+    {
+      "check": "changed_case_quote",
+      "passed": true,
+      "result": "rejected"
+    },
+    {
+      "check": "input_hash_tamper",
+      "passed": true,
+      "result": "rejected"
+    },
+    {
+      "check": "wrong_review_id",
+      "passed": true,
+      "result": "rejected"
+    },
+    {
+      "check": "wrong_response_hash",
+      "passed": true,
+      "result": "rejected"
+    },
+    {
+      "check": "dangling_referent",
+      "passed": true,
+      "result": "rejected"
+    },
+    {
+      "check": "dangling_relation",
+      "passed": true,
+      "result": "rejected"
+    },
+    {
+      "check": "relation_does_not_cover_endpoints",
+      "passed": true,
+      "result": "rejected"
+    },
+    {
+      "check": "duplicate_claim_id",
+      "passed": true,
+      "result": "rejected"
+    },
+    {
+      "check": "claim_outside_passage",
+      "passed": true,
+      "result": "rejected"
+    },
+    {
+      "check": "unapproved_descriptor",
+      "passed": true,
+      "result": "rejected"
+    },
+    {
+      "check": "emotion_score_not_in_contract",
+      "passed": true,
+      "result": "rejected"
+    },
+    {
+      "check": "false_abstention",
+      "passed": true,
+      "result": "rejected"
+    },
+    {
+      "check": "ambiguous_quote",
+      "passed": true,
+      "result": "rejected"
+    },
+    {
+      "check": "local_id_renumbering_invariance",
+      "passed": true
+    },
+    {
+      "check": "other_place_not_source_attribute",
+      "passed": true
+    }
+  ],
+  "passed": 20,
+  "failed": 0,
+  "authentic_source_reviews_used": 4,
+  "illustration_author": "assistant; no extraction model invoked",
+  "semantic_accuracy": "not_measured",
+  "model_calls": 0,
+  "scope": "Mechanical structure, provenance and routing only; diagnostic fault injections are not natural reviews or gold labels"
+}

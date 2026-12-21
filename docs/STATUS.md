@@ -1,5 +1,9 @@
 # Current status
 
+## December 21 resumed review-processing work
+
+[Owner instruction](<../12-19 execution plan/DECISIONS.md>) authorizes the bounded research pilot; previous blanket-hold wording below is historical and superseded for continued pilot work. This is not an independently verified platform exception. [Codebook v0.1 and executed contract](../evidence/placepulse/linked_review_contract_2026-12-21/README.md): 60 prepared requests, 4 real-source assistant illustrations, 20 mechanical checks passed; no extraction or embedding call. Current next task is a pinned-model small-subset extraction and quarantine check. Reviews stay inputs; PP stays the adopted emotion target.
+
 ## December 21 review-source receipt
 
 [Review/source feasibility](../evidence/placepulse/review_source_feasibility_2026-12-21/README.md): sixty authentic published records inspected, mechanical provenance checked, no trained model or semantic gold. Existing collection is Places API (New), capped at five relevance-sorted reviews/place. User confirms no existing reuse agreement: G1 source access is unresolved and blocks a new training corpus/model fit. Permission inquiry prepared but unsent; source-independent codebook/schema work can proceed.

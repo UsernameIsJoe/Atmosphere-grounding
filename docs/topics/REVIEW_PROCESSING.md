@@ -8,6 +8,10 @@ Execution: [staged project plan](<../../12-19 execution plan/README.md>), [data/
 
 **Status: proposed processing design, not a new extraction run or validated feature set.** Reviews now remain available to the final model. Their useful content need not first become ground-truth emotion scores.
 
+## December 21 implemented contract
+
+[Codebook v0.1](REVIEW_CODEBOOK_V0_1.md), machine schema, source validator and candidate serializer are implemented under the [recorded owner instruction](<../../12-19 execution plan/DECISIONS.md>). [Executed receipt](../../evidence/placepulse/linked_review_contract_2026-12-21/README.md): sixty prepared requests and twenty mechanical checks passed; no extraction-model or embedding run. Original and linked text routes remain candidate representations, not validated features. Prior source-hold wording below predates this authorization.
+
 ## December 21 execution note
 
 The [bounded source/setting audit](../../evidence/placepulse/review_source_feasibility_2026-12-21/README.md) provides authentic diagnostic cases, not new gold labels. Keep source establishment separate from discussed referent, preserve comparison targets and temporal/indoor–outdoor conditions, and distinguish complementary experience from unresolved setting membership. The two proposed text representations are unchanged. Source permission remains unresolved; inspected records are not admitted to training.

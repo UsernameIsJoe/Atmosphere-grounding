@@ -1,5 +1,9 @@
 # Key experiments and important past attempts
 
+## T15 — Linked-review contract, December 21
+
+[Engineering receipt](../../evidence/placepulse/linked_review_contract_2026-12-21/README.md): codebook v0.1, schema, exact-source validator, candidate two-route serialization, 60 prepared requests and 20 passed mechanical checks. Four response fixtures are assistant-authored real-source structural illustrations, not extraction-model outputs or semantic gold. Owner authorization is recorded; no model/encoder calls or predictor validation are claimed.
+
 ## T14 — Review-source and setting feasibility, December 21
 
 [Receipt and source matrix](../../evidence/placepulse/review_source_feasibility_2026-12-21/README.md): 60 bounded public research-table records, candidate-name/hash/date checks, diagnostic setting examples and archived API provenance. No training permission, semantic accuracy, emotion targets or end-to-end model established. Failed alphabetical byte search is retained as a negative diagnostic, with no review-absence inference.

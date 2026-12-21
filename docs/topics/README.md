@@ -15,3 +15,7 @@ Execution order and milestone gates: [project plan](<../../12-19 execution plan/
 | [Data and human targets](DATA.md) | Available corpora, processing tools, provenance and missingness | Split-aware targets and location aggregation; P1/V1 | [Rating pilot T12](../../evidence/placepulse/pilot_2026-12-07/README.md) |
 
 These documents own the current design. A completed component test does not validate the full system. Full protocols and raw results remain in their original preserved locations, linked by the experiment index.
+
+## Implemented review contract
+
+[Review codebook v0.1](REVIEW_CODEBOOK_V0_1.md) owns the first operational linked-statement fields, source-span rules and candidate serialization. It is an engineering implementation, not an extraction-accuracy result.

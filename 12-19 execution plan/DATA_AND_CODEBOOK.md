@@ -2,7 +2,9 @@
 
 Established December 19, 2026. [Roadmap](README.md) · [Protocol](EXPERIMENT_PROTOCOL.md) · [Register](EXECUTION_REGISTER.md)
 
-This specifies what to build and verify in P0–P6. Table names and fields below are proposed contracts, not existing dataset files or an implemented schema. Freeze exact machine-readable schemas during execution. Definitions follow [review processing](../docs/topics/REVIEW_PROCESSING.md), [attributes](../docs/topics/SHARED_DIMENSIONS.md), [location grouping](../docs/topics/LOCATION_GROUPING.md) and [data](../docs/topics/DATA.md).
+This specifies what to build and verify in P0–P6. Table names and fields below are logical contracts, not proof that the full dataset exists. The [linked-review v0.1 machine contract](../docs/topics/REVIEW_CODEBOOK_V0_1.md) is now implemented; other tables remain proposed. Freeze exact machine-readable schemas during execution. Definitions follow [review processing](../docs/topics/REVIEW_PROCESSING.md), [attributes](../docs/topics/SHARED_DIMENSIONS.md), [location grouping](../docs/topics/LOCATION_GROUPING.md) and [data](../docs/topics/DATA.md).
+
+**December 21 execution instruction:** [owner authorization](DECISIONS.md) permits the bounded pilot to proceed on the stated small-scale nonprofit school-research basis. Record this separately from third-party permission and do not repeatedly ask the owner for an agreement/API key. [Contract engineering receipt](../evidence/placepulse/linked_review_contract_2026-12-21/README.md) documents resumed WP03; it does not mark the complete corpus or benchmark ready.
 
 ## 1. Source and artifact register
 
