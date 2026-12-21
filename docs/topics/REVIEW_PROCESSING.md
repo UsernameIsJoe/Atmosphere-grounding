@@ -123,6 +123,8 @@ Existing work supports pursuing this direction while limiting the claims.
 
 These findings are indexed in [completed experiments](../experiments/README.md). Reusing their lessons does not require rerunning their broad model comparisons.
 
+### Research basis
+
 External primary research also supports the questions, not this exact pipeline's effectiveness:
 
 - [Campagnano et al., SRL4E, 2022](https://aclanthology.org/2022.acl-long.314.pdf): structures distinguish experiencers, targets and causes, including multiple emotional events. Its annotated benchmarks do not validate our unannotated review extraction.
