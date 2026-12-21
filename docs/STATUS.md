@@ -1,5 +1,9 @@
 # Current status
 
+## Current stage — discussion, not Runpod execution
+
+[Latest clarification](<../12-19 execution plan/DECISIONS.md#d-2026-12-21-02--discussion-precedes-inference-review-inputs-are-already-specified>): review inputs were already defined as original-text and linked-statement representations. The current task is to reconcile remaining review-processing choices, not to extract emotion vectors or launch inference. Codebook v0.1 is an assistant-created provisional draft. The premature pod was terminated before any model call; no pods remained in the confirmation read. Earlier “run extraction next” notes are superseded.
+
 ## December 21 resumed review-processing work
 
 [Owner instruction](<../12-19 execution plan/DECISIONS.md>) authorizes the bounded research pilot; previous blanket-hold wording below is historical and superseded for continued pilot work. This is not an independently verified platform exception. [Codebook v0.1 and executed contract](../evidence/placepulse/linked_review_contract_2026-12-21/README.md): 60 prepared requests, 4 real-source assistant illustrations, 20 mechanical checks passed; no extraction or embedding call. Current next task is a pinned-model small-subset extraction and quarantine check. Reviews stay inputs; PP stays the adopted emotion target.

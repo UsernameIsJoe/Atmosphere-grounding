@@ -1,5 +1,9 @@
 # 12/19 execution plan
 
+## Current discussion stage
+
+[Latest owner clarification](DECISIONS.md#d-2026-12-21-02--discussion-precedes-inference-review-inputs-are-already-specified) takes precedence over earlier next-run wording. Reviews already use original-text plus linked-statement inputs, not compulsory emotion-score vectors. Discuss remaining schema/category/gate choices before live inference; the assistant-created v0.1 draft is not scientifically adopted by its implementation or mechanical tests. Do not conflate review-content categories with PP predictor outputs.
+
 Established December 19, 2026 (America/New_York). Planning baseline: repository commit `ec95eac0236586e6360dd0a93043502490a628da`.
 
 [Current guide](../docs/README.md) · [Status](../docs/STATUS.md) · [Architecture](../docs/topics/MODEL_ARCHITECTURE.md) · [Checklist](../docs/CHECKLIST.md)

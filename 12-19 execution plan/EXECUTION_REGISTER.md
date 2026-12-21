@@ -1,5 +1,9 @@
 # Execution register and milestone templates
 
+## Current task — review-processing discussion before inference
+
+Follow [D-2026-12-21-02](DECISIONS.md#d-2026-12-21-02--discussion-precedes-inference-review-inputs-are-already-specified). Review inputs are already original text plus linked statements, not compulsory emotion vectors. Reconcile remaining review categories/schema/gate choices in discussion before live extraction. The assistant-created v0.1 codebook and sixty requests are provisional; the earlier “run extraction next” instruction is superseded. One prematurely created GPU pod was terminated; no model/extraction command ran and the subsequent pod list was empty. Do not infer a change to PP output dimensions from the review-processing discussion.
+
 ## December 21 owner authorization and resumed WP03
 
 The user expressly authorizes proceeding with the small-scale nonprofit school pilot: [adopted decision](DECISIONS.md). This supersedes the earlier blanket workflow hold; owner authorization and independently verified platform permission remain distinct. Do not ask for the same permission or an API key again. [WP03 engineering receipt](../evidence/placepulse/linked_review_contract_2026-12-21/README.md): linked codebook/schema/validator/serializer v0.1 implemented, 60 requests prepared, 20 mechanical checks passed, zero extraction/embedding/model calls. Next packet: pinned-model small-subset extraction, raw-output validation and explicit v0.4 gate handling; no broader model search or final benchmark claim.

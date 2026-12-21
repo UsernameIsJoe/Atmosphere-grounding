@@ -64,3 +64,7 @@ documentation without changing historical experiment artifacts.
 ## December 21 owner authorization and resumed processing
 
 Read `12-19 execution plan/DECISIONS.md`: the owner explicitly authorizes the bounded small-scale nonprofit school pilot. This supersedes the earlier blanket workflow hold for pilot continuation. Do not ask again for the same project permission or confuse it with an API key; independently verified external rights remain a separate record, not an invented exemption. Review codebook/contract v0.1 is implemented in `docs/topics/REVIEW_CODEBOOK_V0_1.md`; sixty requests and twenty mechanical checks are documented in `evidence/placepulse/linked_review_contract_2026-12-21/README.md`. No extraction or embedding run has occurred. Update this execution state after later runs.
+
+## Latest December 21 clarification — discussion before inference
+
+Follow D-2026-12-21-02 in `12-19 execution plan/DECISIONS.md`. The current task is review-processing discussion/reconciliation, not another Runpod run. Original-text plus linked-statement review inputs are already explicit in the primary plan and linked topic; they are not compulsory review emotion vectors. Do not assume review-category discussion changes the PP output labels. The assistant-created v0.1 codebook/schema is provisional, not scientifically adopted. Earlier next-extraction instructions are superseded. The premature pod was terminated before model execution; subsequent Runpod list was empty.

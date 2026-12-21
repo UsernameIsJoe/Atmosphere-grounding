@@ -15,3 +15,13 @@ The agreed scale remains twenty candidate locations, one city/two districts, up 
 **Immediate resumed packet:** implement codebook v0.1, source-grounded machine validation, prepare the existing sixty-review request batch and verify candidate serialization. PP remains the adopted emotion target; reviews remain inputs. Current model/independent sample/target gates are not declared passed. [Executed receipt](../evidence/placepulse/linked_review_contract_2026-12-21/README.md).
 
 **Revisit triggers:** materially expanded collection, changed commercial/publication purpose, an actual applicable agreement/exception, source-specific access failure, or requested public raw-data release. A new technical/scientific failure can still change the pilot; do not repeatedly reopen the owner's already recorded permission.
+
+## D-2026-12-21-02 — discussion precedes inference; review inputs are already specified
+
+**State: latest user clarification, December 21, 2026.** The user stopped the premature Runpod step and emphasized that further discussion is needed. Review processing is already recorded as original-text plus linked-statement representations, preserving evidence–experience–atmosphere/personal-emotion relationships and descriptor membership. It is not a task to generate a compulsory review emotion-score vector. This is present in the primary roadmap, data/codebook specification, review-processing topic and AGENTS.md; the failure was execution/interpretation, not absence of documentation.
+
+Current mode is **design discussion and reconciliation**, not live extraction. The earlier register's instruction to run extraction next is superseded. General permission to proceed does not settle the extraction schema, category meanings, gate behavior, model configuration or readiness for paid execution. Keep the assistant-created v0.1 schema/codebook and sixty prepared requests as provisional engineering artifacts; mechanical test success does not adopt their scientific choices.
+
+Keep review-content categories/representations separate from predictor output dimensions. Do not assume the user's category discussion is an adopted change to the six PP target dimensions; no replacement category list has been established in this thread. Reconcile the remaining review-processing questions before category-specific changes or another live run.
+
+Operational receipt: one community-GPU creation failed for lack of capacity; a secure RTX 4090 pod was created prematurely at an advertised $0.89/hour, then terminated after the user interrupted. No model pull, extraction call or embedding/training command was issued. Runpod's subsequent list returned no pods. Do not describe this as an extraction experiment or a completed inference run.
