@@ -1,0 +1,433 @@
+{
+  "source_url": "https://raw.githubusercontent.com/mattswalter/Philadelphia_Park_Scores/90efed4ea6b894c84869bba241b035b36bc9e9fb/phil_filtered_reviews.csv",
+  "source_commit": "90efed4ea6b894c84869bba241b035b36bc9e9fb",
+  "mode": "public-source setting feasibility inspection, not a permitted ML corpus",
+  "byte_cap": 524288,
+  "additional_bytes_read": 200284,
+  "prefix_bytes_read": 65536,
+  "requests": [
+    {
+      "start": 9097598,
+      "end": 9101693,
+      "bytes": 4096,
+      "sha256": "fff1d85cbcc769bb84dd4e151ec3178085aabc8f3f6c6ce30c855f6d9731c427"
+    },
+    {
+      "start": 4548798,
+      "end": 4552893,
+      "bytes": 4096,
+      "sha256": "61d6ac1dc312d174dd07931a8b11aeb102974af1419a2525f102dda849dd78d5"
+    },
+    {
+      "start": 2274398,
+      "end": 2278493,
+      "bytes": 4096,
+      "sha256": "c870ec1f8e496a4e34547197dad31ab4d9ed97c9a44bda14749855b6b74bc42f"
+    },
+    {
+      "start": 1137198,
+      "end": 1141293,
+      "bytes": 4096,
+      "sha256": "247e08f811ab8a741a5f952c2aaf162e74c11904e38a58790ba0ec2763d3b9c7"
+    },
+    {
+      "start": 1705798,
+      "end": 1709893,
+      "bytes": 4096,
+      "sha256": "0b6c4f38d9cf93a58fdad4982877f5ed2ae8f05c3c4d01a70510414e3e697ed6"
+    },
+    {
+      "start": 1421498,
+      "end": 1425593,
+      "bytes": 4096,
+      "sha256": "8d074e408a555c4bc1abf6fb5af9c7bb8fb12bf646287094637bcec567c3e8bb"
+    },
+    {
+      "start": 1279348,
+      "end": 1283443,
+      "bytes": 4096,
+      "sha256": "2cade11e3334ba3c903f5b32a7933312861fbc2074215e33238373a9398549e2"
+    },
+    {
+      "start": 1246580,
+      "end": 1312115,
+      "bytes": 65536,
+      "sha256": "156c88d7f7a574e84854ac511527e595be24ec2d94620daf2a48d8e296b5ff3f"
+    },
+    {
+      "start": 9097598,
+      "end": 9101693,
+      "bytes": 4096,
+      "sha256": "fff1d85cbcc769bb84dd4e151ec3178085aabc8f3f6c6ce30c855f6d9731c427"
+    },
+    {
+      "start": 13646398,
+      "end": 13650493,
+      "bytes": 4096,
+      "sha256": "0eca35864d7dd685132d9acd851b1803896938b171b89d03dcc3e135da548faa"
+    },
+    {
+      "start": 15920798,
+      "end": 15924893,
+      "bytes": 4096,
+      "sha256": "7d1ebb821cb8dcb63c61931b76198eaae53800b38129865cb577a6272c7cca26"
+    },
+    {
+      "start": 17057998,
+      "end": 17062093,
+      "bytes": 4096,
+      "sha256": "72a3a0f6b1d415ff51c397da546631a4f837efb946267a4e74d5ed617c06bd3d"
+    },
+    {
+      "start": 17626598,
+      "end": 17630693,
+      "bytes": 4096,
+      "sha256": "aef1a0494925e4f88e58052068ff1b3e9dbb3d3e792bb263640827dc9cc4f530"
+    },
+    {
+      "start": 17910898,
+      "end": 17914993,
+      "bytes": 4096,
+      "sha256": "24c1a5817854766cb992f5b403e5a73716301371acffae6384962baff0005480"
+    },
+    {
+      "start": 18053048,
+      "end": 18057143,
+      "bytes": 4096,
+      "sha256": "34eb47cb24e19ce54c6533194e7d010882d019066f1490bb5a75645dfa624924"
+    },
+    {
+      "start": 18124123,
+      "end": 18128218,
+      "bytes": 4096,
+      "sha256": "7456410f40aed972d0bf79b20328f167177f6b0f5c703cf0c2affc5e6442ab12"
+    },
+    {
+      "start": 18159660,
+      "end": 18163755,
+      "bytes": 4096,
+      "sha256": "f654cb629621709598c9cf83c79ab14992b1276c9ce028d97ced97912baf8ef6"
+    },
+    {
+      "start": 18177429,
+      "end": 18181524,
+      "bytes": 4096,
+      "sha256": "df0e3b1ce4c3111aa6d661d38ebb4b46ef8e1f8c0f8198a96976be34d2c9f476"
+    },
+    {
+      "start": 18186313,
+      "end": 18190408,
+      "bytes": 4096,
+      "sha256": "17b595906f1130482642b13b5accce8dac011bc6196a45526807d5bc1f4b880a"
+    },
+    {
+      "start": 18190755,
+      "end": 18194850,
+      "bytes": 4096,
+      "sha256": "524c9bc70e427d721af47e02415ae8f8326295f39315f875416dee0c66cdec69"
+    },
+    {
+      "start": 18192976,
+      "end": 18195196,
+      "bytes": 2221,
+      "sha256": "30f4f7067032beca426c1a563da30da307ad531bab13f3e64d6c6932bd444e0f"
+    },
+    {
+      "start": 18194087,
+      "end": 18195196,
+      "bytes": 1110,
+      "sha256": "1e35c07f53c7ee838dbfaa59ee22fe238387b9bc5b8a34155785d96e4cfd1f19"
+    },
+    {
+      "start": 18194642,
+      "end": 18195196,
+      "bytes": 555,
+      "sha256": "ee1f97244b0db4e308468f55f9ba1b19dfef51135e39988c2c19c8ecc2f5f2be"
+    },
+    {
+      "start": 9097598,
+      "end": 9101693,
+      "bytes": 4096,
+      "sha256": "fff1d85cbcc769bb84dd4e151ec3178085aabc8f3f6c6ce30c855f6d9731c427"
+    },
+    {
+      "start": 13646398,
+      "end": 13650493,
+      "bytes": 4096,
+      "sha256": "0eca35864d7dd685132d9acd851b1803896938b171b89d03dcc3e135da548faa"
+    },
+    {
+      "start": 15920798,
+      "end": 15924893,
+      "bytes": 4096,
+      "sha256": "7d1ebb821cb8dcb63c61931b76198eaae53800b38129865cb577a6272c7cca26"
+    },
+    {
+      "start": 17057998,
+      "end": 17062093,
+      "bytes": 4096,
+      "sha256": "72a3a0f6b1d415ff51c397da546631a4f837efb946267a4e74d5ed617c06bd3d"
+    },
+    {
+      "start": 17626598,
+      "end": 17630693,
+      "bytes": 4096,
+      "sha256": "aef1a0494925e4f88e58052068ff1b3e9dbb3d3e792bb263640827dc9cc4f530"
+    },
+    {
+      "start": 17910898,
+      "end": 17914993,
+      "bytes": 4096,
+      "sha256": "24c1a5817854766cb992f5b403e5a73716301371acffae6384962baff0005480"
+    },
+    {
+      "start": 18053048,
+      "end": 18057143,
+      "bytes": 4096,
+      "sha256": "34eb47cb24e19ce54c6533194e7d010882d019066f1490bb5a75645dfa624924"
+    },
+    {
+      "start": 18124123,
+      "end": 18128218,
+      "bytes": 4096,
+      "sha256": "7456410f40aed972d0bf79b20328f167177f6b0f5c703cf0c2affc5e6442ab12"
+    },
+    {
+      "start": 18159660,
+      "end": 18163755,
+      "bytes": 4096,
+      "sha256": "f654cb629621709598c9cf83c79ab14992b1276c9ce028d97ced97912baf8ef6"
+    },
+    {
+      "start": 18177429,
+      "end": 18181524,
+      "bytes": 4096,
+      "sha256": "df0e3b1ce4c3111aa6d661d38ebb4b46ef8e1f8c0f8198a96976be34d2c9f476"
+    },
+    {
+      "start": 18186313,
+      "end": 18190408,
+      "bytes": 4096,
+      "sha256": "17b595906f1130482642b13b5accce8dac011bc6196a45526807d5bc1f4b880a"
+    },
+    {
+      "start": 18190755,
+      "end": 18194850,
+      "bytes": 4096,
+      "sha256": "524c9bc70e427d721af47e02415ae8f8326295f39315f875416dee0c66cdec69"
+    },
+    {
+      "start": 18192976,
+      "end": 18195196,
+      "bytes": 2221,
+      "sha256": "30f4f7067032beca426c1a563da30da307ad531bab13f3e64d6c6932bd444e0f"
+    },
+    {
+      "start": 18194087,
+      "end": 18195196,
+      "bytes": 1110,
+      "sha256": "1e35c07f53c7ee838dbfaa59ee22fe238387b9bc5b8a34155785d96e4cfd1f19"
+    },
+    {
+      "start": 18194642,
+      "end": 18195196,
+      "bytes": 555,
+      "sha256": "ee1f97244b0db4e308468f55f9ba1b19dfef51135e39988c2c19c8ecc2f5f2be"
+    }
+  ],
+  "search_probes": [
+    {
+      "target": "Clark Park",
+      "start": 9097598,
+      "first_place": "FDR Park"
+    },
+    {
+      "target": "Clark Park",
+      "start": 4548798,
+      "first_place": "Pennypack Park"
+    },
+    {
+      "target": "Clark Park",
+      "start": 2274398,
+      "first_place": "General Pulaski Park"
+    },
+    {
+      "target": "Clark Park",
+      "start": 1137198,
+      "first_place": "Christy Rec Center"
+    },
+    {
+      "target": "Clark Park",
+      "start": 1705798,
+      "first_place": "East Fairmount Park"
+    },
+    {
+      "target": "Clark Park",
+      "start": 1421498,
+      "first_place": "Cobbs Creek Park"
+    },
+    {
+      "target": "Clark Park",
+      "start": 1279348,
+      "first_place": "Clark Park"
+    },
+    {
+      "target": "Rittenhouse Square",
+      "start": 9097598,
+      "first_place": "FDR Park"
+    },
+    {
+      "target": "Rittenhouse Square",
+      "start": 13646398,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Rittenhouse Square",
+      "start": 15920798,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Rittenhouse Square",
+      "start": 17057998,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Rittenhouse Square",
+      "start": 17626598,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Rittenhouse Square",
+      "start": 17910898,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Rittenhouse Square",
+      "start": 18053048,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Rittenhouse Square",
+      "start": 18124123,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Rittenhouse Square",
+      "start": 18159660,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Rittenhouse Square",
+      "start": 18177429,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Rittenhouse Square",
+      "start": 18186313,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Rittenhouse Square",
+      "start": 18190755,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Rittenhouse Square",
+      "start": 18192976,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Rittenhouse Square",
+      "start": 18194087,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Rittenhouse Square",
+      "start": 18194642,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Schuylkill Banks",
+      "start": 9097598,
+      "first_place": "FDR Park"
+    },
+    {
+      "target": "Schuylkill Banks",
+      "start": 13646398,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Schuylkill Banks",
+      "start": 15920798,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Schuylkill Banks",
+      "start": 17057998,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Schuylkill Banks",
+      "start": 17626598,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Schuylkill Banks",
+      "start": 17910898,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Schuylkill Banks",
+      "start": 18053048,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Schuylkill Banks",
+      "start": 18124123,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Schuylkill Banks",
+      "start": 18159660,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Schuylkill Banks",
+      "start": 18177429,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Schuylkill Banks",
+      "start": 18186313,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Schuylkill Banks",
+      "start": 18190755,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Schuylkill Banks",
+      "start": 18192976,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Schuylkill Banks",
+      "start": 18194087,
+      "first_place": "Philadelphia Zoo"
+    },
+    {
+      "target": "Schuylkill Banks",
+      "start": 18194642,
+      "first_place": "Philadelphia Zoo"
+    }
+  ],
+  "search_limitation": "Search assumption failed: observed place-name order is nonmonotonic across byte offsets (Pennypack before FDR). Rittenhouse/Schuylkill search failures have NO absence/yield interpretation. Clark window was found opportunistically; selected records are purposive local-window diagnostics, not representative samples.",
+  "selection": "up to30 unique reviews per found name, ordered by SHA256(place_name NUL text)",
+  "selected_counts": {
+    "Clark Park": 30,
+    "48th & Woodland Playground": 30
+  },
+  "search_status": "alphabetical search invalidated; no further probes",
+  "total_bytes_read_including_prefix": 265820
+}

@@ -1,5 +1,9 @@
 # Initial pilot scope and city selection
 
+## December 21 review-source and setting follow-up
+
+[Executed follow-up](../evidence/placepulse/review_source_feasibility_2026-12-21/README.md) inspects thirty Clark and thirty Woodland reviews from a published research table, with no training admission or eligibility-accuracy claim. Examples expose time conditions, indoor/outdoor referents and cross-place comparisons. The original Places API returns at most five relevance-sorted reviews per establishment: our thirty-review cap applies to constructed locations, not guaranteed acquisition from one POI. User has no existing reuse agreement; source feasibility remains a blocking gate, city acceptance remains provisional.
+
 ## December 21 local validation follow-up
 
 The [executed Philadelphia feasibility audit](../evidence/placepulse/philadelphia_feasibility_2026-12-21/README.md) checks actual coordinates, park footprints, raw vote coverage, overlap and nine diagnostic images. All 15 candidates have at least three coordinates at 500 m, but their shared images form only three connected components; none has a camera coordinate inside its park footprint. Philadelphia remains provisional. Review yield, setting correspondence, source permissions and split-aware targets remain unresolved.

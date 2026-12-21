@@ -1,0 +1,51 @@
+[
+  {
+    "source_record_hash": "00b548ef93fc5addb237eee289e3a2a4460dc8a2336f7e62b3f5cd508e8328f1",
+    "published_name": "Clarence H Clark Park",
+    "diagnostic_paraphrase": "Childhood memories and returning with children.",
+    "processing_consequence": "Preserve reported personal history; do not infer residency, demographics or a visual property.",
+    "status": "assistant illustration; not a validated label, automatic-extraction output, eligibility gold or training target"
+  },
+  {
+    "source_record_hash": "020a71d7e36c966368ed5b01c3b978788c2311d4e52dedc6a2e48b03a964335b",
+    "published_name": "Clarence H Clark Park",
+    "diagnostic_paraphrase": "A weekend market.",
+    "processing_consequence": "Retain temporal and activity conditions; lack of visible stalls is not a contradiction.",
+    "status": "assistant illustration; not a validated label, automatic-extraction output, eligibility gold or training target"
+  },
+  {
+    "source_record_hash": "0c53fcabb49963cf1e3055768861da36fd6a905a3ef07007b77406d5c8532136",
+    "published_name": "Clarence H Clark Park",
+    "diagnostic_paraphrase": "Maintenance, seating and a peaceful atmosphere.",
+    "processing_consequence": "Keep description and appraisal linked; no automatic calm target or count of actually visible amenities.",
+    "status": "assistant illustration; not a validated label, automatic-extraction output, eligibility gold or training target"
+  },
+  {
+    "source_record_hash": "060d2dbdfc8217e2e17f999ba11c857aba0de2d58f2d9cd693b8243068b005e4",
+    "published_name": "48th and Woodland Playground",
+    "diagnostic_paraphrase": "An auto-repair address.",
+    "processing_consequence": "Flag unresolved referent; the listing anchor alone cannot attach this statement to the playground.",
+    "status": "assistant illustration; not a validated label, automatic-extraction output, eligibility gold or training target"
+  },
+  {
+    "source_record_hash": "08068767a93484047a6e76503ab89ff2df4d707f74d0d24356ecb8d10299e12e",
+    "published_name": "48th and Woodland Playground",
+    "diagnostic_paraphrase": "Nearby retail and shopping.",
+    "processing_consequence": "Resolve the described setting; this is not automatically evidence about the playground itself.",
+    "status": "assistant illustration; not a validated label, automatic-extraction output, eligibility gold or training target"
+  },
+  {
+    "source_record_hash": "b84fb24533c9e12e15a21d865cd2bb8f30ad70abf74c7872b8ebf5cd19e06e9c",
+    "published_name": "48th and Woodland Playground",
+    "diagnostic_paraphrase": "Outdoor play/courts, indoor cooling and community activities.",
+    "processing_consequence": "Separate referents while preserving context; indoor experience is not a measured street-scene attribute.",
+    "status": "assistant illustration; not a validated label, automatic-extraction output, eligibility gold or training target"
+  },
+  {
+    "source_record_hash": "c7c82359f1b69a90035cfde8a58349ae55398da3ec00eb3b6d9ae33475da7d33",
+    "published_name": "48th and Woodland Playground",
+    "diagnostic_paraphrase": "Nighttime use contrasted with a named alternative park.",
+    "processing_consequence": "Keep the comparison and both referents; do not transfer the alternative park claim to the source anchor.",
+    "status": "assistant illustration; not a validated label, automatic-extraction output, eligibility gold or training target"
+  }
+]

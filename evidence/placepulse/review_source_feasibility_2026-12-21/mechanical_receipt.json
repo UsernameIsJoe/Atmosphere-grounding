@@ -1,0 +1,10 @@
+{
+  "sample_file_sha256": "b3708b26fae7d085359d9218c94f5f443655c2f3dcf941dbcad88e55b6e56565",
+  "selected_reviews": 60,
+  "unique_source_record_hashes": 60,
+  "candidate_sites": 2,
+  "exact_published_name_candidate_links": 60,
+  "relative_date_only_records": 60,
+  "admitted_to_training": 0,
+  "scope": "Mechanical integrity and candidate-name association only; no semantic labels, eligibility accuracy or source-use clearance"
+}

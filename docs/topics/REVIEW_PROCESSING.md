@@ -8,6 +8,10 @@ Execution: [staged project plan](<../../12-19 execution plan/README.md>), [data/
 
 **Status: proposed processing design, not a new extraction run or validated feature set.** Reviews now remain available to the final model. Their useful content need not first become ground-truth emotion scores.
 
+## December 21 execution note
+
+The [bounded source/setting audit](../../evidence/placepulse/review_source_feasibility_2026-12-21/README.md) provides authentic diagnostic cases, not new gold labels. Keep source establishment separate from discussed referent, preserve comparison targets and temporal/indoor–outdoor conditions, and distinguish complementary experience from unresolved setting membership. The two proposed text representations are unchanged. Source permission remains unresolved; inspected records are not admitted to training.
+
 ## Information to preserve
 
 | Information | Examples of content | Intended contribution |

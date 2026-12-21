@@ -1,0 +1,69 @@
+{
+  "as_of": "2026-12-21 America/New_York",
+  "scope": "Source access assessment, not legal clearance or a completed permitted training corpus",
+  "sources": [
+    {
+      "source_id": "pp_lab_linked_release",
+      "intended_role": "image coordinates/pixels and existing human comparison references",
+      "provenance": "evidence/placepulse/README.md and philadelphia_feasibility_2026-12-21/pp_metadata_source.json",
+      "availability": "metadata/index and nine diagnostic images verified locally",
+      "reuse_status": "research distribution verified; applicable pixel/storage/redistribution rights are not comprehensively resolved by the existing release audit",
+      "decision": "retain metadata feasibility results; keep source-use gate open; no new model fitting"
+    },
+    {
+      "source_id": "google_maps_platform_new_reviews",
+      "terms_url": "https://cloud.google.com/maps-platform/terms",
+      "intended_role": "new location review inputs for training and evaluation",
+      "availability": "public listing/API availability does not establish permitted use",
+      "reuse_status": "standard terms section 3.2.3(c)(vii) expressly restrict ML improvement including training/testing/validation/fine-tuning; route-specific agreement and any permission not recorded",
+      "decision": "do not acquire a new Google review training corpus under presumed standard permission"
+    },
+    {
+      "source_id": "existing_cambridge_reviews",
+      "provenance": "archive/pre_milestone_2026-11-30/data/processed/reviews.jsonl",
+      "availability": "214 existing reviews / 43 establishments; prior experiments preserved",
+      "reuse_status": "existing possession and prior trials do not settle reuse for the new benchmark",
+      "decision": "retain historical artifacts; permission not grandfathered; not a newly approved training source",
+      "acquisition_route_evidence": {
+        "path": "archive/pre_milestone_2026-11-30/src/atmosphere_grounding/collect/client.py",
+        "git_blob_sha": "1d6dfe52b44518eef2fe77e9c543d1f03106b684",
+        "declared_client": "Google Places API (New)",
+        "base_endpoint": "https://places.googleapis.com/v1",
+        "review_fields_requested": true,
+        "scope": "Code and collection summary agree with API provenance; no special agreement was located"
+      }
+    },
+    {
+      "source_id": "walter_2023_published_research_table",
+      "repository": "https://github.com/mattswalter/Philadelphia_Park_Scores",
+      "commit": "90efed4ea6b894c84869bba241b035b36bc9e9fb",
+      "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10400556/",
+      "availability": "published filtered review CSV and park-topic table verified; bounded text inspection only",
+      "reuse_status": "no LICENSE file or reuse grant in repository README/tree at inspected revision; article CC BY does not by itself settle separate CSV/third-party review rights",
+      "decision": "potential source for an explicit reuse request, not an adopted ML corpus; no raw review text or author-derived topic targets republished"
+    },
+    {
+      "source_id": "yelp_open_dataset_candidate",
+      "terms_url": "https://s3-media0.fl.yelpcdn.com/assets/srv0/engineering_pages/f64cb2d3efcc/assets/vendor/Dataset_User_Agreement.pdf",
+      "terms_date": "2023-07-07",
+      "older_terms_url": "https://s3-media0.fl.yelpcdn.com/assets/srv0/engineering_pages/dc1cabe7cb95/assets/vendor/Dataset_User_Agreement.pdf",
+      "older_terms_date": "2021-02-16",
+      "availability": "official download pages inaccessible through search tool in this session; actual dataset/release/geographic coverage not acquired or verified",
+      "reuse_status": "academic/entity eligibility, redistribution/publication and other restrictions require assessment under applicable current download agreement; older non-commercial wording cannot be treated as current permission",
+      "decision": "reserve option only; no agreement accepted, dataset downloaded or source switch adopted"
+    },
+    {
+      "source_id": "philadelphia_ppr_properties",
+      "catalog": "https://opendataphilly.org/datasets/ppr-properties/",
+      "availability": "507 city geometries verified in earlier audit",
+      "intended_role": "candidate discovery and independent footprint geometry",
+      "reuse_status": "City catalog provides a license route; boundary availability supplies no review/pixel reuse grant",
+      "decision": "continue footprint diagnostics with source provenance; do not equate footprint with review referent"
+    }
+  ],
+  "user_confirmation": {
+    "date": "2026-12-21",
+    "existing_permission_or_data_use_agreement": "none, confirmed by user in this session"
+  },
+  "gate_decision": "G1 not passed; no new Google review training corpus or model fitting"
+}

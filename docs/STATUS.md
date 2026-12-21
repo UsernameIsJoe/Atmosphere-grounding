@@ -1,5 +1,9 @@
 # Current status
 
+## December 21 review-source receipt
+
+[Review/source feasibility](../evidence/placepulse/review_source_feasibility_2026-12-21/README.md): sixty authentic published records inspected, mechanical provenance checked, no trained model or semantic gold. Existing collection is Places API (New), capped at five relevance-sorted reviews/place. User confirms no existing reuse agreement: G1 source access is unresolved and blocks a new training corpus/model fit. Permission inquiry prepared but unsent; source-independent codebook/schema work can proceed.
+
 ## December 21 executed Philadelphia audit
 
 [Local feasibility results](../evidence/placepulse/philadelphia_feasibility_2026-12-21/README.md): actual PP coordinates/votes and official park footprints were checked, with nine diagnostic image views. The 15 candidate groups reduce to three shared-image components at 500 m; all park footprints lack PP camera coordinates. Philadelphia stays provisional; no review cohort, final benchmark or model exists. Next: permitted-source and scene-correspondence checks before collection.

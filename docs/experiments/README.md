@@ -1,5 +1,9 @@
 # Key experiments and important past attempts
 
+## T14 — Review-source and setting feasibility, December 21
+
+[Receipt and source matrix](../../evidence/placepulse/review_source_feasibility_2026-12-21/README.md): 60 bounded public research-table records, candidate-name/hash/date checks, diagnostic setting examples and archived API provenance. No training permission, semantic accuracy, emotion targets or end-to-end model established. Failed alphabetical byte search is retained as a negative diagnostic, with no review-absence inference.
+
 ## T13 — Philadelphia feasibility, December 21
 
 [Report and reproducible evidence](../../evidence/placepulse/philadelphia_feasibility_2026-12-21/README.md): actual metadata/vote recount, 15 park-anchored groups, 250/500 m overlap, official footprints, nine image diagnostics and 30 independent geodesic checks. Engineering feasibility only; no matched review cohort, target fitting or model validation.

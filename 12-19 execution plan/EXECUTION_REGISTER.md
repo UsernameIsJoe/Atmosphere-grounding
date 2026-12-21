@@ -1,5 +1,9 @@
 # Execution register and milestone templates
 
+## December 21 review-source follow-up
+
+[Bounded review/source receipt](../evidence/placepulse/review_source_feasibility_2026-12-21/README.md): sixty published review records inspected for two candidates; all sixty hashes/name joins pass mechanical checks, all dates are relative. Original collector traced to Places API (New), with 42×5 + 1×4 reviews; the documented API limit is five relevance-sorted reviews/place. User confirms no existing data-use permission. G1 remains blocked for corpus acquisition/model fitting; no reviews admitted to training. Resolve an explicit permitted source path; source-independent schema work can continue. Inquiry draft prepared, not sent.
+
 ## December 21 local feasibility receipt
 
 [Executed local audit](../evidence/placepulse/philadelphia_feasibility_2026-12-21/README.md): 15 candidates, two provisional windows, 250/500 m membership, footprint and human-vote checks; nine diagnostic images inspected. Thirty independent geodesic checks agree. At 500 m the candidates share images in three connected components; park review-to-scene correspondence is unproven. State: engineering-only; P1/P2/P3 remain open. Next bounded work: permitted-source and setting-level yield checks; do not scale review collection or train a model yet.

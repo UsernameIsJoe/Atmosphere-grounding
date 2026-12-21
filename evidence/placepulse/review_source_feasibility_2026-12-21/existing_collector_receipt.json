@@ -1,0 +1,21 @@
+{
+  "source_paths": [
+    "archive/pre_milestone_2026-11-30/src/atmosphere_grounding/collect/client.py",
+    "archive/pre_milestone_2026-11-30/data/processed/collect_summary.json",
+    "archive/pre_milestone_2026-11-30/data/processed/reviews.jsonl"
+  ],
+  "client_git_blob_sha": "1d6dfe52b44518eef2fe77e9c543d1f03106b684",
+  "declared_route": "Google Places API (New)",
+  "base_endpoint": "https://places.googleapis.com/v1",
+  "reviews": 214,
+  "establishments": 43,
+  "reviews_per_establishment_histogram": {
+    "4": 1,
+    "5": 42
+  },
+  "records_with_publish_time": 214,
+  "api_reference": "https://developers.google.com/maps/documentation/places/web-service/reference/rest/v1/places",
+  "documented_max_reviews_per_place": 5,
+  "documented_order": "relevance",
+  "interpretation": "Existing API sample is not a random/exhaustive review corpus; no special permission evidenced; existing dates are retained rather than replaced by the separate published sample relative dates."
+}

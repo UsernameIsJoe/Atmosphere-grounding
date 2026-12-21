@@ -1,0 +1,17 @@
+{
+  "scope": "Deliberate mechanical fault injection only; no new natural reviews or semantic references",
+  "checks": {
+    "hash_mismatch": {
+      "rejected": true,
+      "inventory_created": false
+    },
+    "unknown_candidate": {
+      "rejected": true,
+      "inventory_created": false
+    },
+    "review_cap": {
+      "rejected": true,
+      "inventory_created": false
+    }
+  }
+}
