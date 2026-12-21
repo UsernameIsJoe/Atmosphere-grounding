@@ -41,3 +41,7 @@ python tools/placepulse/measure_density.py /path/to/image_manifest.csv --output 
 ```
 
 [Measurement script](../../tools/placepulse/measure_density.py). These results use the same NumPy/SciPy audit runtime pins. The measurement does not estimate how many eligible reviews are available around an image or how close review locations are to one another.
+
+## December 21 city-selection follow-up
+
+The [pilot city report](<../../12-19 execution plan/PILOT_SCOPE_AND_CITY_SELECTION.md>) re-ranks the existing 56-city census without changing these measurements. [Full city comparison](city_screening_2026-12-21.csv) and [reproduction script](../../tools/placepulse/screen_pilot_cities.py). Philadelphia leads the stated 500 m neighbor-coverage metric; review yield and local matching remain unmeasured.

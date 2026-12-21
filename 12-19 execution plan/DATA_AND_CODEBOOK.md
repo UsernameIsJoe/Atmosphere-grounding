@@ -37,7 +37,7 @@ Derived arrays must include stable ID ordering and schema/dimension order. Check
 5. Build a graph joining locations that reuse a source or have other predefined leakage relationships. Use connected components as a minimum split unit. Recheck after every grouping change.
 6. Freeze the production grouping configuration at P6. Evaluate radius/method sensitivity as explicit variants, not invisible changes to the benchmark.
 
-Minimum image/review counts, buffer distance and maximum extent must be chosen and reported in the P2 protocol. The planning batch of 10–20 sites is a yield diagnostic only. Report distributions of independent coordinates, establishments, reviews, area/diameter and target observations, not a single average. Do not enlarge every sparse location until it passes if this combines unrelated settings.
+Minimum image/review counts, buffer distance and maximum extent must be chosen and reported in the P2 protocol. The [December 21 scoped batch](PILOT_SCOPE_AND_CITY_SELECTION.md) of 20 candidates is a yield diagnostic only; its 250/500 m versions and review caps are not claims of adequate training size. Report distributions of independent coordinates, establishments, reviews, area/diameter and target observations, not a single average. Do not enlarge every sparse location until it passes if this combines unrelated settings.
 
 ## 4. Codebook v1 specification to implement
 

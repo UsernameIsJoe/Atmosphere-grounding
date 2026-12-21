@@ -2,6 +2,10 @@
 
 As of December 19, 2026 (America/New_York). [Overview](../README.md) · [Milestone](milestones/2026-11-30.md) · [Key experiments](experiments/README.md) · [Working checklist](CHECKLIST.md).
 
+## December 21 pilot scope and city screening
+
+The [scoped pilot](<../12-19 execution plan/PILOT_SCOPE_AND_CITY_SELECTION.md>) is agreed: 20 candidate locations, one city/two districts, up to 600 raw reviews, 250/500 m comparisons and all six outputs retained. Reanalysis of the saved 56-city PP census prioritizes Philadelphia (97.8% of anchors with at least four other coordinates within 500 m), with Portland as backup. This is a spacing-based recommendation; local PP–review matching, eligible-review yield, source permissions and final district windows remain open. No new data/model run was performed.
+
 ## Execution roadmap established
 
 The [December 19 project plan](<../12-19 execution plan/README.md>) defines P0–P12, checkpoint gates and milestones from source feasibility through image-only transfer and category extension. [Execution register](<../12-19 execution plan/EXECUTION_REGISTER.md>) is the task/gate ledger. Plan documentation is published; collection, the matched cohort, codebook implementation and model training remain unexecuted. No new human annotation/validation campaign is included. Existing PP judgments remain the human reference.

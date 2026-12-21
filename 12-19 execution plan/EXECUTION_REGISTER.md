@@ -4,6 +4,12 @@ Established December 19, 2026. [Roadmap](README.md) · [Data/codebook](DATA_AND_
 
 This is a living task/decision register. A stage is complete only when its linked receipt records the evidence, scope and remaining limitations. Publication of this plan does not mark any experimental stage complete.
 
+## December 21 scope and city-screening update
+
+[Agreed pilot scope and city report](PILOT_SCOPE_AND_CITY_SELECTION.md) records the 20-candidate/600-review feasibility batch. Reanalysis of all 56 city entries in the saved PP spacing census is complete; Philadelphia leads the declared coverage metric and is the recommended first crosswalk city, with Portland as backup. Archived place IDs were checked against all 214 existing reviews (43 Cambridge anchors). Public-place discovery and renovation warnings were documented. No new corpus, matched local cohort, passed source/location gate or model run is claimed.
+
+Next packet: WP02 local Philadelphia coordinate/target crosswalk and permitted review-yield assessment. Review acquisition remains conditional on the source-use record. City-level density does not select final district windows.
+
 ## Initial stage status
 
 | Stage | State at establishment | Required next receipt |
@@ -111,7 +117,7 @@ Store future run artifacts under a clearly dated evidence directory, and registe
 | ID | Question | Resolve at | Current position |
 |---|---|---|---|
 | D01 | Which review/image sources permit the intended use? | P1 | Unresolved; no presumed permission |
-| D02 | What geography, extent and coverage define a location? | P2 | Fixed candidate versus bounded adaptive comparison |
+| D02 | What geography, extent and coverage define a location? | P2 | 20-candidate feasibility scope agreed December 21; final boundaries remain open. Philadelphia prioritized from existing spacing evidence, not a completed matched-yield assessment. |
 | D03 | What rating fit and evaluation scale avoid leakage? | P3 | Conservative partitioned-vote proposal; verify connectivity |
 | D04 | What linked-statement schema and model are adequate? | P4 | Existing candidates; no broad capacity rerun or calibrated-confidence claim |
 | D05 | Which descriptors are operationally defensible? | P5 | Small measured subset of agreed inventory |

@@ -4,6 +4,10 @@ Last updated: December 19, 2026 (America/New_York). [Overview](../README.md) · 
 
 This is the working checklist for planning, recording decisions and tracking progress. A checked item means the specific activity named was completed—not that the whole component is validated. Earlier text tests used calm/inviting/safe; they do not establish performance on all six provisional Place Pulse dimensions.
 
+## December 21 pilot scope
+
+[Scope and city report](<../12-19 execution plan/PILOT_SCOPE_AND_CITY_SELECTION.md>) now specifies the bounded batch and records completed 56-city spacing screening. Prioritize Philadelphia for the local crosswalk, Portland as backup. D1/L1 remain open: no matched cohort, final districts or permitted eligible-review yield is established.
+
 ## Follow the staged execution plan
 
 The [roadmap](<../12-19 execution plan/README.md>) and [execution register](<../12-19 execution plan/EXECUTION_REGISTER.md>) now govern stage order and checkpoint evidence. Existing task IDs below remain topic cross-references. No new human annotation/validation campaign is scheduled; independent existing PP references, mechanical checks and explicitly limited automatic diagnostics replace new annotation tasks. Historical human-labeling proposals below are superseded for the active plan. Future extension preparation preserves the current model rather than adding extra objectives now.

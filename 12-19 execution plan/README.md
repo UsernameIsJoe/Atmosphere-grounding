@@ -8,6 +8,8 @@ Established December 19, 2026 (America/New_York). Planning baseline: repository 
 
 **Primary working entry point:** follow this plan and its execution register before the repository README or older topic discussions. It governs stage order, dependencies, checkpoints and milestone evidence; topic documents supply the linked definitions. Resolve inconsistencies explicitly rather than silently following older instructions.
 
+**December 21 scoped pilot:** follow [initial scope and city selection](PILOT_SCOPE_AND_CITY_SELECTION.md): 20 candidates in one city/two districts, a 600-raw-review cap, 250/500 m neighborhood comparisons, six PP outputs retained. Philadelphia is the evidence-based first city to investigate, Portland the backup; final local PP–review yield and source feasibility remain unverified.
+
 ## Use this documentation
 
 | Document | Use |
@@ -78,7 +80,7 @@ P4/P5 development on the existing permitted pilot material can begin alongside P
 
 **Tasks:** define candidate association distance separately from final location extent; produce a source-membership table; compare fixed neighborhoods with one geographically constrained adaptive method. Use descriptive features only, never emotion targets, to refine boundaries. Record barriers, interiors versus streets, distinct coordinates, review-bearing establishments, repeated observations and spatial extents.
 
-Start with a **proposed feasibility batch of 10–20 candidate locations across at least two promising districts**, if available. These are engineering cases, not a statistically adequate training set. Include sparse, heterogeneous and ambiguous cases rather than selecting only easy examples. A later attempt at city transfer needs independent cities, not merely two districts.
+The December 21 agreed [scope](PILOT_SCOPE_AND_CITY_SELECTION.md) starts with **20 candidate locations in one city across two separated districts**, with an initial 600-raw-review inspection cap. These are engineering cases, not a statistically adequate training set. Include sparse, heterogeneous and ambiguous cases rather than selecting only easy examples. A later attempt at city transfer needs independent cities, not merely two districts.
 
 **Deliverables:** candidate-boundary configurations, membership/overlap graph, coverage distributions and a rejection report; provisional geographic train/development/test envelopes. Reserve evaluation regions before descriptor/prompt/model tuning. Freeze final membership and leakage components at P6, rebuilding partitions if newly discovered overlap requires it.
 

@@ -4,6 +4,8 @@ Discussion date: November 30, 2026. [Milestone](../milestones/2026-11-30.md) · 
 
 **Status: discussion and candidate methods, not an adopted algorithm or radius.** This note preserves the researcher's adaptive-grouping proposal, its motivation, and relevant literature for later method development and paper writing. No grouping model has been implemented or validated by this note.
 
+**December 21 scope clarification:** [the pilot scope](<../../12-19 execution plan/PILOT_SCOPE_AND_CITY_SELECTION.md>) adopts 20 candidate groups, a 500 m association-search bound and comparison of 250/500 m neighborhood versions. Neither is a fixed final location radius. Begin with transparent fixed-neighborhood candidates; defer sophisticated adaptive grouping until a baseline exists. Descriptive disagreement can be complementary experience and must not automatically reject a review. Philadelphia is prioritized by measured PP spacing; the local crosswalk and district selection remain open.
+
 ## 1. What a training location represents
 
 The training unit is a local area containing collections of Place Pulse images and eligible location-associated reviews. It need not be a one-to-one match between a Place Pulse record and a Google place. Several review-bearing places and several image coordinates may contribute to the same representative text and visual profiles.

@@ -33,3 +33,11 @@ python tools/placepulse/validate_rating_pilot.py /tmp/placepulse_metadata /tmp/p
 ```
 
 The saved run has 86 complete vectors and 14 partially observed vectors across 56 cities. It is preparation for later location aggregation, not a trained model or a split evaluation benchmark. See the report for the all-category stored-score discrepancies and limitations.
+
+## Re-rank saved city spacing for pilot selection
+
+```bash
+python tools/placepulse/screen_pilot_cities.py evidence/placepulse/density_results.json evidence/placepulse/city_screening_2026-12-21.csv
+```
+
+This standard-library tool ranks existing city summaries by the percentage of anchors with at least four other coordinates within 500 m. It does not collect images/reviews or measure POI match yield. See the [scoped pilot report](<../../12-19 execution plan/PILOT_SCOPE_AND_CITY_SELECTION.md>).
