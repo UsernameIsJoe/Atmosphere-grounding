@@ -2,7 +2,7 @@
 
 ## Current discussion stage
 
-**Work order: review-processing definition and justification → codebook → test design and execution.** This is the user's latest instruction; it takes precedence over earlier next-run wording. The [current review-processing definition](../docs/topics/REVIEW_PROCESSING.md) states the goal, proposed method, evidence basis and later validation requirements. It is a discussion draft, not an adopted specification.
+**Work order: review-processing definition and justification → codebook → test design and execution.** This is the user's latest instruction; it takes precedence over earlier next-run wording. The [current review-processing definition](../docs/topics/REVIEW_PROCESSING.md) states the goal, proposed method, evidence basis and later validation requirements. It is a discussion draft, not an adopted specification. It now includes a twelve-record desk review and two complete review-to-input walkthroughs, with proposed boundary decisions before codebook work.
 
 Reviews remain original-text plus linked-statement inputs, not compulsory emotion-score vectors. The assistant-created v0.1 codebook/schema and sixty prepared requests remain provisional. No codebook revision, test run or Runpod inference starts during the definition stage. [Recorded sequencing decision](DECISIONS.md#d-2026-12-21-03--processing-definition-before-codebook-and-tests).
 

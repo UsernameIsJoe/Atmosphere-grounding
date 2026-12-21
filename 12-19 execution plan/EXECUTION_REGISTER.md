@@ -4,6 +4,8 @@
 
 Follow [D-2026-12-21-03](DECISIONS.md#d-2026-12-21-03--processing-definition-before-codebook-and-tests): **definition/justification first, then codebook, then test design and execution**. The [review-processing topic](../docs/topics/REVIEW_PROCESSING.md) now contains the proposed goal, sequence, validation basis and open methodological choices. Discuss that definition next; do not infer adoption from publication.
 
+**Definition work completed in this packet:** a purposive desk review of twelve authentic records and [two complete walkthroughs](../docs/topics/REVIEW_PROCESSING.md#10-two-complete-review-walkthroughs). The [operational recommendations](../docs/topics/REVIEW_PROCESSING.md#9-operational-boundary-recommendations-from-twelve-authentic-reviews) address standalone appraisals, use/history, event-versus-setting attribution, unresolved references, conditions and comparisons. They also distinguish source POI, discussed referent and constructed-location membership. These are proposed methodological choices, not new expected labels, population accuracy or production eligibility decisions.
+
 The draft corrects three premature assumptions: deriving original text only from linked extraction, blanket loss of passages with unresolved subsidiary referents, and treating entity-only tags as the full descriptive bridge. These are proposed methodological corrections, not implemented changes. The v0.1 artifacts and sixty requests remain provisional; no prompt/schema/code edits or scientific tests were executed in this definition packet. Earlier next-extraction notes are superseded.
 
 ## December 21 owner authorization and resumed WP03

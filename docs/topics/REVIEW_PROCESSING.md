@@ -94,6 +94,8 @@ After the processing definition and codebook are settled, a pinned text encoder 
 
 Raw text/JSON is not directly an MLP numerical input. No third compulsory emotion embedding, six-score review vector, confidence weight or emotion-intensity target is required. The exact serialization, encoder, dimensions and pooling remain later decisions. Review-balanced pooling is already the proposed starting point; this definition does not redesign location aggregation.
 
+For concrete scope boundaries and two complete review walkthroughs, see [the operational recommendations](#9-operational-boundary-recommendations-from-twelve-authentic-reviews) below.
+
 ## 4. Authentic cases that constrain the method
 
 The [bounded source/setting inspection](../../evidence/placepulse/review_source_feasibility_2026-12-21/README.md) supplies these diagnostic examples. They are source-based illustrations, not a new semantic benchmark.
@@ -168,3 +170,81 @@ These are proposed positions for discussion. They are not silently adopted becau
 The existing [v0.1 implementation receipt](../../evidence/placepulse/linked_review_contract_2026-12-21/README.md) records twenty mechanical checks and sixty prepared requests. Those engineering facts remain true, but neither constitutes acceptance of the processing definition or independent scientific validation.
 
 The draft's extraction-dependent original-text selection, blanket unresolved-referent hold and coarse entity-only routing need review against this definition before codebook revision. No code, schema, prompt or diagnostic test is changed by this document. Current next step is discussion of this processing definition.
+
+## 9. Operational boundary recommendations from twelve authentic reviews
+
+Definition work continued December 21, 2026. These are **assistant-authored interpretations for method discussion**, not extracted model results, human annotations, expected test labels or training targets. The twelve cases were chosen purposively from the sixty already inspected records to expose scope and representation choices; no population retention rate or semantic accuracy follows.
+
+Source record prefixes below resolve uniquely in the [published inspection inventory](../../evidence/placepulse/review_source_feasibility_2026-12-21/review_inspection_inventory.csv). Original text stays in the local source copy; descriptions below are paraphrases.
+
+### Recommended meaning of useful review content
+
+A review can be useful when it reports a description, use, appraisal or experience **about a resolvable setting relevant to the constructed location**. It does not have to name a physical object, explain a feeling, contain an emotion word, or describe something visible in a sampled image.
+
+A targeted place appraisal can be retained without inventing its explanation. An unresolvable remark or an event/service account with no place-related observation is different. This recommendation broadens the literal generic-praise restriction in gate v0.4 for standalone place appraisals; it does not overturn prior adjudications about employee praise, private-event logistics or unrelated recommendations. Target and context, rather than positivity or text length, determine the distinction. The gate policy needs this definition settled before it is rewritten.
+
+| Authentic record | Material reported, paraphrased | Proposed treatment and boundary |
+|---|---|---|
+| Clark `01e2b485b130` | Peaceful atmosphere, good feeling about the place | Retain a standalone atmosphere/appraisal statement. No physical cause or personally felt calmness is established. |
+| Clark `19774a2296ea` | Broadly favorable appraisal of the park and surroundings | Retain original targeted appraisal; keep targets distinct where supported. Do not translate broad praise into beautiful/safe/inviting scores or fabricate an environmental explanation. |
+| Clark `0484eadbf6d6` | Recommended for visiting with children | Retain activity/use suitability. Do not invent equipment, accessibility, safety or proof that a visit occurred. |
+| Clark `00b548ef93fc` | Childhood connection and returning with children | Retain explicitly reported relationship/use history. It can add experiential context without an image counterpart; infer no present residency, demographics or cultural category. |
+| Clark `06d4da8d45c8` | Dogs and an early-evening condition | Retain the activity/context and time. An animal-related experience remains useful even when the core visual catalogue lacks an animal descriptor. |
+| Clark `0aaf12445b5d` | Occasional performances at the park | Retain reported use and frequency. Do not reject a place-use observation simply because it involves an event. |
+| Clark `11f0ae38da36` | Enjoyment of an event and its participants | Proposed hold from location features if no setting-related claim can be resolved. Event enjoyment alone does not establish the venue's atmosphere. |
+| Clark `07af98ac492a` | Heat, relaxation wording and an unclear reference to creatures | Keep source for review; hold uncertain attribution. Do not turn an unresolved reference or the word relaxation into a calm-place observation. |
+| Clark `147b61d13fab` | Relaxation suitability contrasted with uncertain recycling-bin availability | Retain both parts and the concession/uncertainty. Do not convert possible absence into a confirmed zero or manufacture a causal link. |
+| Woodland `74af464955cb` | Child suitability contrasted with neighborhood gathering use | Retain the reviewer's use appraisal and contrast. Do not automatically infer danger or identify the people involved. |
+| Woodland `b84fb24533c9` | Play/noise, court use, community activity and cooling inside a building | Retain the meaningful full context; separate targets and supported relations. Indoor comfort is not a measured outdoor attribute; court location is not proved by the word court. |
+| Woodland `c7c82359f1b6` | Nighttime use compared with crowding at named Clark Park | Preserve both referents, time and comparison. Another listing is not automatically outside the constructed location; determine geographic membership later without transferring its claim to the source park. |
+
+These recommendations allow useful standalone appraisals, non-emotional observations, first-person experience and unpictured context. They do not make every remark useful or give every retained record equal semantic credibility. No new confidence/importance weight is proposed.
+
+### Source anchor, discussed setting and constructed location are separate
+
+The source listing identifies where a review was collected. A discussed referent identifies what a particular statement is about. Constructed-location membership determines which resolved observations belong to our model's unit.
+
+A named alternative park can be a different referent while still belonging to the same future constructed location. Conversely, a nearby interior or out-of-area recommendation can concern a different setting. Preserve identity and context first. Do not use the source/other-place distinction as a final geographical inclusion rule, and do not treat a named comparison as an additional independent review.
+
+For future descriptor routing, attach a proposition to the descriptive dimension of the **correct resolved referent with eligible location membership**, not automatically to the source POI. The provisional implementation's source-anchor-only routing cannot settle this later location-level decision.
+
+## 10. Two complete review walkthroughs
+
+The following walkthroughs define what each route must retain; they are not JSON examples, codebook fields or executed embeddings.
+
+### Relaxation and uncertain recycling facilities
+
+Authentic Clark record `147b61d13fab` is a short review contrasting suitability for relaxation with uncertainty about how many recycling bins are available.
+
+| Processing role | Required result |
+|---|---|
+| Relevant original language | Keep the complete unchanged review, including its contrast and uncertainty. Do not retain only the positive appraisal or only an amenity keyword. |
+| Linked information | Preserve relaxation suitability and the uncertain facility description as separate propositions in the same context. The text does not establish a personal emotional state or that recycling provision causes relaxation. |
+| Evidence/attribute bridge | Facility availability is discussed, with uncertain quantity/possible absence. This is qualitative evidence about amenities, not a verified image count. The relaxation appraisal remains useful even without its own visual descriptor. |
+| Failure behavior | If the linked extraction cannot resolve the uncertainty faithfully, mark that structured content unavailable. Keep independently retained original text. Do not substitute neutral emotion, zero bins or a generated explanation. |
+| Future numerical input | Original-text embedding; optional valid linked-statement embedding; descriptor membership plus retained condition/uncertainty where usable. Encoder and numerical sizes are not selected here. |
+
+### Community use, noise and indoor heat relief
+
+Authentic Woodland record `b84fb24533c9` combines several experiences in a short review.
+
+| Processing role | Required result |
+|---|---|
+| Relevant original language | Retain the full meaningful account so play, noise, court use, community activity and the building reference remain interpretable together. |
+| Linked information | Separate the reported play/noise association, use of facilities and indoor cooling/heat-relief account. Preserve the reviewer's stated explanation where present; do not connect every appraisal to every facility. |
+| Evidence/attribute bridge | People/activity and facility propositions can retain descriptive membership. The indoor cooling account remains contextual text; it is not evidence of cooling visible in a street image. |
+| Referent/visibility handling | Keep the building reference explicit. Do not assume every court/activity is outdoors. Whether this interior belongs to the constructed location's intended context remains a membership decision, not an emotion agreement check. |
+| Future numerical input | The two text routes preserve the broader experience and its supported structure. Visually unmapped information is not discarded merely to fit the attribute catalogue. |
+
+## 11. Definition review outcome and handoff
+
+The desk review identifies four methodological recommendations to resolve before codebook work:
+
+1. Retain targeted place appraisals without demanding a physical explanation. This changes how the historical generic-praise gate would be applied and must remain explicit.
+2. Preserve the original-text route independently of relationship extraction. Retain standalone descriptive, experiential and emotional content without completing an unsupported chain.
+3. Keep source identity, statement referent and constructed-location membership separate. Descriptor routing ultimately follows the appropriate eligible referent, not source identity alone.
+4. Preserve stated conditions, contrasts and uncertainty at the proposition level. A descriptive bridge is membership plus meaning, not an object-presence list.
+
+The definition is checked here for compatibility with real review content, the agreed location unit, the attribute catalogue and prior attribution failures. This is **methodological desk review, not empirical semantic validation**. No model, parser evaluation, new expected-label dataset, embedding or training run was performed. Records were not admitted/excluded from a production corpus.
+
+When these boundaries are settled, the next codebook should translate them into operational decisions, examples and abstention rules. Only after that comes test design and execution. The old schema/prompt and prepared requests remain provisional; this work does not silently adopt or run them.
