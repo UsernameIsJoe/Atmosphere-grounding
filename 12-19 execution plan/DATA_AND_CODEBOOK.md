@@ -6,6 +6,8 @@ This specifies what to build and verify in P0–P6. Table names and fields below
 
 **December 21 execution instruction:** [owner authorization](DECISIONS.md) permits the bounded pilot to proceed on the stated small-scale nonprofit school-research basis. Record this separately from third-party permission and do not repeatedly ask the owner for an agreement/API key. [Contract engineering receipt](../evidence/placepulse/linked_review_contract_2026-12-21/README.md) documents resumed WP03; it does not mark the complete corpus or benchmark ready.
 
+**Current sequencing:** [define and justify review processing first](../docs/topics/REVIEW_PROCESSING.md), then revise the codebook, then define/execute tests, following [the latest owner instruction](DECISIONS.md#d-2026-12-21-03--processing-definition-before-codebook-and-tests). The method draft is not adopted. Existing field tables and implemented v0.1 remain provisional; notably, original text must not be silently reduced to successfully extracted claims.
+
 ## 1. Source and artifact register
 
 For each source record: source name/version and URL, access date, acquisition mechanism, applicable reuse basis, intended train/test/storage/redistribution uses, unresolved restrictions, local availability, content hash and retention policy. Record review/image permissions separately. Existing pilot access is not evidence of permission for future ML use. The [official Maps Platform terms](https://cloud.google.com/maps-platform/terms) and the [repo release audit](../evidence/placepulse/README.md) are starting points; determine which agreement actually applies before acquisition. No new acquisition is authorized by a planning artifact alone.

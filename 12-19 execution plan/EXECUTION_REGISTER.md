@@ -1,8 +1,10 @@
 # Execution register and milestone templates
 
-## Current task — review-processing discussion before inference
+## Current task — define the review process before codebook and tests
 
-Follow [D-2026-12-21-02](DECISIONS.md#d-2026-12-21-02--discussion-precedes-inference-review-inputs-are-already-specified). Review inputs are already original text plus linked statements, not compulsory emotion vectors. Reconcile remaining review categories/schema/gate choices in discussion before live extraction. The assistant-created v0.1 codebook and sixty requests are provisional; the earlier “run extraction next” instruction is superseded. One prematurely created GPU pod was terminated; no model/extraction command ran and the subsequent pod list was empty. Do not infer a change to PP output dimensions from the review-processing discussion.
+Follow [D-2026-12-21-03](DECISIONS.md#d-2026-12-21-03--processing-definition-before-codebook-and-tests): **definition/justification first, then codebook, then test design and execution**. The [review-processing topic](../docs/topics/REVIEW_PROCESSING.md) now contains the proposed goal, sequence, validation basis and open methodological choices. Discuss that definition next; do not infer adoption from publication.
+
+The draft corrects three premature assumptions: deriving original text only from linked extraction, blanket loss of passages with unresolved subsidiary referents, and treating entity-only tags as the full descriptive bridge. These are proposed methodological corrections, not implemented changes. The v0.1 artifacts and sixty requests remain provisional; no prompt/schema/code edits or scientific tests were executed in this definition packet. Earlier next-extraction notes are superseded.
 
 ## December 21 owner authorization and resumed WP03
 

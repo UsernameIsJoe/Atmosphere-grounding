@@ -1,8 +1,10 @@
 # Current status
 
-## Current stage — discussion, not Runpod execution
+## Current stage — review-processing definition
 
-[Latest clarification](<../12-19 execution plan/DECISIONS.md#d-2026-12-21-02--discussion-precedes-inference-review-inputs-are-already-specified>): review inputs were already defined as original-text and linked-statement representations. The current task is to reconcile remaining review-processing choices, not to extract emotion vectors or launch inference. Codebook v0.1 is an assistant-created provisional draft. The premature pod was terminated before any model call; no pods remained in the confirmation read. Earlier “run extraction next” notes are superseded.
+The latest [work-order decision](<../12-19 execution plan/DECISIONS.md#d-2026-12-21-03--processing-definition-before-codebook-and-tests>) is **processing definition/justification → codebook → tests**. The [review-processing page](topics/REVIEW_PROCESSING.md) now proposes the goal, method, evidence basis and later validation requirements. This is a discussion draft; its recommendations are not adopted or empirically validated.
+
+Original relevant text should remain available when linked extraction fails; scope selection and relationship extraction need separate roles. The descriptive bridge must preserve the stated property/condition as well as membership. These are proposed corrections to the provisional v0.1 implementation. No codebook/schema/prompt change, model call, embedding or research test was executed in this packet. Discuss the method next; older next-run instructions are superseded.
 
 ## December 21 resumed review-processing work
 

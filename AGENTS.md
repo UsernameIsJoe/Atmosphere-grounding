@@ -1,5 +1,8 @@
 # Working on Atmosphere Grounding
 
+**Current work order (latest December 21 instruction):** define and justify the review-processing method first; codebook second; test design/execution third. Read `docs/topics/REVIEW_PROCESSING.md` and D-2026-12-21-03 in the primary plan's `DECISIONS.md`. The definition is a discussion draft, not adopted by publication. Existing v0.1 artifacts are provisional; do not revise code/schema/prompts or run inference/tests during this stage. Review inputs remain original text plus linked statements; emotional language is retained without compulsory emotion-score extraction.
+
+
 The highest-level working entry point is `12-19 execution plan/README.md`; the root README is background/navigation. Read `12-19 execution plan/README.md` and `12-19 execution plan/EXECUTION_REGISTER.md` before planning or executing new work. The staged plan owns dependencies and gate receipts; current topics own definitions. Do not mark planned milestones or experiments complete. No new human annotation/validation campaign is in scope. Reuse existing Place Pulse judgments and report automatic semantic-validation limits. Keep the current images-plus-reviews model; image-only transfer and category expansion are later plug-in branches. Save modules, pre-output representations, clean base checkpoints, provenance and configurable dimension masks for them.
 
 Before proposing research changes, read `README.md`, `docs/README.md`, `docs/topics/README.md`, `docs/STATUS.md`,

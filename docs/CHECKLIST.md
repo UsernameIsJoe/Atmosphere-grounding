@@ -1,5 +1,9 @@
 # Project checklist
 
+## Current priority — definition before implementation
+
+Follow [the latest sequence](<../12-19 execution plan/DECISIONS.md#d-2026-12-21-03--processing-definition-before-codebook-and-tests>): review the [processing goal/method/validation basis](topics/REVIEW_PROCESSING.md) first, then codebook, then test design/execution. Definition is in discussion; existing v0.1 fields, prompts and prepared requests are provisional. No Runpod or scientific tests during this stage.
+
 ## December 21 owner instruction and review contract
 
 Follow [the recorded owner authorization](<../12-19 execution plan/DECISIONS.md>) and [WP03 receipt](../evidence/placepulse/linked_review_contract_2026-12-21/README.md). Codebook/schema/validator/serializer v0.1 and sixty requests exist; twenty mechanical checks pass. The extraction batch, text embeddings, final membership and benchmark remain unexecuted/unfrozen. Prior blanket-hold wording is superseded for bounded pilot continuation; do not reopen owner permission.

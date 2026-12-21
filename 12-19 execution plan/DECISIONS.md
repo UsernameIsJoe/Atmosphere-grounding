@@ -25,3 +25,11 @@ Current mode is **design discussion and reconciliation**, not live extraction. T
 Keep review-content categories/representations separate from predictor output dimensions. Do not assume the user's category discussion is an adopted change to the six PP target dimensions; no replacement category list has been established in this thread. Reconcile the remaining review-processing questions before category-specific changes or another live run.
 
 Operational receipt: one community-GPU creation failed for lack of capacity; a secure RTX 4090 pod was created prematurely at an advertised $0.89/hour, then terminated after the user interrupted. No model pull, extraction call or embedding/training command was issued. Runpod's subsequent list returned no pods. Do not describe this as an extraction experiment or a completed inference run.
+
+## D-2026-12-21-03 — processing definition before codebook and tests
+
+**State: adopted work order, December 21, 2026.** The user asks to establish how reviews should be processed, what the goal is and how the method is justified/validated **first**, followed by the codebook, followed by tests. This governs execution; it does not adopt the assistant's proposed scientific choices.
+
+[Review processing](../docs/topics/REVIEW_PROCESSING.md) owns the current method-definition draft. Its evidence basis reuses project T01–T15 and primary research; proposed validation requirements are not executed experiments. Discuss the scope, original/linked relationship, attribution and descriptive bridge before translating them into fields, prompts or runtime settings.
+
+The existing v0.1 implementation is provisional. In particular, its original-text selection currently depends on successful statement extraction, unresolved referents can cause blanket passage holds, and its entity tags are coarser than the full attribute/evidence bridge. Proposed remedies are documented for discussion, not silently implemented. No new codebook, schema, prompt, diagnostic test or model run belongs to this definition-stage packet. No Runpod work resumes merely because general project permission exists.

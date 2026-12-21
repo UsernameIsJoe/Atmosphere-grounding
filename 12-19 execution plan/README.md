@@ -2,7 +2,9 @@
 
 ## Current discussion stage
 
-[Latest owner clarification](DECISIONS.md#d-2026-12-21-02--discussion-precedes-inference-review-inputs-are-already-specified) takes precedence over earlier next-run wording. Reviews already use original-text plus linked-statement inputs, not compulsory emotion-score vectors. Discuss remaining schema/category/gate choices before live inference; the assistant-created v0.1 draft is not scientifically adopted by its implementation or mechanical tests. Do not conflate review-content categories with PP predictor outputs.
+**Work order: review-processing definition and justification → codebook → test design and execution.** This is the user's latest instruction; it takes precedence over earlier next-run wording. The [current review-processing definition](../docs/topics/REVIEW_PROCESSING.md) states the goal, proposed method, evidence basis and later validation requirements. It is a discussion draft, not an adopted specification.
+
+Reviews remain original-text plus linked-statement inputs, not compulsory emotion-score vectors. The assistant-created v0.1 codebook/schema and sixty prepared requests remain provisional. No codebook revision, test run or Runpod inference starts during the definition stage. [Recorded sequencing decision](DECISIONS.md#d-2026-12-21-03--processing-definition-before-codebook-and-tests).
 
 Established December 19, 2026 (America/New_York). Planning baseline: repository commit `ec95eac0236586e6360dd0a93043502490a628da`.
 

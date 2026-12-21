@@ -4,6 +4,8 @@ Established December 21, 2026 (America/New_York). [Processing direction](REVIEW_
 
 **Status:** first implemented extraction contract and candidate serializer, version `linked-reviews-0.1.0`. Sixty input requests are prepared; no extraction model or encoder has been invoked. Four assistant-authored structural illustrations exercise the contract; they are not human annotations, expected semantic verdicts or emotion targets. This does not replace the adopted full-review gate v0.4 or establish P4/MS4 completion.
 
+**Sequencing clarification, December 21:** the [processing definition](REVIEW_PROCESSING.md) must be discussed first, then this codebook revised, then tests designed/executed. The current implementation's extraction-dependent original-text selection, blanket unresolved-referent hold and coarse entity tags are identified as provisional design issues. This note changes status only; no codebook fields, schema, prompt or code are revised in the definition-stage packet.
+
 ## Purpose and preserved design
 
 Prepare useful review information for the two agreed text routes: **original relevant passages** and **linked statements**. A text encoder later produces embeddings; these tools produce text and explicit descriptor-membership metadata, not MLP vectors. The final multimodal model still uses representative location CLIP/attribute information together with review features; PP supplies the adopted emotion targets.
