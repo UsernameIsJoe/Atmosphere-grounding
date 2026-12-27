@@ -33,3 +33,11 @@ Operational receipt: one community-GPU creation failed for lack of capacity; a s
 [Review processing](../docs/topics/REVIEW_PROCESSING.md) owns the current method-definition draft. Its evidence basis reuses project T01–T15 and primary research; proposed validation requirements are not executed experiments. Discuss the scope, original/linked relationship, attribution and descriptive bridge before translating them into fields, prompts or runtime settings.
 
 The existing v0.1 implementation is provisional. In particular, its original-text selection currently depends on successful statement extraction, unresolved referents can cause blanket passage holds, and its entity tags are coarser than the full attribute/evidence bridge. Proposed remedies are documented for discussion, not silently implemented. No new codebook, schema, prompt, diagnostic test or model run belongs to this definition-stage packet. No Runpod work resumes merely because general project permission exists.
+
+## D-2026-12-27-01 — working codebook before test specification
+
+**State: stage progression under the user's latest “please proceed,” December 27, 2026.** After a concise explanation of original-text plus linked-statement processing, the user asked to continue. Progress to the codebook in the established sequence; do not interpret this as readiness to create Runpod resources or execute the old prepared batch.
+
+[Review codebook v0.2](../docs/topics/REVIEW_CODEBOOK_V0_2.md) is the current document-stage working draft. It translates the method recommendations into scope, referent, claim, relation, qualifier and descriptive-membership rules. This is not a claim that every boundary rule is empirically validated or separately adjudicated by the user.
+
+The earlier v0.1 remains a historical engineering prototype. No v0.2 machine schema, prompt, parser, encoder or test execution is implemented by this documentation packet. Sixty old requests remain unmigrated; twenty old mechanical checks do not establish v0.2 behavior. Next comes a versioned machine contract and explicit test specification; live model/Runpod execution remains a later readiness step. The existing source-use authorization is not being reopened.

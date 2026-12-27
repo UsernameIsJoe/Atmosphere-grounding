@@ -18,4 +18,4 @@ These documents own the current design. A completed component test does not vali
 
 ## Implemented review contract
 
-[Review codebook v0.1](REVIEW_CODEBOOK_V0_1.md) owns the first operational linked-statement fields, source-span rules and candidate serialization. It is an engineering implementation, not an extraction-accuracy result.
+[Review codebook v0.2](REVIEW_CODEBOOK_V0_2.md) is the current document-stage working draft: scope, referents, claims, links, qualifiers and descriptive membership. It requires a machine contract and tests next. [V0.1](REVIEW_CODEBOOK_V0_1.md) remains the earlier engineering prototype, not an implementation or validation of v0.2.

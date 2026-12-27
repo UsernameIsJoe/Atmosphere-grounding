@@ -4,7 +4,7 @@ Updated December 21, 2026 (America/New_York).
 
 [Primary execution plan](<../../12-19 execution plan/README.md>) · [Current decisions](<../../12-19 execution plan/DECISIONS.md>) · [Execution register](<../../12-19 execution plan/EXECUTION_REGISTER.md>) · [Model architecture](MODEL_ARCHITECTURE.md) · [Shared attributes/evidence](SHARED_DIMENSIONS.md)
 
-**Current stage: review the processing definition first, then develop the codebook, then design and execute tests.** This page is the proposed method for discussion, not an adopted extraction specification or a validated pipeline. The assistant-created [v0.1 codebook](REVIEW_CODEBOOK_V0_1.md), schema and prepared requests are provisional engineering artifacts; they do not settle the definition below. No Runpod, model, embedding or research test is started by this document.
+**Current stage, December 27: [codebook v0.2 drafting](REVIEW_CODEBOOK_V0_2.md), then a machine contract and test specification.** The user asked to proceed after the processing direction was summarized. This page remains the methodological rationale and recommendations, not an empirically validated pipeline. The assistant-created [v0.1 codebook](REVIEW_CODEBOOK_V0_1.md), schema and prepared requests are provisional engineering artifacts; they do not settle the definition below. No Runpod, model, embedding or research test is started by this document.
 
 ## 1. Goal
 
@@ -169,7 +169,7 @@ These are proposed positions for discussion. They are not silently adopted becau
 
 The existing [v0.1 implementation receipt](../../evidence/placepulse/linked_review_contract_2026-12-21/README.md) records twenty mechanical checks and sixty prepared requests. Those engineering facts remain true, but neither constitutes acceptance of the processing definition or independent scientific validation.
 
-The draft's extraction-dependent original-text selection, blanket unresolved-referent hold and coarse entity-only routing need review against this definition before codebook revision. No code, schema, prompt or diagnostic test is changed by this document. Current next step is discussion of this processing definition.
+The draft's extraction-dependent original-text selection, blanket unresolved-referent hold and coarse entity-only routing need review against this definition before codebook revision. No code, schema, prompt or diagnostic test is changed by this document. The method is now carried into the document-stage [codebook v0.2](REVIEW_CODEBOOK_V0_2.md); implementation and tests remain subsequent work.
 
 ## 9. Operational boundary recommendations from twelve authentic reviews
 

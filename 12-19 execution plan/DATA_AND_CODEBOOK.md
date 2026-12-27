@@ -6,7 +6,7 @@ This specifies what to build and verify in P0–P6. Table names and fields below
 
 **December 21 execution instruction:** [owner authorization](DECISIONS.md) permits the bounded pilot to proceed on the stated small-scale nonprofit school-research basis. Record this separately from third-party permission and do not repeatedly ask the owner for an agreement/API key. [Contract engineering receipt](../evidence/placepulse/linked_review_contract_2026-12-21/README.md) documents resumed WP03; it does not mark the complete corpus or benchmark ready.
 
-**Current sequencing:** [define and justify review processing first](../docs/topics/REVIEW_PROCESSING.md), then revise the codebook, then define/execute tests, following [the latest owner instruction](DECISIONS.md#d-2026-12-21-03--processing-definition-before-codebook-and-tests). The method draft is not adopted. Existing field tables and implemented v0.1 remain provisional; notably, original text must not be silently reduced to successfully extracted claims.
+**Current stage, December 27:** [review codebook v0.2](../docs/topics/REVIEW_CODEBOOK_V0_2.md) is the document-stage working draft following the user's request to proceed. The processing definition remains its rationale. Next prepare a versioned machine contract and test specification; this is not an implemented/tested v0.2 pipeline. V0.1 fields/code and sixty prepared requests are not automatically migrated. [Stage decision](DECISIONS.md#d-2026-12-27-01--working-codebook-before-test-specification).
 
 ## 1. Source and artifact register
 

@@ -1,10 +1,10 @@
 # 12/19 execution plan
 
-## Current discussion stage
+## Current stage — codebook drafting
 
-**Work order: review-processing definition and justification → codebook → test design and execution.** This is the user's latest instruction; it takes precedence over earlier next-run wording. The [current review-processing definition](../docs/topics/REVIEW_PROCESSING.md) states the goal, proposed method, evidence basis and later validation requirements. It is a discussion draft, not an adopted specification. It now includes a twelve-record desk review and two complete review-to-input walkthroughs, with proposed boundary decisions before codebook work.
+**December 27 work order:** processing definition → codebook → test specification/implementation → live execution when ready. The user asked to proceed after the processing direction was summarized. The [working codebook v0.2](../docs/topics/REVIEW_CODEBOOK_V0_2.md) now translates that direction into scope, referent, claim, relationship, uncertainty and descriptive-bridge rules.
 
-Reviews remain original-text plus linked-statement inputs, not compulsory emotion-score vectors. The assistant-created v0.1 codebook/schema and sixty prepared requests remain provisional. No codebook revision, test run or Runpod inference starts during the definition stage. [Recorded sequencing decision](DECISIONS.md#d-2026-12-21-03--processing-definition-before-codebook-and-tests).
+This is a document-stage draft, not an implemented or tested machine contract. The [processing definition](../docs/topics/REVIEW_PROCESSING.md) and its real-review walkthroughs remain the rationale. V0.1 code/schema/prompts and sixty prepared requests have not been migrated. No scientific tests or Runpod/model calls were started. [Latest stage decision](DECISIONS.md#d-2026-12-27-01--working-codebook-before-test-specification).
 
 Established December 19, 2026 (America/New_York). Planning baseline: repository commit `ec95eac0236586e6360dd0a93043502490a628da`.
 

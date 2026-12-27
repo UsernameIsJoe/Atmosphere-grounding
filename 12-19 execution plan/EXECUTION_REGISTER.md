@@ -1,12 +1,12 @@
 # Execution register and milestone templates
 
-## Current task — define the review process before codebook and tests
+## Current task — codebook v0.2, then test specification
 
-Follow [D-2026-12-21-03](DECISIONS.md#d-2026-12-21-03--processing-definition-before-codebook-and-tests): **definition/justification first, then codebook, then test design and execution**. The [review-processing topic](../docs/topics/REVIEW_PROCESSING.md) now contains the proposed goal, sequence, validation basis and open methodological choices. Discuss that definition next; do not infer adoption from publication.
+The user asked to proceed after the original-text/linked-statement processing direction was summarized. Follow [the December 27 stage decision](DECISIONS.md#d-2026-12-27-01--working-codebook-before-test-specification). The [working codebook v0.2](../docs/topics/REVIEW_CODEBOOK_V0_2.md) defines scope retention/holds, independent original text, referents, claims, local conditions, supported links/contrasts and descriptive evidence membership.
 
-**Definition work completed in this packet:** a purposive desk review of twelve authentic records and [two complete walkthroughs](../docs/topics/REVIEW_PROCESSING.md#10-two-complete-review-walkthroughs). The [operational recommendations](../docs/topics/REVIEW_PROCESSING.md#9-operational-boundary-recommendations-from-twelve-authentic-reviews) address standalone appraisals, use/history, event-versus-setting attribution, unresolved references, conditions and comparisons. They also distinguish source POI, discussed referent and constructed-location membership. These are proposed methodological choices, not new expected labels, population accuracy or production eligibility decisions.
+Document-stage rules are drafted; no new executable schema, prompt, parser, prepared batch or model output is claimed. V0.1 remains an earlier prototype; its twenty mechanical checks do not establish v0.2 behavior. The sixty existing requests have not been migrated.
 
-The draft corrects three premature assumptions: deriving original text only from linked extraction, blanket loss of passages with unresolved subsidiary referents, and treating entity-only tags as the full descriptive bridge. These are proposed methodological corrections, not implemented changes. The v0.1 artifacts and sixty requests remain provisional; no prompt/schema/code edits or scientific tests were executed in this definition packet. Earlier next-extraction notes are superseded.
+**Next bounded packet:** turn this codebook into a versioned machine contract and test specification. Retain authentic sources and existing disputed cases; keep assistant illustrations distinct from semantic gold. No live Runpod/inference execution during the codebook-drafting packet. Do not resume old v0.1 calls as if they implement v0.2.
 
 ## December 21 owner authorization and resumed WP03
 

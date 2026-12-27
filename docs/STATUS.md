@@ -1,12 +1,10 @@
 # Current status
 
-## Current stage — review-processing definition
+## Current stage — review codebook v0.2 draft
 
-The latest [work-order decision](<../12-19 execution plan/DECISIONS.md#d-2026-12-21-03--processing-definition-before-codebook-and-tests>) is **processing definition/justification → codebook → tests**. The [review-processing page](topics/REVIEW_PROCESSING.md) now proposes the goal, method, evidence basis and later validation requirements. This is a discussion draft; its recommendations are not adopted or empirically validated.
+December 27: following the user's request to proceed, [codebook v0.2](topics/REVIEW_CODEBOOK_V0_2.md) now translates the [processing definition](topics/REVIEW_PROCESSING.md) into operational rules. It keeps original scope-selected text independent of linked extraction, distinguishes source/discussed referent/location membership, preserves standalone appraisals and locally qualified links, and retains descriptive membership plus stated meaning.
 
-Original relevant text should remain available when linked extraction fails; scope selection and relationship extraction need separate roles. The descriptive bridge must preserve the stated property/condition as well as membership. These are proposed corrections to the provisional v0.1 implementation. No codebook/schema/prompt change, model call, embedding or research test was executed in this packet. Discuss the method next; older next-run instructions are superseded.
-
-**Concrete definition work:** [twelve authentic cases](topics/REVIEW_PROCESSING.md#9-operational-boundary-recommendations-from-twelve-authentic-reviews) now support four proposed boundary rules, with [two complete source-to-input walkthroughs](topics/REVIEW_PROCESSING.md#10-two-complete-review-walkthroughs). Broad place appraisals need not invent physical explanations; original text survives incomplete linking; descriptor routing follows an eligible resolved referent rather than source identity alone; conditions/uncertainty remain attached. No codebook, schema, prompt, model or research-test execution was changed.
+This is a document-stage draft. No new schema, prompt, parser, model run or research test was executed. V0.1 remains an earlier prototype, and sixty prepared requests have not been migrated. [Next work packet](<../12-19 execution plan/EXECUTION_REGISTER.md>) is a machine contract and test specification, not immediate Runpod execution.
 
 ## December 21 resumed review-processing work
 

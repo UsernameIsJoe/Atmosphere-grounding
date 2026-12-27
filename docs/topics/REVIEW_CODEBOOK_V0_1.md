@@ -1,5 +1,7 @@
 # Review codebook v0.1 — source-supported linked statements
 
+**Later working draft, December 27:** use [codebook v0.2](REVIEW_CODEBOOK_V0_2.md) for the current processing rules. This v0.1 page documents the earlier prototype; its schema/prompt/serializer and twenty mechanical checks do not implement or validate v0.2. No old artifacts are relabeled as new results.
+
 Established December 21, 2026 (America/New_York). [Processing direction](REVIEW_PROCESSING.md) · [Data contract](<../../12-19 execution plan/DATA_AND_CODEBOOK.md>) · [Owner decision](<../../12-19 execution plan/DECISIONS.md>) · [Executed engineering receipt](../../evidence/placepulse/linked_review_contract_2026-12-21/README.md)
 
 **Status:** first implemented extraction contract and candidate serializer, version `linked-reviews-0.1.0`. Sixty input requests are prepared; no extraction model or encoder has been invoked. Four assistant-authored structural illustrations exercise the contract; they are not human annotations, expected semantic verdicts or emotion targets. This does not replace the adopted full-review gate v0.4 or establish P4/MS4 completion.

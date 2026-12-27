@@ -1,8 +1,8 @@
 # Project checklist
 
-## Current priority — definition before implementation
+## Current priority — codebook draft, then contract and tests
 
-Follow [the latest sequence](<../12-19 execution plan/DECISIONS.md#d-2026-12-21-03--processing-definition-before-codebook-and-tests>): review the [processing goal/method/validation basis](topics/REVIEW_PROCESSING.md) first, then codebook, then test design/execution. Definition is in discussion; existing v0.1 fields, prompts and prepared requests are provisional. No Runpod or scientific tests during this stage.
+December 27: [codebook v0.2](topics/REVIEW_CODEBOOK_V0_2.md) is drafted from the [review-processing definition](topics/REVIEW_PROCESSING.md). Follow [the current stage decision](<../12-19 execution plan/DECISIONS.md#d-2026-12-27-01--working-codebook-before-test-specification>). Next prepare the versioned machine contract and test specification. No v0.2 schema/prompt/parser/model execution exists yet; the sixty v0.1 requests are unmigrated. Do not reuse the old batch as a v0.2 run.
 
 ## December 21 owner instruction and review contract
 
