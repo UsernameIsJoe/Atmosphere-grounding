@@ -1,0 +1,38 @@
+{
+  "calls": 4,
+  "results": [
+    {
+      "review_id": "00b548ef93fc5addb237eee289e3a2a4460dc8a2336f7e62b3f5cd508e8328f1",
+      "status": "valid",
+      "errors": [],
+      "decision": "retain",
+      "original_text_exact": true,
+      "raw_sha256": "db82d0a21d8869d9ffa17d3d7e5f925d515bb3534ed215bac44fd059e22ce352"
+    },
+    {
+      "review_id": "060d2dbdfc8217e2e17f999ba11c857aba0de2d58f2d9cd693b8243068b005e4",
+      "status": "valid",
+      "errors": [],
+      "decision": "exclude_unrelated",
+      "original_text_exact": true,
+      "raw_sha256": "eb4bf58dc8ba93bbcdf4e06b9a48715f5ecf2f22c0493604426b38bbd03784c1"
+    },
+    {
+      "review_id": "b84fb24533c9e12e15a21d865cd2bb8f30ad70abf74c7872b8ebf5cd19e06e9c",
+      "status": "valid",
+      "errors": [],
+      "decision": "retain",
+      "original_text_exact": true,
+      "raw_sha256": "9535ceaf48f35f2899ff2234c065c75d76e39c9ea40c2b8a46ecd7e3d50c4ab0"
+    },
+    {
+      "review_id": "c7c82359f1b69a90035cfde8a58349ae55398da3ec00eb3b6d9ae33475da7d33",
+      "status": "valid",
+      "errors": [],
+      "decision": "retain",
+      "original_text_exact": true,
+      "raw_sha256": "15e3c435d7212752a6359a3499a82925e9e2b31503ded4357e43c4a1c3cf5dad"
+    }
+  ],
+  "scope": "Post-hoc four-case scope-interface diagnostic; original16 and linked14 results unchanged; no new linked retest"
+}

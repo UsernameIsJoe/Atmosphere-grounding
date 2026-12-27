@@ -1,0 +1,17 @@
+{
+  "interface_revision": "scope-selector-amendment-1",
+  "reason": "Observed quote-occurrence errors, lost punctuation and overlapping scope in initial16. Eliminate model-authored source spans for this narrow scope interface.",
+  "selection": "Four known initial failures, post-hoc diagnostic retest; no independent generalization claim",
+  "review_ids": [
+    "00b548ef93fc5addb237eee289e3a2a4460dc8a2336f7e62b3f5cd508e8328f1",
+    "060d2dbdfc8217e2e17f999ba11c857aba0de2d58f2d9cd693b8243068b005e4",
+    "b84fb24533c9e12e15a21d865cd2bb8f30ad70abf74c7872b8ebf5cd19e06e9c",
+    "c7c82359f1b69a90035cfde8a58349ae55398da3ec00eb3b6d9ae33475da7d33"
+  ],
+  "candidates": "one unchanged whole-review source span per short review; long/mixed passage construction untested",
+  "model_calls": 4,
+  "total_max_calls_unchanged": 34,
+  "prompt_sha256": "5ab19f45bbb89082bffa613a91517cbe086ddeccbbc54f85c81869c1e43110fb",
+  "schema_sha256": "8c44ae84b44af5abbb058ff04c69a37ab9db0af97e30efbffe8a96b3ddc28c82",
+  "raw_initial_results_preserved": true
+}

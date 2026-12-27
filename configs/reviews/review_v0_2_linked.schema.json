@@ -1,0 +1,388 @@
+{
+  "type": "object",
+  "properties": {
+    "passage_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "passage_id": {
+            "type": "string",
+            "pattern": "^p[0-9]+$"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "extracted",
+              "no_supported_claim",
+              "unresolved"
+            ]
+          },
+          "referents": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^r[0-9]+$"
+                },
+                "relation_to_anchor": {
+                  "type": "string",
+                  "enum": [
+                    "source_setting",
+                    "other_named_setting",
+                    "other_implicit_setting",
+                    "unresolved"
+                  ]
+                },
+                "name_evidence": {
+                  "anyOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "quote": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "occurrence": {
+                          "anyOf": [
+                            {
+                              "type": "null"
+                            },
+                            {
+                              "type": "integer",
+                              "minimum": 0
+                            }
+                          ]
+                        }
+                      },
+                      "required": [
+                        "quote",
+                        "occurrence"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "setting_kind": {
+                  "type": "string",
+                  "enum": [
+                    "outdoor",
+                    "indoor",
+                    "mixed",
+                    "unspecified"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "relation_to_anchor",
+                "name_evidence",
+                "setting_kind"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 12
+          },
+          "claims": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^c[0-9]+$"
+                },
+                "referent_id": {
+                  "type": "string",
+                  "pattern": "^r[0-9]+$"
+                },
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "environmental_description",
+                    "activity_use",
+                    "sensory_experience",
+                    "atmosphere_appraisal",
+                    "personal_feeling"
+                  ]
+                },
+                "evidence": {
+                  "type": "object",
+                  "properties": {
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "occurrence": {
+                      "anyOf": [
+                        {
+                          "type": "null"
+                        },
+                        {
+                          "type": "integer",
+                          "minimum": 0
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "quote",
+                    "occurrence"
+                  ],
+                  "additionalProperties": false
+                },
+                "experiencer_evidence": {
+                  "anyOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "quote": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "occurrence": {
+                          "anyOf": [
+                            {
+                              "type": "null"
+                            },
+                            {
+                              "type": "integer",
+                              "minimum": 0
+                            }
+                          ]
+                        }
+                      },
+                      "required": [
+                        "quote",
+                        "occurrence"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "qualifiers": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "time",
+                          "frequency",
+                          "weather",
+                          "negation",
+                          "uncertainty",
+                          "hypothetical",
+                          "intensity",
+                          "comparison"
+                        ]
+                      },
+                      "evidence": {
+                        "type": "object",
+                        "properties": {
+                          "quote": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "occurrence": {
+                            "anyOf": [
+                              {
+                                "type": "null"
+                              },
+                              {
+                                "type": "integer",
+                                "minimum": 0
+                              }
+                            ]
+                          }
+                        },
+                        "required": [
+                          "quote",
+                          "occurrence"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": [
+                      "kind",
+                      "evidence"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "maxItems": 12
+                },
+                "descriptor_mentions": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "entity_group": {
+                        "type": "string",
+                        "enum": [
+                          "vegetation",
+                          "water",
+                          "buildings_frontage",
+                          "pedestrian_infrastructure",
+                          "furnishings_amenities",
+                          "people",
+                          "vehicles"
+                        ]
+                      },
+                      "aspect": {
+                        "type": "string",
+                        "enum": [
+                          "presence",
+                          "amount",
+                          "condition",
+                          "appearance",
+                          "arrangement",
+                          "grouping",
+                          "relationship",
+                          "overall_structure",
+                          "unspecified"
+                        ]
+                      },
+                      "condition_evidence": {
+                        "anyOf": [
+                          {
+                            "type": "object",
+                            "properties": {
+                              "quote": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "occurrence": {
+                                "anyOf": [
+                                  {
+                                    "type": "null"
+                                  },
+                                  {
+                                    "type": "integer",
+                                    "minimum": 0
+                                  }
+                                ]
+                              }
+                            },
+                            "required": [
+                              "quote",
+                              "occurrence"
+                            ],
+                            "additionalProperties": false
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      }
+                    },
+                    "required": [
+                      "entity_group",
+                      "aspect",
+                      "condition_evidence"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "maxItems": 12
+                }
+              },
+              "required": [
+                "id",
+                "referent_id",
+                "kind",
+                "evidence",
+                "experiencer_evidence",
+                "qualifiers",
+                "descriptor_mentions"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 32
+          },
+          "links": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "from_claim": {
+                  "type": "string",
+                  "pattern": "^c[0-9]+$"
+                },
+                "to_claim": {
+                  "type": "string",
+                  "pattern": "^c[0-9]+$"
+                },
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "reported_explanation",
+                    "descriptive_association",
+                    "qualifies",
+                    "contrast",
+                    "comparison",
+                    "unresolved"
+                  ]
+                },
+                "evidence": {
+                  "type": "object",
+                  "properties": {
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "occurrence": {
+                      "anyOf": [
+                        {
+                          "type": "null"
+                        },
+                        {
+                          "type": "integer",
+                          "minimum": 0
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "quote",
+                    "occurrence"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "from_claim",
+                "to_claim",
+                "type",
+                "evidence"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 32
+          }
+        },
+        "required": [
+          "passage_id",
+          "status",
+          "referents",
+          "claims",
+          "links"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 32
+    }
+  },
+  "required": [
+    "passage_results"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

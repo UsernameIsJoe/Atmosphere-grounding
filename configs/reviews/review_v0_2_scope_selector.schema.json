@@ -1,0 +1,54 @@
+{
+  "type": "object",
+  "properties": {
+    "passage_decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "decision": {
+            "type": "string",
+            "enum": [
+              "retain",
+              "exclude_unrelated",
+              "hold_unresolved"
+            ]
+          },
+          "basis": {
+            "type": "string",
+            "enum": [
+              "place_description",
+              "place_use",
+              "targeted_appraisal",
+              "reported_experience",
+              "unrelated_private_or_service",
+              "unresolved_target_or_meaning",
+              "mixed_context"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "passage_id": {
+            "const": "p0"
+          }
+        },
+        "required": [
+          "decision",
+          "basis",
+          "reason",
+          "passage_id"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 1
+    }
+  },
+  "required": [
+    "passage_decisions"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

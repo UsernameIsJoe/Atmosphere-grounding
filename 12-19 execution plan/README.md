@@ -1,10 +1,12 @@
 # 12/19 execution plan
 
-## Current stage — codebook drafting
+## Current stage — v0.2 tested, limited readiness
 
-**December 27 work order:** processing definition → codebook → test specification/implementation → live execution when ready. The user asked to proceed after the processing direction was summarized. The [working codebook v0.2](../docs/topics/REVIEW_CODEBOOK_V0_2.md) now translates that direction into scope, referent, claim, relationship, uncertainty and descriptive-bridge rules.
+December 27: the user requested proceeding until tested. [The actual test report](../evidence/placepulse/review_v0_2_test_2026-12-27/README.md) records **36 passed mechanical checks, 16 authentic reviews, 16 scope + 14 linked calls and a four-call scope-interface retest**. No full-sixty expansion or trained predictor is claimed.
 
-This is a document-stage draft, not an implemented or tested machine contract. The [processing definition](../docs/topics/REVIEW_PROCESSING.md) and its real-review walkthroughs remain the rationale. V0.1 code/schema/prompts and sixty prepared requests have not been migrated. No scientific tests or Runpod/model calls were started. [Latest stage decision](DECISIONS.md#d-2026-12-27-01--working-codebook-before-test-specification).
+The first frozen run fully passed only 5/16 scope and 8/14 linked contracts; only three reviews fully passed both. A source-ID scope correction passed 4/4 retrospective cases, but the corrected end-to-end pipeline was not retested. Semantic attribution and descriptor errors remain. **Tested does not mean ready for the full batch.**
+
+Read the [codebook](../docs/topics/REVIEW_CODEBOOK_V0_2.md), [test specification](../docs/experiments/REVIEW_V0_2_TEST_PLAN.md) and [latest decision](DECISIONS.md#d-2026-12-27-02--complete-bounded-v02-testing-and-preserve-negative-findings) before further work. The pod is terminated and the post-cleanup list was empty. Next: targeted linked-interface/mapping fixes and a bounded end-to-end retest; do not restart the already completed diagnostic blindly.
 
 Established December 19, 2026 (America/New_York). Planning baseline: repository commit `ec95eac0236586e6360dd0a93043502490a628da`.
 

@@ -4,7 +4,7 @@ Updated December 21, 2026 (America/New_York).
 
 [Primary execution plan](<../../12-19 execution plan/README.md>) · [Current decisions](<../../12-19 execution plan/DECISIONS.md>) · [Execution register](<../../12-19 execution plan/EXECUTION_REGISTER.md>) · [Model architecture](MODEL_ARCHITECTURE.md) · [Shared attributes/evidence](SHARED_DIMENSIONS.md)
 
-**Current stage, December 27: [codebook v0.2 drafting](REVIEW_CODEBOOK_V0_2.md), then a machine contract and test specification.** The user asked to proceed after the processing direction was summarized. This page remains the methodological rationale and recommendations, not an empirically validated pipeline. The assistant-created [v0.1 codebook](REVIEW_CODEBOOK_V0_1.md), schema and prepared requests are provisional engineering artifacts; they do not settle the definition below. No Runpod, model, embedding or research test is started by this document.
+**Current stage, December 27: [codebook v0.2 has actual diagnostic test results](../../evidence/placepulse/review_v0_2_test_2026-12-27/README.md).** Mechanical checks pass; the initial live outputs expose scope and semantic failures, with a separate four-case scope-ID retest. This is not full-batch or semantic validation. The user asked to proceed after the processing direction was summarized. This page remains the methodological rationale and recommendations, not an empirically validated pipeline. The assistant-created [v0.1 codebook](REVIEW_CODEBOOK_V0_1.md), schema and prepared requests are provisional engineering artifacts; they do not settle the definition below. No Runpod, model, embedding or research test is started by this document.
 
 ## 1. Goal
 

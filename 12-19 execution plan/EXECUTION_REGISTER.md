@@ -1,12 +1,12 @@
 # Execution register and milestone templates
 
-## Current task — codebook v0.2, then test specification
+## Current task — act on completed v0.2 tests
 
-The user asked to proceed after the original-text/linked-statement processing direction was summarized. Follow [the December 27 stage decision](DECISIONS.md#d-2026-12-27-01--working-codebook-before-test-specification). The [working codebook v0.2](../docs/topics/REVIEW_CODEBOOK_V0_2.md) defines scope retention/holds, independent original text, referents, claims, local conditions, supported links/contrasts and descriptive evidence membership.
+[Testing is complete](../evidence/placepulse/review_v0_2_test_2026-12-27/README.md): 36/36 mechanical checks; 16 initial scope calls, 14 linked calls, 2 explicit linked skips, 4 retrospective scope-ID calls. Raw outputs were backed up and hash-verified; no automatic inference retry or full-sixty expansion occurred. GPU terminated, subsequent list empty, elapsed-time GPU estimate about $0.11 rather than an invoice.
 
-Document-stage rules are drafted; no new executable schema, prompt, parser, prepared batch or model output is claimed. V0.1 remains an earlier prototype; its twenty mechanical checks do not establish v0.2 behavior. The sixty existing requests have not been migrated.
+Initial fully valid contracts: scope 5/16, linked 8/14, both stages 3/16. Some original text remains for 14 reviews; some linked text for 9. Do not conflate those availability counts with complete extraction or semantic accuracy. The source-ID amendment passed 4/4 scope-only retests, not a corrected end-to-end test.
 
-**Next bounded packet:** turn this codebook into a versioned machine contract and test specification. Retain authentic sources and existing disputed cases; keep assistant illustrations distinct from semantic gold. No live Runpod/inference execution during the codebook-drafting packet. Do not resume old v0.1 calls as if they implement v0.2.
+**Readiness:** not ready for the full batch. Inspect [qualitative findings](../evidence/placepulse/review_v0_2_test_2026-12-27/qualitative_findings.json). Next bounded work is source-owned referent handling, tighter descriptive/qualifier mapping, then an end-to-end retest with explicit reused/untouched-case accounting. No broad capacity/probability search or model-training milestone is implied. [Stage decision](DECISIONS.md#d-2026-12-27-02--complete-bounded-v02-testing-and-preserve-negative-findings).
 
 ## December 21 owner authorization and resumed WP03
 

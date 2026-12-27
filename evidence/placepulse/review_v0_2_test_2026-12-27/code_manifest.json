@@ -1,0 +1,61 @@
+{
+  "files": [
+    {
+      "path": "tools/reviews/linked_review_v0_2.py",
+      "sha256": "f56fd0812357ac1e2d04abd4e9111203ef12653d381b5c82225bbe86d060b192"
+    },
+    {
+      "path": "tools/reviews/prepare_scope_selector_retest_v0_2.py",
+      "sha256": "6b1aba4cab384c451218890f7b10a8d87f142e22783a5c4fa88ce3c384258001"
+    },
+    {
+      "path": "tools/reviews/run_review_v0_2.py",
+      "sha256": "637c8071460e9475e437eb3830a3f9a44ffdab17281ea8fde6cb1701d392cc7a"
+    },
+    {
+      "path": "tools/reviews/test_linked_review_v0_2.py",
+      "sha256": "198cc6626c645d5dc7f74479b141351290f030c9b78b95c8745b52803a3f133d"
+    },
+    {
+      "path": "tools/reviews/test_scope_selector_v0_2.py",
+      "sha256": "ea39e34442085d21147319240168f456b499d98f94bc7c9a2a4662b92eb8d1fc"
+    },
+    {
+      "path": "configs/reviews/review_v0_2_components.json",
+      "sha256": "33a04f91ad9943a240e52c79c3af3cc599c896327aa201fe8791eabdd332c6c4"
+    },
+    {
+      "path": "configs/reviews/review_v0_2_linked.schema.json",
+      "sha256": "8ec96114e6e4259ad99df6c24f550d90c6442c377e69952d7b849f534b523898"
+    },
+    {
+      "path": "configs/reviews/review_v0_2_scope.schema.json",
+      "sha256": "268f53dc0982c07ae5e61ff1b881b9879bb54ff47971bfdfd9c83a2c44f3c7d8"
+    },
+    {
+      "path": "configs/reviews/review_v0_2_scope_selector.schema.json",
+      "sha256": "f5db0895b5ef5abf82596fb093ebacb31a91344b1f5b0fc41b6a1967b9ac963a"
+    },
+    {
+      "path": "prompts/reviews/review_v0_2_linked.txt",
+      "sha256": "904d9255a222c84bd5c3ac9fa1694f78d929e8115767aedd7bab6074e2cd323b"
+    },
+    {
+      "path": "prompts/reviews/review_v0_2_scope.txt",
+      "sha256": "a951c7d332c9d8237bc5832fcf567d17106e5f54a189039e8605b365039871fa"
+    },
+    {
+      "path": "prompts/reviews/review_v0_2_scope_selector.txt",
+      "sha256": "5224a42b055d7ff41328f4c21f6f4d3f4c16fd4e6e5bdd3c46e16f1f1b2f583a"
+    },
+    {
+      "path": "tools/reviews/ollama_v02_transport.py",
+      "sha256": "487587bfa7add055f828b2a7c4aafe5f0630ea148f9ff3821412e4dd224852ea"
+    }
+  ],
+  "dependency": {
+    "path": "tools/reviews/linked_review.py",
+    "role": "Unchanged source-quote/hash helpers reused from v0.1",
+    "sha256": "792cc5cb8163373e839c49b65e56f998b0e6a894cd0b1ec91280a4e67254c26d"
+  }
+}

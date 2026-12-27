@@ -1,0 +1,17 @@
+review_id,scope_status,retained_passages,excluded_passages,held_passages,original_available,linked_available,linked_frames,descriptor_candidates
+00b548ef93fc5addb237eee289e3a2a4460dc8a2336f7e62b3f5cd508e8328f1,partial,1,0,0,True,True,1,0
+01e2b485b130459ac9a6d98a1f673fc47ccfcfa3dbc0ca9f389de7713b995e63,partial,1,0,0,True,False,0,0
+0484eadbf6d67c5062426acd89928968990d8e2a69a23ba3820fd162d5921566,valid,1,0,0,True,True,1,0
+060d2dbdfc8217e2e17f999ba11c857aba0de2d58f2d9cd693b8243068b005e4,partial,0,0,0,False,False,0,0
+06d4da8d45c8e65ac4f7b2c9cc3f26d7fc85033ad7536194466746aa54550612,valid,2,0,0,True,True,1,0
+07af98ac492ae2393b052fea625037d03008f93b947a05244b6eae77ed0efd90,valid,1,0,0,True,True,1,0
+08068767a93484047a6e76503ab89ff2df4d707f74d0d24356ecb8d10299e12e,partial,2,0,0,True,False,0,0
+0aaf12445b5dbe592ed13a368719721e5bec30d7f1db8cfba588af59fd4bdab5,partial,1,0,0,True,True,1,0
+11f0ae38da36e404fcf3b587a8fa78c74499a52cd0397108b2f1cd12ed86005c,partial,2,0,0,True,True,2,0
+147b61d13fab37030f507e5b99c9aba01580a90d28299a4e6a8161e640487440,partial,2,0,0,True,False,0,0
+19774a2296ea295aacf739eee5fd21eec0b18a47dfff001f48676f78b0600113,partial,2,0,0,True,True,2,0
+74af464955cbef8919096639a2db5a4aecf511568febdf9913f0fa083e54dbd7,partial,1,0,0,True,False,0,0
+a74846a76536b07531f1de017e605ebcdc6129f2b448488954cc78f6ff14dc00,valid,1,0,0,True,True,1,3
+b84fb24533c9e12e15a21d865cd2bb8f30ad70abf74c7872b8ebf5cd19e06e9c,partial,0,0,0,False,False,0,0
+bd6866945c73017255d7c521471d70f252ddf3cef48593a23bbd5da8dff4f03e,valid,1,0,0,True,False,0,0
+c7c82359f1b69a90035cfde8a58349ae55398da3ec00eb3b6d9ae33475da7d33,partial,1,0,0,True,True,1,2

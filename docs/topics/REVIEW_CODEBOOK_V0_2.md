@@ -4,7 +4,7 @@ Working draft dated December 27, 2026 (America/New_York).
 
 [Processing definition](REVIEW_PROCESSING.md) · [Primary plan](<../../12-19 execution plan/README.md>) · [Execution register](<../../12-19 execution plan/EXECUTION_REGISTER.md>) · [Shared attributes/evidence](SHARED_DIMENSIONS.md) · [Earlier v0.1 implementation](REVIEW_CODEBOOK_V0_1.md)
 
-**Status:** document-stage codebook translating the reviewed processing direction into operational rules. It is not a tested extractor, human-labeled reference, implemented machine schema or an instruction to launch Runpod. The old v0.1 schema, prompt, validator and sixty prepared requests have not been migrated. Its twenty earlier mechanical checks do not validate this version.
+**Status, December 27:** implemented and exercised in [actual diagnostic tests](../../evidence/placepulse/review_v0_2_test_2026-12-27/README.md), not semantically validated or ready for the full batch. Thirty initial contract checks plus six scope-selector checks pass; actual first-run scope/linked contracts fully pass only 5/16 and 8/14 responses. A four-case scope-ID amendment passed a separate retest. V0.1's twenty earlier checks remain unrelated historical evidence; sixty old requests are not relabeled as migrated/tested.
 
 ## 1. Task and required outputs
 
@@ -137,7 +137,7 @@ Unresolved descriptor mapping does not invalidate the original text or otherwise
 
 ## 9. Required record content for later implementation
 
-This is a logical specification, **not a new executable schema**.
+This is the logical specification. Stage-specific schemas, validators and the actual test status are linked in the [implementation/test report](../../evidence/placepulse/review_v0_2_test_2026-12-27/README.md); implementation does not establish semantic correctness.
 
 | Record | Required content |
 |---|---|
@@ -190,11 +190,13 @@ Historical private-event/employee attribution errors and quote-valid-but-wrong-a
 
 A local quote/reference failure withholds the affected structured claim or link; independent valid content need not disappear. A malformed response is retained for diagnosis rather than silently repaired. Scope uncertainty withholds the uncertain scope/attribution, not all other clear passages. Track missingness separately for scope, links and descriptive mapping.
 
-**Next step: prepare the versioned machine contract and test specification from this codebook.** The specification must cover source fidelity, qualifier/target attribution, original-text fallback, partial failures, comparisons and descriptive routing on authentic records. Do not invent a success threshold or call assistant examples gold. No extraction/model, embedding, training or Runpod execution is part of this codebook-drafting packet.
+**Executed:** the machine contract, test specification, 36 mechanical checks and a bounded model smoke test now exist. Read [the failures and separate scope-ID retest](../../evidence/placepulse/review_v0_2_test_2026-12-27/README.md) before further execution. The specification must cover source fidelity, qualifier/target attribution, original-text fallback, partial failures, comparisons and descriptive routing on authentic records. Do not invent a success threshold or call assistant examples gold. The document-only packet has been followed by the explicitly authorized diagnostic run; no embeddings or predictor training were performed.
 
-Implementation migration is still required: independent scope/original records, partial rather than blanket holds, correct referent-based membership, richer descriptor meanings and contrast support. Until then, do not run v0.2 through the v0.1 validator/prompt or describe sixty old prepared requests as migrated. Keep old results and files intact.
+The initial v0.2 implementation now separates scope/original records from linked extraction and quarantines locally. Initial scope quoting remains failure-prone; a source-ID scope adapter was tested only on four short-review cases. Descriptive/referent semantics and corrected end-to-end behavior still need work. Do not run v0.2 through the v0.1 validator or describe sixty old prepared requests as migrated. Keep old results and files intact.
 
 ## Changelog
+
+- **0.2 diagnostic implementation/test, December 27:** two-stage schemas/prompts, independent original fallback, local quarantine, 36 mechanical checks and 34 model calls recorded. Initial errors and a separate scope-only amendment are preserved; semantic readiness is not established.
 
 - **0.2 document draft, December 27:** operationalizes original-text independence, standalone appraisals, granular uncertainty, referent/location separation, local qualifiers/contrasts and the richer descriptive bridge. No live test or machine implementation claimed.
 - **0.1, December 21:** earlier engineering prototype with sixty prepared requests and twenty mechanical checks. Its extraction-dependent original selection, blanket unresolved-referent hold and coarse source-only routing are superseded design choices, not validated v0.2 behavior.

@@ -1,0 +1,9 @@
+{
+  "codebook_version": "linked-reviews-0.2.0",
+  "tests": 30,
+  "failures": 0,
+  "errors": 0,
+  "success": true,
+  "sample_sha256": "b3708b26fae7d085359d9218c94f5f443655c2f3dcf941dbcad88e55b6e56565",
+  "scope": "Mechanical fixtures and deliberate fault injections on authentic source text; not model outputs, semantic gold or natural-review transformations"
+}

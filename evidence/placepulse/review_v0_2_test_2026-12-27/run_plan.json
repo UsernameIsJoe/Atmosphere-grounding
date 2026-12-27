@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-27 America/New_York",
+  "purpose": "V0.2 contract and actual two-stage extraction diagnostics; no semantic accuracy benchmark",
+  "selected_review_ids": [
+    "00b548ef93fc5addb237eee289e3a2a4460dc8a2336f7e62b3f5cd508e8328f1",
+    "01e2b485b130459ac9a6d98a1f673fc47ccfcfa3dbc0ca9f389de7713b995e63",
+    "0484eadbf6d67c5062426acd89928968990d8e2a69a23ba3820fd162d5921566",
+    "06d4da8d45c8e65ac4f7b2c9cc3f26d7fc85033ad7536194466746aa54550612",
+    "07af98ac492ae2393b052fea625037d03008f93b947a05244b6eae77ed0efd90",
+    "0aaf12445b5dbe592ed13a368719721e5bec30d7f1db8cfba588af59fd4bdab5",
+    "11f0ae38da36e404fcf3b587a8fa78c74499a52cd0397108b2f1cd12ed86005c",
+    "147b61d13fab37030f507e5b99c9aba01580a90d28299a4e6a8161e640487440",
+    "19774a2296ea295aacf739eee5fd21eec0b18a47dfff001f48676f78b0600113",
+    "060d2dbdfc8217e2e17f999ba11c857aba0de2d58f2d9cd693b8243068b005e4",
+    "08068767a93484047a6e76503ab89ff2df4d707f74d0d24356ecb8d10299e12e",
+    "74af464955cbef8919096639a2db5a4aecf511568febdf9913f0fa083e54dbd7",
+    "a74846a76536b07531f1de017e605ebcdc6129f2b448488954cc78f6ff14dc00",
+    "b84fb24533c9e12e15a21d865cd2bb8f30ad70abf74c7872b8ebf5cd19e06e9c",
+    "bd6866945c73017255d7c521471d70f252ddf3cef48593a23bbd5da8dff4f03e",
+    "c7c82359f1b69a90035cfde8a58349ae55398da3ec00eb3b6d9ae33475da7d33"
+  ],
+  "selection": "Purposive16 from previously inspected60:9 Clark and7 Woodland. Source cases partly overlap method discussion/old illustrations; no expected responses or labels provided to model.",
+  "stages": [
+    "scope",
+    "linked_only_if_retained_passages_exist"
+  ],
+  "model": "qwen3:8b",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 16384,
+    "scope_num_predict": 1536,
+    "linked_num_predict": 4096
+  },
+  "think": false,
+  "no_automatic_inference_retry": true,
+  "maximum_calls": 34,
+  "maximum_transport_retries": 2,
+  "budget_usd_cap": 2,
+  "pod_max_minutes": 45,
+  "expansion": "No full60 or capacity/model search in this packet",
+  "success_definition": "All scheduled calls or explicit scope skips accounted; source joins/raw outputs/hashes preserved; mechanical regression suite passes; actual contract and qualitative attribution findings reported. Completion is not semantic validation or production readiness.",
+  "stop_conditions": [
+    "resource cap",
+    "systematic transport/protocol failure",
+    "scope/identity corruption"
+  ],
+  "raw_text_policy": "Local source/results retained; public artifacts contain provenance, counts, errors and bounded diagnostic paraphrases, not raw corpus"
+}

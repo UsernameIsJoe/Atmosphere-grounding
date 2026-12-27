@@ -1,0 +1,59 @@
+{
+  "status": "Assistant source-based diagnostic inspection, not human gold or an independent semantic metric",
+  "findings": [
+    {
+      "review_prefix": "01e2b485b130",
+      "stage": "linked",
+      "finding": "Source place name copied from metadata into name_evidence although absent from original review",
+      "consequence": "Strict source quote check quarantines referent and dependent claim; original retained text remains"
+    },
+    {
+      "review_prefix": "147b61d13fab",
+      "stage": "linked",
+      "finding": "Same unsupported metadata-name quote removes both structured propositions; uncertainty not faithfully represented as its own qualifier",
+      "consequence": "Valid original passages survive, but linked block is missing; no evidence\u2013experience linkage claim justified"
+    },
+    {
+      "review_prefix": "06d4da8d45c8",
+      "stage": "linked",
+      "finding": "Dog-related wording mapped to people presence in raw output",
+      "consequence": "Descriptor semantics are not validated by schema; mapping is unsupported and cannot be used as an approved visual descriptor"
+    },
+    {
+      "review_prefix": "a74846a76536",
+      "stage": "linked",
+      "finding": "Discarded needles mapped to people presence; a dirty-condition phrase tagged as negation",
+      "consequence": "Mechanically valid extraction still contains incorrect descriptive/qualifier interpretation"
+    },
+    {
+      "review_prefix": "11f0ae38da36",
+      "stage": "scope and linked",
+      "finding": "Event enjoyment treated as source-setting personal feelings without establishing a venue-related characteristic",
+      "consequence": "Known event-versus-place attribution problem persists; do not report semantic accuracy"
+    },
+    {
+      "review_prefix": "07af98ac492a",
+      "stage": "scope and linked",
+      "finding": "Unclear creatures reference treated as park comfort/personal feeling rather than unresolved attribution",
+      "consequence": "Valid quotes and JSON do not resolve referent ambiguity"
+    },
+    {
+      "review_prefix": "08068767a934",
+      "stage": "linked",
+      "finding": "Retail claims carry experiencer evidence despite non-feeling kinds, and are quarantined",
+      "consequence": "Distinguish experiencer from activity subject; source/store referents also require care"
+    },
+    {
+      "review_prefix": "c7c82359f1b6",
+      "stage": "initial scope",
+      "finding": "Only opening appraisal survives the occurrence errors; nighttime comparison is absent downstream",
+      "consequence": "Do not interpret the valid linked response as complete extraction of the full review"
+    },
+    {
+      "review_prefix": "b84fb24533c9",
+      "stage": "initial scope and retest",
+      "finding": "Initial quote/occurrence failures remove all retained scope; source-ID retest preserves exact complete original",
+      "consequence": "Scope interface correction is promising on this retrospective case, but its linked stage was not retested"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "type": "object",
+  "properties": {
+    "passages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^p[0-9]+$"
+          },
+          "evidence": {
+            "type": "object",
+            "properties": {
+              "quote": {
+                "type": "string",
+                "minLength": 1
+              },
+              "occurrence": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                ]
+              }
+            },
+            "required": [
+              "quote",
+              "occurrence"
+            ],
+            "additionalProperties": false
+          },
+          "decision": {
+            "type": "string",
+            "enum": [
+              "retain",
+              "exclude_unrelated",
+              "hold_unresolved"
+            ]
+          },
+          "basis": {
+            "type": "string",
+            "enum": [
+              "place_description",
+              "place_use",
+              "targeted_appraisal",
+              "reported_experience",
+              "unrelated_private_or_service",
+              "unresolved_target_or_meaning",
+              "mixed_context"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "evidence",
+          "decision",
+          "basis",
+          "reason"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 32
+    }
+  },
+  "required": [
+    "passages"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

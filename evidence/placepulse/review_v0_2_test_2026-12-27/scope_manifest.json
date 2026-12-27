@@ -1,0 +1,18 @@
+{
+  "codebook_version": "linked-reviews-0.2.0",
+  "stage": "scope",
+  "calls": 16,
+  "skips": [],
+  "model": "qwen3:8b",
+  "source_requests_sha256": "9a60bc55f396a2d9c55232b2f6d76906522936145fc740d1fa9062a82e0372b7",
+  "schema_sha256": "268f53dc0982c07ae5e61ff1b881b9879bb54ff47971bfdfd9c83a2c44f3c7d8",
+  "prompt_sha256": "a951c7d332c9d8237bc5832fcf567d17106e5f54a189039e8605b365039871fa",
+  "payloads_sha256": "aeb76765c688b80f89a876f7b6a5553de76ecd6fe3d37833f2e5a67e550f97dd",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 16384,
+    "num_predict": 1536
+  },
+  "think": false
+}

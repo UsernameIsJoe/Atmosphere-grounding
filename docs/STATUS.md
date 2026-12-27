@@ -1,10 +1,10 @@
 # Current status
 
-## Current stage — review codebook v0.2 draft
+## Current stage — v0.2 actually tested, not ready for full batch
 
-December 27: following the user's request to proceed, [codebook v0.2](topics/REVIEW_CODEBOOK_V0_2.md) now translates the [processing definition](topics/REVIEW_PROCESSING.md) into operational rules. It keeps original scope-selected text independent of linked extraction, distinguishes source/discussed referent/location membership, preserves standalone appraisals and locally qualified links, and retains descriptive membership plus stated meaning.
+[December 27 test report](../evidence/placepulse/review_v0_2_test_2026-12-27/README.md): 36 passed mechanical checks and 34 actual Qwen3 8B calls on 16 authentic reviews (16 scope, 14 linked, 4 scope-only retests). The first run yielded fully valid scope in 5/16 and linked output in 8/14; only 3/16 fully passed both contracts. Valid JSON did not eliminate attribution/mapping problems.
 
-This is a document-stage draft. No new schema, prompt, parser, model run or research test was executed. V0.1 remains an earlier prototype, and sixty prepared requests have not been migrated. [Next work packet](<../12-19 execution plan/EXECUTION_REGISTER.md>) is a machine contract and test specification, not immediate Runpod execution.
+A source-ID scope adapter passed four retrospective cases, preserving exact original text. It does not establish corrected end-to-end or semantic accuracy. [Next work](<../12-19 execution plan/EXECUTION_REGISTER.md>) addresses linked referents/mapping and a bounded retest. No full-sixty run, emotion-target learning or trained predictor. The pod was terminated; no pods remained in the confirmation read. Private raw outputs were saved separately from public aggregate receipts.
 
 ## December 21 resumed review-processing work
 

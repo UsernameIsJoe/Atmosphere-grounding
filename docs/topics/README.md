@@ -18,4 +18,4 @@ These documents own the current design. A completed component test does not vali
 
 ## Implemented review contract
 
-[Review codebook v0.2](REVIEW_CODEBOOK_V0_2.md) is the current document-stage working draft: scope, referents, claims, links, qualifiers and descriptive membership. It requires a machine contract and tests next. [V0.1](REVIEW_CODEBOOK_V0_1.md) remains the earlier engineering prototype, not an implementation or validation of v0.2.
+[Review codebook v0.2](REVIEW_CODEBOOK_V0_2.md) has an implemented contract and [actual diagnostic test results](../../evidence/placepulse/review_v0_2_test_2026-12-27/README.md). Mechanical checks pass, but scope/attribution/mapping failures prevent full-batch readiness. Next is targeted repair and bounded end-to-end retest. [V0.1](REVIEW_CODEBOOK_V0_1.md) remains the earlier engineering prototype, not an implementation or validation of v0.2.

@@ -1,5 +1,9 @@
 # Key experiments and important past attempts
 
+## T16 — Actual v0.2 extraction test, December 27
+
+[Report and receipts](../../evidence/placepulse/review_v0_2_test_2026-12-27/README.md): 36 mechanical checks passed; 16 authentic reviews, 16 initial scope + 14 linked + 4 retrospective scope-selector calls. Initial full contracts 5/16 scope and 8/14 linked, with attribution/mapping errors despite JSON validity. Four scope-ID retests passed but the amended end-to-end pipeline was not retested. Testing completed; no semantic accuracy, full-sixty readiness or predictor success claimed. GPU terminated and raw outputs preserved.
+
 ## T15 — Linked-review contract, December 21
 
 [Engineering receipt](../../evidence/placepulse/linked_review_contract_2026-12-21/README.md): codebook v0.1, schema, exact-source validator, candidate two-route serialization, 60 prepared requests and 20 passed mechanical checks. Four response fixtures are assistant-authored real-source structural illustrations, not extraction-model outputs or semantic gold. Owner authorization is recorded; no model/encoder calls or predictor validation are claimed.

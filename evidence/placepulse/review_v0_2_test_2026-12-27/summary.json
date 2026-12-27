@@ -1,0 +1,209 @@
+{
+  "codebook_version": "linked-reviews-0.2.0",
+  "stages": {
+    "scope": {
+      "calls": 16,
+      "schema_valid": 16,
+      "contract_valid": 5,
+      "partial": 11,
+      "failed": 0,
+      "generated_tokens": 2813,
+      "prompt_tokens_range": [
+        755,
+        815
+      ]
+    },
+    "linked": {
+      "calls": 14,
+      "schema_valid": 14,
+      "contract_valid": 8,
+      "partial": 6,
+      "failed": 0,
+      "generated_tokens": 5083,
+      "prompt_tokens_range": [
+        1719,
+        1815
+      ]
+    }
+  },
+  "reviews": [
+    {
+      "review_id": "00b548ef93fc5addb237eee289e3a2a4460dc8a2336f7e62b3f5cd508e8328f1",
+      "scope_status": "partial",
+      "retained_passages": 1,
+      "excluded_passages": 0,
+      "held_passages": 0,
+      "original_available": true,
+      "linked_available": true,
+      "linked_frames": 1,
+      "descriptor_candidates": 0
+    },
+    {
+      "review_id": "01e2b485b130459ac9a6d98a1f673fc47ccfcfa3dbc0ca9f389de7713b995e63",
+      "scope_status": "partial",
+      "retained_passages": 1,
+      "excluded_passages": 0,
+      "held_passages": 0,
+      "original_available": true,
+      "linked_available": false,
+      "linked_frames": 0,
+      "descriptor_candidates": 0
+    },
+    {
+      "review_id": "0484eadbf6d67c5062426acd89928968990d8e2a69a23ba3820fd162d5921566",
+      "scope_status": "valid",
+      "retained_passages": 1,
+      "excluded_passages": 0,
+      "held_passages": 0,
+      "original_available": true,
+      "linked_available": true,
+      "linked_frames": 1,
+      "descriptor_candidates": 0
+    },
+    {
+      "review_id": "060d2dbdfc8217e2e17f999ba11c857aba0de2d58f2d9cd693b8243068b005e4",
+      "scope_status": "partial",
+      "retained_passages": 0,
+      "excluded_passages": 0,
+      "held_passages": 0,
+      "original_available": false,
+      "linked_available": false,
+      "linked_frames": 0,
+      "descriptor_candidates": 0
+    },
+    {
+      "review_id": "06d4da8d45c8e65ac4f7b2c9cc3f26d7fc85033ad7536194466746aa54550612",
+      "scope_status": "valid",
+      "retained_passages": 2,
+      "excluded_passages": 0,
+      "held_passages": 0,
+      "original_available": true,
+      "linked_available": true,
+      "linked_frames": 1,
+      "descriptor_candidates": 0
+    },
+    {
+      "review_id": "07af98ac492ae2393b052fea625037d03008f93b947a05244b6eae77ed0efd90",
+      "scope_status": "valid",
+      "retained_passages": 1,
+      "excluded_passages": 0,
+      "held_passages": 0,
+      "original_available": true,
+      "linked_available": true,
+      "linked_frames": 1,
+      "descriptor_candidates": 0
+    },
+    {
+      "review_id": "08068767a93484047a6e76503ab89ff2df4d707f74d0d24356ecb8d10299e12e",
+      "scope_status": "partial",
+      "retained_passages": 2,
+      "excluded_passages": 0,
+      "held_passages": 0,
+      "original_available": true,
+      "linked_available": false,
+      "linked_frames": 0,
+      "descriptor_candidates": 0
+    },
+    {
+      "review_id": "0aaf12445b5dbe592ed13a368719721e5bec30d7f1db8cfba588af59fd4bdab5",
+      "scope_status": "partial",
+      "retained_passages": 1,
+      "excluded_passages": 0,
+      "held_passages": 0,
+      "original_available": true,
+      "linked_available": true,
+      "linked_frames": 1,
+      "descriptor_candidates": 0
+    },
+    {
+      "review_id": "11f0ae38da36e404fcf3b587a8fa78c74499a52cd0397108b2f1cd12ed86005c",
+      "scope_status": "partial",
+      "retained_passages": 2,
+      "excluded_passages": 0,
+      "held_passages": 0,
+      "original_available": true,
+      "linked_available": true,
+      "linked_frames": 2,
+      "descriptor_candidates": 0
+    },
+    {
+      "review_id": "147b61d13fab37030f507e5b99c9aba01580a90d28299a4e6a8161e640487440",
+      "scope_status": "partial",
+      "retained_passages": 2,
+      "excluded_passages": 0,
+      "held_passages": 0,
+      "original_available": true,
+      "linked_available": false,
+      "linked_frames": 0,
+      "descriptor_candidates": 0
+    },
+    {
+      "review_id": "19774a2296ea295aacf739eee5fd21eec0b18a47dfff001f48676f78b0600113",
+      "scope_status": "partial",
+      "retained_passages": 2,
+      "excluded_passages": 0,
+      "held_passages": 0,
+      "original_available": true,
+      "linked_available": true,
+      "linked_frames": 2,
+      "descriptor_candidates": 0
+    },
+    {
+      "review_id": "74af464955cbef8919096639a2db5a4aecf511568febdf9913f0fa083e54dbd7",
+      "scope_status": "partial",
+      "retained_passages": 1,
+      "excluded_passages": 0,
+      "held_passages": 0,
+      "original_available": true,
+      "linked_available": false,
+      "linked_frames": 0,
+      "descriptor_candidates": 0
+    },
+    {
+      "review_id": "a74846a76536b07531f1de017e605ebcdc6129f2b448488954cc78f6ff14dc00",
+      "scope_status": "valid",
+      "retained_passages": 1,
+      "excluded_passages": 0,
+      "held_passages": 0,
+      "original_available": true,
+      "linked_available": true,
+      "linked_frames": 1,
+      "descriptor_candidates": 3
+    },
+    {
+      "review_id": "b84fb24533c9e12e15a21d865cd2bb8f30ad70abf74c7872b8ebf5cd19e06e9c",
+      "scope_status": "partial",
+      "retained_passages": 0,
+      "excluded_passages": 0,
+      "held_passages": 0,
+      "original_available": false,
+      "linked_available": false,
+      "linked_frames": 0,
+      "descriptor_candidates": 0
+    },
+    {
+      "review_id": "bd6866945c73017255d7c521471d70f252ddf3cef48593a23bbd5da8dff4f03e",
+      "scope_status": "valid",
+      "retained_passages": 1,
+      "excluded_passages": 0,
+      "held_passages": 0,
+      "original_available": true,
+      "linked_available": false,
+      "linked_frames": 0,
+      "descriptor_candidates": 0
+    },
+    {
+      "review_id": "c7c82359f1b69a90035cfde8a58349ae55398da3ec00eb3b6d9ae33475da7d33",
+      "scope_status": "partial",
+      "retained_passages": 1,
+      "excluded_passages": 0,
+      "held_passages": 0,
+      "original_available": true,
+      "linked_available": true,
+      "linked_frames": 1,
+      "descriptor_candidates": 2
+    }
+  ],
+  "semantic_accuracy": "not_measured_no_independent_gold",
+  "training_admitted": 0
+}

@@ -1,8 +1,8 @@
 # Project checklist
 
-## Current priority — codebook draft, then contract and tests
+## Current priority — follow up on tested v0.2 failures
 
-December 27: [codebook v0.2](topics/REVIEW_CODEBOOK_V0_2.md) is drafted from the [review-processing definition](topics/REVIEW_PROCESSING.md). Follow [the current stage decision](<../12-19 execution plan/DECISIONS.md#d-2026-12-27-01--working-codebook-before-test-specification>). Next prepare the versioned machine contract and test specification. No v0.2 schema/prompt/parser/model execution exists yet; the sixty v0.1 requests are unmigrated. Do not reuse the old batch as a v0.2 run.
+[Actual test results](../evidence/placepulse/review_v0_2_test_2026-12-27/README.md) now exist: 36 passed engineering checks, 16 diagnostic source reviews and 34 live calls. Initial scope 5/16 fully valid; linked 8/14; the four-case scope-selector retest is separate. **Do not mark semantic validation, full-batch readiness, P4/MS4 completion or predictor training complete.** Next fix linked source-reference and descriptor/qualifier errors, then bounded end-to-end retest. Avoid repeating prior model-capacity/probability studies. GPU cleanup is confirmed.
 
 ## December 21 owner instruction and review contract
 

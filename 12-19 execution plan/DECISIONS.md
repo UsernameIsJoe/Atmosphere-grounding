@@ -41,3 +41,13 @@ The existing v0.1 implementation is provisional. In particular, its original-tex
 [Review codebook v0.2](../docs/topics/REVIEW_CODEBOOK_V0_2.md) is the current document-stage working draft. It translates the method recommendations into scope, referent, claim, relation, qualifier and descriptive-membership rules. This is not a claim that every boundary rule is empirically validated or separately adjudicated by the user.
 
 The earlier v0.1 remains a historical engineering prototype. No v0.2 machine schema, prompt, parser, encoder or test execution is implemented by this documentation packet. Sixty old requests remain unmigrated; twenty old mechanical checks do not establish v0.2 behavior. Next comes a versioned machine contract and explicit test specification; live model/Runpod execution remains a later readiness step. The existing source-use authorization is not being reopened.
+
+## D-2026-12-27-02 — complete bounded v0.2 testing and preserve negative findings
+
+**State: user explicitly requested proceeding until tested, December 27.** This authorizes implementation and a bounded real-model test beyond the earlier document-only stage. The [report](../evidence/placepulse/review_v0_2_test_2026-12-27/README.md) accounts for the executed work: 36 mechanical checks passed; 16 scope and 14 linked calls on 16 authentic reviews; two linked skips; four additional retrospective scope-only tests. Total 34 calls, no automatic inference retries or new human gold.
+
+Testing is complete, but full-batch readiness is not established. Initial fully valid contracts are scope 5/16, linked 8/14 and both stages 3/16. Quote/occurrence failures, unsupported name quotes, event/referent attribution and descriptive/qualifier mapping errors are retained as negative results. The ID-selector scope amendment passed its four selected retests; no corrected linked/end-to-end retest occurred. Do not replace the first results with the retrospective result.
+
+Secure A40 advertised $0.59/hour, roughly eleven minutes before confirmed termination; elapsed-time GPU estimate approximately $0.11, not an invoice. All three raw response files were hash-verified against the pod; complete raw/source artifacts saved privately, aggregate results/code in GitHub. No full-sixty extraction, encoder/model training or emotion-target expansion happened.
+
+Next: targeted linked-reference and mapping fixes, followed by bounded end-to-end diagnostics with explicit case reuse. Keep prior source authorization; do not restart a permission discussion or assume a larger model alone solves these observed failures.

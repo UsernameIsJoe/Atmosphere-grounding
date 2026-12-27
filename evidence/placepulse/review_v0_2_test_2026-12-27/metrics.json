@@ -1,0 +1,42 @@
+{
+  "test_completed": true,
+  "production_readiness": "not_ready_for_full60",
+  "semantic_accuracy": "not_measured_no_independent_gold",
+  "unique_live_reviews": 16,
+  "initial_scope_calls": 16,
+  "initial_scope_schema_valid": 16,
+  "initial_scope_contract_valid": 5,
+  "initial_scope_partial": 11,
+  "initial_linked_calls": 14,
+  "initial_linked_explicit_skips": 2,
+  "initial_linked_schema_valid": 14,
+  "initial_linked_contract_valid": 8,
+  "initial_linked_partial": 6,
+  "initial_original_available": 14,
+  "initial_linked_available": 9,
+  "initial_fully_valid_both_stages": 3,
+  "mechanical_tests": 36,
+  "mechanical_passed": 36,
+  "scope_selector_retest_calls": 4,
+  "scope_selector_retest_valid": 4,
+  "total_live_calls": 34,
+  "transport_failures": 0,
+  "truncated_responses": 0,
+  "error_counts": {
+    "scope": {
+      "Invalid quote occurrence": 11,
+      "unaccounted_source_characters": 11,
+      "overlapping_scope": 2,
+      "Nonexact or missing source quote": 1
+    },
+    "linked": {
+      "Nonexact or missing source quote": 4,
+      "dangling_claim_referent": 8,
+      "Invalid quote occurrence": 1,
+      "dangling_or_self_link": 1,
+      "experiencer_on_nonfeeling": 3
+    }
+  },
+  "retrospective_retest_not_generalization": true,
+  "jsonschema_version": "4.26.0"
+}

@@ -1,0 +1,384 @@
+[
+  {
+    "review_id": "00b548ef93fc5addb237eee289e3a2a4460dc8a2336f7e62b3f5cd508e8328f1",
+    "stage": "linked",
+    "transport_error": null,
+    "raw_sha256": "742e5ee258551b3cf531498c3e3229c8c2f363b5e1600ae9a127aeeba357d883",
+    "schema_valid": true,
+    "contract_status": "valid",
+    "metadata": {
+      "model": "qwen3:8b",
+      "created_at": "2026-12-27T22:44:31.124336785Z",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 1743,
+      "eval_count": 197,
+      "total_duration": 12054759990,
+      "load_duration": 2895842,
+      "eval_duration": 2086831999
+    },
+    "errors": []
+  },
+  {
+    "review_id": "01e2b485b130459ac9a6d98a1f673fc47ccfcfa3dbc0ca9f389de7713b995e63",
+    "stage": "linked",
+    "transport_error": null,
+    "raw_sha256": "6dd7099cba692b594ed9a46353ddc6c57131046f092454e6ce9dddf249ca589f",
+    "schema_valid": true,
+    "contract_status": "partial",
+    "metadata": {
+      "model": "qwen3:8b",
+      "created_at": "2026-12-27T22:44:33.672159779Z",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 1725,
+      "eval_count": 234,
+      "total_duration": 2543289409,
+      "load_duration": 1312890,
+      "eval_duration": 2483534000
+    },
+    "errors": [
+      {
+        "unit": "referent",
+        "passage_id": "p0",
+        "error": "Nonexact or missing source quote"
+      },
+      {
+        "unit": "claim",
+        "passage_id": "p0",
+        "id": "c0",
+        "error": "dangling_claim_referent"
+      }
+    ]
+  },
+  {
+    "review_id": "0484eadbf6d67c5062426acd89928968990d8e2a69a23ba3820fd162d5921566",
+    "stage": "linked",
+    "transport_error": null,
+    "raw_sha256": "46dc2cc67423092d5481bf05808685b45972c09b59372d03a5f10be358a8d7ce",
+    "schema_valid": true,
+    "contract_status": "valid",
+    "metadata": {
+      "model": "qwen3:8b",
+      "created_at": "2026-12-27T22:44:35.791137581Z",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 1719,
+      "eval_count": 194,
+      "total_duration": 2114186968,
+      "load_duration": 2677789,
+      "eval_duration": 2054215000
+    },
+    "errors": []
+  },
+  {
+    "review_id": "06d4da8d45c8e65ac4f7b2c9cc3f26d7fc85033ad7536194466746aa54550612",
+    "stage": "linked",
+    "transport_error": null,
+    "raw_sha256": "500407ec547404d3df37391e9908d8a57f9fe3576bee5bc842ec5c3058a36e1b",
+    "schema_valid": true,
+    "contract_status": "partial",
+    "metadata": {
+      "model": "qwen3:8b",
+      "created_at": "2026-12-27T22:44:40.810822942Z",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 1746,
+      "eval_count": 464,
+      "total_duration": 5014708311,
+      "load_duration": 2879637,
+      "eval_duration": 4949438000
+    },
+    "errors": [
+      {
+        "unit": "referent",
+        "passage_id": "p1",
+        "error": "Invalid quote occurrence"
+      },
+      {
+        "unit": "claim",
+        "passage_id": "p1",
+        "id": "c1",
+        "error": "dangling_claim_referent"
+      }
+    ]
+  },
+  {
+    "review_id": "07af98ac492ae2393b052fea625037d03008f93b947a05244b6eae77ed0efd90",
+    "stage": "linked",
+    "transport_error": null,
+    "raw_sha256": "68d6fb2764378c3ac791b96db0e5e19e38ba9f10fb05a76e5d871c5a10664520",
+    "schema_valid": true,
+    "contract_status": "valid",
+    "metadata": {
+      "model": "qwen3:8b",
+      "created_at": "2026-12-27T22:44:43.82617482Z",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 1756,
+      "eval_count": 276,
+      "total_duration": 3009140138,
+      "load_duration": 1758799,
+      "eval_duration": 2940020000
+    },
+    "errors": []
+  },
+  {
+    "review_id": "0aaf12445b5dbe592ed13a368719721e5bec30d7f1db8cfba588af59fd4bdab5",
+    "stage": "linked",
+    "transport_error": null,
+    "raw_sha256": "f37cc6af561be3441a5bc08725c13180908ef9fd08137e56edefeb97398a7b32",
+    "schema_valid": true,
+    "contract_status": "valid",
+    "metadata": {
+      "model": "qwen3:8b",
+      "created_at": "2026-12-27T22:44:45.896850719Z",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 1722,
+      "eval_count": 189,
+      "total_duration": 2065098821,
+      "load_duration": 2961652,
+      "eval_duration": 2003538000
+    },
+    "errors": []
+  },
+  {
+    "review_id": "11f0ae38da36e404fcf3b587a8fa78c74499a52cd0397108b2f1cd12ed86005c",
+    "stage": "linked",
+    "transport_error": null,
+    "raw_sha256": "8302e342e2a5d7148c8ff546522976845d324a7b8423a6452e110badb679f9a8",
+    "schema_valid": true,
+    "contract_status": "valid",
+    "metadata": {
+      "model": "qwen3:8b",
+      "created_at": "2026-12-27T22:44:49.900395142Z",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 1736,
+      "eval_count": 370,
+      "total_duration": 3998550457,
+      "load_duration": 2631320,
+      "eval_duration": 3938398000
+    },
+    "errors": []
+  },
+  {
+    "review_id": "147b61d13fab37030f507e5b99c9aba01580a90d28299a4e6a8161e640487440",
+    "stage": "linked",
+    "transport_error": null,
+    "raw_sha256": "90c1ce05fee12b07503e48f0673982da926eb7b7745a7f07224e14b95c511447",
+    "schema_valid": true,
+    "contract_status": "partial",
+    "metadata": {
+      "model": "qwen3:8b",
+      "created_at": "2026-12-27T22:44:55.098340636Z",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 1754,
+      "eval_count": 480,
+      "total_duration": 5192282426,
+      "load_duration": 2684423,
+      "eval_duration": 5124014000
+    },
+    "errors": [
+      {
+        "unit": "referent",
+        "passage_id": "p0",
+        "error": "Nonexact or missing source quote"
+      },
+      {
+        "unit": "claim",
+        "passage_id": "p0",
+        "id": "c0",
+        "error": "dangling_claim_referent"
+      },
+      {
+        "unit": "referent",
+        "passage_id": "p1",
+        "error": "Nonexact or missing source quote"
+      },
+      {
+        "unit": "claim",
+        "passage_id": "p1",
+        "id": "c1",
+        "error": "dangling_claim_referent"
+      }
+    ]
+  },
+  {
+    "review_id": "19774a2296ea295aacf739eee5fd21eec0b18a47dfff001f48676f78b0600113",
+    "stage": "linked",
+    "transport_error": null,
+    "raw_sha256": "61ae1cb444d72c7027c23c020990db7b8c8dc5ae237d5028bcba37dc1cf722a2",
+    "schema_valid": true,
+    "contract_status": "partial",
+    "metadata": {
+      "model": "qwen3:8b",
+      "created_at": "2026-12-27T22:44:59.847590552Z",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 1739,
+      "eval_count": 438,
+      "total_duration": 4743963726,
+      "load_duration": 2678029,
+      "eval_duration": 4679725000
+    },
+    "errors": [
+      {
+        "unit": "link",
+        "passage_id": "p1",
+        "error": "dangling_or_self_link"
+      }
+    ]
+  },
+  {
+    "review_id": "08068767a93484047a6e76503ab89ff2df4d707f74d0d24356ecb8d10299e12e",
+    "stage": "linked",
+    "transport_error": null,
+    "raw_sha256": "58b3823dbf6ba43234c9f9bb89c84799653dcdbdc502b5152cf124bd6dd1400b",
+    "schema_valid": true,
+    "contract_status": "partial",
+    "metadata": {
+      "model": "qwen3:8b",
+      "created_at": "2026-12-27T22:45:07.52056632Z",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 1815,
+      "eval_count": 705,
+      "total_duration": 7667260470,
+      "load_duration": 2593036,
+      "eval_duration": 7589462000
+    },
+    "errors": [
+      {
+        "unit": "claim",
+        "passage_id": "p0",
+        "id": "c0",
+        "error": "experiencer_on_nonfeeling"
+      },
+      {
+        "unit": "claim",
+        "passage_id": "p0",
+        "id": "c1",
+        "error": "experiencer_on_nonfeeling"
+      },
+      {
+        "unit": "claim",
+        "passage_id": "p1",
+        "id": "c2",
+        "error": "experiencer_on_nonfeeling"
+      }
+    ]
+  },
+  {
+    "review_id": "74af464955cbef8919096639a2db5a4aecf511568febdf9913f0fa083e54dbd7",
+    "stage": "linked",
+    "transport_error": null,
+    "raw_sha256": "9dc322206bbd090f51da4c49b3e4ba29f9dc781b073b7691abe33bf514c5f97d",
+    "schema_valid": true,
+    "contract_status": "valid",
+    "metadata": {
+      "model": "qwen3:8b",
+      "created_at": "2026-12-27T22:45:08.118929925Z",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 1736,
+      "eval_count": 51,
+      "total_duration": 593086566,
+      "load_duration": 1518413,
+      "eval_duration": 534169000
+    },
+    "errors": []
+  },
+  {
+    "review_id": "a74846a76536b07531f1de017e605ebcdc6129f2b448488954cc78f6ff14dc00",
+    "stage": "linked",
+    "transport_error": null,
+    "raw_sha256": "1c404cc7a9569494a18ce4cf8754fa57bb476ea1ae6b9964909c2142df5a89bd",
+    "schema_valid": true,
+    "contract_status": "valid",
+    "metadata": {
+      "model": "qwen3:8b",
+      "created_at": "2026-12-27T22:45:13.95392384Z",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 1732,
+      "eval_count": 538,
+      "total_duration": 5829773176,
+      "load_duration": 2629293,
+      "eval_duration": 5766348000
+    },
+    "errors": []
+  },
+  {
+    "review_id": "bd6866945c73017255d7c521471d70f252ddf3cef48593a23bbd5da8dff4f03e",
+    "stage": "linked",
+    "transport_error": null,
+    "raw_sha256": "029df4d6a4ee3fb4ecbcb634cc839f4609a8cabf42309227b638b6f132182b06",
+    "schema_valid": true,
+    "contract_status": "partial",
+    "metadata": {
+      "model": "qwen3:8b",
+      "created_at": "2026-12-27T22:45:20.880604982Z",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 1776,
+      "eval_count": 636,
+      "total_duration": 6921190430,
+      "load_duration": 2541486,
+      "eval_duration": 6854943000
+    },
+    "errors": [
+      {
+        "unit": "referent",
+        "passage_id": "p0",
+        "error": "Nonexact or missing source quote"
+      },
+      {
+        "unit": "claim",
+        "passage_id": "p0",
+        "id": "c0",
+        "error": "dangling_claim_referent"
+      },
+      {
+        "unit": "claim",
+        "passage_id": "p0",
+        "id": "c1",
+        "error": "dangling_claim_referent"
+      },
+      {
+        "unit": "claim",
+        "passage_id": "p0",
+        "id": "c2",
+        "error": "dangling_claim_referent"
+      },
+      {
+        "unit": "claim",
+        "passage_id": "p0",
+        "id": "c3",
+        "error": "dangling_claim_referent"
+      }
+    ]
+  },
+  {
+    "review_id": "c7c82359f1b69a90035cfde8a58349ae55398da3ec00eb3b6d9ae33475da7d33",
+    "stage": "linked",
+    "transport_error": null,
+    "raw_sha256": "7fc697fe4b7e87105a8e182e00989d10b8e7407dd376c8f6b9f22812f9838455",
+    "schema_valid": true,
+    "contract_status": "valid",
+    "metadata": {
+      "model": "qwen3:8b",
+      "created_at": "2026-12-27T22:45:24.293138894Z",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 1769,
+      "eval_count": 311,
+      "total_duration": 3406252253,
+      "load_duration": 2653055,
+      "eval_duration": 3335595000
+    },
+    "errors": []
+  }
+]
