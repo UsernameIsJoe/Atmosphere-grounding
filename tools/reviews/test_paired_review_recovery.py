@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """New interface checks use an authentic retained review, never synthetic reviews."""
-import argparse,copy,json,unittest
+import argparse,copy,json,tempfile,unittest
 from pathlib import Path
 from jsonschema import Draft202012Validator,ValidationError
-from paired_review_recovery import ANCHOR,adapted_linked,schemas
+from paired_review_recovery import ANCHOR,adapted_linked,schemas,freeze
 from linked_review_v0_2 import scope_from_selections
 
 class Checks(unittest.TestCase):
@@ -34,6 +34,13 @@ class Checks(unittest.TestCase):
         self.body['passage_results'][0]['referents']=[dict(ANCHOR,id='r1',relation_to_anchor='other_named_setting',name_evidence=dict(quote='__absent_source_quote__',occurrence=None))]
         self.body['passage_results'][0]['claims'][0]['referent_id']='r1'
         self.assertEqual(adapted_linked(self.r,self.scope,self.body)['status'],'partial')
+    def test_models_receive_schema_field_definitions(self):
+        with tempfile.TemporaryDirectory() as folder:
+            protocol=freeze(ROWS,Path(folder))
+        for stage in ['scope','linked']:
+            self.assertIn('OUTPUT SCHEMA',protocol['prompts'][stage])
+            supplied=json.loads(protocol['prompts'][stage].split('OUTPUT SCHEMA (field meanings and required JSON structure):\n')[1])
+            self.assertEqual(supplied,protocol['schemas'][stage])
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--requests',type=Path,required=True);a,rest=p.parse_known_args()

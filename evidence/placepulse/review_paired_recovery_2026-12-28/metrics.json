@@ -1,0 +1,82 @@
+{
+  "completed": true,
+  "semantic_accuracy": "not_established_no_independent_gold",
+  "models": {
+    "qwen3:8b": {
+      "reviews_processed": 16,
+      "scope": {
+        "calls": 16,
+        "valid": 16
+      },
+      "linked": {
+        "calls": 15,
+        "valid": 1,
+        "partial": 14,
+        "skipped": 1
+      },
+      "original_available": 15,
+      "linked_available": 2,
+      "linked_errors": {
+        "Invalid quote occurrence": 10,
+        "Nonexact or missing source quote": 10,
+        "dangling_claim_referent": 27,
+        "experiencer_on_nonfeeling": 1,
+        "dangling_or_self_link": 2
+      },
+      "transport_errors": 0,
+      "truncated": 0,
+      "call_seconds_total": 84.79,
+      "median_scope_seconds": 0.894,
+      "median_linked_seconds": 3.957,
+      "generated_tokens": 7799
+    },
+    "qwen3.8:27b": {
+      "reviews_processed": 16,
+      "scope": {
+        "calls": 16,
+        "valid": 16
+      },
+      "linked": {
+        "calls": 13,
+        "valid": 11,
+        "partial": 2,
+        "skipped": 3
+      },
+      "original_available": 13,
+      "linked_available": 13,
+      "linked_errors": {
+        "experiencer_on_nonfeeling": 2,
+        "link_does_not_cover_endpoints": 1
+      },
+      "transport_errors": 0,
+      "truncated": 0,
+      "call_seconds_total": 158.55,
+      "median_scope_seconds": 1.738,
+      "median_linked_seconds": 3.804,
+      "generated_tokens": 6703
+    }
+  },
+  "actual_calls": 60,
+  "inference_retries": 0,
+  "untouched_reviews": 0,
+  "paired": {
+    "same_reviews_processed": 16,
+    "both_retain_original": 13,
+    "scope_status_agreement": 16,
+    "both_retained_linked_valid": {
+      "qwen3:8b": 1,
+      "qwen3.8:27b": 11
+    },
+    "original_retention_disagreements": [
+      "07af98ac492ae2393b052fea625037d03008f93b947a05244b6eae77ed0efd90",
+      "08068767a93484047a6e76503ab89ff2df4d707f74d0d24356ecb8d10299e12e"
+    ]
+  },
+  "artifact_hashes": {
+    "outcomes.json": "8df7cb6ed56337e8c88ee93f3fd9123abfb1c1312d0a22e3d0a2aaa7407cd50c",
+    "COMPLETE.json": "f0f40b46df92c7ae34764cc21f2ccfc68b06453b0d6ce5fc73ac915748c4065f",
+    "raw.jsonl": "b72903ff2819150aa54bde2bb1ef0628b615a95b5fd5a71d27c030fe0de41733",
+    "runtime.json": "3fc52afa46bbb76fea9ff66c58ad5c9a72e88efaed46f7ebbc72b5b4f43e3737",
+    "frozen_protocol.json": "d6480e5c2be74bd32375a812ba60d56b0f0179d2ed9f53b762a318afca5c0ed2"
+  }
+}

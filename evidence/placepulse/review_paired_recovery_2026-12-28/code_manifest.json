@@ -1,4 +1,5 @@
 {
-  "tools/reviews/paired_review_recovery.py": "1b1f71f421a2ac70ad2e5220e4d3b753baa627548d88cec03eaeaaa6a486deca",
-  "tools/reviews/test_paired_review_recovery.py": "2f38513826979807a5013e5377b74101f94ddf0292e963b5abf03a0eaa868178"
+  "tools/reviews/paired_review_recovery.py": "3a94da0d4af1c6e4ef8ee2068bfd85f9f7f056de97960e9ce0c9de4ef80aa0de",
+  "tools/reviews/test_paired_review_recovery.py": "65d923bfffe1df4e5f8e3556189662482bd0cd6e2b291c9ef1bd24ea387a06a3",
+  "tools/reviews/summarize_paired_recovery.py": "36edd31beadf5c6f4ed31dd489341e18aaa13ca011f898e3ba59710ee20c6a95"
 }

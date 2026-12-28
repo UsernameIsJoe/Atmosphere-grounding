@@ -1,5 +1,9 @@
 # Key experiments and important past attempts
 
+## T17 — Corrected paired review comparison, December 28
+
+[Executed report](../../evidence/placepulse/review_paired_recovery_2026-12-28/README.md): 16 reused reviews per model, 60 corrected calls, plus 31 preserved failed-implementation calls. Both scope contracts 16/16; linked full contracts 8B 1/15 and 27B 11/13; on 13 mutually retained reviews, 1/13 versus 11/13. Stronger model bundle improves source-fidelity engineering outcomes, not proven independent semantic accuracy. Descriptor/target errors remain. Forty-two mechanical checks; full offline replay; 144 remote artifact hashes verified; raw archive private; GPU terminated, estimate $0.1436. No batch expansion or predictor training.
+
 ## T16 — Actual v0.2 extraction test, December 27
 
 [Report and receipts](../../evidence/placepulse/review_v0_2_test_2026-12-27/README.md): 36 mechanical checks passed; 16 authentic reviews, 16 initial scope + 14 linked + 4 retrospective scope-selector calls. Initial full contracts 5/16 scope and 8/14 linked, with attribution/mapping errors despite JSON validity. Four scope-ID retests passed but the amended end-to-end pipeline was not retested. Testing completed; no semantic accuracy, full-sixty readiness or predictor success claimed. GPU terminated and raw outputs preserved.

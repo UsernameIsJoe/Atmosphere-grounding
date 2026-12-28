@@ -1,6 +1,10 @@
 # Current status
 
-## Current stage — v0.2 actually tested, not ready for full batch
+## December 28 — paired comparison completed; semantic readiness remains open
+
+[Completed comparison](../evidence/placepulse/review_paired_recovery_2026-12-28/README.md): 16 reused reviews per model; 60 corrected live calls plus 31 preserved failed-implementation calls. Both scope contracts pass 16/16. Linked full contracts: 8B 1/15, 27B 11/13; on the same 13 mutually retained reviews, 1/13 versus 11/13. The 27.3B qwen35 model bundle improves source fidelity but still maps dogs to people and event praise to setting atmosphere. No independent semantic accuracy or full-batch readiness. Forty-two mechanical checks and complete offline replay pass; raw outputs saved privately and 144 artifact hashes verified. GPU terminated, list empty; approved-run GPU estimate $0.1436, not an invoice. Next: targeted descriptor/attribution quarantine diagnostic with 27B as candidate; no automatic sixty-review expansion or training. Explicit user permission now covers sending these 16 texts/code to temporary Runpod under two hours/$2; do not ask again for that same task.
+
+## December 27 state — initial v0.2 tests
 
 [December 27 test report](../evidence/placepulse/review_v0_2_test_2026-12-27/README.md): 36 passed mechanical checks and 34 actual Qwen3 8B calls on 16 authentic reviews (16 scope, 14 linked, 4 scope-only retests). The first run yielded fully valid scope in 5/16 and linked output in 8/14; only 3/16 fully passed both contracts. Valid JSON did not eliminate attribution/mapping problems.
 

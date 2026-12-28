@@ -1,5 +1,7 @@
 # Working on Atmosphere Grounding
 
+**Latest executed result (December 28):** read `evidence/placepulse/review_paired_recovery_2026-12-28/README.md` and D-2026-12-28-01. The paired diagnostic actually completed under explicit approval: 60 corrected calls, plus a preserved aborted31-call implementation attempt. Both scope contracts16/16; same13 mutually retained reviews yield linked full contracts1/13 (8B) versus11/13 (27.3B qwen35 model bundle). No independent semantic accuracy; dogs/people and event/setting errors remain. Forty-two mechanical checks, full replay and144 artifact hashes pass. Raw archive private; GPU terminated. Next targeted attribution/descriptor quarantine diagnostic, not a full-sixty run or training. Do not reopen the already granted transfer permission for this same task. Older current-stage labels below are historical.
+
 **Current stage (December 27):** v0.2 is implemented and actually tested; read `evidence/placepulse/review_v0_2_test_2026-12-27/README.md`, the codebook and D-2026-12-27-02 in the primary plan's decisions. Results: 36 passed mechanical checks, 16 authentic reviews, 34 live calls; first-run full contracts 5/16 scope and 8/14 linked. Four retrospective source-ID scope retests passed but are not corrected end-to-end validation. Semantic attribution/mapping errors remain; no full-sixty run or trained model. The pod is terminated. Next targeted interface/mapping fixes and a bounded retest, not another blind full run or broad model search. Preserve initial negative results and raw-output provenance.
 
 

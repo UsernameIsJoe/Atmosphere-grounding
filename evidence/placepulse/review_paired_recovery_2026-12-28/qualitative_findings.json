@@ -1,0 +1,45 @@
+{
+  "classification": "Assistant source inspection, not independent human annotation or semantic gold",
+  "remaining_findings": [
+    {
+      "review_id_prefix": "06d4da8d45c8",
+      "model": "qwen3.8:27b",
+      "finding": "Dogs are still mapped to entity_group people, despite the explicit prohibition. This record passes the structural contract."
+    },
+    {
+      "review_id_prefix": "11f0ae38da36",
+      "model": "qwen3.8:27b",
+      "finding": "Isolated event praise is retained and represented as atmosphere_appraisal of r0. It is not established setting appraisal."
+    },
+    {
+      "review_id_prefix": "00b548ef93fc",
+      "model": "qwen3.8:27b",
+      "finding": "A broad humanity/love slogan becomes personal_feeling assigned to r0; source-target support is questionable."
+    },
+    {
+      "review_id_prefix": "bd6866945c73",
+      "model": "qwen3.8:27b",
+      "finding": "Uneven field is mapped to vegetation condition even though field material is unstated; descriptor routing remains uncertain."
+    },
+    {
+      "review_id_prefix": "08068767a934",
+      "model": "qwen3.8:27b",
+      "finding": "Commercial descriptions are excluded as unrelated to the playground. This is a scope disagreement, not established correctness; the codebook permits distinct referents and commercial subjects are not automatically irrelevant."
+    }
+  ],
+  "observed_improvements": [
+    {
+      "review_id_prefix": "07af98ac492a",
+      "finding": "27B holds ambiguous creatures/relaxation reference unresolved; 8B retained it."
+    },
+    {
+      "review_id_prefix": "c7c82359f1b6",
+      "finding": "27B separates named alternative Clark park from source r0 with an exact quoted name; source-specific claims and time/frequency qualifiers remain separate."
+    },
+    {
+      "review_id_prefix": "a74846a76536",
+      "finding": "27B preserves discarded-material condition without forcing it into the seven descriptor groups or treating dirty as grammatical negation."
+    }
+  ],
+  "automatic_source_support": "27B produced zero quote-occurrence, nonexact-quote or dangling-referent errors in this corrected run; 8B retained many."
+}

@@ -6,6 +6,8 @@ Working draft dated December 27, 2026 (America/New_York).
 
 **Status, December 27:** implemented and exercised in [actual diagnostic tests](../../evidence/placepulse/review_v0_2_test_2026-12-27/README.md), not semantically validated or ready for the full batch. Thirty initial contract checks plus six scope-selector checks pass; actual first-run scope/linked contracts fully pass only 5/16 and 8/14 responses. A four-case scope-ID amendment passed a separate retest. V0.1's twenty earlier checks remain unrelated historical evidence; sixty old requests are not relabeled as migrated/tested.
 
+**December 28 diagnostic implementation:** [the paired follow-up](../../evidence/placepulse/review_paired_recovery_2026-12-28/README.md) supplies source-owned passage/reference IDs and complete model-visible schema text. This is a versioned diagnostic interface, not a change to the intended meanings in this codebook. 27B improves exact-source contracts substantially, while descriptor/target counterexamples remain; no semantic adoption or full-batch readiness.
+
 ## 1. Task and required outputs
 
 Read the entire original review to preserve its meaning. Retain relevant original passages separately from structured claims and relationships. Reviews are model inputs during training and final inference; no per-review emotion-score vector, emotion target, calibrated confidence or importance weight is requested.

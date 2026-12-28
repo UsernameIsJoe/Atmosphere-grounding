@@ -1,0 +1,13 @@
+{
+  "pod_id": "sqbyq37o00adhd",
+  "gpu": "NVIDIA RTX A6000",
+  "gpu_usd_per_hour": 0.69,
+  "created_at": "2026-12-28T18:09:53.037Z",
+  "termination_verified_by": "delete_pod returned 204; subsequent list_pods returned []",
+  "verified_at": "2026-12-28T18:22:22Z",
+  "provider_auto_stop_at": "2026-12-28T19:58:00Z",
+  "elapsed_gpu_estimate_usd": 0.1436,
+  "invoice": false,
+  "storage_or_rounding_separately_measured": false,
+  "previous_preapproval_recovery_gpu_upper_estimate_usd": 0.035
+}

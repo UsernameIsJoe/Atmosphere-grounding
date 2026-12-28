@@ -9,7 +9,7 @@ from pathlib import Path
 from jsonschema import Draft202012Validator, ValidationError
 from linked_review_v0_2 import ROOT, ContractError, scope_from_selections, validate_linked, wrap, assemble
 
-REVISION = 'linked-reviews-0.2.1-diagnostic'
+REVISION = 'linked-reviews-0.2.1-schema-text-diagnostic'
 ANCHOR = dict(id='r0', relation_to_anchor='source_setting', name_evidence=None, setting_kind='unspecified')
 EXPECTED = {'qwen3:8b':'500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41',
             'qwen3.8:27b':'aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813'}
@@ -41,7 +41,9 @@ def freeze(requests, output):
     output.mkdir(parents=True,exist_ok=True)
     ss=schemas(); prompts={
         'scope':(ROOT/'prompts/reviews/review_v0_2_scope_selector.txt').read_text(),
-        'linked':(ROOT/'prompts/reviews/review_v0_2_linked.txt').read_text()+ADDENDUM}
+        'linked':(ROOT/'prompts/reviews/review_v0_2_linked.txt').read_text().replace('Use local r0... and c0... IDs within each result.', 'Use local c0... claim IDs. Referent IDs follow the interface revision below.')+ADDENDUM}
+    for stage in prompts:
+        prompts[stage]+='\nOUTPUT SCHEMA (field meanings and required JSON structure):\n'+json.dumps(ss[stage],separators=(',',':'))
     artifact=dict(revision=REVISION,schemas=ss,prompts=prompts,anchor=ANCHOR,
                   options=dict(temperature=0,seed=42,num_ctx=16384),think=False,
                   models=EXPECTED,review_ids=[r['review_id'] for r in requests],

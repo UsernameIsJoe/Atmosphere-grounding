@@ -1,6 +1,10 @@
 # Project checklist
 
-## Current priority — follow up on tested v0.2 failures
+## December 28 — paired comparison completed; semantic readiness remains open
+
+[Completed comparison](../evidence/placepulse/review_paired_recovery_2026-12-28/README.md): 16 reused reviews per model; 60 corrected live calls plus 31 preserved failed-implementation calls. Both scope contracts pass 16/16. Linked full contracts: 8B 1/15, 27B 11/13; on the same 13 mutually retained reviews, 1/13 versus 11/13. The 27.3B qwen35 model bundle improves source fidelity but still maps dogs to people and event praise to setting atmosphere. No independent semantic accuracy or full-batch readiness. Forty-two mechanical checks and complete offline replay pass; raw outputs saved privately and 144 artifact hashes verified. GPU terminated, list empty; approved-run GPU estimate $0.1436, not an invoice. Next: targeted descriptor/attribution quarantine diagnostic with 27B as candidate; no automatic sixty-review expansion or training. Explicit user permission now covers sending these 16 texts/code to temporary Runpod under two hours/$2; do not ask again for that same task.
+
+## December 27 priority — historical v0.2 follow-up
 
 [Actual test results](../evidence/placepulse/review_v0_2_test_2026-12-27/README.md) now exist: 36 passed engineering checks, 16 diagnostic source reviews and 34 live calls. Initial scope 5/16 fully valid; linked 8/14; the four-case scope-selector retest is separate. **Do not mark semantic validation, full-batch readiness, P4/MS4 completion or predictor training complete.** Next fix linked source-reference and descriptor/qualifier errors, then bounded end-to-end retest. Avoid repeating prior model-capacity/probability studies. GPU cleanup is confirmed.
 
