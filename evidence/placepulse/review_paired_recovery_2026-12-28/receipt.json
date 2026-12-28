@@ -1,0 +1,21 @@
+{
+  "state": "blocked_before_data_transfer_and_inference",
+  "mechanical_checks": 41,
+  "new_interface_checks": 5,
+  "model_calls": 0,
+  "private_review_uploads": 0,
+  "original_automation_id": "Automation_7eb02e6f2a4c8191805eac0e97cdd206",
+  "original_run_seconds": 83.224,
+  "original_execution": "Scheduled task started and returned without an experiment; no runtime blocker established",
+  "blocker": "Automatic approval review rejected private review/project payload transfer to Runpod because explicit destination-specific disclosure authorization was not established.",
+  "pod_created": "9d6r0lbfr04glo",
+  "price_gpu_usd_per_hour": 0.59,
+  "created_at": "2026-12-28T17:53:39.738Z",
+  "checked_at": "2026-12-28T17:56:57.840576+00:00",
+  "provider_stop_at": "2026-12-28T19:40:00Z",
+  "cleanup": "Pod terminated; subsequent list_pods returned no pods",
+  "max_gpu_spend_usd": 2,
+  "max_seconds": 7200,
+  "cleanup_verified_at": "2026-12-28T17:57:13.100221+00:00",
+  "gpu_elapsed_estimate_usd_upper_bound": 0.035
+}

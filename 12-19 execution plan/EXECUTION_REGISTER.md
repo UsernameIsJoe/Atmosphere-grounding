@@ -1,5 +1,9 @@
 # Execution register and milestone templates
 
+## December 28 recovery — live comparison awaiting explicit data-transfer approval
+
+[Recovery receipt](../evidence/placepulse/review_paired_recovery_2026-12-28/README.md): corrected source-owned passage/reference interface implemented; 41 mechanical checks pass. Paired protocol frozen for the same 16 reused reviews and 8B versus previously recorded 27B; zero new inference calls. The original automation did start but returned after approximately 83 seconds without execution. Recovery's private payload upload to Runpod was rejected by automatic approval review; no review text was transferred. Termination requested and cleanup verified in the linked receipt. Next action requires explicit permission for the review-text transfer, then execute the frozen comparison under two hours/$2. This is not a model result or semantic validation.
+
 ## Current task — act on completed v0.2 tests
 
 [Testing is complete](../evidence/placepulse/review_v0_2_test_2026-12-27/README.md): 36/36 mechanical checks; 16 initial scope calls, 14 linked calls, 2 explicit linked skips, 4 retrospective scope-ID calls. Raw outputs were backed up and hash-verified; no automatic inference retry or full-sixty expansion occurred. GPU terminated, subsequent list empty, elapsed-time GPU estimate about $0.11 rather than an invoice.
