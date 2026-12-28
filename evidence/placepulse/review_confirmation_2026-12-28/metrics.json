@@ -1,0 +1,82 @@
+{
+  "state": "completed",
+  "models": "Same verified27B bundle; no between-case prompt tuning",
+  "semantic_accuracy": "Not established; no independent human semantic references",
+  "cohort": "16 additional reviews, outside recent16 test IDs; earlier mechanical/fixture exposure possible",
+  "summaries": {
+    "baseline": {
+      "reviews": 16,
+      "scope_calls": 16,
+      "scope_full": 16,
+      "scope_decisions": {
+        "retain": 16
+      },
+      "linked_calls": 16,
+      "linked_full": 15,
+      "linked_partial": 1,
+      "linked_skipped": 0,
+      "original_available": 16,
+      "linked_available": 15,
+      "guarded_linked_available": 15,
+      "claims_before": 35,
+      "claims_after": 35,
+      "maps_before": 10,
+      "maps_after": 5,
+      "quarantine_reasons": {
+        "no_explicit_entity_anchor_in_claim": 5
+      },
+      "linked_errors": {
+        "link_does_not_cover_endpoints": 1
+      },
+      "transport_errors": 0,
+      "truncations": 0,
+      "generated_tokens": 6613,
+      "total_call_seconds": 174.007,
+      "median_scope_seconds": 1.397,
+      "median_linked_seconds": 3.533
+    },
+    "revised": {
+      "reviews": 16,
+      "scope_calls": 16,
+      "scope_full": 16,
+      "scope_decisions": {
+        "retain": 15,
+        "exclude_unrelated": 1
+      },
+      "linked_calls": 15,
+      "linked_full": 14,
+      "linked_partial": 1,
+      "linked_skipped": 1,
+      "original_available": 15,
+      "linked_available": 14,
+      "guarded_linked_available": 14,
+      "claims_before": 31,
+      "claims_after": 31,
+      "maps_before": 7,
+      "maps_after": 4,
+      "quarantine_reasons": {
+        "no_explicit_entity_anchor_in_claim": 3
+      },
+      "linked_errors": {
+        "link_does_not_cover_endpoints": 1
+      },
+      "transport_errors": 0,
+      "truncations": 0,
+      "generated_tokens": 5922,
+      "total_call_seconds": 83.623,
+      "median_scope_seconds": 1.557,
+      "median_linked_seconds": 3.805
+    }
+  },
+  "paired": {
+    "reviews": 16,
+    "mutually_retained": 15,
+    "retention_disagreements": [
+      "273c9f5f9250a2b9543b61463f1f6158eea702e2f214919ddb216722a014ed47"
+    ],
+    "mutually_retained_full_linked_contracts": {
+      "baseline": 14,
+      "revised": 14
+    }
+  }
+}

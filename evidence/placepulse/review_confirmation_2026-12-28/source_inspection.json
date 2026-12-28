@@ -1,0 +1,42 @@
+{
+  "reference": "Assistant inspection of actual source/output pairs; not independent human labels or accuracy estimates",
+  "findings": [
+    {
+      "review_id_prefix": "43aff4535b43",
+      "kind": "remaining_target_error",
+      "finding": "Both prompts classify great staff as atmosphere_appraisal of the source setting. Revised prompt removes the descriptor proposal but not this target error; current guards do not catch it."
+    },
+    {
+      "review_id_prefix": "273c9f5f9250",
+      "kind": "mixed_review_over_exclusion",
+      "finding": "Revised scope excludes a whole review that reports attending a community meeting here and friendly staff. Under current meaningful-use/mixed-review rules, the meeting-use statement should not automatically be lost because staff praise is irrelevant. Do not call revised exclusion a correct decision."
+    },
+    {
+      "review_id_prefix": "15e81f02a98c",
+      "kind": "guard_false_withholding",
+      "finding": "The valid furnishings/amenities mapping for play structure is withheld because the lexical anchor list lacks that expression; the statement itself survives."
+    },
+    {
+      "review_id_prefix": "0e830e9522b6",
+      "kind": "guard_false_withholding",
+      "finding": "People/presence mapping for explicit vendors is withheld because vendors is absent from the lexical list; wording and weekend condition survive."
+    },
+    {
+      "review_id_prefix": "14442c41b32b",
+      "kind": "guard_uncertain_abstention",
+      "finding": "Packed is withheld as people mapping because no admitted explicit anchor is present. Context suggests crowding, but the narrowed lexical check cannot decide this meaning reliably."
+    },
+    {
+      "review_id_prefix": "14f7558c9e08",
+      "kind": "modality_and_presence_limit",
+      "finding": "Both prompts map kids/adults being able to have fun/relax to people/presence. Full capability wording is preserved, but these are not observed people counts/presence measurements; proposed membership remains pending and must not erase modality."
+    }
+  ],
+  "preserved_observations": [
+    "Quiet/clean path and child suitability remain source-backed text",
+    "Childhood enjoyment and its intensity remain explicit text",
+    "Market/vendor weekend conditions survive even where maps are withheld",
+    "Named park use and picnic/games recommendations remain useful statements"
+  ],
+  "conclusion": "Mechanical conversion and local isolation work; semantic repair is not generally validated. The confirmation does not establish revised-prompt superiority. Close this repair cycle with narrow use rather than tune on these16 cases."
+}

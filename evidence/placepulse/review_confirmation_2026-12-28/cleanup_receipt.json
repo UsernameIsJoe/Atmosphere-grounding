@@ -1,0 +1,13 @@
+{
+  "pod_id": "6ecwss5u4s3m6u",
+  "gpu": "NVIDIA RTX 6000 Ada Generation",
+  "hourly_gpu_usd": 1.09,
+  "created_at": "2026-12-28T19:40:59.492Z",
+  "cleanup_verified_at": "2026-12-28T19:48:13Z",
+  "provider_stop_at": "2026-12-28T21:12:00Z",
+  "delete_response": 204,
+  "post_delete_pods": [],
+  "gpu_elapsed_estimate_usd": 0.1313,
+  "invoice": false,
+  "disk_and_rounding_separately_measured": false
+}

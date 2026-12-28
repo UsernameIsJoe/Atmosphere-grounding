@@ -1,0 +1,11 @@
+{
+  "schema_valid_responses": 63,
+  "scope_replays": 32,
+  "linked_replays": 31,
+  "candidate_replays": 31,
+  "guarded_candidate_replays": 31,
+  "original_fallback_equal": 31,
+  "mismatches": 0,
+  "frozen_source_hashes_match": true,
+  "inference_code_hashes_match": true
+}

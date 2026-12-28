@@ -1,0 +1,13 @@
+{
+  "profile_id": "original-review-research-baseline-v0.2.2",
+  "status": "Prepared comparator, not an adopted final architecture or admitted training cohort",
+  "enabled_review_input": "Original text with source/hash/association provenance and explicit scope/membership state",
+  "structured_semantic_inputs_enabled": false,
+  "descriptor_routing_enabled": false,
+  "raw_linked_candidates": "Retain unchanged for audit and later original-plus-linked ablation; no automatic promotion to reliable labels",
+  "scope_disagreement": "Retain source for audit; hold admission until scope resolved. Do not silently pick the more restrictive output.",
+  "review_derived_targets_enabled": false,
+  "emotion_supervision": "Place Pulse only under existing project protocol",
+  "missingness": "Unmapped/missing structured information is unknown, not zero emotion or zero entity count",
+  "next_work": "Prepare original-review/location association and feature baseline under existing source/cohort gates. Revisit structured semantic increment as a separate experiment, not another immediate prompt loop."
+}

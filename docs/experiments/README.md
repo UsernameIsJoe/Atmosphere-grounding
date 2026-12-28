@@ -1,5 +1,9 @@
 # Key experiments and important past attempts
 
+## T19 — Frozen additional-case confirmation, December 28
+
+[Executed report](../../evidence/placepulse/review_confirmation_2026-12-28/README.md):16 additional reviews,63 live calls, same frozen27B/schema/options, alternating arm order. Both arms14/15 linked full contracts on15 mutually retained reviews; no semantic superiority established. Staff-praise target errors and conservative-rule false withholding remain; mixed review over-exclusion observed. Complete replay,228 verified hashes, GPU terminated, estimate$0.1313. Bounded repair cycle closed: original-review-only comparator prepared; semantic/descriptor fields remain provisional; original-plus-linked architecture retained for later ablation. No further automatic prompt search, full60 run or training. Additional transfer approval was granted and used; earlier blocked status is historical.
+
 ## T18 — Targeted prompt/admission repair, December 28
 
 [Actual report](../../evidence/placepulse/review_targeted_repair_2026-12-28/README.md):8 known cases,15 new27B calls; paired cached-baseline/revised-prompt and guard/no-guard ablation. Four tracked known failure types reduce4→1 with prompt changes and1→0 with narrow admission checks; valid comparisons, appraisals and conditions survive. Thirteen new mechanical checks; full replay;57 hashes verified; GPU terminated. Additional16-review comparison is frozen but blocked by transfer approval and **not run**. Known-case success is not independent semantic accuracy or full-batch readiness.

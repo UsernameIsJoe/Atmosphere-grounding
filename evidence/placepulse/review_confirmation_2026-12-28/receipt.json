@@ -1,0 +1,45 @@
+{
+  "state": "Confirmation completed; bounded repair cycle closed with narrow-use decision",
+  "user_authorization": "Explicit yes go for it to transfer16 additional review texts and run frozen confirmation under two hours/$2",
+  "calls": 63,
+  "scope_calls": 32,
+  "linked_calls": 31,
+  "reviews": 16,
+  "output_rows": 32,
+  "repeated_prior_regression_reviews": 0,
+  "prompt_tuning_after_freeze": false,
+  "automatic_inference_retries": 0,
+  "model": "qwen3.8:27b",
+  "expected_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+  "selection": "8 per original source anchor; deterministic selection outside recent16 IDs; no exact-text overlap; previous mechanical/fixture exposure possible",
+  "review_length_characters": [
+    23,
+    141
+  ],
+  "model_schema_options": "Frozen same model/schema/options; alternating arm order; same GPU",
+  "on_same15_retained_reviews_full_linked_contracts": {
+    "baseline": 14,
+    "revised": 14
+  },
+  "source_code_hashes_match": true,
+  "remote_artifacts_hash_verified": 228,
+  "hash_mismatches": 0,
+  "private_archive_sha256": "dc598f78f7bcd6a5aa35d5fb7b3758636f6537cb2e7fe371d10f39bb2b033615",
+  "semantic_accuracy": "Not established; known-case success did not generalize to all meanings",
+  "decision": "No further automatic prompt/model search. Freeze diagnostic version. Prepare required original-review-only baseline with provenance/missingness; hold typed structured semantics and descriptor routing from automatic downstream use. Preserve original-plus-linked architecture as candidate and all outputs for later ablation.",
+  "training_or_embeddings_run": false,
+  "full60_run": false,
+  "cleanup": {
+    "pod_id": "6ecwss5u4s3m6u",
+    "gpu": "NVIDIA RTX 6000 Ada Generation",
+    "hourly_gpu_usd": 1.09,
+    "created_at": "2026-12-28T19:40:59.492Z",
+    "cleanup_verified_at": "2026-12-28T19:48:13Z",
+    "provider_stop_at": "2026-12-28T21:12:00Z",
+    "delete_response": 204,
+    "post_delete_pods": [],
+    "gpu_elapsed_estimate_usd": 0.1313,
+    "invoice": false,
+    "disk_and_rounding_separately_measured": false
+  }
+}
