@@ -1,0 +1,77 @@
+{
+  "scope": "8 known development reviews; additional16 not run",
+  "live_calls": 15,
+  "scope_contracts": {
+    "valid": 8,
+    "calls": 8
+  },
+  "linked_contracts": {
+    "valid": 7,
+    "calls": 7
+  },
+  "transport_errors": 0,
+  "truncations": 0,
+  "new_regression_checks_passed": 13,
+  "ablations": {
+    "baseline_raw": {
+      "reviews": 8,
+      "original_available": 8,
+      "linked_available": 8,
+      "raw_full_linked_contracts": 7,
+      "claims": 22,
+      "descriptor_candidates": 6,
+      "known_failure_flags": {
+        "animal_to_people": 1,
+        "isolated_event_as_place_atmosphere": 1,
+        "general_slogan_as_place_feeling": 1,
+        "unstated_field_material": 1
+      },
+      "quarantine_reasons": {}
+    },
+    "baseline_guarded": {
+      "reviews": 8,
+      "original_available": 8,
+      "linked_available": 7,
+      "raw_full_linked_contracts": 7,
+      "claims": 20,
+      "descriptor_candidates": 4,
+      "known_failure_flags": {},
+      "quarantine_reasons": {
+        "animal_subject_is_not_people": 1,
+        "event_subject_without_setting_support": 1,
+        "general_slogan_without_setting_target": 1,
+        "no_explicit_entity_anchor_in_claim": 1
+      }
+    },
+    "revised_raw": {
+      "reviews": 8,
+      "original_available": 7,
+      "linked_available": 7,
+      "raw_full_linked_contracts": 7,
+      "claims": 20,
+      "descriptor_candidates": 5,
+      "known_failure_flags": {
+        "unstated_field_material": 1
+      },
+      "quarantine_reasons": {}
+    },
+    "revised_guarded": {
+      "reviews": 8,
+      "original_available": 7,
+      "linked_available": 7,
+      "raw_full_linked_contracts": 7,
+      "claims": 20,
+      "descriptor_candidates": 4,
+      "known_failure_flags": {},
+      "quarantine_reasons": {
+        "no_explicit_entity_anchor_in_claim": 1
+      }
+    }
+  },
+  "semantic_accuracy": "Not established; known-case detectors and assistant source inspection only",
+  "original_fallback_guard_invariance": true,
+  "prompt_failure_types_before": 4,
+  "prompt_failure_types_after": 1,
+  "combined_failure_types_after": 0,
+  "failure_flags_are_not_general_accuracy": true
+}

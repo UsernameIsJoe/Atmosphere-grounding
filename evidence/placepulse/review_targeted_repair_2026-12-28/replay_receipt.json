@@ -1,0 +1,8 @@
+{
+  "schema_valid_responses": 15,
+  "scope_replays": 8,
+  "linked_replays": 7,
+  "candidate_replays": 7,
+  "guarded_candidate_replays": 7,
+  "mismatches": 0
+}

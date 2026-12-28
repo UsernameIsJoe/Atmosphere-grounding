@@ -1,0 +1,23 @@
+{
+  "state": "Regression executed; additional review comparison prepared but transfer blocked",
+  "model": "qwen3.8:27b",
+  "expected_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+  "schema_options_and_model": "Unchanged from prior corrected 27B diagnostic",
+  "known_regression_reviews": 8,
+  "additional_reviews_selected": 16,
+  "additional_selection": "8 per source anchor, lowest SHA256(repair-holdout-20261228:source_record_hash), excluding prior16; zero exact-text duplicates or overlaps with prior16",
+  "exposure_limit": "All60 source reviews were previously mechanically inspected; older fixture exposure possible. Additional is not independent human semantic gold.",
+  "executed_calls": 15,
+  "additional_comparison_max_calls_after_approval": 64,
+  "additional_comparison_execution": "Use run-fresh; do not repeat completed8 regression cases",
+  "fresh_prompts": "Frozen before known live outputs; no changes after seeing results. Guard2 amendment used a known prior baseline positive case, not new outputs.",
+  "resource_cap": {
+    "hours": 2,
+    "gpu_usd": 2
+  },
+  "egress_block": "Automatic approval review rejected transfer of16 additional review texts beyond original explicit16-text approval. No additional source text was uploaded. Narrowed to8 previously approved texts instead.",
+  "go_narrow_decision": "Known-case engineering correction supports conservative candidate representations; await frozen additional-case test before broad extraction. Original-review baseline can proceed through remaining project gates without perfect descriptors. No full60 run, model search, embeddings or predictor training.",
+  "private_live_archive_sha256": "402f69c71d241fedd122d3a622ba190bfcd4449a4c8c39c48cd9be67b07ba89e",
+  "remote_artifact_hashes_verified": 57,
+  "hash_mismatches": 0
+}

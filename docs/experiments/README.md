@@ -1,5 +1,9 @@
 # Key experiments and important past attempts
 
+## T18 — Targeted prompt/admission repair, December 28
+
+[Actual report](../../evidence/placepulse/review_targeted_repair_2026-12-28/README.md):8 known cases,15 new27B calls; paired cached-baseline/revised-prompt and guard/no-guard ablation. Four tracked known failure types reduce4→1 with prompt changes and1→0 with narrow admission checks; valid comparisons, appraisals and conditions survive. Thirteen new mechanical checks; full replay;57 hashes verified; GPU terminated. Additional16-review comparison is frozen but blocked by transfer approval and **not run**. Known-case success is not independent semantic accuracy or full-batch readiness.
+
 ## T17 — Corrected paired review comparison, December 28
 
 [Executed report](../../evidence/placepulse/review_paired_recovery_2026-12-28/README.md): 16 reused reviews per model, 60 corrected calls, plus 31 preserved failed-implementation calls. Both scope contracts 16/16; linked full contracts 8B 1/15 and 27B 11/13; on 13 mutually retained reviews, 1/13 versus 11/13. Stronger model bundle improves source-fidelity engineering outcomes, not proven independent semantic accuracy. Descriptor/target errors remain. Forty-two mechanical checks; full offline replay; 144 remote artifact hashes verified; raw archive private; GPU terminated, estimate $0.1436. No batch expansion or predictor training.

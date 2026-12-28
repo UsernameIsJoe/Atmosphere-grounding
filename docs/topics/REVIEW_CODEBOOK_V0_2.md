@@ -8,6 +8,10 @@ Working draft dated December 27, 2026 (America/New_York).
 
 **December 28 diagnostic implementation:** [the paired follow-up](../../evidence/placepulse/review_paired_recovery_2026-12-28/README.md) supplies source-owned passage/reference IDs and complete model-visible schema text. This is a versioned diagnostic interface, not a change to the intended meanings in this codebook. 27B improves exact-source contracts substantially, while descriptor/target counterexamples remain; no semantic adoption or full-batch readiness.
 
+## December 28 targeted diagnostic clarification
+
+[The bounded repair](../../evidence/placepulse/review_targeted_repair_2026-12-28/README.md) clarifies existing meanings rather than replacing this codebook: extract supported claims first, then independently propose optional descriptor membership. A separate host admission stage can leave a questionable mapping unmapped while preserving its statement; withhold only unsupported target claims and dependent links. Isolated event praise/general slogans do not establish source-setting atmosphere/feelings. Another place or commercial subject is not automatically irrelevant. Narrow lexical checks are necessary admission conditions only, not a complete semantic validator or finalized descriptor registry. Unknown/unmatched is not zero. The13 regression tests and8-case live run improve known-case engineering; additional16-case confirmation is frozen but transfer-blocked. No semantic adoption or full-batch admission follows.
+
 ## 1. Task and required outputs
 
 Read the entire original review to preserve its meaning. Retain relevant original passages separately from structured claims and relationships. Reviews are model inputs during training and final inference; no per-review emotion-score vector, emotion target, calibrated confidence or importance weight is requested.

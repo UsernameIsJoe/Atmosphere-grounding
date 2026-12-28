@@ -1,0 +1,7 @@
+{
+  "reason": "Baseline replay revealed guard1 incorrectly withheld a valid contextual popular-choice-for-community-events appraisal. Narrowed only the offline admission rule; no model prompt/schema/options changed.",
+  "guard_revision": "linked-reviews-0.2.2-admission-2",
+  "selection": "Known prior development record b84fb24533c9, not an additional review or new model output",
+  "test": "Added test_contextual_event_use_appraisal_not_blanket_removed;13 tests pass",
+  "live_remote_guard": "Guard1 remains in live-run artifact; guard2 will be replayed separately on identical raw outputs. No inference repeats or prompt tuning."
+}

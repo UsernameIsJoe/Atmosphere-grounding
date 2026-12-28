@@ -1,0 +1,18 @@
+{
+  "revision": "linked-reviews-0.2.2-targeted-diagnostic",
+  "prompt_sha256": {
+    "scope": "a9bdb86e04b46f3f041ce37e592cf8c1046f27e080257e3ce8f0294a4050121a",
+    "linked": "8dba4b99cbf0d938515e4db8de5063a4f156e9821454e14e0131079c047ae43b"
+  },
+  "schema_sha256": {
+    "scope": "8c44ae84b44af5abbb058ff04c69a37ab9db0af97e30efbffe8a96b3ddc28c82",
+    "linked": "bc5e162964759599e687f4981cfc212b41c2d18b977aae303516ca8a433ee789"
+  },
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 16384
+  },
+  "think": false,
+  "frozen_protocol_sha256": "dce5f2344ba426d4161406587f8bd3a096f0be2358f9493378ea1d0c5976587d"
+}
