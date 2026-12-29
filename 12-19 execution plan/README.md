@@ -1,5 +1,9 @@
 # 12/19 execution plan
 
+## December29 — canonical referent repair replay-tested
+
+[Executed offline repair](../evidence/placepulse/review_referent_consistency_2026-12-29/README.md):derive redundant target relation from the canonical referent table; hold name-only environmental descriptions, preserve source and invalidate associated setting links. All69 cached responses replayed without inference. Preferred sharper/off stays29/29 contracts and7/7 checks; only the two known name-fragment routes change. Nine tests pass. Narrow guard, not identity verification; new-schema model compliance remains untested. Next small frozen schema check, no partition rerun or broad decider/model search.
+
 ## December29 — frozen codebook/examples/thinking test completed
 
 [Executed comparison](../evidence/placepulse/review_prompt_comparison_2026-12-29/README.md):69 calls,32 already-approved/exposed reviews. Three authentic example reviews excluded from the29-case sharper arm. On the same29 cases, complete contracts improve from27/29 (saved atomic) to29/29 (sharper definitions/examples), with7/7 known checks retained; commercial-only is26/29 and5/7. Thinking on the fixed8 subset worsens contracts8/8→5/8, known checks7/7→6/7 and median runtime8.00s→28.56s. Prefer thinking off as a development candidate. Definitions/examples were bundled, not individually isolated; semantic accuracy is not established. Questionable extra-place referents remain in a garbled review. Review repair stays active; no full-batch/default promotion. Next: schema/compiler referent consistency and ambiguity handling, no automatic additional prompt/model search.332 artifact hashes and full replay verify; pod terminated/list empty.

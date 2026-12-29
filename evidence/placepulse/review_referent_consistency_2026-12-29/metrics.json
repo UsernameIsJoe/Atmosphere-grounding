@@ -1,0 +1,163 @@
+{
+  "new_model_calls": 0,
+  "legacy_response_adaptation": true,
+  "semantic_accuracy_estimated": false,
+  "arms": {
+    "commercial": {
+      "reviews": 32,
+      "contracts": {
+        "valid": 31,
+        "partial": 1
+      },
+      "audit_counts": {
+        "derived_relation": 92,
+        "held_name_only_description": 3
+      },
+      "route_changes": [
+        {
+          "review_id": "15e81f02a98cd57a9afd16596866ef2209a158bda018d7f52793dc264920f72e",
+          "observation_id": "o0",
+          "before": "quarantined",
+          "after": "retain_setting_candidate",
+          "guard": null
+        },
+        {
+          "review_id": "15e81f02a98cd57a9afd16596866ef2209a158bda018d7f52793dc264920f72e",
+          "observation_id": "o1",
+          "before": "quarantined",
+          "after": "retain_setting_candidate",
+          "guard": null
+        },
+        {
+          "review_id": "15e81f02a98cd57a9afd16596866ef2209a158bda018d7f52793dc264920f72e",
+          "observation_id": "o2",
+          "before": "quarantined",
+          "after": "retain_setting_candidate",
+          "guard": null
+        },
+        {
+          "review_id": "06d4da8d45c8e65ac4f7b2c9cc3f26d7fc85033ad7536194466746aa54550612",
+          "observation_id": "o1",
+          "before": "retain_setting_candidate",
+          "after": "hold_unresolved",
+          "guard": "name_only_no_feature_or_condition"
+        },
+        {
+          "review_id": "b84fb24533c9e12e15a21d865cd2bb8f30ad70abf74c7872b8ebf5cd19e06e9c",
+          "observation_id": "o0",
+          "before": "retain_setting_candidate",
+          "after": "hold_unresolved",
+          "guard": "name_only_no_feature_or_condition"
+        },
+        {
+          "review_id": "13124f8da974bc02e8053a2c6f284b2698e3716affa7950f77d6953f12eb2ce9",
+          "observation_id": "o0",
+          "before": "quarantined",
+          "after": "hold_unresolved",
+          "guard": null
+        },
+        {
+          "review_id": "13124f8da974bc02e8053a2c6f284b2698e3716affa7950f77d6953f12eb2ce9",
+          "observation_id": "o1",
+          "before": "retain_setting_candidate",
+          "after": "hold_unresolved",
+          "guard": "name_only_no_feature_or_condition"
+        },
+        {
+          "review_id": "13124f8da974bc02e8053a2c6f284b2698e3716affa7950f77d6953f12eb2ce9",
+          "observation_id": "o2",
+          "before": "quarantined",
+          "after": "hold_unresolved",
+          "guard": null
+        },
+        {
+          "review_id": "13124f8da974bc02e8053a2c6f284b2698e3716affa7950f77d6953f12eb2ce9",
+          "observation_id": "o3",
+          "before": "quarantined",
+          "after": "hold_unresolved",
+          "guard": null
+        }
+      ],
+      "known_development_checks": {
+        "activities_preserved": true,
+        "staff_separate_context": true,
+        "meeting_preserved": true,
+        "meeting_staff_context": true,
+        "play_structure_preserved": true,
+        "vendors_preserved": true,
+        "isolated_event_context": false,
+        "slogan_not_setting_feeling": true,
+        "other_place_preserved": true,
+        "night_condition_preserved": true,
+        "capability_distinguished": true,
+        "prices_commercial_context": true,
+        "specials_commercial_context": true,
+        "opening_hours_preserved": true,
+        "opening_hours_operational_kind": false
+      }
+    },
+    "sharp_examples_off": {
+      "reviews": 29,
+      "contracts": {
+        "valid": 29
+      },
+      "audit_counts": {
+        "derived_relation": 73,
+        "held_name_only_description": 2
+      },
+      "route_changes": [
+        {
+          "review_id": "13124f8da974bc02e8053a2c6f284b2698e3716affa7950f77d6953f12eb2ce9",
+          "observation_id": "o1",
+          "before": "retain_setting_candidate",
+          "after": "hold_unresolved",
+          "guard": "name_only_no_feature_or_condition"
+        },
+        {
+          "review_id": "13124f8da974bc02e8053a2c6f284b2698e3716affa7950f77d6953f12eb2ce9",
+          "observation_id": "o2",
+          "before": "retain_setting_candidate",
+          "after": "hold_unresolved",
+          "guard": "name_only_no_feature_or_condition"
+        }
+      ],
+      "known_development_checks": {
+        "activities_preserved": null,
+        "staff_separate_context": null,
+        "meeting_preserved": true,
+        "meeting_staff_context": true,
+        "play_structure_preserved": true,
+        "vendors_preserved": true,
+        "isolated_event_context": true,
+        "slogan_not_setting_feeling": true,
+        "other_place_preserved": null,
+        "night_condition_preserved": null,
+        "capability_distinguished": true
+      }
+    },
+    "sharp_examples_on": {
+      "reviews": 8,
+      "contracts": {
+        "partial": 3,
+        "valid": 5
+      },
+      "audit_counts": {
+        "derived_relation": 25
+      },
+      "route_changes": [],
+      "known_development_checks": {
+        "activities_preserved": null,
+        "staff_separate_context": null,
+        "meeting_preserved": true,
+        "meeting_staff_context": true,
+        "play_structure_preserved": true,
+        "vendors_preserved": true,
+        "isolated_event_context": false,
+        "slogan_not_setting_feeling": true,
+        "other_place_preserved": null,
+        "night_condition_preserved": null,
+        "capability_distinguished": true
+      }
+    }
+  }
+}

@@ -1,5 +1,9 @@
 # Execution register and milestone templates
 
+## December29 — referent consistency repair
+
+[Receipt](../evidence/placepulse/review_referent_consistency_2026-12-29/README.md):69 cached responses adapted/recompiled; zero inference. New schema derives target relations; name-only other-setting descriptions held. Sharper/off29/29 and7/7 preserved; exactly two route changes. All observations/source retained. Nine tests pass. Broader target errors remain possible; model compliance with reduced schema still requires a bounded check. Separate decision verifier not adopted.
+
 ## December29 — WP03 prompt comparison receipt
 
 [Receipt](../evidence/placepulse/review_prompt_comparison_2026-12-29/README.md):69 frozen live calls completed. Matched29 full contracts prior atomic27/29, commercial26/29, sharper definitions/examples29/29. Known checks7/7,5/7,7/7. Thinking fixed8 comparison off8/8 versus on5/8 contracts, off7/7 versus on6/7 checks; enabled median runtime3.57×. Sharper/off is preferred for development only. No gold accuracy, full-batch gate, mapping, embeddings or training. Three example reviews excluded from sharper evaluation; all32 otherwise development-exposed. Next bounded repair: referent identity/redundant field consistency and ambiguous-target holding. Do not add more prompt arms or assume a bigger model is needed. Verified332 hashes,69-output replay, terminated owned pod/list empty.

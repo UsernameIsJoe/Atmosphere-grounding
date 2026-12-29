@@ -1,5 +1,9 @@
 # Current status
 
+## December29 — referent compiler repair tested offline
+
+[Receipt](../evidence/placepulse/review_referent_consistency_2026-12-29/README.md):canonical relation derivation and conservative name-only admission guard tested on69 cached responses. Preferred sharper/off29/29 contracts,7/7 controls; two questionable name-only observations held without source loss. Nine tests pass; zero model calls/GPU spend. This does not verify place identity or new-schema model compliance. Next small frozen schema test; no full-batch promotion.
+
 ## December29 — sharper codebook/examples improve consistency; thinking rejected for this candidate
 
 [Executed69-call comparison](../evidence/placepulse/review_prompt_comparison_2026-12-29/README.md):matched29 complete contracts27/29 saved atomic versus29/29 sharper definitions/examples, known checks7/7 retained. Commercial-only regresses to26/29 and5/7. Paired8 thinking off8/8 contracts versus on5/8; median8.00s versus28.56s, with an event/setting regression. Sharper/off is the preferred development candidate, not a default extractor or full-batch readiness decision. Three example reviews excluded from its29-case evaluation; all32 development-exposed. Garbled-review additional-place referents remain questionable. Next repair is schema/compiler referent consistency, not prompt proliferation or model growth.69 outputs replay,332 hashes verify; owned pod terminated/list empty.
