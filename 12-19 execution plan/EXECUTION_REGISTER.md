@@ -1,5 +1,9 @@
 # Execution register and milestone templates
 
+## December29 — monitored support trial rejected for promotion
+
+[Receipt](../evidence/placepulse/review_claim_support_2026-12-29/README.md):16 calls; known9/10→8/10, revision-withheld12/16→14/16 (one punctuation artifact, one market-routing gain). Target-attribution regression persists through appraisal kind.15/16 full contracts;9 preservation controls pass; main attribution acceptance fails. All cases development-exposed, references assistant-authored: no verified accuracy claim, overfitting not ruled out. Frozen method before withheld source inspection; frozen references/evaluator before new outputs. Next evaluation must fix alignment prospectively and separately admit identities across kinds. No further automatic arms/decision model.87 hashes and replay verify; owned pod terminated.
+
 ## December29 — live schema compliance tested; semantic repair remains open
 
 [Receipt](../evidence/placepulse/review_referent_live_2026-12-29/README.md):eight live calls,8/8 full contracts,9/9 narrow controls. Main ambiguous-attribution acceptance FAIL: iconic West PhillyA retained as environmental description despite questionable identity and no substantive feature. Added adjective escapes exact name-span guard. Name-only counterpart held. Decision model deferred; no new batch/training. Next bounded repair targets substantive claim/identity admission; no observed-string/adjective blacklist.51 hashes,8-output replay verified; pod terminated/list empty.

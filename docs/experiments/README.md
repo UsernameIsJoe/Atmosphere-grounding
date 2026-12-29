@@ -1,5 +1,9 @@
 # Key experiments and important past attempts
 
+## December29 substantive support and overfitting monitor
+
+[Sixteen-call result](../../evidence/placepulse/review_claim_support_2026-12-29/README.md):candidate rejected for promotion. Known reference agreement worsens; revision-withheld improves partly through punctuation alignment. Main target-attribution acceptance fails despite all schema outputs valid. Full frozen-method/evaluation receipts and confusion matrices retained.
+
 ## December29 live referent test
 
 [Eight-call result](../../evidence/placepulse/review_referent_live_2026-12-29/README.md):all schema/contracts and9 controls pass, central semantic acceptance fails through expanded name evidence. Preserve this negative finding; decision model deferred, no full-batch promotion.

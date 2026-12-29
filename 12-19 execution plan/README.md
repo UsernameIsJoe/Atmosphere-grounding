@@ -1,5 +1,9 @@
 # 12/19 execution plan
 
+## December29 — substantive support tested; candidate not promoted
+
+[Sixteen-call result](../evidence/placepulse/review_claim_support_2026-12-29/README.md):method/reference/evaluator frozen;8 known+8 revision-withheld reviews, all previously exposed. Known agreement9/10→8/10; withheld12/16→14/16, but one gain is punctuation-only. One substantive market-routing gain is offset by a target regression.16/16 schemas,15/16 contracts,9/9 controls, principal attribution FAIL. No overall accuracy claim or full-batch promotion. Next: target identity across claim kinds and a predeclared punctuation-safe alignment audit; no decision model.87 hashes/replay verify, GPU terminated/list empty.
+
 ## December29 — live reduced-schema test: semantic acceptance fails
 
 [Executed8-call receipt](../evidence/placepulse/review_referent_live_2026-12-29/README.md):8/8 complete schema/contracts,9/9 existing preservation checks, but the central ambiguous-attribution check fails. An added adjective lets iconic West PhillyA bypass the name-only guard; the other fragment is held. Offline success did not establish live semantic sufficiency. Keep attribution repair active, decision model deferred, no full-batch promotion. Next: substantive claim/target support, not string blacklists.51 hashes and full replay verify; GPU terminated/list empty.

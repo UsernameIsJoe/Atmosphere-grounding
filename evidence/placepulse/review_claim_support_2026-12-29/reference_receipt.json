@@ -1,0 +1,188 @@
+{
+  "scope": "Assistant-authored conservative codebook reference, frozen before new inference; not independent human gold. All reviews previously development-exposed. Method frozen before revision-withheld source inspection. Outcome is diagnostic reference agreement, not verified accuracy.",
+  "mapping": "Union coverage by all extracted setting-candidate spans for each frozen source interval; incomplete coverage counts not admitted. Report coverage and omissions separately. Binary setting eligibility, not claim-kind accuracy.",
+  "units": [
+    {
+      "review_id": "273c9f5f9250a2b9543b61463f1f6158eea702e2f214919ddb216722a014ed47",
+      "subset": "known_repair",
+      "start": 0,
+      "end": 33,
+      "expected_setting_eligibility": true
+    },
+    {
+      "review_id": "273c9f5f9250a2b9543b61463f1f6158eea702e2f214919ddb216722a014ed47",
+      "subset": "known_repair",
+      "start": 35,
+      "end": 56,
+      "expected_setting_eligibility": false
+    },
+    {
+      "review_id": "15e81f02a98cd57a9afd16596866ef2209a158bda018d7f52793dc264920f72e",
+      "subset": "known_repair",
+      "start": 0,
+      "end": 23,
+      "expected_setting_eligibility": true
+    },
+    {
+      "review_id": "0e830e9522b6ef97c781ed6e7a3ed4c038cde2524e40b4e4f6943677ac750d21",
+      "subset": "known_repair",
+      "start": 40,
+      "end": 81,
+      "expected_setting_eligibility": true
+    },
+    {
+      "review_id": "11f0ae38da36e404fcf3b587a8fa78c74499a52cd0397108b2f1cd12ed86005c",
+      "subset": "known_repair",
+      "start": 0,
+      "end": 10,
+      "expected_setting_eligibility": false
+    },
+    {
+      "review_id": "00b548ef93fc5addb237eee289e3a2a4460dc8a2336f7e62b3f5cd508e8328f1",
+      "subset": "known_repair",
+      "start": 96,
+      "end": 122,
+      "expected_setting_eligibility": false
+    },
+    {
+      "review_id": "14f7558c9e0840af920d17a8486c780eb9d0f51aa71337ede9479d07d8be60f1",
+      "subset": "known_repair",
+      "start": 55,
+      "end": 83,
+      "expected_setting_eligibility": true
+    },
+    {
+      "review_id": "11f0ae38da36e404fcf3b587a8fa78c74499a52cd0397108b2f1cd12ed86005c",
+      "subset": "known_repair",
+      "start": 11,
+      "end": 40,
+      "expected_setting_eligibility": false
+    },
+    {
+      "review_id": "13124f8da974bc02e8053a2c6f284b2698e3716affa7950f77d6953f12eb2ce9",
+      "subset": "known_repair",
+      "start": 22,
+      "end": 39,
+      "expected_setting_eligibility": false
+    },
+    {
+      "review_id": "13124f8da974bc02e8053a2c6f284b2698e3716affa7950f77d6953f12eb2ce9",
+      "subset": "known_repair",
+      "start": 54,
+      "end": 66,
+      "expected_setting_eligibility": false
+    },
+    {
+      "review_id": "060d2dbdfc8217e2e17f999ba11c857aba0de2d58f2d9cd693b8243068b005e4",
+      "subset": "revision_withheld",
+      "start": 0,
+      "end": 37,
+      "expected_setting_eligibility": false
+    },
+    {
+      "review_id": "14442c41b32b7d90ce3f684de6c70515138e70e6d5f477546753e9ec1546f288",
+      "subset": "revision_withheld",
+      "start": 0,
+      "end": 14,
+      "expected_setting_eligibility": true
+    },
+    {
+      "review_id": "14442c41b32b7d90ce3f684de6c70515138e70e6d5f477546753e9ec1546f288",
+      "subset": "revision_withheld",
+      "start": 19,
+      "end": 32,
+      "expected_setting_eligibility": true
+    },
+    {
+      "review_id": "0ceb3f06b97a5d091db51d1308cc772a63f06ea6f927719382822e66a2df22fc",
+      "subset": "revision_withheld",
+      "start": 0,
+      "end": 35,
+      "expected_setting_eligibility": true
+    },
+    {
+      "review_id": "0ceb3f06b97a5d091db51d1308cc772a63f06ea6f927719382822e66a2df22fc",
+      "subset": "revision_withheld",
+      "start": 37,
+      "end": 62,
+      "expected_setting_eligibility": true
+    },
+    {
+      "review_id": "bd6866945c73017255d7c521471d70f252ddf3cef48593a23bbd5da8dff4f03e",
+      "subset": "revision_withheld",
+      "start": 18,
+      "end": 30,
+      "expected_setting_eligibility": true
+    },
+    {
+      "review_id": "bd6866945c73017255d7c521471d70f252ddf3cef48593a23bbd5da8dff4f03e",
+      "subset": "revision_withheld",
+      "start": 32,
+      "end": 48,
+      "expected_setting_eligibility": true
+    },
+    {
+      "review_id": "bd6866945c73017255d7c521471d70f252ddf3cef48593a23bbd5da8dff4f03e",
+      "subset": "revision_withheld",
+      "start": 50,
+      "end": 64,
+      "expected_setting_eligibility": true
+    },
+    {
+      "review_id": "bd6866945c73017255d7c521471d70f252ddf3cef48593a23bbd5da8dff4f03e",
+      "subset": "revision_withheld",
+      "start": 66,
+      "end": 77,
+      "expected_setting_eligibility": true
+    },
+    {
+      "review_id": "bd6866945c73017255d7c521471d70f252ddf3cef48593a23bbd5da8dff4f03e",
+      "subset": "revision_withheld",
+      "start": 80,
+      "end": 112,
+      "expected_setting_eligibility": false
+    },
+    {
+      "review_id": "25cacb5425d65352f4b23650b7099c442fc0802356751c4f9d501db6815d3845",
+      "subset": "revision_withheld",
+      "start": 0,
+      "end": 23,
+      "expected_setting_eligibility": true
+    },
+    {
+      "review_id": "25cacb5425d65352f4b23650b7099c442fc0802356751c4f9d501db6815d3845",
+      "subset": "revision_withheld",
+      "start": 25,
+      "end": 59,
+      "expected_setting_eligibility": true
+    },
+    {
+      "review_id": "020a71d7e36c966368ed5b01c3b978788c2311d4e52dedc6a2e48b03a964335b",
+      "subset": "revision_withheld",
+      "start": 0,
+      "end": 33,
+      "expected_setting_eligibility": true
+    },
+    {
+      "review_id": "07af98ac492ae2393b052fea625037d03008f93b947a05244b6eae77ed0efd90",
+      "subset": "revision_withheld",
+      "start": 47,
+      "end": 110,
+      "expected_setting_eligibility": false
+    },
+    {
+      "review_id": "0aaf12445b5dbe592ed13a368719721e5bec30d7f1db8cfba588af59fd4bdab5",
+      "subset": "revision_withheld",
+      "start": 0,
+      "end": 11,
+      "expected_setting_eligibility": true
+    },
+    {
+      "review_id": "0aaf12445b5dbe592ed13a368719721e5bec30d7f1db8cfba588af59fd4bdab5",
+      "subset": "revision_withheld",
+      "start": 13,
+      "end": 63,
+      "expected_setting_eligibility": true
+    }
+  ]
+}

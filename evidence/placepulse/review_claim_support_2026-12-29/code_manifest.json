@@ -1,0 +1,6 @@
+{
+  "tools/reviews/substantive_claim_support.py": "3626643bed4e3c140183883bfca867e3e27e436b349203684571ba211d59f1d0",
+  "tools/reviews/run_claim_support_test.py": "9d9df3468fae2b48e1b68639599be73d3a755257ebfaf15e653e53e31c9c90e2",
+  "tools/reviews/analyze_claim_support.py": "4ffe0674b43bf83e31ff90d59e762606095a01b679e2962cbec04bfce1273412",
+  "tools/reviews/test_substantive_claim_support.py": "83d166805fbf59be648d897cd465767d2a705697738e042ab26c81b6313bc3de"
+}

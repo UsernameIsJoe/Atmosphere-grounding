@@ -1,0 +1,54 @@
+{
+  "summary": {
+    "known_repair": {
+      "correct": 9,
+      "total": 10
+    },
+    "revision_withheld": {
+      "correct": 12,
+      "total": 16
+    }
+  },
+  "disagreements": [
+    {
+      "review_id": "13124f8da974bc02e8053a2c6f284b2698e3716affa7950f77d6953f12eb2ce9",
+      "start": 54,
+      "end": 66,
+      "subset": "known_repair",
+      "prediction": "retain",
+      "expected": "not_retain"
+    },
+    {
+      "review_id": "060d2dbdfc8217e2e17f999ba11c857aba0de2d58f2d9cd693b8243068b005e4",
+      "start": 0,
+      "end": 37,
+      "subset": "revision_withheld",
+      "prediction": "unmapped",
+      "expected": "not_retain"
+    },
+    {
+      "review_id": "0ceb3f06b97a5d091db51d1308cc772a63f06ea6f927719382822e66a2df22fc",
+      "start": 37,
+      "end": 62,
+      "subset": "revision_withheld",
+      "prediction": "unmapped",
+      "expected": "retain"
+    },
+    {
+      "review_id": "020a71d7e36c966368ed5b01c3b978788c2311d4e52dedc6a2e48b03a964335b",
+      "start": 0,
+      "end": 33,
+      "subset": "revision_withheld",
+      "prediction": "not_retain",
+      "expected": "retain"
+    },
+    {
+      "review_id": "07af98ac492ae2393b052fea625037d03008f93b947a05244b6eae77ed0efd90",
+      "start": 47,
+      "end": 110,
+      "subset": "revision_withheld",
+      "prediction": "unmapped",
+      "expected": "not_retain"
+    }
+  ]
+}

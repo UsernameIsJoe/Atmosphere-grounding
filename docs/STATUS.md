@@ -1,5 +1,9 @@
 # Current status
 
+## December29 — support candidate has mixed results; not adopted
+
+[Executed16-call audit](../evidence/placepulse/review_claim_support_2026-12-29/README.md):known agreement9/10→8/10; revision-withheld12/16→14/16, with one punctuation-only scoring artifact. One actual market-routing gain and one target regression; no reliable overall accuracy improvement.16 schemas valid,15 full contracts,9 preservation checks pass but principal attribution fails. No classic known-only gain/withheld-loss pattern, yet no independent accuracy/overfitting assurance. Decision model deferred; GPU terminated/list empty.
+
 ## December29 — live target test finds expanded-span weakness
 
 [Executed result](../evidence/placepulse/review_referent_live_2026-12-29/README.md):8/8 reduced-schema contracts and9/9 preservation checks, but ambiguous-attribution acceptance FAILS. iconic West PhillyA remains retained; TodayCenter Stage held. Post-hoc10-observation routing audit now has one unsupported retention; not independent gold. No full-batch readiness, decision model still deferred.51 artifact hashes and all8 output replays verify; owned H100 terminated/list empty.
