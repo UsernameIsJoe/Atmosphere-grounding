@@ -1,5 +1,9 @@
 # Key experiments and important past attempts
 
+## December29 codebook/examples/thinking comparison
+
+[Executed69-call receipt](../../evidence/placepulse/review_prompt_comparison_2026-12-29/README.md):sharper definitions/examples improve matched29 contracts27/29→29/29; thinking on fixed8 regresses8/8→5/8 and is slower. All cases development-exposed; no semantic accuracy or default/full-batch promotion. Source partitions unchanged, three example reviews excluded,332 hashes verified, pod terminated.
+
 ## T20 — Statement-first/atomic-observation repair, December28
 
 [Executed report](../../evidence/placepulse/review_statement_first_2026-12-28/README.md):32 already-approved/exposed reviews,128 calls across three transparently recorded development arms. Source partition all32 complete; kind clarification fixes meeting attendance; multiple observations per context statement fixes vendor/appraisal and multi-place cardinality loss. Final11 named checks pass;30/32 local contracts and remaining semantic limits reported separately. Twenty-one mechanical checks;128-schema/source replay without mismatches;175+108 hashes verified; both GPUs terminated, estimate$0.2694. Mapping not run, no new semantic gold or full-batch/training claim. Latest owner instruction reopens review repair; original-only remains comparator rather than substitute.

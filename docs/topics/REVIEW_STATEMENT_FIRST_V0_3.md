@@ -1,5 +1,9 @@
 # Statement-first review processing — working v0.3.2 diagnostic
 
+## December29 candidate comparison
+
+[New executed receipt](../../evidence/placepulse/review_prompt_comparison_2026-12-29/README.md):sharper inclusion/exclusion rules, tie-breakers and three authentic example reviews improve matched29 local contracts27/29→29/29, with all7 applicable named checks retained. Example reviews are excluded from that evaluation. The commercial-only prompt and thinking-enabled arm regress; use thinking off for the next development candidate. No independent semantic accuracy or silent default promotion. Source partitions/routing remain separate from descriptors; ambiguous or questionable extra-place referents still require repair at the schema/compiler boundary. Earlier no-source-example statements describe the historical December28 runs, not this new explicitly separated development experiment.
+
 [Actual32-review test and all revisions](../../evidence/placepulse/review_statement_first_2026-12-28/README.md). The user's latest instruction explicitly resumes structural repair of linked extraction. Earlier assistant-created closure/baseline-only pivot is superseded for this task; a baseline comparator does not fix unresolved linked processing.
 
 ## Contract

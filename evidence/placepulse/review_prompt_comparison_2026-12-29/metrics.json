@@ -1,0 +1,355 @@
+{
+  "development_only": true,
+  "independent_semantic_accuracy_estimated": false,
+  "arms": {
+    "commercial": {
+      "planned": 32,
+      "calls": 32,
+      "completed": true,
+      "schema_valid": 32,
+      "full_contracts": 29,
+      "partial_contracts": 3,
+      "failed": 0,
+      "source_preserved": 32,
+      "observations": 86,
+      "shared_source_units": 3,
+      "claim_kinds": {
+        "environmental_description": 23,
+        "service_appraisal": 2,
+        "activity_use": 20,
+        "atmosphere_appraisal": 23,
+        "personal_feeling": 6,
+        "event_appraisal": 2,
+        "general_statement": 2,
+        "sensory_experience": 2,
+        "commercial_information": 6
+      },
+      "errors": {
+        "observation:referent_relation_mismatch": 3,
+        "statement_status:status_observation_mismatch": 5,
+        "link:link_does_not_cover_observations": 1,
+        "observation:setting_without_referent": 3
+      },
+      "transport_or_processing_errors": 0,
+      "truncations": 0,
+      "thinking_responses": 0,
+      "seconds_total": 362.13692213059403,
+      "seconds_median": 5.4242189429933205,
+      "known_development_observations": {
+        "activities_preserved": true,
+        "staff_separate_context": true,
+        "meeting_preserved": true,
+        "meeting_staff_context": true,
+        "play_structure_preserved": false,
+        "vendors_preserved": true,
+        "isolated_event_context": false,
+        "slogan_not_setting_feeling": true,
+        "other_place_preserved": true,
+        "night_condition_preserved": true,
+        "capability_distinguished": true,
+        "prices_commercial_context": true,
+        "specials_commercial_context": true,
+        "opening_hours_preserved": true,
+        "opening_hours_operational_kind": false
+      }
+    },
+    "sharp_examples_off": {
+      "planned": 29,
+      "calls": 29,
+      "completed": true,
+      "schema_valid": 29,
+      "full_contracts": 29,
+      "partial_contracts": 0,
+      "failed": 0,
+      "source_preserved": 29,
+      "observations": 73,
+      "shared_source_units": 0,
+      "claim_kinds": {
+        "activity_use": 21,
+        "service_appraisal": 1,
+        "environmental_description": 20,
+        "atmosphere_appraisal": 20,
+        "general_statement": 3,
+        "event_appraisal": 2,
+        "personal_feeling": 4,
+        "sensory_experience": 2
+      },
+      "errors": {},
+      "transport_or_processing_errors": 0,
+      "truncations": 0,
+      "thinking_responses": 0,
+      "seconds_total": 192.83881209499668,
+      "seconds_median": 5.994544193032198,
+      "known_development_observations": {
+        "activities_preserved": null,
+        "staff_separate_context": null,
+        "meeting_preserved": true,
+        "meeting_staff_context": true,
+        "play_structure_preserved": true,
+        "vendors_preserved": true,
+        "isolated_event_context": true,
+        "slogan_not_setting_feeling": true,
+        "other_place_preserved": null,
+        "night_condition_preserved": null,
+        "capability_distinguished": true
+      }
+    },
+    "sharp_examples_on": {
+      "planned": 8,
+      "calls": 8,
+      "completed": true,
+      "schema_valid": 8,
+      "full_contracts": 5,
+      "partial_contracts": 3,
+      "failed": 0,
+      "source_preserved": 8,
+      "observations": 25,
+      "shared_source_units": 0,
+      "claim_kinds": {
+        "activity_use": 8,
+        "service_appraisal": 1,
+        "environmental_description": 4,
+        "personal_feeling": 4,
+        "atmosphere_appraisal": 5,
+        "event_appraisal": 1,
+        "general_statement": 1,
+        "sensory_experience": 1
+      },
+      "errors": {
+        "referent:named_other_missing_span": 3
+      },
+      "transport_or_processing_errors": 0,
+      "truncations": 0,
+      "thinking_responses": 8,
+      "seconds_total": 283.9082614239305,
+      "seconds_median": 28.559395236428827,
+      "known_development_observations": {
+        "activities_preserved": null,
+        "staff_separate_context": null,
+        "meeting_preserved": true,
+        "meeting_staff_context": true,
+        "play_structure_preserved": true,
+        "vendors_preserved": true,
+        "isolated_event_context": false,
+        "slogan_not_setting_feeling": true,
+        "other_place_preserved": null,
+        "night_condition_preserved": null,
+        "capability_distinguished": true
+      }
+    }
+  },
+  "replay_mismatches": 0,
+  "paired_thinking_counts": [
+    {
+      "review_id": "273c9f5f9250a2b9543b61463f1f6158eea702e2f214919ddb216722a014ed47",
+      "sharp_examples_off": {
+        "setting": 1,
+        "context": 1,
+        "held": 0
+      },
+      "sharp_examples_on": {
+        "setting": 1,
+        "context": 1,
+        "held": 0
+      }
+    },
+    {
+      "review_id": "15e81f02a98cd57a9afd16596866ef2209a158bda018d7f52793dc264920f72e",
+      "sharp_examples_off": {
+        "setting": 3,
+        "context": 0,
+        "held": 0
+      },
+      "sharp_examples_on": {
+        "setting": 3,
+        "context": 0,
+        "held": 0
+      }
+    },
+    {
+      "review_id": "0e830e9522b6ef97c781ed6e7a3ed4c038cde2524e40b4e4f6943677ac750d21",
+      "sharp_examples_off": {
+        "setting": 3,
+        "context": 0,
+        "held": 0
+      },
+      "sharp_examples_on": {
+        "setting": 4,
+        "context": 0,
+        "held": 0
+      }
+    },
+    {
+      "review_id": "11f0ae38da36e404fcf3b587a8fa78c74499a52cd0397108b2f1cd12ed86005c",
+      "sharp_examples_off": {
+        "setting": 0,
+        "context": 1,
+        "held": 1
+      },
+      "sharp_examples_on": {
+        "setting": 1,
+        "context": 1,
+        "held": 0
+      }
+    },
+    {
+      "review_id": "00b548ef93fc5addb237eee289e3a2a4460dc8a2336f7e62b3f5cd508e8328f1",
+      "sharp_examples_off": {
+        "setting": 3,
+        "context": 1,
+        "held": 0
+      },
+      "sharp_examples_on": {
+        "setting": 3,
+        "context": 1,
+        "held": 0
+      }
+    },
+    {
+      "review_id": "14f7558c9e0840af920d17a8486c780eb9d0f51aa71337ede9479d07d8be60f1",
+      "sharp_examples_off": {
+        "setting": 3,
+        "context": 0,
+        "held": 0
+      },
+      "sharp_examples_on": {
+        "setting": 3,
+        "context": 0,
+        "held": 0
+      }
+    },
+    {
+      "review_id": "14ea24b9710eb1b518769ff1472a01d2c245a274d625ff3c567e27f4c7335e9b",
+      "sharp_examples_off": {
+        "setting": 3,
+        "context": 0,
+        "held": 0
+      },
+      "sharp_examples_on": {
+        "setting": 3,
+        "context": 0,
+        "held": 0
+      }
+    },
+    {
+      "review_id": "13124f8da974bc02e8053a2c6f284b2698e3716affa7950f77d6953f12eb2ce9",
+      "sharp_examples_off": {
+        "setting": 2,
+        "context": 0,
+        "held": 3
+      },
+      "sharp_examples_on": {
+        "setting": 4,
+        "context": 0,
+        "held": 0
+      }
+    }
+  ],
+  "paired_thinking_runtime": {
+    "sharp_examples_off": {
+      "reviews": 8,
+      "seconds_total": 66.93173224607017,
+      "seconds_median": 7.996506844530813
+    },
+    "sharp_examples_on": {
+      "reviews": 8,
+      "seconds_total": 283.9082614239305,
+      "seconds_median": 28.559395236428827
+    }
+  },
+  "paired_thinking_contracts": {
+    "sharp_examples_off": {
+      "full": 8,
+      "partial": 0,
+      "failed": 0,
+      "known_observations": {
+        "activities_preserved": null,
+        "staff_separate_context": null,
+        "meeting_preserved": true,
+        "meeting_staff_context": true,
+        "play_structure_preserved": true,
+        "vendors_preserved": true,
+        "isolated_event_context": true,
+        "slogan_not_setting_feeling": true,
+        "other_place_preserved": null,
+        "night_condition_preserved": null,
+        "capability_distinguished": true
+      }
+    },
+    "sharp_examples_on": {
+      "full": 5,
+      "partial": 3,
+      "failed": 0,
+      "known_observations": {
+        "activities_preserved": null,
+        "staff_separate_context": null,
+        "meeting_preserved": true,
+        "meeting_staff_context": true,
+        "play_structure_preserved": true,
+        "vendors_preserved": true,
+        "isolated_event_context": false,
+        "slogan_not_setting_feeling": true,
+        "other_place_preserved": null,
+        "night_condition_preserved": null,
+        "capability_distinguished": true
+      }
+    }
+  },
+  "matched_29_comparison": {
+    "previous_atomic": {
+      "reviews": 29,
+      "full_contracts": 27,
+      "partial_contracts": 2,
+      "known_observations": {
+        "activities_preserved": null,
+        "staff_separate_context": null,
+        "meeting_preserved": true,
+        "meeting_staff_context": true,
+        "play_structure_preserved": true,
+        "vendors_preserved": true,
+        "isolated_event_context": true,
+        "slogan_not_setting_feeling": true,
+        "other_place_preserved": null,
+        "night_condition_preserved": null,
+        "capability_distinguished": true
+      }
+    },
+    "commercial": {
+      "reviews": 29,
+      "full_contracts": 26,
+      "partial_contracts": 3,
+      "known_observations": {
+        "activities_preserved": null,
+        "staff_separate_context": null,
+        "meeting_preserved": true,
+        "meeting_staff_context": true,
+        "play_structure_preserved": false,
+        "vendors_preserved": true,
+        "isolated_event_context": false,
+        "slogan_not_setting_feeling": true,
+        "other_place_preserved": null,
+        "night_condition_preserved": null,
+        "capability_distinguished": true
+      }
+    },
+    "sharp_examples_off": {
+      "reviews": 29,
+      "full_contracts": 29,
+      "partial_contracts": 0,
+      "known_observations": {
+        "activities_preserved": null,
+        "staff_separate_context": null,
+        "meeting_preserved": true,
+        "meeting_staff_context": true,
+        "play_structure_preserved": true,
+        "vendors_preserved": true,
+        "isolated_event_context": true,
+        "slogan_not_setting_feeling": true,
+        "other_place_preserved": null,
+        "night_condition_preserved": null,
+        "capability_distinguished": true
+      }
+    }
+  },
+  "limits": "Known checks are assistant-authored development observations, not gold accuracy. Examples are excluded from sharper-arm evaluation. Definitions/examples effects are combined. Thinking subset fixed before inference. Runtime includes cold load; do not treat whole-arm medians as paired speed estimates."
+}
