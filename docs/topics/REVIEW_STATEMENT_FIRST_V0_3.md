@@ -1,5 +1,9 @@
 # Statement-first review processing — working v0.3.2 diagnostic
 
+## December29 — preserved structure, refined eligibility
+
+The source-first partition/atomic observation machinery below remains useful. Its historical semantic routing is superseded for current gate work by [owner-ABC v1](REVIEW_ABC_CODEBOOK_V1.md):A useful content, B full-review support, C neither. Do not convert broad service/event category labels directly into gate decisions or treat held as current C. Use the versioned adapter and exact-source IDs; old implementations/results remain unchanged. [Local refinement receipt](../../evidence/placepulse/review_abc_refinement_2026-12-29/README.md).
+
 ## December29 candidate comparison
 
 [New executed receipt](../../evidence/placepulse/review_prompt_comparison_2026-12-29/README.md):sharper inclusion/exclusion rules, tie-breakers and three authentic example reviews improve matched29 local contracts27/29→29/29, with all7 applicable named checks retained. Example reviews are excluded from that evaluation. The commercial-only prompt and thinking-enabled arm regress; use thinking off for the next development candidate. No independent semantic accuracy or silent default promotion. Source partitions/routing remain separate from descriptors; ambiguous or questionable extra-place referents still require repair at the schema/compiler boundary. Earlier no-source-example statements describe the historical December28 runs, not this new explicitly separated development experiment.

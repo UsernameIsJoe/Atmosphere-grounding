@@ -1,0 +1,11 @@
+{
+  "tools/reviews/review_abc.py": "c937ea0f29bc10623d64af6e801e72ac372ffafd2f4b2a2cea928103c7c190b5",
+  "tools/reviews/evaluate_review_abc.py": "0dd3d6cbc0972e7e4ff1ca9302d6871f471cbc9f9c186066549d6a79fb336bc2",
+  "tools/reviews/test_review_abc.py": "fbb596abfb494cd372a8c6d29712290f97119e4e87434b46c8d20daa5ed7f8ce",
+  "tools/reviews/prepare_review_abc.py": "3d8c05366f6d66753819f569d745a38b1d206527a500afec39e41fe54a12f86a",
+  "tools/reviews/run_review_abc.py": "5e087d09cc57038b5a2ed2112fdb536b9a8697104843345cdf46ccacb31f4d24",
+  "prompts/reviews/review_abc_v1.txt": "f1e38453121e306760ffdd457a5730aaeef33f2dd7ffefb4aea0618013805a53",
+  "configs/reviews/review_abc_v1.schema.json": "e4b88d4bcecdf39d0814ef51fda8d570c8f55b13210901b207d246715f50ebf5",
+  "docs/topics/REVIEW_ABC_CODEBOOK_V1.md": "75b5cfbf5f41c070b2ab19aa55b295139bce546c008da71b3c07c9fdef5803bd",
+  "docs/experiments/REVIEW_ABC_VALIDATION_PLAN.md": "f07a0598c28b98401a7f49418718e68a2ec0dcbc05f6148bbb6b4abaa7c3e307"
+}

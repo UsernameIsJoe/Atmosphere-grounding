@@ -1,5 +1,9 @@
 # Review processing definition — goals, method and validation basis
 
+## December29 — current ABC eligibility refinement
+
+[Owner-ABC v1](REVIEW_ABC_CODEBOOK_V1.md) supersedes older assistant eligibility rules in this page while retaining the method and original-plus-linked objective. A useful content/experience, B full-review support, C neither; only3 model labels. General staff experience can be A without being retyped as atmosphere; experience of an event is not automatically irrelevant. Another-place information can be B supporting the source-place comparison. Full context, multiple source units, qualifiers, source spans and optional descriptors remain. The ABC adapter does not replace claim/referent/link extraction or establish target truth. [Implementation receipt](../../evidence/placepulse/review_abc_refinement_2026-12-29/README.md).
+
 Updated December 21, 2026 (America/New_York).
 
 [Primary execution plan](<../../12-19 execution plan/README.md>) · [Current decisions](<../../12-19 execution plan/DECISIONS.md>) · [Execution register](<../../12-19 execution plan/EXECUTION_REGISTER.md>) · [Model architecture](MODEL_ARCHITECTURE.md) · [Shared attributes/evidence](SHARED_DIMENSIONS.md)

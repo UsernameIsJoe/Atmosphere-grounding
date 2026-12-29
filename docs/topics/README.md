@@ -1,5 +1,9 @@
 # Current working topics
 
+## Current review eligibility, December29
+
+[Owner-ABC v1](REVIEW_ABC_CODEBOOK_V1.md) refines source-first review processing with the32-review human audit. [Local implementation receipt](../../evidence/placepulse/review_abc_refinement_2026-12-29/README.md) and [next validation](../experiments/REVIEW_ABC_VALIDATION_PLAN.md). Older claim/descriptor topics remain separate; no new emotion target or architecture replacement.
+
 Updated December 19, 2026 (America/New_York). [Today's development](../milestones/2026-12-19.md) · [Reading guide](../README.md) · [Status](../STATUS.md) · [Checklist](../CHECKLIST.md)
 
 Execution order and milestone gates: [project plan](<../../12-19 execution plan/README.md>) · [live register](<../../12-19 execution plan/EXECUTION_REGISTER.md>). Definitions below remain authoritative for their topics.

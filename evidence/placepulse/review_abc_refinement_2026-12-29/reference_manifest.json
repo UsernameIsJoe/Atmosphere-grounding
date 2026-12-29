@@ -1,0 +1,24 @@
+{
+  "codebook_version": "owner-abc-1.0",
+  "human_reference_library_file_id": "libfile_d4415bff142481918a2108aa23b4cf67",
+  "human_reference_file_id": "file_00000000aa94922f86d25ff4f108b354",
+  "human_reference_library_version": 0,
+  "filename": "Atmosphere_Human_ABC_Reference_v1.json",
+  "sha256": "eba67010faf15dcc9dc233b4fac97d6b509eec7d08b763c93bce014b74b8ab4d",
+  "bytes": 75093,
+  "reference_fingerprint": "b1ba95ad2c83cca9f05f7ceb414da303c3370b7f88c10b5b2ef7eb7ad4e5c997",
+  "processing_codebook_sha256": "75b5cfbf5f41c070b2ab19aa55b295139bce546c008da71b3c07c9fdef5803bd",
+  "processing_prompt_sha256": "f1e38453121e306760ffdd457a5730aaeef33f2dd7ffefb4aea0618013805a53",
+  "reviews": 32,
+  "units": 73,
+  "labels": {
+    "A": 47,
+    "B": 17,
+    "C": 9
+  },
+  "labels_changed": 0,
+  "source_notes_private": true,
+  "single_owner_development_reference": true,
+  "independent_gold": false,
+  "full_referent_gold": false
+}

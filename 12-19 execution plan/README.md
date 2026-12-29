@@ -1,5 +1,9 @@
 # 12/19 execution plan
 
+## December29 — owner-refined ABC codebook/process implemented locally
+
+[ABC v1](../docs/topics/REVIEW_ABC_CODEBOOK_V1.md) and [receipt](../evidence/placepulse/review_abc_refinement_2026-12-29/README.md):this refines existing source-first/linked work using the owner's32-review/73-unit human audit, unchanged47 A/17 B/9 C. A useful independently identifiable content, B supporting full-review context, C neither; no extra gate labels. Preserve exact sources, multiple observation units, B context, missingness and downstream tools.22 local tests pass;32 label-free model requests prepared on CPU, but no new model call/accuracy result. Versioned fixed-ID scoring removes punctuation reproduction artifacts. The current32 are development-exposed, not an untouched golden test. Next frozen gate-only baseline with existing pinned model, then separate stability/coverage/reserved evaluation. No decision model, training or full-batch promotion.
+
 ## December29 — substantive support tested; candidate not promoted
 
 [Sixteen-call result](../evidence/placepulse/review_claim_support_2026-12-29/README.md):method/reference/evaluator frozen;8 known+8 revision-withheld reviews, all previously exposed. Known agreement9/10→8/10; withheld12/16→14/16, but one gain is punctuation-only. One substantive market-routing gain is offset by a target regression.16/16 schemas,15/16 contracts,9/9 controls, principal attribution FAIL. No overall accuracy claim or full-batch promotion. Next: target identity across claim kinds and a predeclared punctuation-safe alignment audit; no decision model.87 hashes/replay verify, GPU terminated/list empty.

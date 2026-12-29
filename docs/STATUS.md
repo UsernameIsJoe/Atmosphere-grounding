@@ -1,5 +1,9 @@
 # Current status
 
+## December29 — human ABC refinement implemented, not yet live-tested
+
+[Current codebook](topics/REVIEW_ABC_CODEBOOK_V1.md); [receipt](../evidence/placepulse/review_abc_refinement_2026-12-29/README.md).32 human-reviewed development records,73 units,47 A/17 B/9 C; all labels/notes preserved. Definitions now distinguish useful content, supporting review context and neither. Source-first and linked-information work is retained; old category-based eligibility must not override owner labels.22 local gate/scorer/transport checks pass;32 label-free requests prepared with fixed unit IDs. No new ABC model predictions, independent accuracy, stability, full-batch or downstream improvement claim. Old punctuation-sensitive scores/old codebook results are not comparable. Next frozen bounded baseline; GPU not rented.
+
 ## December29 — support candidate has mixed results; not adopted
 
 [Executed16-call audit](../evidence/placepulse/review_claim_support_2026-12-29/README.md):known agreement9/10→8/10; revision-withheld12/16→14/16, with one punctuation-only scoring artifact. One actual market-routing gain and one target regression; no reliable overall accuracy improvement.16 schemas valid,15 full contracts,9 preservation checks pass but principal attribution fails. No classic known-only gain/withheld-loss pattern, yet no independent accuracy/overfitting assurance. Decision model deferred; GPU terminated/list empty.

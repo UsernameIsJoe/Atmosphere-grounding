@@ -1,5 +1,9 @@
 # Data contracts and review codebook establishment
 
+## December29 — current gate definition is owner-ABC v1
+
+[Codebook](../docs/topics/REVIEW_ABC_CODEBOOK_V1.md) now owns eligibility semantics, refined by32 owner-reviewed development records/73 units and explicit final clarifications. A clearly useful information/experience, B supporting full-review context, C neither. No extra gate labels. This supersedes earlier assistant eligibility assumptions while preserving all raw provenance, context, observation/claim tools and original-plus-linked goals. Human labels are gate references only, not per-review emotion targets or full target-identity gold. [Implementation/next validation](../evidence/placepulse/review_abc_refinement_2026-12-29/README.md).
+
 Established December 19, 2026. [Roadmap](README.md) · [Protocol](EXPERIMENT_PROTOCOL.md) · [Register](EXECUTION_REGISTER.md)
 
 This specifies what to build and verify in P0–P6. Table names and fields below are logical contracts, not proof that the full dataset exists. The [linked-review v0.1 machine contract](../docs/topics/REVIEW_CODEBOOK_V0_1.md) is now implemented; other tables remain proposed. Freeze exact machine-readable schemas during execution. Definitions follow [review processing](../docs/topics/REVIEW_PROCESSING.md), [attributes](../docs/topics/SHARED_DIMENSIONS.md), [location grouping](../docs/topics/LOCATION_GROUPING.md) and [data](../docs/topics/DATA.md).

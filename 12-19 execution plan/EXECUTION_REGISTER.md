@@ -1,5 +1,9 @@
 # Execution register and milestone templates
 
+## December29 — ABC v1 implementation/refined owner definitions
+
+[Receipt](../evidence/placepulse/review_abc_refinement_2026-12-29/README.md):owner32/73 reference preserved with notes and all labels unchanged. Updated3-way gate/scorer/preparer/runner,22 local tests,32 prepared requests; zero real model calls/GPU spend. A useful content, B full-review support, C neither; technical pending is processing metadata, not a fourth label. Full original source and B context retained. New evaluator requires matching codebook/reference versions and scores fixed unit IDs; old-codebook model scores are incompatible. Next bounded32-call gate baseline, not prior69-call rerun; original/linked architecture and historical evidence retained. No independent accuracy/full-batch gate passed.
+
 ## December29 — monitored support trial rejected for promotion
 
 [Receipt](../evidence/placepulse/review_claim_support_2026-12-29/README.md):16 calls; known9/10→8/10, revision-withheld12/16→14/16 (one punctuation artifact, one market-routing gain). Target-attribution regression persists through appraisal kind.15/16 full contracts;9 preservation controls pass; main attribution acceptance fails. All cases development-exposed, references assistant-authored: no verified accuracy claim, overfitting not ruled out. Frozen method before withheld source inspection; frozen references/evaluator before new outputs. Next evaluation must fix alignment prospectively and separately admit identities across kinds. No further automatic arms/decision model.87 hashes and replay verify; owned pod terminated.

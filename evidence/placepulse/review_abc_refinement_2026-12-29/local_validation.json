@@ -1,0 +1,16 @@
+{
+  "mechanical_tests_passed": 22,
+  "source_reviews_verified": 32,
+  "exact_units_verified": 73,
+  "labels_unchanged": 73,
+  "human_label_routing_roundtrip": "Passed; serialization/preservation only, not model accuracy",
+  "model_transport_harness": "32 fixed-C simulated outputs, plus single-call timeout fault; no inference",
+  "prepared_model_requests": 32,
+  "prepared_units": 73,
+  "human_reference_labels_or_notes_in_requests": false,
+  "new_model_calls": 0,
+  "new_gpu_spend_usd": 0,
+  "live_ABC_accuracy": "not_run",
+  "automatic_unitization_accuracy": "not_run",
+  "downstream_model_usefulness": "not_run"
+}

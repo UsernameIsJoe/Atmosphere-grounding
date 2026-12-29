@@ -1,5 +1,9 @@
 # Review codebook v0.2 — original text and linked statements
 
+## December29 — eligibility successor, with historical work preserved
+
+[Owner-ABC v1](REVIEW_ABC_CODEBOOK_V1.md) is now the current eligibility definition. The owner's audit refines the earlier assumptions; it does not erase original-source, claim, context, qualification or linked-information work. Earlier rules in this document describe their dated versions and must not override the owner's A/B/C labels. [Refinement receipt](../../evidence/placepulse/review_abc_refinement_2026-12-29/README.md).
+
 Working draft dated December 27, 2026 (America/New_York).
 
 [Processing definition](REVIEW_PROCESSING.md) · [Primary plan](<../../12-19 execution plan/README.md>) · [Execution register](<../../12-19 execution plan/EXECUTION_REGISTER.md>) · [Shared attributes/evidence](SHARED_DIMENSIONS.md) · [Earlier v0.1 implementation](REVIEW_CODEBOOK_V0_1.md)

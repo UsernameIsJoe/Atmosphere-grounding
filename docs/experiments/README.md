@@ -1,5 +1,9 @@
 # Key experiments and important past attempts
 
+## December29 ABC v1 local implementation
+
+[Refinement receipt](../../evidence/placepulse/review_abc_refinement_2026-12-29/README.md):32 owner-reviewed development records/73 labels unchanged; simplified A/B/C gate atop preserved source/observation machinery.22 local tests,32 CPU-prepared label-free requests, no live ABC run. [Frozen next validation](REVIEW_ABC_VALIDATION_PLAN.md) separates new-codebook agreement from unit discovery, stability and independent testing.
+
 ## December29 substantive support and overfitting monitor
 
 [Sixteen-call result](../../evidence/placepulse/review_claim_support_2026-12-29/README.md):candidate rejected for promotion. Known reference agreement worsens; revision-withheld improves partly through punctuation alignment. Main target-attribution acceptance fails despite all schema outputs valid. Full frozen-method/evaluation receipts and confusion matrices retained.
