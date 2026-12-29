@@ -1,0 +1,290 @@
+{
+  "initial": {
+    "state": "completed",
+    "reviews": 32,
+    "calls": 64,
+    "partition_calls": 32,
+    "subject_calls": 32,
+    "transport_errors": 0,
+    "truncations": 0,
+    "summaries": {
+      "development": {
+        "reviews": 16,
+        "partition_valid": 16,
+        "subject_full_contract": 14,
+        "subject_partial": 2,
+        "subject_skipped": 0,
+        "setting_available": 14,
+        "setting_candidates": 33,
+        "context_statements": 9,
+        "held_statements": 0,
+        "subject_types": {
+          "setting": 22,
+          "staff_service": 2,
+          "event": 4,
+          "activity_use": 9,
+          "general_statement": 1,
+          "reviewer_experience": 4
+        },
+        "claim_kinds": {
+          "environmental_description": 13,
+          "service_appraisal": 2,
+          "event_appraisal": 4,
+          "activity_use": 9,
+          "atmosphere_appraisal": 8,
+          "general_statement": 2,
+          "personal_feeling": 3,
+          "sensory_experience": 1
+        },
+        "routes": {
+          "retain_setting_candidate": 33,
+          "context_only": 9
+        },
+        "errors": {
+          "link:link_evidence_does_not_cover_statements": 2
+        }
+      },
+      "follow_through": {
+        "reviews": 16,
+        "partition_valid": 16,
+        "subject_full_contract": 16,
+        "subject_partial": 0,
+        "subject_skipped": 0,
+        "setting_available": 10,
+        "setting_candidates": 18,
+        "context_statements": 12,
+        "held_statements": 1,
+        "subject_types": {
+          "setting": 12,
+          "activity_use": 6,
+          "unresolved": 1,
+          "general_statement": 6,
+          "reviewer_experience": 1,
+          "staff_service": 2,
+          "event": 3
+        },
+        "claim_kinds": {
+          "atmosphere_appraisal": 5,
+          "activity_use": 8,
+          "unresolved": 1,
+          "general_statement": 6,
+          "personal_feeling": 1,
+          "service_appraisal": 2,
+          "environmental_description": 5,
+          "event_appraisal": 3
+        },
+        "routes": {
+          "retain_setting_candidate": 18,
+          "hold_unresolved": 1,
+          "context_only": 12
+        },
+        "errors": {}
+      }
+    },
+    "known_regression_observations": {
+      "activities_preserved_next_to_staff": true,
+      "staff_separate_context_in_activities_review": true,
+      "meeting_use_preserved": false,
+      "meeting_staff_separate_context": true,
+      "play_structure_preserved_without_descriptor_gate": true,
+      "vendors_preserved_without_noun_whitelist": false,
+      "isolated_event_not_setting_atmosphere": true,
+      "general_slogan_not_setting_feeling": true,
+      "other_place_referent_preserved": false,
+      "night_qualifier_preserved": true,
+      "capability_distinguished": true
+    },
+    "semantic_accuracy": "Not established: all32 reviews are development-exposed; named checks are codebook-based assistant diagnostics, not independent gold",
+    "descriptor_accuracy": "Not tested; mapping explicitly not run, never inferred zero"
+  },
+  "definitions": {
+    "state": "completed",
+    "reviews": 32,
+    "calls": 32,
+    "partition_calls": 0,
+    "subject_calls": 32,
+    "transport_errors": 0,
+    "truncations": 0,
+    "summaries": {
+      "development": {
+        "reviews": 16,
+        "partition_valid": 16,
+        "subject_full_contract": 16,
+        "subject_partial": 0,
+        "subject_skipped": 0,
+        "setting_available": 15,
+        "setting_candidates": 33,
+        "context_statements": 9,
+        "held_statements": 0,
+        "subject_types": {
+          "setting": 23,
+          "staff_service": 2,
+          "activity_use": 9,
+          "event": 3,
+          "general_statement": 3,
+          "reviewer_experience": 2
+        },
+        "claim_kinds": {
+          "environmental_description": 12,
+          "service_appraisal": 2,
+          "activity_use": 11,
+          "event_appraisal": 2,
+          "atmosphere_appraisal": 9,
+          "general_statement": 4,
+          "sensory_experience": 1,
+          "personal_feeling": 1
+        },
+        "routes": {
+          "retain_setting_candidate": 33,
+          "context_only": 9
+        },
+        "errors": {}
+      },
+      "follow_through": {
+        "reviews": 16,
+        "partition_valid": 16,
+        "subject_full_contract": 16,
+        "subject_partial": 0,
+        "subject_skipped": 0,
+        "setting_available": 11,
+        "setting_candidates": 21,
+        "context_statements": 10,
+        "held_statements": 0,
+        "subject_types": {
+          "setting": 15,
+          "activity_use": 4,
+          "general_statement": 6,
+          "staff_service": 3,
+          "reviewer_experience": 2,
+          "event": 1
+        },
+        "claim_kinds": {
+          "atmosphere_appraisal": 11,
+          "activity_use": 4,
+          "general_statement": 6,
+          "service_appraisal": 3,
+          "environmental_description": 4,
+          "personal_feeling": 1,
+          "sensory_experience": 1,
+          "event_appraisal": 1
+        },
+        "routes": {
+          "retain_setting_candidate": 21,
+          "context_only": 10
+        },
+        "errors": {}
+      }
+    },
+    "known_regression_observations": {
+      "activities_preserved_next_to_staff": true,
+      "staff_separate_context_in_activities_review": true,
+      "meeting_use_preserved": true,
+      "meeting_staff_separate_context": true,
+      "play_structure_preserved_without_descriptor_gate": true,
+      "vendors_preserved_without_noun_whitelist": false,
+      "isolated_event_not_setting_atmosphere": true,
+      "general_slogan_not_setting_feeling": true,
+      "other_place_referent_preserved": false,
+      "night_qualifier_preserved": true,
+      "capability_distinguished": true
+    },
+    "semantic_accuracy": "Not established: all32 reviews are development-exposed; named checks are codebook-based assistant diagnostics, not independent gold",
+    "descriptor_accuracy": "Not tested; mapping explicitly not run, never inferred zero"
+  },
+  "atomic": {
+    "state": "completed",
+    "reviews": 32,
+    "calls": 32,
+    "partition_calls": 0,
+    "subject_calls": 32,
+    "transport_errors": 0,
+    "truncations": 0,
+    "summaries": {
+      "development": {
+        "reviews": 16,
+        "partition_valid": 16,
+        "subject_full_contract": 15,
+        "subject_partial": 1,
+        "subject_skipped": 0,
+        "setting_available": 15,
+        "setting_candidates": 45,
+        "context_statements": 5,
+        "held_statements": 1,
+        "subject_types": {
+          "setting": 30,
+          "staff_service": 2,
+          "activity_use": 13,
+          "general_statement": 2,
+          "event": 1,
+          "reviewer_experience": 3
+        },
+        "claim_kinds": {
+          "environmental_description": 17,
+          "service_appraisal": 2,
+          "activity_use": 13,
+          "atmosphere_appraisal": 13,
+          "general_statement": 2,
+          "event_appraisal": 1,
+          "personal_feeling": 2,
+          "sensory_experience": 1
+        },
+        "routes": {
+          "retain_setting_candidate": 45,
+          "context_only": 5,
+          "hold_unresolved": 1
+        },
+        "errors": {
+          "link:link_does_not_cover_observations": 1
+        }
+      },
+      "follow_through": {
+        "reviews": 16,
+        "partition_valid": 16,
+        "subject_full_contract": 15,
+        "subject_partial": 1,
+        "subject_skipped": 0,
+        "setting_available": 14,
+        "setting_candidates": 34,
+        "context_statements": 1,
+        "held_statements": 0,
+        "subject_types": {
+          "setting": 24,
+          "activity_use": 6,
+          "reviewer_experience": 4,
+          "general_statement": 1
+        },
+        "claim_kinds": {
+          "atmosphere_appraisal": 12,
+          "activity_use": 6,
+          "environmental_description": 12,
+          "personal_feeling": 3,
+          "sensory_experience": 1,
+          "general_statement": 1
+        },
+        "routes": {
+          "retain_setting_candidate": 34,
+          "context_only": 1
+        },
+        "errors": {
+          "observation:setting_without_referent": 3,
+          "statement_status:status_observation_mismatch": 3
+        }
+      }
+    },
+    "known_regression_observations": {
+      "activities_preserved_next_to_staff": true,
+      "staff_separate_context_in_activities_review": true,
+      "meeting_use_preserved": true,
+      "meeting_staff_separate_context": true,
+      "play_structure_preserved_without_descriptor_gate": true,
+      "vendors_preserved_without_noun_whitelist": true,
+      "isolated_event_not_setting_atmosphere": true,
+      "general_slogan_not_setting_feeling": true,
+      "other_place_referent_preserved": true,
+      "night_qualifier_preserved": true,
+      "capability_distinguished": true
+    },
+    "semantic_accuracy": "Not established: all32 reviews are development-exposed; named checks are codebook-based assistant diagnostics, not independent gold",
+    "descriptor_accuracy": "Not tested; mapping explicitly not run, never inferred zero"
+  }
+}

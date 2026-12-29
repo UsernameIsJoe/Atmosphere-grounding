@@ -1,0 +1,91 @@
+{
+  "state": "Structural repair implemented and tested; review processing remains active, not replaced by a baseline-only pivot",
+  "latest_user_authorization": "User explicitly requested implementing statement-first repair after explaining that linked extraction was not ready. Supersedes prior assistant-created close/pivot instruction for this task.",
+  "sources": 32,
+  "new_source_texts": 0,
+  "exposure": "All32 previously approved and development-exposed;16 diagnostic and16 remaining cases, not independent validation",
+  "model": "qwen3.8:27b",
+  "model_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+  "stages": [
+    {
+      "arm": "initial_v0.3",
+      "calls": 64,
+      "partition_calls": 32,
+      "classification_calls": 32,
+      "result": "All source partitions valid; staff separated, meeting kind and coarse vendor/comparison decisions fail"
+    },
+    {
+      "arm": "kind_definitions_v0.3.1",
+      "calls": 32,
+      "partitions_changed": false,
+      "result": "Meeting attendance corrected; coarse parent decision still loses vendor and multi-place detail"
+    },
+    {
+      "arm": "atomic_observations_v0.3.2",
+      "calls": 32,
+      "partitions_changed": false,
+      "result": "11 named regressions pass;30/32 full local contracts,2 partial records with local quarantine"
+    }
+  ],
+  "total_calls": 128,
+  "automatic_inference_retries": 0,
+  "transport_failures": 0,
+  "truncations": 0,
+  "source_preserved_reviews": 32,
+  "mechanical_tests": 21,
+  "known_checks": {
+    "initial_passed": 8,
+    "definitions_passed": 9,
+    "atomic_passed": 11,
+    "total": 11,
+    "not_semantic_accuracy": true
+  },
+  "protocol_amendments": "The later definition/cardinality arms were explicitly recorded after initial observations and are development retests. No earlier result overwritten; no independent-confirmation claim.",
+  "schema_options": "Same27B/temperature0/seed42/context16384/thinkingfalse; schema changes are part of structural intervention",
+  "hardware_limit": "Initial/definitions A40; final atomic arm RTX4090. Not a pure controlled hardware-independent causal or speed comparison.",
+  "artifact_checks": {
+    "first_archive_hash_verified_files": 175,
+    "atomic_archive_hash_verified_files": 108,
+    "mismatches": 0,
+    "initial_results_unchanged": true,
+    "all32_partition_hashes_match_between_arms": true
+  },
+  "descriptor_mapping_run": false,
+  "full60_run": false,
+  "embeddings_or_training": false,
+  "review_targets": false,
+  "cleanup": {
+    "pods": [
+      {
+        "id": "1xjri6ij2l5z8c",
+        "gpu": "NVIDIA A40",
+        "hourly_usd": 0.59,
+        "created_at": "2026-12-28T20:11:15.260Z",
+        "cleanup_verified_at": "2026-12-28T20:21:52Z",
+        "auto_stop_at": "2026-12-28T21:40:00Z",
+        "elapsed_gpu_estimate_usd": 0.1044
+      },
+      {
+        "id": "58d30rwryintve",
+        "gpu": "NVIDIA GeForce RTX4090",
+        "hourly_usd": 0.89,
+        "created_at": "2026-12-28T20:25:41.201Z",
+        "cleanup_verified_at": "2026-12-28T20:36:49Z",
+        "auto_stop_at": "2026-12-28T21:20:00Z",
+        "elapsed_gpu_estimate_usd": 0.1651
+      }
+    ],
+    "total_elapsed_gpu_estimate_usd": 0.2694,
+    "delete_responses": [
+      204,
+      204
+    ],
+    "post_delete_lists": [
+      [],
+      []
+    ],
+    "invoice": false,
+    "disk_or_rounding_separately_measured": false,
+    "setup_recovery": "Second pod apt update stalled before inference. IPv4 timeout retry then HTTPS source transport resolved installation. No inference retry; model/schema unchanged. Failed setup time is included in elapsed GPU estimate."
+  }
+}

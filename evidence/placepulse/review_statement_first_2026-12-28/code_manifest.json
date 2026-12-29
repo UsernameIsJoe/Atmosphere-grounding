@@ -1,0 +1,10 @@
+{
+  "statement_first_review.py": "ce77a150b2cb8e320fcbe94bc8e1a1e3d2769b50ed3ae3e8b46261e0ba0ea851",
+  "run_statement_first_review.py": "87c1a7750c4af576ea066c392f6a3689e43e50eb7bd8ace7568f320f9c593afa",
+  "test_statement_first_review.py": "85a8ddaf204b274151984ad8e9ddf25585e8f32984331c29f475977e5c5aa29c",
+  "statement_kind_clarification.py": "6bc98a9dd47b5d75af0fa03b0165b74e6b4627ecb56a232637af0df032c29257",
+  "atomic_statement_observations.py": "13849cb2c30895c1468a95e0d9dc72c404d547877ae579778c24af64bfa0b32c",
+  "run_atomic_statement_review.py": "1ba86f7b0a9ceae0359eb1318f535ddc7d80e36602771e650b661e4d0b41f88a",
+  "test_atomic_statement_observations.py": "880267f1d661e6c9ae6d763e8da25225f3ee022dbaf118d9a2cb58bf29ebf17a",
+  "analyze_statement_first_review.py": "3597d430ee8222601e8133346d0687907ccc2957f6530a9c7b75fe2f0c68b37e"
+}

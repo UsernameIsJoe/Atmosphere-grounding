@@ -1,0 +1,9 @@
+{
+  "response_schemas_valid": 128,
+  "partition_replays": 32,
+  "subject_replays": 96,
+  "candidate_replays": 96,
+  "source_preservation_checks": 96,
+  "mismatches": 0,
+  "initial_artifacts_unchanged": true
+}

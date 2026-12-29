@@ -1,0 +1,34 @@
+{
+  "pods": [
+    {
+      "id": "1xjri6ij2l5z8c",
+      "gpu": "NVIDIA A40",
+      "hourly_usd": 0.59,
+      "created_at": "2026-12-28T20:11:15.260Z",
+      "cleanup_verified_at": "2026-12-28T20:21:52Z",
+      "auto_stop_at": "2026-12-28T21:40:00Z",
+      "elapsed_gpu_estimate_usd": 0.1044
+    },
+    {
+      "id": "58d30rwryintve",
+      "gpu": "NVIDIA GeForce RTX4090",
+      "hourly_usd": 0.89,
+      "created_at": "2026-12-28T20:25:41.201Z",
+      "cleanup_verified_at": "2026-12-28T20:36:49Z",
+      "auto_stop_at": "2026-12-28T21:20:00Z",
+      "elapsed_gpu_estimate_usd": 0.1651
+    }
+  ],
+  "total_elapsed_gpu_estimate_usd": 0.2694,
+  "delete_responses": [
+    204,
+    204
+  ],
+  "post_delete_lists": [
+    [],
+    []
+  ],
+  "invoice": false,
+  "disk_or_rounding_separately_measured": false,
+  "setup_recovery": "Second pod apt update stalled before inference. IPv4 timeout retry then HTTPS source transport resolved installation. No inference retry; model/schema unchanged. Failed setup time is included in elapsed GPU estimate."
+}

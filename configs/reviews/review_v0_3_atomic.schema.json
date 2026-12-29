@@ -1,0 +1,342 @@
+{
+  "type": "object",
+  "properties": {
+    "referents": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^r[1-9][0-9]*$"
+          },
+          "relation": {
+            "type": "string",
+            "enum": [
+              "other_named_setting",
+              "other_implicit_setting",
+              "unresolved"
+            ]
+          },
+          "name_span": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "start_token": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "end_token": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                },
+                "required": [
+                  "start_token",
+                  "end_token"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "relation",
+          "name_span"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "statement_status": {
+      "type": "array",
+      "maxItems": 32,
+      "items": {
+        "type": "object",
+        "properties": {
+          "statement_id": {
+            "type": "string",
+            "pattern": "^s[0-9]+$"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "analyzed",
+              "no_supported_observation",
+              "unresolved"
+            ]
+          }
+        },
+        "required": [
+          "statement_id",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "observations": {
+      "type": "array",
+      "maxItems": 32,
+      "items": {
+        "type": "object",
+        "properties": {
+          "statement_id": {
+            "type": "string",
+            "pattern": "^s[0-9]+$"
+          },
+          "about": {
+            "type": "string",
+            "enum": [
+              "setting",
+              "activity_use",
+              "staff_service",
+              "event",
+              "reviewer_experience",
+              "general_statement",
+              "unresolved"
+            ]
+          },
+          "claim_kind": {
+            "type": "string",
+            "enum": [
+              "environmental_description",
+              "activity_use",
+              "sensory_experience",
+              "atmosphere_appraisal",
+              "personal_feeling",
+              "service_appraisal",
+              "event_appraisal",
+              "general_statement",
+              "unresolved"
+            ]
+          },
+          "referent_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^r[0-9]+$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "relation_to_source": {
+            "type": "string",
+            "enum": [
+              "source_setting",
+              "other_named_setting",
+              "other_implicit_setting",
+              "not_setting",
+              "unresolved"
+            ]
+          },
+          "subject_span": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "start_token": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "end_token": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                },
+                "required": [
+                  "start_token",
+                  "end_token"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "attribution_basis": {
+            "type": "string",
+            "enum": [
+              "explicit_name",
+              "explicit_setting",
+              "context_supported",
+              "listing_only",
+              "not_setting",
+              "unresolved"
+            ]
+          },
+          "assertion_mode": {
+            "type": "string",
+            "enum": [
+              "reported_observation",
+              "reported_history",
+              "capability_suitability",
+              "recommendation",
+              "hypothetical",
+              "uncertain",
+              "unspecified"
+            ]
+          },
+          "polarity": {
+            "type": "string",
+            "enum": [
+              "affirmed",
+              "negated",
+              "uncertain",
+              "unspecified"
+            ]
+          },
+          "qualifiers": {
+            "type": "array",
+            "maxItems": 8,
+            "items": {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "time",
+                    "frequency",
+                    "weather",
+                    "negation",
+                    "uncertainty",
+                    "hypothetical",
+                    "intensity",
+                    "comparison"
+                  ]
+                },
+                "span": {
+                  "type": "object",
+                  "properties": {
+                    "start_token": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "end_token": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  },
+                  "required": [
+                    "start_token",
+                    "end_token"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "kind",
+                "span"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^o[0-9]+$"
+          },
+          "evidence_span": {
+            "type": "object",
+            "properties": {
+              "start_token": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_token": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "start_token",
+              "end_token"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "statement_id",
+          "about",
+          "claim_kind",
+          "referent_id",
+          "relation_to_source",
+          "subject_span",
+          "attribution_basis",
+          "assertion_mode",
+          "polarity",
+          "qualifiers",
+          "id",
+          "evidence_span"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "links": {
+      "type": "array",
+      "maxItems": 32,
+      "items": {
+        "type": "object",
+        "properties": {
+          "from_observation": {
+            "type": "string",
+            "pattern": "^o[0-9]+$"
+          },
+          "to_observation": {
+            "type": "string",
+            "pattern": "^o[0-9]+$"
+          },
+          "relation": {
+            "type": "string",
+            "enum": [
+              "reported_explanation",
+              "descriptive_association",
+              "contrast",
+              "comparison",
+              "qualifies",
+              "unresolved"
+            ]
+          },
+          "evidence_span": {
+            "type": "object",
+            "properties": {
+              "start_token": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_token": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "start_token",
+              "end_token"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "from_observation",
+          "to_observation",
+          "relation",
+          "evidence_span"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "referents",
+    "statement_status",
+    "observations",
+    "links"
+  ],
+  "additionalProperties": false
+}

@@ -1,5 +1,9 @@
 # Key experiments and important past attempts
 
+## T20 — Statement-first/atomic-observation repair, December28
+
+[Executed report](../../evidence/placepulse/review_statement_first_2026-12-28/README.md):32 already-approved/exposed reviews,128 calls across three transparently recorded development arms. Source partition all32 complete; kind clarification fixes meeting attendance; multiple observations per context statement fixes vendor/appraisal and multi-place cardinality loss. Final11 named checks pass;30/32 local contracts and remaining semantic limits reported separately. Twenty-one mechanical checks;128-schema/source replay without mismatches;175+108 hashes verified; both GPUs terminated, estimate$0.2694. Mapping not run, no new semantic gold or full-batch/training claim. Latest owner instruction reopens review repair; original-only remains comparator rather than substitute.
+
 ## T19 — Frozen additional-case confirmation, December 28
 
 [Executed report](../../evidence/placepulse/review_confirmation_2026-12-28/README.md):16 additional reviews,63 live calls, same frozen27B/schema/options, alternating arm order. Both arms14/15 linked full contracts on15 mutually retained reviews; no semantic superiority established. Staff-praise target errors and conservative-rule false withholding remain; mixed review over-exclusion observed. Complete replay,228 verified hashes, GPU terminated, estimate$0.1313. Bounded repair cycle closed: original-review-only comparator prepared; semantic/descriptor fields remain provisional; original-plus-linked architecture retained for later ablation. No further automatic prompt search, full60 run or training. Additional transfer approval was granted and used; earlier blocked status is historical.

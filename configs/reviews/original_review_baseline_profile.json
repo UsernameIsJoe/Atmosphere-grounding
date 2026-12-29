@@ -9,5 +9,6 @@
   "review_derived_targets_enabled": false,
   "emotion_supervision": "Place Pulse only under existing project protocol",
   "missingness": "Unmapped/missing structured information is unknown, not zero emotion or zero entity count",
-  "next_work": "Prepare original-review/location association and feature baseline under existing source/cohort gates. Revisit structured semantic increment as a separate experiment, not another immediate prompt loop."
+  "next_work": "Prepare original-review/location association and feature baseline under existing source/cohort gates. Revisit structured semantic increment as a separate experiment, not another immediate prompt loop.",
+  "linked_processing_task": "Active statement-first repair; baseline is not a fix or replacement for unresolved linked extraction"
 }

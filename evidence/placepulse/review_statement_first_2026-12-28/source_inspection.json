@@ -1,0 +1,43 @@
+{
+  "reference": "Assistant source inspection and named regression checks on previously exposed cases, not independent human semantic gold",
+  "working_examples": [
+    {
+      "case": "43aff4535b43",
+      "source": "Plenty of activities and a great staff",
+      "result": "Activities retained; great staff is staff_service/service_appraisal in separate context, not setting atmosphere."
+    },
+    {
+      "case": "273c9f5f9250",
+      "source": "Attended a Community meeting here. The staff is friendly.",
+      "result": "Meeting attendance retained as activity_use; staff appraisal stays context. Initial v0.3 event-appraisal failure is preserved; general kind definitions corrected it."
+    },
+    {
+      "case": "15e81f02a98c",
+      "result": "Play structure and child capability retained as separate source-backed observations; swings retained. No noun whitelist or descriptor requirement."
+    },
+    {
+      "case": "0e830e9522b6",
+      "result": "Walk use, weekend vendor presence and appraisal represented separately within parent statements; vendor presence no longer lost to dominant event-appraisal label. One invalid link quarantined locally."
+    },
+    {
+      "case": "c7c82359f1b6",
+      "result": "Clark park play areas and crowding get r1; source playground and this-one appraisal get r0. Night qualifier remains on source playground. One parent statement now supports multiple targets."
+    }
+  ],
+  "remaining_limits": [
+    {
+      "case": "08068767a934",
+      "finding": "Price/special/retail-quality text is still sometimes labeled environmental_description; overlapping/duplicated observations appear across other-place referents. Preserve rich source/context, but do not treat these as validated physical attributes or independent reviews."
+    },
+    {
+      "case": "13124f8da974",
+      "finding": "Three observations lack a valid setting referent and are quarantined. Parent status consistency errors are reported; source remains preserved."
+    },
+    {
+      "case": "0e830e9522b6",
+      "finding": "One link span does not cover both atomic endpoints; quarantined without losing valid observations."
+    }
+  ],
+  "mapping": "Explicitly not run. Preservation of play-structure/vendor observations does not prove any descriptor catalogue mapping is correct.",
+  "readiness": "Targeted structural improvement demonstrated; overall semantic quality, final location admission and full-batch readiness not established."
+}

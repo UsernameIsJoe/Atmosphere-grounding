@@ -6,6 +6,10 @@ Updated December 21, 2026 (America/New_York).
 
 **Current stage, December 27: [codebook v0.2 has actual diagnostic test results](../../evidence/placepulse/review_v0_2_test_2026-12-27/README.md).** Mechanical checks pass; the initial live outputs expose scope and semantic failures, with a separate four-case scope-ID retest. This is not full-batch or semantic validation. The user asked to proceed after the processing direction was summarized. This page remains the methodological rationale and recommendations, not an empirically validated pipeline. The assistant-created [v0.1 codebook](REVIEW_CODEBOOK_V0_1.md), schema and prepared requests are provisional engineering artifacts; they do not settle the definition below. No Runpod, model, embedding or research test is started by this document.
 
+## Latest working structural diagnostic, December28
+
+[Statement-first v0.3.2 contract](REVIEW_STATEMENT_FIRST_V0_3.md) and [actual results](../../evidence/placepulse/review_statement_first_2026-12-28/README.md) refine the logical sequence below: preserve source, partition coherent context statements before relevance, extract multiple atomic observations/subjects within each, then route setting/context/unresolved material and preserve supported links. Mapping is a separate later stage, not a noun-list gate. Staff appraisal must not erase neighboring meeting use or become setting atmosphere. One parent statement can contain different places and multiple propositions. The review-processing goal remains original plus linked information; an original-only comparator does not resolve failures in that component. Targeted development fixes do not establish full-batch readiness.
+
 ## 1. Goal
 
 Preserve what people report about a setting, how they use or experience it, and how descriptions relate to appraisals or feelings, so the location predictor can combine this information with visual attributes and CLIP.

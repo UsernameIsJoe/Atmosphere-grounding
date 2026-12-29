@@ -14,6 +14,10 @@ Working draft dated December 27, 2026 (America/New_York).
 
 Close this prompt-repair round without tuning on confirmation. Structured outputs remain diagnostic candidates; prepare the original-review-only comparator with provenance/scope/membership/missingness, keeping semantic/descriptor inputs off for that comparator. Preserve the proposed original-plus-linked architecture for a later incremental-value comparison; no final-model replacement or full-batch admission is implied. No human semantic gold, broad semantic accuracy or scientific P4 completion is established.
 
+## Latest statement-first successor diagnostic
+
+The user's latest instruction resumes repair rather than retire linked processing. [V0.3.2](REVIEW_STATEMENT_FIRST_V0_3.md) preserves this codebook's intended distinctions but changes the interface: host source IDs, context statements before relevance, multiple atomic observations with their own subject/kind/referent/modality, then local routing and links. An event-use report is not event appraisal; service appraisal is not place atmosphere; mixed-parent observations must not collapse into one target. Descriptor mapping is explicitly later/not_run. [The32-review development experiment](../../evidence/placepulse/review_statement_first_2026-12-28/README.md) repairs the demonstrated cases, with remaining limits and all earlier failures preserved. It is not semantic gold, full-batch admission or a replacement of the original-plus-linked goal by a baseline.
+
 ## 1. Task and required outputs
 
 Read the entire original review to preserve its meaning. Retain relevant original passages separately from structured claims and relationships. Reviews are model inputs during training and final inference; no per-review emotion-score vector, emotion target, calibrated confidence or importance weight is requested.
