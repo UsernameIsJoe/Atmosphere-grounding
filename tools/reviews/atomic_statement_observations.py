@@ -53,7 +53,7 @@ Descriptor membership and image measurements are a later task, NOT required
 here; do not generate a visual entity mapping or compulsory emotion vector.
 '''+DEFINITIONS
 
-def classify(request,part,body):
+def classify(request,part,body,observation_schema=OBSERVATION,route_fn=route):
     text=request['review_text'];tt=tokens(text);parents={s['id']:s for s in part['statements']};refs={'r0':dict(id='r0',relation='source_setting',name_span=None)};errors=[];observations={};links=[]
     if not isinstance(body,dict) or set(body)!={'referents','statement_status','observations','links'}:raise ValueError('atomic_envelope_shape')
     for raw in body['referents']:
@@ -78,7 +78,7 @@ def classify(request,part,body):
     for raw in body['observations']:
         oid=raw.get('id') if isinstance(raw,dict) else None
         try:
-            Draft202012Validator(OBSERVATION).validate(raw);sid=raw['statement_id']
+            Draft202012Validator(observation_schema).validate(raw);sid=raw['statement_id']
             if sid not in parents or oid in duplicates:raise ValueError('unknown_parent_or_duplicate_observation')
             value=copy.deepcopy(raw);ev=span(text,tt,value['evidence_span']);parent=parents[sid]['evidence']
             if not(parent['start']<=ev['start']<ev['end']<=parent['end']):raise ValueError('observation_outside_parent')
@@ -88,7 +88,7 @@ def classify(request,part,body):
             elif rel not in ['not_setting','unresolved']:raise ValueError('setting_without_referent')
             if value['subject_span'] is not None:value['subject_span']=span(text,tt,value['subject_span'])
             for q in value['qualifiers']:q['span']=span(text,tt,q['span'])
-            value['source_evidence']=ev;value['route']=route(value);value['descriptor_mapping_state']='not_run';value['descriptor_candidates']=[];observations[oid]=value
+            value['source_evidence']=ev;value['route']=route_fn(value);value['descriptor_mapping_state']='not_run';value['descriptor_candidates']=[];observations[oid]=value
         except Exception as exc:errors.append(dict(unit='observation',observation_id=oid,reason=str(exc)))
     for sid,value in status.items():
         count=sum(o['statement_id']==sid for o in observations.values())

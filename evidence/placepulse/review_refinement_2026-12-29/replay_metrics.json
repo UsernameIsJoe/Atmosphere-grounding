@@ -1,0 +1,14 @@
+{
+  "reviews": 32,
+  "compiler_replay_mismatches": 0,
+  "candidate_replay_mismatches": 0,
+  "source_passage_changes": 0,
+  "exact_duplicate_observations_removed": 0,
+  "shared_source_units": 3,
+  "shared_target_units": 2,
+  "shared_role_units": 1,
+  "observations_before": 86,
+  "observations_after": 86,
+  "new_model_calls": 0,
+  "semantic_accuracy_estimated": false
+}
