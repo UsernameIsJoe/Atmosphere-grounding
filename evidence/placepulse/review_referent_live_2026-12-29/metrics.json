@@ -1,0 +1,93 @@
+{
+  "completed": true,
+  "calls": 8,
+  "schema_valid": 8,
+  "full_contracts": 8,
+  "partial_contracts": 0,
+  "failed": 0,
+  "source_preserved": 8,
+  "transport_or_processing_errors": 0,
+  "truncations": 0,
+  "replay_mismatches": 0,
+  "known_development_checks": {
+    "activities_preserved": null,
+    "staff_separate_context": null,
+    "meeting_preserved": true,
+    "meeting_staff_context": true,
+    "play_structure_preserved": true,
+    "vendors_preserved": true,
+    "isolated_event_context": true,
+    "slogan_not_setting_feeling": true,
+    "other_place_preserved": true,
+    "night_condition_preserved": true,
+    "capability_distinguished": true,
+    "ambiguous_review_no_setting_admission": false
+  },
+  "details": [
+    {
+      "review_id": "13124f8da974bc02e8053a2c6f284b2698e3716affa7950f77d6953f12eb2ce9",
+      "setting": 1,
+      "context": 0,
+      "held": 4,
+      "source_preserved": true,
+      "in_prompt_example_control": false
+    },
+    {
+      "review_id": "273c9f5f9250a2b9543b61463f1f6158eea702e2f214919ddb216722a014ed47",
+      "setting": 1,
+      "context": 1,
+      "held": 0,
+      "source_preserved": true,
+      "in_prompt_example_control": false
+    },
+    {
+      "review_id": "15e81f02a98cd57a9afd16596866ef2209a158bda018d7f52793dc264920f72e",
+      "setting": 3,
+      "context": 0,
+      "held": 0,
+      "source_preserved": true,
+      "in_prompt_example_control": false
+    },
+    {
+      "review_id": "0e830e9522b6ef97c781ed6e7a3ed4c038cde2524e40b4e4f6943677ac750d21",
+      "setting": 3,
+      "context": 0,
+      "held": 0,
+      "source_preserved": true,
+      "in_prompt_example_control": false
+    },
+    {
+      "review_id": "11f0ae38da36e404fcf3b587a8fa78c74499a52cd0397108b2f1cd12ed86005c",
+      "setting": 0,
+      "context": 1,
+      "held": 1,
+      "source_preserved": true,
+      "in_prompt_example_control": false
+    },
+    {
+      "review_id": "00b548ef93fc5addb237eee289e3a2a4460dc8a2336f7e62b3f5cd508e8328f1",
+      "setting": 2,
+      "context": 2,
+      "held": 0,
+      "source_preserved": true,
+      "in_prompt_example_control": false
+    },
+    {
+      "review_id": "14f7558c9e0840af920d17a8486c780eb9d0f51aa71337ede9479d07d8be60f1",
+      "setting": 3,
+      "context": 0,
+      "held": 0,
+      "source_preserved": true,
+      "in_prompt_example_control": false
+    },
+    {
+      "review_id": "c7c82359f1b69a90035cfde8a58349ae55398da3ec00eb3b6d9ae33475da7d33",
+      "setting": 6,
+      "context": 0,
+      "held": 0,
+      "source_preserved": true,
+      "in_prompt_example_control": true
+    }
+  ],
+  "semantic_accuracy": "Not established; eight development-exposed reviews, including one in-prompt comparison control. Full contracts do not validate meaning or referent identity."
+}

@@ -1,5 +1,9 @@
 # Current status
 
+## December29 — live target test finds expanded-span weakness
+
+[Executed result](../evidence/placepulse/review_referent_live_2026-12-29/README.md):8/8 reduced-schema contracts and9/9 preservation checks, but ambiguous-attribution acceptance FAILS. iconic West PhillyA remains retained; TodayCenter Stage held. Post-hoc10-observation routing audit now has one unsupported retention; not independent gold. No full-batch readiness, decision model still deferred.51 artifact hashes and all8 output replays verify; owned H100 terminated/list empty.
+
 ## December29 — referent compiler repair tested offline
 
 [Receipt](../evidence/placepulse/review_referent_consistency_2026-12-29/README.md):canonical relation derivation and conservative name-only admission guard tested on69 cached responses. Preferred sharper/off29/29 contracts,7/7 controls; two questionable name-only observations held without source loss. Nine tests pass; zero model calls/GPU spend. This does not verify place identity or new-schema model compliance. Next small frozen schema test; no full-batch promotion.

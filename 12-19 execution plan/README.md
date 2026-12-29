@@ -1,5 +1,9 @@
 # 12/19 execution plan
 
+## December29 — live reduced-schema test: semantic acceptance fails
+
+[Executed8-call receipt](../evidence/placepulse/review_referent_live_2026-12-29/README.md):8/8 complete schema/contracts,9/9 existing preservation checks, but the central ambiguous-attribution check fails. An added adjective lets iconic West PhillyA bypass the name-only guard; the other fragment is held. Offline success did not establish live semantic sufficiency. Keep attribution repair active, decision model deferred, no full-batch promotion. Next: substantive claim/target support, not string blacklists.51 hashes and full replay verify; GPU terminated/list empty.
+
 ## December29 — canonical referent repair replay-tested
 
 [Executed offline repair](../evidence/placepulse/review_referent_consistency_2026-12-29/README.md):derive redundant target relation from the canonical referent table; hold name-only environmental descriptions, preserve source and invalidate associated setting links. All69 cached responses replayed without inference. Preferred sharper/off stays29/29 contracts and7/7 checks; only the two known name-fragment routes change. Nine tests pass. Narrow guard, not identity verification; new-schema model compliance remains untested. Next small frozen schema check, no partition rerun or broad decider/model search.

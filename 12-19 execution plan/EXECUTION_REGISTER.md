@@ -1,5 +1,9 @@
 # Execution register and milestone templates
 
+## December29 — live schema compliance tested; semantic repair remains open
+
+[Receipt](../evidence/placepulse/review_referent_live_2026-12-29/README.md):eight live calls,8/8 full contracts,9/9 narrow controls. Main ambiguous-attribution acceptance FAIL: iconic West PhillyA retained as environmental description despite questionable identity and no substantive feature. Added adjective escapes exact name-span guard. Name-only counterpart held. Decision model deferred; no new batch/training. Next bounded repair targets substantive claim/identity admission; no observed-string/adjective blacklist.51 hashes,8-output replay verified; pod terminated/list empty.
+
 ## December29 — referent consistency repair
 
 [Receipt](../evidence/placepulse/review_referent_consistency_2026-12-29/README.md):69 cached responses adapted/recompiled; zero inference. New schema derives target relations; name-only other-setting descriptions held. Sharper/off29/29 and7/7 preserved; exactly two route changes. All observations/source retained. Nine tests pass. Broader target errors remain possible; model compliance with reduced schema still requires a bounded check. Separate decision verifier not adopted.

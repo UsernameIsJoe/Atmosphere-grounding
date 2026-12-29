@@ -1,5 +1,9 @@
 # Key experiments and important past attempts
 
+## December29 live referent test
+
+[Eight-call result](../../evidence/placepulse/review_referent_live_2026-12-29/README.md):all schema/contracts and9 controls pass, central semantic acceptance fails through expanded name evidence. Preserve this negative finding; decision model deferred, no full-batch promotion.
+
 ## December29 codebook/examples/thinking comparison
 
 [Executed69-call receipt](../../evidence/placepulse/review_prompt_comparison_2026-12-29/README.md):sharper definitions/examples improve matched29 contracts27/29→29/29; thinking on fixed8 regresses8/8→5/8 and is slower. All cases development-exposed; no semantic accuracy or default/full-batch promotion. Source partitions unchanged, three example reviews excluded,332 hashes verified, pod terminated.

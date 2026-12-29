@@ -1,0 +1,46 @@
+{
+  "version": "statement-first-0.3.4-referent-consistency",
+  "model": "qwen3.8:27b",
+  "digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+  "think": false,
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 16384,
+    "num_predict": 4096
+  },
+  "request_hashes": {
+    "13124f8da974bc02e8053a2c6f284b2698e3716affa7950f77d6953f12eb2ce9": "0549f4bc62e8b591c03aedb34de64eaac0b732975c2905666c66d88ddbd6ec75",
+    "273c9f5f9250a2b9543b61463f1f6158eea702e2f214919ddb216722a014ed47": "572c72472cd58a4bb4030cfb69acdf0e9d663c16fda71b6bb43fdedbdf652af2",
+    "15e81f02a98cd57a9afd16596866ef2209a158bda018d7f52793dc264920f72e": "34e755c7f6bd882619fa4885af77832cca665c4b46e14c0579acef025d11f139",
+    "0e830e9522b6ef97c781ed6e7a3ed4c038cde2524e40b4e4f6943677ac750d21": "6e77302c51e213f84aac1aa3016f4ac82564a6b7b61c0fee34f9ba1ed42d4bb8",
+    "11f0ae38da36e404fcf3b587a8fa78c74499a52cd0397108b2f1cd12ed86005c": "22545ac73627ff8e27dd54c67f4e8b364fda868154f36568d191018493c0f606",
+    "00b548ef93fc5addb237eee289e3a2a4460dc8a2336f7e62b3f5cd508e8328f1": "b50693150bd3bd4a1b2a60ac7463fb899d37f8aed3fc10c9ad10d914155daf71",
+    "14f7558c9e0840af920d17a8486c780eb9d0f51aa71337ede9479d07d8be60f1": "04f1a38702a294d8bb7e38a432fc4180d0af632224273ccf952b4b64bc271cb1",
+    "c7c82359f1b69a90035cfde8a58349ae55398da3ec00eb3b6d9ae33475da7d33": "a45401bc1a65358030bc87d62553c67bfb93d238fc32952641c05189ab14a9ba"
+  },
+  "partition_hashes": {
+    "13124f8da974bc02e8053a2c6f284b2698e3716affa7950f77d6953f12eb2ce9": "7faaf47d48c81c1431cecfdaa16a45c1f04e2a38f1397500dc5eb6448fd823b0",
+    "273c9f5f9250a2b9543b61463f1f6158eea702e2f214919ddb216722a014ed47": "5a735b490477c7c7dab6814a8b7f6228911a736fdb6a5889b9be9a42664423ce",
+    "15e81f02a98cd57a9afd16596866ef2209a158bda018d7f52793dc264920f72e": "bd91df94a733b43259b365f6c19618289d9ffd11779aee3479a5a61425c22aca",
+    "0e830e9522b6ef97c781ed6e7a3ed4c038cde2524e40b4e4f6943677ac750d21": "5d3ce4ed705d7c0b81c9a81d88f970e6bba78a664d6c03b85369eaa1c97d2966",
+    "11f0ae38da36e404fcf3b587a8fa78c74499a52cd0397108b2f1cd12ed86005c": "e8f55ce7a19b0b85e5d96cd821e02c31c51fd0415c2421436f961b8ba18fe61e",
+    "00b548ef93fc5addb237eee289e3a2a4460dc8a2336f7e62b3f5cd508e8328f1": "4f3739e62c60cb46adf633edfa4935eb34e0ae9759e316e70b9bb8f3ea822564",
+    "14f7558c9e0840af920d17a8486c780eb9d0f51aa71337ede9479d07d8be60f1": "f24526c935d80d1ec3b07076ed59fd71f86728da454c72358b9df8e5626f41e6",
+    "c7c82359f1b69a90035cfde8a58349ae55398da3ec00eb3b6d9ae33475da7d33": "539ca944badf1823a80dd0af730771959b4dd18ee8d2f29c5159693e9021f623"
+  },
+  "max_calls": 8,
+  "partition_calls": 0,
+  "max_gpu_usd": 2,
+  "max_seconds": 7200,
+  "no_retry": true,
+  "no_midrun_tuning": true,
+  "development_only": true,
+  "sample": "Eight known development reviews. Comparison review c7c8 is also an in-prompt example: preservation control only. Remaining seven are not examples but all development-exposed.",
+  "expected": "Ambiguous fragment targets held; preserve meeting/staff, play structure, vendors, event/context, slogan, capability and genuine named-place/time comparison. Verify reduced schema, source preservation and local contracts. Report changed interpretations, not just same-span checks.",
+  "baseline": "Seven saved sharp_examples_off cases; c7c8 saved commercial control. Cached control, no contemporaneous randomized comparison. No independent semantic accuracy.",
+  "prompt_sha256": "26fc30a419d2ed6d195e8c9135d5dc1dda4c7c8612bbd43f25307877c306ee0d",
+  "schema_sha256": "40815badcf490e29b4df2ee5a0e3ba1ac4e3c8bf59f9a9f0b5f09f584797e857",
+  "frozen_protocol_sha256": "5bb0efaaff42c5eaac544a4367e0654e2a12547d59183192f444b14e5d9026c6",
+  "raw_protocol_private": true
+}

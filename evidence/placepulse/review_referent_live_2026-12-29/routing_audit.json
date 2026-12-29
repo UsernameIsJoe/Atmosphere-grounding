@@ -1,0 +1,90 @@
+{
+  "rows": [
+    "retain_setting_candidate",
+    "context_only",
+    "hold_unresolved"
+  ],
+  "columns": [
+    "retain_setting_candidate",
+    "context_only",
+    "hold_unresolved",
+    "mixed",
+    "unmapped"
+  ],
+  "matrix": [
+    [
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      2,
+      0,
+      0
+    ]
+  ],
+  "units": [
+    {
+      "review_id": "273c9f5f9250a2b9543b61463f1f6158eea702e2f214919ddb216722a014ed47",
+      "reference": "retain_setting_candidate",
+      "prediction": "retain_setting_candidate"
+    },
+    {
+      "review_id": "273c9f5f9250a2b9543b61463f1f6158eea702e2f214919ddb216722a014ed47",
+      "reference": "context_only",
+      "prediction": "context_only"
+    },
+    {
+      "review_id": "15e81f02a98cd57a9afd16596866ef2209a158bda018d7f52793dc264920f72e",
+      "reference": "retain_setting_candidate",
+      "prediction": "retain_setting_candidate"
+    },
+    {
+      "review_id": "0e830e9522b6ef97c781ed6e7a3ed4c038cde2524e40b4e4f6943677ac750d21",
+      "reference": "retain_setting_candidate",
+      "prediction": "retain_setting_candidate"
+    },
+    {
+      "review_id": "11f0ae38da36e404fcf3b587a8fa78c74499a52cd0397108b2f1cd12ed86005c",
+      "reference": "context_only",
+      "prediction": "context_only"
+    },
+    {
+      "review_id": "00b548ef93fc5addb237eee289e3a2a4460dc8a2336f7e62b3f5cd508e8328f1",
+      "reference": "context_only",
+      "prediction": "context_only"
+    },
+    {
+      "review_id": "14f7558c9e0840af920d17a8486c780eb9d0f51aa71337ede9479d07d8be60f1",
+      "reference": "retain_setting_candidate",
+      "prediction": "retain_setting_candidate"
+    },
+    {
+      "review_id": "11f0ae38da36e404fcf3b587a8fa78c74499a52cd0397108b2f1cd12ed86005c",
+      "reference": "hold_unresolved",
+      "prediction": "hold_unresolved"
+    },
+    {
+      "review_id": "13124f8da974bc02e8053a2c6f284b2698e3716affa7950f77d6953f12eb2ce9",
+      "reference": "hold_unresolved",
+      "prediction": "hold_unresolved"
+    },
+    {
+      "review_id": "13124f8da974bc02e8053a2c6f284b2698e3716affa7950f77d6953f12eb2ce9",
+      "reference": "hold_unresolved",
+      "prediction": "retain_setting_candidate"
+    }
+  ],
+  "scope": "Ten previously selected assistant codebook routing observations; post-hoc diagnostic, not independent gold. Prediction uses all observations covering the unchanged source span; mixed/unmapped are explicit."
+}

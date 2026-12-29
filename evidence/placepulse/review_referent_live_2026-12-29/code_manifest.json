@@ -1,0 +1,11 @@
+{
+  "tools/reviews/run_referent_live_test.py": "d0968f64628992aaa8cefe5dd77356b5bfddb1c6413b22d4cdca5b4f215ca5f4",
+  "tools/reviews/analyze_referent_live_test.py": "1bfc5dc5dbd538bdf604d91537a1faacd0e740a7c1b5c8f83b97a238e94e6e3d",
+  "tools/reviews/referent_consistency.py": "d1cb9e2e45907da6ff9abaaff015802e04d4d7d384f92e8a6c5989826aed20b0",
+  "tools/reviews/commercial_review_refinement.py": "cdefccd4c140e9d43c3fb6b1594602472acfc8c1a9e2a989d8b61d680c043285",
+  "tools/reviews/atomic_statement_observations.py": "32be61dbb771bb0f41ed5faf4888860ab57d59db95303107a81a5088d1357d0c",
+  "tools/reviews/review_evidence_units.py": "ec266c771b5b45a15018f92cce473d90807cf0390b156b579fe28fd443e3107d",
+  "tools/reviews/statement_first_review.py": "ce77a150b2cb8e320fcbe94bc8e1a1e3d2769b50ed3ae3e8b46261e0ba0ea851",
+  "tools/reviews/statement_kind_clarification.py": "6bc98a9dd47b5d75af0fa03b0165b74e6b4627ecb56a232637af0df032c29257",
+  "tools/reviews/run_statement_first_review.py": "87c1a7750c4af576ea066c392f6a3689e43e50eb7bd8ace7568f320f9c593afa"
+}

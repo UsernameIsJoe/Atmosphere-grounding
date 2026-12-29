@@ -1,0 +1,15 @@
+{
+  "pod_id": "i0q1z7ob2l4yho",
+  "created_at": "2026-12-29T16:58:16.508Z",
+  "terminated_at": "2026-12-29T17:03:39.975Z",
+  "hourly_gpu_usd": 4.39,
+  "estimated_gpu_usd": 0.39445003611111107,
+  "cost_estimate_not_invoice": true,
+  "owned_pod_terminated": true,
+  "post_cleanup_pods": [],
+  "artifact_hashes_verified": 51,
+  "retrieval_archive_sha256": "d41c48f709474e3f7977cf7505bbfe86ec7ce9c2d0edf9529f22f1e2d7aa005d",
+  "frozen_protocol_unchanged": true,
+  "max_gpu_usd": 2,
+  "max_seconds": 7200
+}
