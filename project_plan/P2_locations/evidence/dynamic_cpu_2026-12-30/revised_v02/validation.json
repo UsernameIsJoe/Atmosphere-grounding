@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "source_images_hash_crc_verified": 82,
+  "coordinate_alias_groups": 81,
+  "source_images_counted_once": 82,
+  "seed_cases_accounted": 43,
+  "real_order_invariance_checks": 43,
+  "canonical_seed_checks": 39,
+  "empty_initial_seed_cases": 4,
+  "coverage_screen_groups": 11,
+  "coverage_screen_overlap_components": 6,
+  "fringe_entries_preserved": 121,
+  "source_owner_reference_unchanged": true,
+  "CPU_only_provider": true,
+  "real_barrier_layer_verified": false,
+  "semantic_accuracy_established": false,
+  "PP_target_inputs": 0,
+  "runpod_calls": 0,
+  "checks": [
+    "image and descriptor provenance",
+    "coordinate-alias pooling",
+    "all seeded cases accounted",
+    "radius/diameter/coordinate/iteration rules",
+    "order-invariance on actual nodes",
+    "fringe does not silently delete or admit sources",
+    "overlap components independently traversed",
+    "owner reference byte hash"
+  ],
+  "validator_sha256": "0e4fe9760cfcb03c5323ee39385fd4f6825b47030bf8497d39b4a443c2bd11b8",
+  "output_hashes": {
+    "nodes.json": "6496b37e1008d5c5e87c752c85d2cd4106f1d13a8468e106a78d92be5dee9117",
+    "geometry_only_memberships.json": "76a80187135c635271eb6ad19d038ac8265e89d7ce4ac0cccf749ec4cbb2b005",
+    "local_edge_memberships.json": "b6c2a507b4816895852d0d8da8ad59cebfdf3ec0874e197e732e9d0ded6e02bf",
+    "fixed_initial_prototypes_memberships.json": "5eaaf0705513ec78e98d0d9ee0cc399e3029da6a19392053521d226ffad68e74",
+    "summary.json": "7a93193c55a92a25fb47b4a6323240114df2313e66e53a1c5134ab694d1c770a",
+    "manifest.json": "a85ae0bbc517871901cab51cd4168d7137a32933896ffc5cea1db40b52ef4932"
+  }
+}

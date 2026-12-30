@@ -1,0 +1,29 @@
+{
+  "version": "dynamic-region-0.2",
+  "files": {
+    "image_acquisition_manifest.json": "bb760020e5b16cd7b5f9ddbde55575ced3eaa51aa3469b1d43e9499fa453a23a",
+    "checks.json": "8927cf028063743df50c9120e322f1a675030757af31be296cd53ec47499a684",
+    "model_provenance.json": "b4916745243a6fdf5eb84beaf0bae2963073e10eb8e49a9fc712a6648ec9c0e2",
+    "excluded_view_diagnostics.json": "6bd902cf2d6cf2bc99200af722207119850584140e41a2fec3bdfbe69535a921",
+    "README.md": "6587e3fa5736f297b22b47fdf91134c443f026247de9c2e3fd6263048c932f0a",
+    "descriptors.json": "7ebf8b04dcbc14fcdd8b8da5aefed7137f402b810c3c4f8ddd49bd5fb88f7cce",
+    "membership_example.png": "ccc27af151109547a449f688d46f67308fe6ff768abc493559fa974d8133da54",
+    "revised_v02/validation.json": "96c9ddc6ee20c01914cd71fd7859190dbecc24cb64c00f06c4b829fd36941849",
+    "revised_v02/nodes.json": "6496b37e1008d5c5e87c752c85d2cd4106f1d13a8468e106a78d92be5dee9117",
+    "revised_v02/geometry_only_memberships.json": "76a80187135c635271eb6ad19d038ac8265e89d7ce4ac0cccf749ec4cbb2b005",
+    "revised_v02/local_edge_memberships.json": "b6c2a507b4816895852d0d8da8ad59cebfdf3ec0874e197e732e9d0ded6e02bf",
+    "revised_v02/fixed_initial_prototypes_memberships.json": "5eaaf0705513ec78e98d0d9ee0cc399e3029da6a19392053521d226ffad68e74",
+    "revised_v02/summary.json": "7a93193c55a92a25fb47b4a6323240114df2313e66e53a1c5134ab694d1c770a",
+    "revised_v02/manifest.json": "a85ae0bbc517871901cab51cd4168d7137a32933896ffc5cea1db40b52ef4932",
+    "initial_v01/nodes.json": "6496b37e1008d5c5e87c752c85d2cd4106f1d13a8468e106a78d92be5dee9117",
+    "initial_v01/geometry_only_memberships.json": "d33ca995dabca39c6ba96b3fe56262f258879440fd9f3c598362ea0e7ba682f0",
+    "initial_v01/local_edge_memberships.json": "06079d4f5b91e7dbbaaa1618bd6e415696fa7901fcf09e141970702b77e6fa18",
+    "initial_v01/fixed_initial_prototypes_memberships.json": "ab11f158cd2a45ee86bcb07b45bf2080f4b2668f911cefe4d767c389a5b839f0",
+    "initial_v01/summary.json": "ce2bdc75d41bd08b7162ebf57b36b9b45d0938d17ad711be0c2d8498892f3071",
+    "initial_v01/manifest.json": "63f77a4593c2987790f5cb8bebdb3a27054cc316ef8de29b3a63427e49284340"
+  },
+  "raw_source_pixels_published": false,
+  "model_weights_published": false,
+  "PP_targets_changed": false,
+  "owner_ABC_reference_changed": false
+}

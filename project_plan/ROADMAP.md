@@ -1,6 +1,6 @@
 # Project roadmap — P0–P12
 
-[Main plan](README.md) · [Frozen P1–P3 pilot protocols](PILOT_PROTOCOL_RELEASE_V1.md) · [Dataset-release requirements](DATASET_RELEASE_BLOCKERS.md). P1–P3 pilot protocol work is complete; P4 is active. Older evidence/status paragraphs below describe their dated context.
+[Main plan](README.md) · [Frozen P1–P3 pilot protocols](PILOT_PROTOCOL_RELEASE_V1.md) · [Dataset-release requirements](DATASET_RELEASE_BLOCKERS.md). The fixed-baseline release is preserved; dynamic P2 validation and P4 are active. Older evidence/status paragraphs below describe their dated context.
 
 ## Fixed foundation and open choices
 
@@ -19,7 +19,7 @@
 ```mermaid
 flowchart TD
     P0["P0: inventory and protocol"] --> P1["P1: source protocol frozen"]
-    P1 --> P2["P2: location baseline frozen"]
+    P1 --> P2["P2: dynamic prototype tested"]
     P2 --> P3["P3: target protocol frozen"]
     P2 --> P4["P4: review validation active"]
     P2 --> P5["P5: CLIP and attribute measurements"]
@@ -34,7 +34,7 @@ flowchart TD
     P11 --> P12["P12: genuinely new categories"]
 ```
 
-P1–P3 pilot protocols are complete. Continue P4 validation and P5 preparation within the existing bounded scope. At P6, apply the frozen baseline to the actual cohort and enforce the retained source/benchmark checks before releasing a matched dataset. P10 and P11 are independent branches after a usable foundation, not a compulsory sequence. P9 can be waived by a written adequacy decision if the pilot already provides sufficient independent data and precise evaluation.
+The fixed baseline remains frozen. Continue dynamic P2 validation alongside P4 and the necessary P5 descriptor preparation within the existing bounded scope. At P6, apply the frozen baseline to the actual cohort and enforce the retained source/benchmark checks before releasing a matched dataset. P10 and P11 are independent branches after a usable foundation, not a compulsory sequence. P9 can be waived by a written adequacy decision if the pilot already provides sufficient independent data and precise evaluation.
 
 ## P0 — establish the research contract
 
@@ -62,7 +62,7 @@ P1–P3 pilot protocols are complete. Continue P4 validation and P5 preparation 
 
 ## P2 — location association and geographic split design
 
-**Current pilot status: COMPLETE — locations-square-1.0.** The frozen [pilot release](PILOT_PROTOCOL_RELEASE_V1.md) governs the bounded scope; original dataset/source gate requirements below remain applicable before an expanded dataset release.
+**Current status: locations-square-1.0 baseline complete; dynamic-region-0.2 implemented/tested, with validation active.** The frozen [pilot release](PILOT_PROTOCOL_RELEASE_V1.md) governs the bounded scope; original dataset/source gate requirements below remain applicable before an expanded dataset release.
 
 **Dependencies:** G1; lightweight descriptive features from P4/P5 may refine the pilot.
 

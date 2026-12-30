@@ -6,6 +6,8 @@ Discussion date: November 30, 2026. [Milestone](../../references/design_history/
 
 **December 21 scope clarification:** [the pilot scope](../../project_plan/P2_locations/PILOT_SCOPE_AND_CITY_SELECTION.md) adopts 20 candidate groups, a 500 m association-search bound and comparison of 250/500 m neighborhood versions. Neither is a fixed final location radius. Begin with transparent fixed-neighborhood candidates; defer sophisticated adaptive grouping until a baseline exists. Descriptive disagreement can be complementary experience and must not automatically reject a review. Philadelphia is prioritized by measured PP spacing; the local crosswalk and district selection remain open.
 
+**December 30 dynamic implementation:** [dynamic-region-0.2](../../project_plan/P2_locations/DYNAMIC_GROUPING_V0_2.md) now implements CPU-tested seeded growth/pruning, fixed-profile drift control, overlap tracking and retained fringe. [Actual results](../../project_plan/P2_locations/evidence/dynamic_cpu_2026-12-30/README.md) show limited descriptor influence and unvalidated semantics. Validated text descriptors and a real barrier layer are still pending; the square baseline is retained for comparison. The proposal below remains the conceptual reference rather than an implementation claim by itself.
+
 ## 1. What a training location represents
 
 The training unit is a local area containing collections of Place Pulse images and eligible location-associated reviews. It need not be a one-to-one match between a Place Pulse record and a Google place. Several review-bearing places and several image coordinates may contribute to the same representative text and visual profiles.

@@ -47,7 +47,7 @@ def region(seed,xy,features,ids,config,barriers=(),mode=None):
     if cfg['initial_radius_m']>cfg['maximum_radius_m']:raise ValueError('Initial radius exceeds maximum')
     distances=np.linalg.norm(xy-seed,axis=1);eligible=[i for i,d in enumerate(distances) if d<=cfg['maximum_radius_m']+1e-8]
     core=[i for i in eligible if distances[i]<=cfg['initial_radius_m']+1e-8 and not blocked(seed,xy[i],barriers)]
-    if not core:return dict(member_ids=[],initial_ids=[],initial_geographic_ids=[],initial_pruned_ids=[],pruned_ids=[],added_ids=[],regrown_core_ids=[],prototype_ids=[],iterations=0,stop='no_initial_observed_coordinate',trace=[])
+    if not core:return dict(member_ids=[],initial_ids=[],initial_geographic_ids=[],initial_pruned_ids=[],pruned_ids=[],added_ids=[],regrown_core_ids=[],prototype_ids=[],iterations=0,stop='no_initial_observed_coordinate',fringe=[dict(node_id=ids[i],reason='no_initial_observed_coordinate') for i in sorted(eligible,key=lambda i:ids[i])],trace=[])
     root=min(core,key=lambda i:(distances[i],ids[i]));neighbors={i:[] for i in eligible}
     for i,j in itertools.combinations(eligible,2):
         if np.linalg.norm(xy[i]-xy[j])<=cfg['adjacency_m']+1e-8 and not blocked(xy[i],xy[j],barriers):neighbors[i].append(j);neighbors[j].append(i)
@@ -82,4 +82,12 @@ def region(seed,xy,features,ids,config,barriers=(),mode=None):
             if stop!='coordinate_cap':stop='converged'
             break
     members=sorted(ids[i] for i in admitted);initial_ids=sorted(ids[i] for i in initial)
-    return dict(member_ids=members,initial_ids=initial_ids,initial_geographic_ids=sorted(ids[i] for i in core),initial_pruned_ids=sorted(ids[i] for i in core if i not in initial),pruned_ids=sorted(ids[i] for i in core if i not in admitted),added_ids=sorted(ids[i] for i in admitted if i not in core),regrown_core_ids=sorted(ids[i] for i in admitted if i in core and i not in initial),prototype_ids=sorted(ids[i] for i in prototypes),iterations=len(trace),stop=stop,trace=trace)
+    fringe=[]
+    for i in sorted(set(eligible)-admitted,key=lambda i:ids[i]):
+        adjacent=[j for j in neighbors[i] if j in admitted]
+        if not adjacent:reason='spatial_gap_or_supplied_barrier'
+        elif len(admitted)>=cfg['maximum_coordinates']:reason='coordinate_cap'
+        elif max(np.linalg.norm(xy[i]-xy[j]) for j in admitted)>cfg['maximum_diameter_m']+1e-8:reason='camera_diameter_cap'
+        else:reason='descriptor_disagreement_not_identity_proof'
+        fringe.append(dict(node_id=ids[i],reason=reason,source_retained=True))
+    return dict(member_ids=members,initial_ids=initial_ids,initial_geographic_ids=sorted(ids[i] for i in core),initial_pruned_ids=sorted(ids[i] for i in core if i not in initial),pruned_ids=sorted(ids[i] for i in core if i not in admitted),added_ids=sorted(ids[i] for i in admitted if i not in core),regrown_core_ids=sorted(ids[i] for i in admitted if i in core and i not in initial),prototype_ids=sorted(ids[i] for i in prototypes),iterations=len(trace),stop=stop,fringe=fringe,trace=trace)

@@ -1,5 +1,7 @@
 # P1–P3 pilot protocols — release 1.0
 
+**Scope clarification:** this release froze the fixed P2 baseline. The owner subsequently requested implementation of the intended dynamic method. [Dynamic-region-0.2](P2_locations/DYNAMIC_GROUPING_V0_2.md) is now implemented and CPU-tested, with validation active. This release's pinned contract/configuration files remain unchanged; it does not mark the broader dynamic method finished.
+
 **Frozen December 30, 2026 by owner instruction. P1–P3 pilot protocol work is complete; P4 is active.**
 
 | Phase | Frozen version | Completion |

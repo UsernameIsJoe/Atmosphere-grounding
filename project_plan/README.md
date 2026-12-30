@@ -1,13 +1,13 @@
 # Atmosphere grounding — primary project plan
 
-This P1–P12 structure is the main project guide. Updated December 30, 2026. **P1–P3 pilot protocols are complete and frozen; P4 is active.** P4 is not yet validated for a full batch. Current phase pages govern status. Dated experiment reports retain their original claims and do not override current decisions.
+This P1–P12 structure is the main project guide. Updated December 30, 2026. **P1/P3 pilot contracts and the fixed P2 baseline are frozen; P2 dynamic validation and P4 are active.** P4 is not yet validated for a full batch. Current phase pages govern status. Dated experiment reports retain their original claims and do not override current decisions.
 
 [P1–P3 pilot release 1.0](PILOT_PROTOCOL_RELEASE_V1.md) · [Remaining dataset-release requirements](DATASET_RELEASE_BLOCKERS.md). Original source/benchmark checks remain in force; local P4 work proceeds under existing approvals.
 
 | Phase | Work | Status |
 |---|---|---|
 | [P1](P1_sources/README.md) | Usable data sources | COMPLETE — source-pilot-1.0 frozen for the bounded pilot. Expanded-source release requirements tracked separately. |
-| [P2](P2_locations/README.md) | Location association and geographic split | COMPLETE — locations-square-1.0: fixed-origin 500 m-wide square baseline. Benchmark geography remains a release requirement. |
+| [P2](P2_locations/README.md) | Location association and geographic split | Fixed baseline complete; dynamic 0.2 implemented and CPU-tested on 82 PP views. Text/barrier and semantic validation pending. |
 | [P3](P3_targets/README.md) | Place Pulse target preparation | COMPLETE — targets-anchor-1.0: frozen training references and masked targets. Final-cohort target execution remains a release task. |
 | [P4](P4_reviews/README.md) | Review processing | Active: owner ABC v1 and local pipeline checks are implemented. Live ABC baseline and independent evaluation remain open. |
 | [P5](P5_visuals/README.md) | CLIP and attributes | Design documented; measured descriptor bank and frozen visual cache remain open. |
@@ -24,7 +24,7 @@ This P1–P12 structure is the main project guide. Updated December 30, 2026. **
 ```mermaid
 flowchart TD
     P0["P0: inventory and protocol"] --> P1["P1: source protocol frozen"]
-    P1 --> P2["P2: location baseline frozen"]
+    P1 --> P2["P2: dynamic prototype tested"]
     P2 --> P3["P3: target protocol frozen"]
     P2 --> P4["P4: review validation active"]
     P2 --> P5["P5: CLIP and attribute measurements"]
@@ -39,7 +39,7 @@ flowchart TD
     P11 --> P12["P12: genuinely new categories"]
 ```
 
-P1–P3 pilot protocols are complete. Continue P4 validation and P5 preparation within the existing bounded scope. At P6, apply the frozen baseline to the actual cohort and enforce the retained source/benchmark checks before releasing a matched dataset. P10 and P11 are independent branches after a usable foundation, not a compulsory sequence. P9 can be waived by a written adequacy decision if the pilot already provides sufficient independent data and precise evaluation.
+The fixed baseline remains frozen. Continue dynamic P2 validation alongside P4 and the necessary P5 descriptor preparation within the existing bounded scope. At P6, apply the frozen baseline to the actual cohort and enforce the retained source/benchmark checks before releasing a matched dataset. P10 and P11 are independent branches after a usable foundation, not a compulsory sequence. P9 can be waived by a written adequacy decision if the pilot already provides sufficient independent data and precise evaluation.
 
 ## P0 — establish the research contract
 
@@ -67,7 +67,7 @@ P1–P3 pilot protocols are complete. Continue P4 validation and P5 preparation 
 
 ## P2 — location association and geographic split design
 
-**Current pilot status: COMPLETE — locations-square-1.0.** The frozen [pilot release](PILOT_PROTOCOL_RELEASE_V1.md) governs the bounded scope; original dataset/source gate requirements below remain applicable before an expanded dataset release.
+**Current status: locations-square-1.0 baseline complete; dynamic-region-0.2 implemented/tested, with validation active.** The frozen [pilot release](PILOT_PROTOCOL_RELEASE_V1.md) governs the bounded scope; original dataset/source gate requirements below remain applicable before an expanded dataset release.
 
 **Dependencies:** G1; lightweight descriptive features from P4/P5 may refine the pilot.
 

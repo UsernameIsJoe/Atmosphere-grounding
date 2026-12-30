@@ -4,6 +4,8 @@
 
 **Current status (December 30, 2026):** Design documented; measured descriptor bank and frozen visual cache remain open.
 
+A [coarse CPU semantic-coverage adapter](../P2_locations/evidence/dynamic_cpu_2026-12-30/README.md) was added for the P2 prototype. It is not the full validated entity/property/relationship bank or a completed CLIP cache.
+
 ## Current documents and evidence
 
 - [Shared dimensions](../../docs/topics/SHARED_DIMENSIONS.md)

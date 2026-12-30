@@ -1,0 +1,11 @@
+{
+  "numerical_fault_tests": 14,
+  "passed": 14,
+  "real_validation": "revised_v02/validation.json",
+  "validation_is_semantic_accuracy": false,
+  "initial_execution_code_commit": "0ec602ba0c3a1eb08181e3480426ce6a0265c04e",
+  "Runpod_calls": 0,
+  "GPU_calls": 0,
+  "source_review_uploads": 0,
+  "PP_target_values_changed": false
+}

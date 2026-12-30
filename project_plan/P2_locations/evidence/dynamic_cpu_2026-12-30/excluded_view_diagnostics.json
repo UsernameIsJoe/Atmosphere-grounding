@@ -1,0 +1,24 @@
+{
+  "scope": "assistant inspection of three unique descriptor-sensitive exclusions; not human gold or semantic accuracy",
+  "records": [
+    {
+      "node_id": "42.3578770,-71.0903160",
+      "image_id": "513d6aa9fdc9f03587004b0e",
+      "assistant_visible_content": "Tree-covered roadside/green median beside a road.",
+      "diagnostic": "Potential complementary area character; no independent evidence that it is a wrong location."
+    },
+    {
+      "node_id": "42.3584110,-71.0983930",
+      "image_id": "513d68b6fdc9f03587004486",
+      "assistant_visible_content": "Street beside fenced sports grounds, buildings and trees.",
+      "diagnostic": "Different visual proportions can reflect legitimate mixed urban use rather than a boundary."
+    },
+    {
+      "node_id": "42.3796420,-71.1223570",
+      "image_id": "513d67f9fdc9f035870041f1",
+      "assistant_visible_content": "Building entrance/courtyard-like frontage and planted edges.",
+      "diagnostic": "A source-view composition change does not itself verify a different setting."
+    }
+  ],
+  "rule_response": "v0.2 preserves fringe and source context; no automatic wrong-location or ABC rejection"
+}

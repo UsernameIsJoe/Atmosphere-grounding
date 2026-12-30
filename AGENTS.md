@@ -6,6 +6,14 @@ Start at `project_plan/README.md`, then the relevant P1–P12 phase page and `pr
 
 Generic review work is P4, not Place Pulse. Location definition remains active in `docs/topics/LOCATION_GROUPING.md`, linked from P2. Candidate boundary methods are not adopted defaults. Preserve reproducible paths and update the migration map when moving content. Original archive and promoted copies remain byte-identical.
 
+## Latest owner request — dynamic P2 CPU implementation
+
+The owner explicitly requested implementing/testing the intended dynamic location method and analyzing rule changes. **Do not use Runpod for this task.** `project_plan/P2_locations/DYNAMIC_GROUPING_V0_2.md` and its executed evidence are current. The dynamic prototype is implemented/tested with local CPU descriptors; P2 validation remains active alongside P4. The earlier COMPLETE release covers the fixed baseline, not the full dynamic method. Preserve its pinned files.
+
+Results: 43 anchors, 82 PP views/81 coordinates; 22 seeds expand and seven prune initial support; descriptor changes only 4/43 versus the matched geometry control. Four seed cases have no initial observations. Eleven raw-coverage groups form six minimum shared-source components, not proven independent areas. Mean jitter overlap is high but worst-case membership changes completely. Do not claim semantic superiority or rule out overfitting from these development controls.
+
+v0.2 preserves every source and per-seed fringe; descriptor disagreement is not a wrong-place or ABC label. Real barriers and validated descriptive text remain pending; do not pass raw review sentiment/emotion targets into grouping or require literal visual co-occurrence. No PP targets or owner labels were changed. An initial ONNX telemetry request was blocked; the CPU adapter now sets ORT_DISABLE_TELEMETRY=1 before import and disables events before sessions. Run only CPUExecutionProvider and keep source pixels/model weights local. The frozen square baseline remains the comparator, with future grouping/target release separately versioned.
+
 ## Current authority — P1–P3 pilot release 1.0 complete
 
 The owner approved closing the bounded pilot protocol work. Read `project_plan/PILOT_PROTOCOL_RELEASE_V1.md`, its hashed manifest and `project_plan/DATASET_RELEASE_BLOCKERS.md`. P1 source-pilot-1.0, P2 locations-square-1.0 and P3 targets-anchor-1.0 are COMPLETE. P4 validation is the active next task. Do not reopen boundary/source/correspondence exploration as a default prerequisite for the already approved P4 packet.

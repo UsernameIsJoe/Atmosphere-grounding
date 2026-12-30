@@ -33,6 +33,11 @@ class Controls(unittest.TestCase):
         xy=np.array([[10+i*20,0] for i in range(10)]);x=np.tile([1.,0.],(10,1));r=region([0,0],xy,x,[str(i) for i in range(10)],self.cfg(maximum_coordinates=3,maximum_iterations=1));self.assertLessEqual(len(r['member_ids']),3);self.assertLessEqual(r['iterations'],1)
     def test_two_distinct_core_patterns_can_both_survive(self):
         x=np.array([[1.,0.],[1.,0.],[0.,1.],[0.,1.]]);xy=np.array([[10,0],[80,0],[140,0],[200,0]]);r=region([0,0],xy,x,list('abcd'),self.cfg(descriptor_distance_limit=.1));self.assertEqual(r['member_ids'],list('abcd'))
+    def test_descriptor_rejection_remains_in_auditable_fringe(self):
+        r=region([0,0],[[10,0],[170,0]],[[1.,0.],[0.,1.]],['a','b'],self.cfg(initial_radius_m=20,descriptor_distance_limit=.1))
+        self.assertEqual(r['member_ids'],['a']);self.assertEqual(r['fringe'][0]['node_id'],'b');self.assertEqual(r['fringe'][0]['reason'],'descriptor_disagreement_not_identity_proof');self.assertTrue(r['fringe'][0]['source_retained'])
+    def test_rejected_core_and_true_expansion_are_distinguished(self):
+        xy=np.array([[10,0],[160,0],[310,0]]);x=np.tile([1.,0.],(3,1));r=region([0,0],xy,x,list('abc'),self.cfg(initial_radius_m=200));self.assertEqual(r['added_ids'],['c']);self.assertEqual(r['pruned_ids'],[])
     def test_empty_or_invalid_configuration_fails(self):
         with self.assertRaises(ValueError):region([0,0],[[0,0]],[[1.,0.]],['a'],self.cfg(maximum_iterations=0))
     def test_hellinger_is_symmetric_and_bounded(self):

@@ -23,7 +23,9 @@ def jaccard(a,b):
 def aggregate_nodes(manifest,features,projection):
     expected=json.loads((ROOT/'configs/locations/cpu_descriptor_v1.json').read_text());allowed=list(expected['categories'])
     if features['feature_order']!=allowed:raise ValueError('Grouping feature bank must contain only the declared physical descriptors')
-    by_image={r['image_id']:r for r in features['records']};bins=collections.defaultdict(list)
+    by_image={r['image_id']:r for r in features['records']}
+    if len(by_image)!=len(features['records']):raise ValueError('Duplicate source image features')
+    bins=collections.defaultdict(list)
     for row in manifest['images']:
         if row['image_id'] not in by_image:continue
         desc=by_image[row['image_id']]
@@ -65,6 +67,7 @@ def enrich(results,seeds,nodes,cfg,barriers):
 def summarize(groups,by_id,seeds,total,raw_results=None):
     # Collapse only exact image AND review membership duplicates. Preserve all
     # seed provenance. Near duplicates are reported, never silently discarded.
+    raw_group_count=len(groups)
     unique={}
     for g in groups:
         key=tuple(g['member_ids']),tuple(g['review_anchor_ids'])
@@ -77,7 +80,7 @@ def summarize(groups,by_id,seeds,total,raw_results=None):
     for g in groups:
         coords=np.array([[by_id[k]['x'],by_id[k]['y']] for k in g['member_ids']]);diam.append(float(max((np.linalg.norm(a-b) for a,b in itertools.combinations(coords,2)),default=0)))
         v=np.array([by_id[k]['features'] for k in g['member_ids']]);within.extend(float(hellinger(a,b)) for a,b in itertools.combinations(v,2))
-    summary=dict(nonempty_seed_results=len(groups) if raw_results is None else sum(bool(r['member_ids']) for r in raw_results),unique_membership_groups=len(groups),coverage_screen_groups=sum(g['engineering_coverage_screen'] for g in groups),shared_source_components=len(components),largest_component_groups=max(map(len,components),default=0),near_duplicate_pairs=near,covered_coordinates=len(covered),available_coordinates=total,maximum_group_diameter_m=max(diam,default=0),mean_within_group_descriptor_distance=float(np.mean(within)) if within else None,descriptor_distance_is_in_sample=True,independent_accuracy_claimed=False,training_admitted_groups=0)
+    summary=dict(nonempty_candidate_results_before_dedup=raw_group_count,nonempty_seed_results=None if raw_results is None else sum(bool(r['member_ids']) for r in raw_results),unique_membership_groups=len(groups),coverage_screen_groups=sum(g['engineering_coverage_screen'] for g in groups),shared_source_components=len(components),coverage_screen_shared_source_components=len(connected_components([g for g in groups if g['engineering_coverage_screen']])),largest_component_groups=max(map(len,components),default=0),near_duplicate_pairs=near,covered_coordinates=len(covered),available_coordinates=total,maximum_group_diameter_m=max(diam,default=0),mean_within_group_descriptor_distance=float(np.mean(within)) if within else None,descriptor_distance_is_in_sample=True,independent_accuracy_claimed=False,training_admitted_groups=0)
     if raw_results is not None:summary.update(seeds_with_true_expansion=sum(bool(r['added_ids']) for r in raw_results),seeds_with_true_pruning=sum(bool(r['pruned_ids']) for r in raw_results),initially_pruned_then_regrown_seeds=sum(bool(r['regrown_core_ids']) for r in raw_results),no_initial_feature_seeds=sum(r['stop']=='no_initial_observed_coordinate' for r in raw_results),stops=dict(collections.Counter(r['stop'] for r in raw_results)))
     return summary,groups
 
@@ -94,7 +97,7 @@ def run(manifest_path,features_path,output,config,barrier_file=None):
     for mode in modes:
         raw=[region([s['x'],s['y']],xy,vectors,ids,cfg,barriers,mode) for s in seeds];raws[mode]=raw
         groups=enrich(raw,seeds,nodes,cfg,barriers);summaries[mode],results[mode]=summarize(groups,by_id,seeds,len(nodes),raw)
-        dump(output/(mode+'_memberships.json'),dict(method=mode,config=cfg,regions=results[mode],empty_seed_ids=[s['place_id'] for s,r in zip(seeds,raw) if not r['member_ids']],membership_geometry='coordinate support; no authoritative boundary polygon or individual review-image pairs'))
+        dump(output/(mode+'_memberships.json'),dict(method=mode,config=cfg,regions=results[mode],seed_cases=[dict(seed_id=s['place_id'],**r) for s,r in zip(seeds,raw)],empty_seed_ids=[s['place_id'] for s,r in zip(seeds,raw) if not r['member_ids']],membership_geometry='coordinate support; no authoritative boundary polygon or individual review-image pairs'))
     for radius in [250,500]:
         raw=[dict(member_ids=sorted(ids[i] for i in range(len(ids)) if np.linalg.norm(xy[i]-[s['x'],s['y']])<=radius),initial_ids=[],added_ids=[],pruned_ids=[]) for s in seeds]
         groups=enrich(raw,seeds,nodes,dict(cfg,maximum_radius_m=radius),barriers);summaries['circle_'+str(radius)],_=summarize(groups,by_id,seeds,len(nodes))
@@ -112,9 +115,13 @@ def run(manifest_path,features_path,output,config,barrier_file=None):
     baseline=raws['fixed_initial_prototypes'];sensitivity={}
     for threshold in [.35,.45]:
         changed=dict(cfg,descriptor_distance_limit=threshold);rr=[region([s['x'],s['y']],xy,vectors,ids,changed,barriers) for s in seeds];sensitivity[str(threshold)]=dict(mean_membership_jaccard=float(np.mean([jaccard(a['member_ids'],b['member_ids']) for a,b in zip(baseline,rr)])),changed_seed_memberships=sum(a['member_ids']!=b['member_ids'] for a,b in zip(baseline,rr)))
-    jitter=[]
+    jitter=[];nonempty_jitter=[];jitter_cases=[]
     for dx,dy in [(20,0),(-20,0),(0,20),(0,-20)]:
-        rr=[region([s['x']+dx,s['y']+dy],xy,vectors,ids,cfg,barriers) for s in seeds];jitter.extend(jaccard(a['member_ids'],b['member_ids']) for a,b in zip(baseline,rr))
+        rr=[region([s['x']+dx,s['y']+dy],xy,vectors,ids,cfg,barriers) for s in seeds]
+        for source,a,b in zip(seeds,baseline,rr):
+            score=jaccard(a['member_ids'],b['member_ids']);jitter.append(score)
+            if a['member_ids'] or b['member_ids']:nonempty_jitter.append(score)
+            if score<.5:jitter_cases.append(dict(seed_id=source['place_id'],dx=dx,dy=dy,membership_jaccard=score,baseline_coordinates=len(a['member_ids']),jittered_coordinates=len(b['member_ids'])))
     shuffled=[]
     for seed in [11,22,33]:
         vf=vectors[np.random.default_rng(seed).permutation(len(vectors))];rr=[region([s['x'],s['y']],xy,vf,ids,cfg,barriers) for s in seeds];shuffled.append(dict(permutation_seed=seed,changed_seed_memberships=sum(a['member_ids']!=b['member_ids'] for a,b in zip(baseline,rr)),mean_membership_jaccard=float(np.mean([jaccard(a['member_ids'],b['member_ids']) for a,b in zip(baseline,rr)]))))
@@ -134,9 +141,9 @@ def run(manifest_path,features_path,output,config,barrier_file=None):
             verification['disconnected_groups']+=bool(remaining)
     verification={k:int(v) for k,v in verification.items()}
     if any(verification.values()):raise ValueError('Hard grouping invariant failed: '+str(verification))
-    summary=dict(version=cfg['version'],scope='development engineering test, not semantic or model accuracy',source_anchors=len(seeds),raw_source_reviews=sum(counts.values()),source_image_ids=len(manifest['images']),distinct_camera_coordinates=len(nodes),methods=summaries,descriptor_sensitive_vs_geometry_seeds=changed_geom,local_edge_vs_fixed_anchor_changed_seeds=changed_local,threshold_sensitivity=sensitivity,anchor_jitter_20m=dict(mean_membership_jaccard=float(np.mean(jitter)),minimum_membership_jaccard=float(min(jitter))),shuffled_descriptor_controls=shuffled,hard_invariants=verification,barrier_layer='supplied' if barriers else 'not supplied; no real-world barrier validation claimed',text_descriptors_used=False,text_limitation='validated source-linked descriptive text measurements pending P4; review sentiment/ratings not supplied to grouping',semantic_validity_established=False,independent_accuracy_claimed=False,PP_emotion_or_target_inputs=0,runpod_calls=0,GPU_calls=0,raw_pixel_uploads=0,predictor_trained=False,elapsed_seconds=time.perf_counter()-t)
+    summary=dict(version=cfg['version'],scope='development engineering test, not semantic or model accuracy',source_anchors=len(seeds),raw_source_reviews=sum(counts.values()),source_image_ids=len(manifest['images']),distinct_camera_coordinates=len(nodes),methods=summaries,descriptor_sensitive_vs_geometry_seeds=changed_geom,local_edge_vs_fixed_anchor_changed_seeds=changed_local,threshold_sensitivity=sensitivity,anchor_jitter_20m=dict(mean_membership_jaccard=float(np.mean(jitter)),minimum_membership_jaccard=float(min(jitter)),mean_excluding_empty_empty_cases=float(np.mean(nonempty_jitter)),low_overlap_cases=jitter_cases),shuffled_descriptor_controls=shuffled,hard_invariants=verification,barrier_layer='supplied' if barriers else 'not supplied; no real-world barrier validation claimed',text_descriptors_used=False,text_limitation='validated source-linked descriptive text measurements pending P4; review sentiment/ratings not supplied to grouping',semantic_validity_established=False,independent_accuracy_claimed=False,PP_emotion_or_target_inputs=0,runpod_calls=0,GPU_calls=0,raw_pixel_uploads=0,predictor_trained=False,elapsed_seconds=time.perf_counter()-t)
     dump(output/'summary.json',summary);dump(output/'nodes.json',dict(feature_order=features['feature_order'],records=nodes))
     dump(output/'manifest.json',dict(config_sha256=sha(config),features_sha256=sha(features_path),image_acquisition_manifest_sha256=sha(manifest_path),model_id=features['model_id'],model_revision=features['model_revision'],CPU_provider=features['provider'],code_sha256={str(p.relative_to(ROOT)):sha(p) for p in [Path(__file__),ROOT/'tools/locations/dynamic_regions.py',ROOT/'tools/locations/cpu_descriptors.py']},source_anchor_table_sha256=sha(ROOT/'archive/pre_milestone_2026-11-30/visuals of steps/step2_places_table.csv'),source_review_file_sha256=sha(reviewfile),no_PP_target_file_read=True))
     print(json.dumps(summary,indent=2))
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--images',type=Path,required=True);p.add_argument('--features',type=Path,required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--config',type=Path,default=ROOT/'configs/locations/dynamic_prototype_v1.json');p.add_argument('--barriers',type=Path);a=p.parse_args();run(a.images,a.features,a.output,a.config,a.barriers)
+    p=argparse.ArgumentParser();p.add_argument('--images',type=Path,required=True);p.add_argument('--features',type=Path,required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--config',type=Path,default=ROOT/'configs/locations/dynamic_prototype_v02.json');p.add_argument('--barriers',type=Path);a=p.parse_args();run(a.images,a.features,a.output,a.config,a.barriers)
