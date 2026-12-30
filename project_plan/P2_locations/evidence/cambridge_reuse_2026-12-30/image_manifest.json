@@ -1,0 +1,123 @@
+{
+  "status": "pixels_verified",
+  "source_url": "https://www.dropbox.com/s/grzoiwsaeqrmc1l/place-pulse-2.0.zip?dl=1",
+  "selection_packet_sha256": "e8db2f78976f3ab3097943924c22d0693eb3f8f56432b7b60ef25754d4c13889",
+  "image_index_sha256": "b5750a8bf5f7448e0abb3e027d883051ce00a0add93c51fa4cd4468775f0f832",
+  "selected_image_ids": [
+    "513d679cfdc9f03587004105",
+    "513d68effdc9f0358700454e",
+    "513d6929fdc9f03587004628",
+    "513d6933fdc9f03587004649",
+    "513d6a26fdc9f03587004990",
+    "513d6ad7fdc9f03587004b87",
+    "513d6c4dfdc9f03587004f2d",
+    "513d6c87fdc9f03587004fb9",
+    "513d6ca8fdc9f0358700500f",
+    "513d6cacfdc9f03587005019"
+  ],
+  "images": [
+    {
+      "image_id": "513d679cfdc9f03587004105",
+      "latitude": "42.368558",
+      "longitude": "-71.104840",
+      "city_filename": "Boston",
+      "archive_path": "images/42.368558_-71.104840_513d679cfdc9f03587004105_Boston.JPG",
+      "image_bytes": "25468",
+      "zip_crc32": "b6b276a7",
+      "sha256": "72a41bf398e3116a6beed2fe8dbc5927c639249603c865a5306668672d8cb139"
+    },
+    {
+      "image_id": "513d68effdc9f0358700454e",
+      "latitude": "42.371439",
+      "longitude": "-71.099553",
+      "city_filename": "Boston",
+      "archive_path": "images/42.371439_-71.099553_513d68effdc9f0358700454e_Boston.JPG",
+      "image_bytes": "21878",
+      "zip_crc32": "eebcd41d",
+      "sha256": "4962fbdd8029bb9227f32cfc76b16b16fc50edd49b69ef768cb35e2a1178d5df"
+    },
+    {
+      "image_id": "513d6929fdc9f03587004628",
+      "latitude": "42.367271",
+      "longitude": "-71.095342",
+      "city_filename": "Boston",
+      "archive_path": "images/42.367271_-71.095342_513d6929fdc9f03587004628_Boston.JPG",
+      "image_bytes": "28060",
+      "zip_crc32": "daf26395",
+      "sha256": "5e3d5903d4377492834b658ca0f9b1bda8b6372f14883b066cca44705c891378"
+    },
+    {
+      "image_id": "513d6933fdc9f03587004649",
+      "latitude": "42.371018",
+      "longitude": "-71.105317",
+      "city_filename": "Boston",
+      "archive_path": "images/42.371018_-71.105317_513d6933fdc9f03587004649_Boston.JPG",
+      "image_bytes": "34622",
+      "zip_crc32": "4fc0573b",
+      "sha256": "363d0de72f399692103b4859f11731391bbdef0579f2b5e79142b09c4387dd09"
+    },
+    {
+      "image_id": "513d6a26fdc9f03587004990",
+      "latitude": "42.362299",
+      "longitude": "-71.090522",
+      "city_filename": "Boston",
+      "archive_path": "images/42.362299_-71.090522_513d6a26fdc9f03587004990_Boston.JPG",
+      "image_bytes": "22347",
+      "zip_crc32": "fab2de73",
+      "sha256": "77449ffaff7280e760f0514b94b95c41ed558981f524d153b88f24ac734e3a8f"
+    },
+    {
+      "image_id": "513d6ad7fdc9f03587004b87",
+      "latitude": "42.366721",
+      "longitude": "-71.098011",
+      "city_filename": "Boston",
+      "archive_path": "images/42.366721_-71.098011_513d6ad7fdc9f03587004b87_Boston.JPG",
+      "image_bytes": "29922",
+      "zip_crc32": "0ca01609",
+      "sha256": "b4978bd4d78b6bb283a18316f6be75267397fa68adde5e4aebdae66c7f3f51b2"
+    },
+    {
+      "image_id": "513d6c4dfdc9f03587004f2d",
+      "latitude": "42.361601",
+      "longitude": "-71.091896",
+      "city_filename": "Boston",
+      "archive_path": "images/42.361601_-71.091896_513d6c4dfdc9f03587004f2d_Boston.JPG",
+      "image_bytes": "21702",
+      "zip_crc32": "3e35b739",
+      "sha256": "d8e1b2c0c6ec7a8d44b4a7fd570103646f60ed8be16ac892224afddd1ed5f025"
+    },
+    {
+      "image_id": "513d6c87fdc9f03587004fb9",
+      "latitude": "42.360004",
+      "longitude": "-71.087626",
+      "city_filename": "Boston",
+      "archive_path": "images/42.360004_-71.087626_513d6c87fdc9f03587004fb9_Boston.JPG",
+      "image_bytes": "22096",
+      "zip_crc32": "0fef8016",
+      "sha256": "c8531ec99b193e1c8ffd4a352f7a82d5cb7781d287a99d60c79e757d1a9afea3"
+    },
+    {
+      "image_id": "513d6ca8fdc9f0358700500f",
+      "latitude": "42.361483",
+      "longitude": "-71.092137",
+      "city_filename": "Boston",
+      "archive_path": "images/42.361483_-71.092137_513d6ca8fdc9f0358700500f_Boston.JPG",
+      "image_bytes": "21367",
+      "zip_crc32": "f9c455eb",
+      "sha256": "3ec6c3a5fb08d9c7aa7c280a229a3d9153bf3cf311454fa01d7df9bc947caaf1"
+    },
+    {
+      "image_id": "513d6cacfdc9f03587005019",
+      "latitude": "42.366112",
+      "longitude": "-71.098375",
+      "city_filename": "Boston",
+      "archive_path": "images/42.366112_-71.098375_513d6cacfdc9f03587005019_Boston.JPG",
+      "image_bytes": "30988",
+      "zip_crc32": "68a09362",
+      "sha256": "080436dedbb875af6474e68cbb27e0348cc56d4a458015f32d7bbba60a465046"
+    }
+  ],
+  "pixels_published": false,
+  "range_bytes_downloaded": 28718670,
+  "code_sha256": "a0e41b38decb9e05792dcf6543a21c2f0894de964aa1d921a49e81cba3bf6b2f"
+}

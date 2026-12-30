@@ -1,0 +1,34 @@
+{
+  "version": "setting-correspondence-diagnostic-1.0",
+  "reviews_inspected": 60,
+  "review_association_observations": {
+    "source_context": 53,
+    "referent_unresolved": 3,
+    "explicit_non_source_referent": 2,
+    "insufficient_identity_evidence": 1,
+    "mixed_source_and_other": 1
+  },
+  "images_inspected": 15,
+  "new_images_inspected": 6,
+  "source_review_anchors": 2,
+  "all_images_hash_crc_verified": true,
+  "new_reviews_collected": 0,
+  "gpu_calls": 0,
+  "owner_reference_check": {
+    "unchanged": true,
+    "sha256": "eba67010faf15dcc9dc233b4fac97d6b509eec7d08b763c93bce014b74b8ab4d"
+  },
+  "setting_verified_training_locations": 0,
+  "individual_image_review_pairs_created": 0,
+  "source_identity_accuracy_claimed": false,
+  "neighborhood_scale_not_rejected_for_absent_park_pixels": true,
+  "location_scope_and_visibility_kept_separate": true,
+  "PP_targets_changed": false,
+  "limitations": [
+    "assistant development observations, not human labels or model predictions",
+    "purposive image sample cannot establish full coverage or absence",
+    "source-context means compatible reading, not verified geographic identity",
+    "no requirement that every useful experience be visible",
+    "all benchmark admissions remain unverified"
+  ]
+}

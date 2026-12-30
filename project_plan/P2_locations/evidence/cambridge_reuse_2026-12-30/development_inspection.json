@@ -1,0 +1,70 @@
+{
+  "version": "cambridge-development-inspection-1.0",
+  "selection_packet_sha256": "e8db2f78976f3ab3097943924c22d0693eb3f8f56432b7b60ef25754d4c13889",
+  "reviews_read": 40,
+  "source_images_inspected": 10,
+  "source_images_hash_crc_verified": 10,
+  "new_review_acquisition": 0,
+  "new_human_labels": 0,
+  "new_model_calls": 0,
+  "PP_target_or_split_changes": 0,
+  "units": [
+    {
+      "cell_id": "w500_origin0:465:1804",
+      "source_review_anchors": [
+        "Sennott Park",
+        "Robert Paine Square Playground"
+      ],
+      "review_records": 10,
+      "PP_images": 3,
+      "minimum_camera_separation_m": 276.0681580203087,
+      "maximum_camera_separation_m": 540.4276748961857,
+      "local_engineering_packet_ready": true,
+      "semantic_identity_verified": false,
+      "training_admitted": false,
+      "independent_test_case": false,
+      "interpretation": "declared neighborhood association; street views need not depict every park or indoor experience; sampled-view coverage remains limited"
+    },
+    {
+      "cell_id": "w500_origin0:466:1803",
+      "source_review_anchors": [
+        "Greene-Rose Heritage Park",
+        "Clement Morgan Park",
+        "Market Park - Arthur J. Shallow Playground"
+      ],
+      "review_records": 15,
+      "PP_images": 3,
+      "minimum_camera_separation_m": 73.99520503133007,
+      "maximum_camera_separation_m": 281.05841877806546,
+      "local_engineering_packet_ready": true,
+      "semantic_identity_verified": false,
+      "training_admitted": false,
+      "independent_test_case": false,
+      "interpretation": "declared neighborhood association; street views need not depict every park or indoor experience; sampled-view coverage remains limited"
+    },
+    {
+      "cell_id": "w500_origin0:467:1802",
+      "source_review_anchors": [
+        "Killian Court",
+        "Harvard-MIT Health Sciences and Technology",
+        "MIT List Visual Arts Center"
+      ],
+      "review_records": 15,
+      "PP_images": 4,
+      "minimum_camera_separation_m": 23.790161077427094,
+      "maximum_camera_separation_m": 406.31633506904865,
+      "local_engineering_packet_ready": true,
+      "semantic_identity_verified": false,
+      "training_admitted": false,
+      "independent_test_case": false,
+      "interpretation": "declared neighborhood association; street views need not depict every park or indoor experience; sampled-view coverage remains limited"
+    }
+  ],
+  "limitations": [
+    "source reuse rights not newly established",
+    "all material development exposed",
+    "source place geometry/semantic identity not fully verified",
+    "camera counts do not establish full area coverage or independent view directions",
+    "no training or independent benchmark admission"
+  ]
+}

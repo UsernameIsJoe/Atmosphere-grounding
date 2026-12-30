@@ -1,0 +1,95 @@
+{
+  "scope": "assistant inspection of all ten source views; diagnostic only, no emotion labels or image-review pairs",
+  "records": [
+    {
+      "cell_id": "w500_origin0:465:1804",
+      "image_id": "513d679cfdc9f03587004105",
+      "sha256": "72a41bf398e3116a6beed2fe8dbc5927c639249603c865a5306668672d8cb139",
+      "assistant_visual_observation": "Residential street, tree canopy, stoops and parked cars; the source parks are not identified in this view.",
+      "geographic_membership_verified": true,
+      "source_place_identity_verified": false,
+      "training_admitted": false
+    },
+    {
+      "cell_id": "w500_origin0:465:1804",
+      "image_id": "513d68effdc9f0358700454e",
+      "sha256": "4962fbdd8029bb9227f32cfc76b16b16fc50edd49b69ef768cb35e2a1178d5df",
+      "assistant_visual_observation": "Road with a low building, trees and small frontages; no independently identified park interior.",
+      "geographic_membership_verified": true,
+      "source_place_identity_verified": false,
+      "training_admitted": false
+    },
+    {
+      "cell_id": "w500_origin0:465:1804",
+      "image_id": "513d6933fdc9f03587004649",
+      "sha256": "363d0de72f399692103b4859f11731391bbdef0579f2b5e79142b09c4387dd09",
+      "assistant_visual_observation": "Tree-lined street with a low institutional-looking frontage and planted setback; source-park identity remains unverified.",
+      "geographic_membership_verified": true,
+      "source_place_identity_verified": false,
+      "training_admitted": false
+    },
+    {
+      "cell_id": "w500_origin0:466:1803",
+      "image_id": "513d6929fdc9f03587004628",
+      "sha256": "5e3d5903d4377492834b658ca0f9b1bda8b6372f14883b066cca44705c891378",
+      "assistant_visual_observation": "Close view of a building entrance and curb; it samples a small part of the neighborhood.",
+      "geographic_membership_verified": true,
+      "source_place_identity_verified": false,
+      "training_admitted": false
+    },
+    {
+      "cell_id": "w500_origin0:466:1803",
+      "image_id": "513d6ad7fdc9f03587004b87",
+      "sha256": "b4978bd4d78b6bb283a18316f6be75267397fa68adde5e4aebdae66c7f3f51b2",
+      "assistant_visual_observation": "Street with low-rise commercial/residential frontages and trees; named park facilities are not identified.",
+      "geographic_membership_verified": true,
+      "source_place_identity_verified": false,
+      "training_admitted": false
+    },
+    {
+      "cell_id": "w500_origin0:466:1803",
+      "image_id": "513d6cacfdc9f03587005019",
+      "sha256": "080436dedbb875af6474e68cbb27e0348cc56d4a458015f32d7bbba60a465046",
+      "assistant_visual_observation": "Residential street and trees; the specific parks mentioned by source reviews are not independently identified.",
+      "geographic_membership_verified": true,
+      "source_place_identity_verified": false,
+      "training_admitted": false
+    },
+    {
+      "cell_id": "w500_origin0:467:1802",
+      "image_id": "513d6a26fdc9f03587004990",
+      "sha256": "77449ffaff7280e760f0514b94b95c41ed558981f524d153b88f24ac734e3a8f",
+      "assistant_visual_observation": "Campus-like street, large buildings and an open planted/paved edge; not a view of every campus place in the unit.",
+      "geographic_membership_verified": true,
+      "source_place_identity_verified": false,
+      "training_admitted": false
+    },
+    {
+      "cell_id": "w500_origin0:467:1802",
+      "image_id": "513d6c4dfdc9f03587004f2d",
+      "sha256": "d8e1b2c0c6ec7a8d44b4a7fd570103646f60ed8be16ac892224afddd1ed5f025",
+      "assistant_visual_observation": "Building-lined street with planted edge and sidewalk; no interior exhibition or classroom view.",
+      "geographic_membership_verified": true,
+      "source_place_identity_verified": false,
+      "training_admitted": false
+    },
+    {
+      "cell_id": "w500_origin0:467:1802",
+      "image_id": "513d6c87fdc9f03587004fb9",
+      "sha256": "c8531ec99b193e1c8ffd4a352f7a82d5cb7781d287a99d60c79e757d1a9afea3",
+      "assistant_visual_observation": "Street intersection with construction screening, large buildings and trees; condition is specific to the sampled image.",
+      "geographic_membership_verified": true,
+      "source_place_identity_verified": false,
+      "training_admitted": false
+    },
+    {
+      "cell_id": "w500_origin0:467:1802",
+      "image_id": "513d6ca8fdc9f0358700500f",
+      "sha256": "3ec6c3a5fb08d9c7aa7c280a229a3d9153bf3cf311454fa01d7df9bc947caaf1",
+      "assistant_visual_observation": "Building-lined street and bike lane; close to another source coordinate, so image count overstates independent visual diversity.",
+      "geographic_membership_verified": true,
+      "source_place_identity_verified": false,
+      "training_admitted": false
+    }
+  ]
+}

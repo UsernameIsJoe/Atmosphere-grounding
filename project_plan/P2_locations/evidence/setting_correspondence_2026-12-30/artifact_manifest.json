@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-30",
+  "files": {
+    "validation.json": "602d95abc4a52a8d7ef866877f69b3f255a997b9bdd15be9334eb38df379c0e0",
+    "image_observations.json": "9ede5cfeb89c1cb9119f7cbda917a97edaba01afc3383c6c278ffa0498abac56",
+    "README.md": "810368c01977c5e570bb0274090734c238f64de2426711e446cbe58f1c90ebb2",
+    "candidate_status.csv": "c7a34100263ca1f0d77231fc72db8e73f4dcb091f6cb49790d4b34fd808ccdc1",
+    "summary.json": "b732eefb50650bbad4246393b3434c47243eb845b5955e28758639d111e681a1",
+    "review_observations.json": "b6f1a24d9b21e189c2ace039043b34db4181254fcc802bd05b09c8b87aa71ad6",
+    "new_image_sample_manifest.json": "f86b5935baf04fb7a6c6892c556f893ee0b6c4734f89d87e2b1204345d0d771b"
+  },
+  "raw_review_texts_added": false,
+  "source_pixels_published": false
+}

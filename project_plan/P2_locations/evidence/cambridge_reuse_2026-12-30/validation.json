@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "source_anchors": 43,
+  "source_reviews": 214,
+  "radius_membership_rows_checked": 373,
+  "grid_membership_rows_checked": 339,
+  "geographic_cells_checked": 102,
+  "source_reuse_within_each_grid": 0,
+  "development_units": 3,
+  "development_PP_image_ids": 10,
+  "development_review_records": 40,
+  "source_pixels_hash_crc_checked": 10,
+  "independent_test_units_claimed": 0,
+  "PP_targets_changed": false,
+  "checks": [
+    "source counts and source-row joins",
+    "radius distances and membership counts",
+    "overlap graph independently traversed",
+    "nonoverlap cell-coordinate assignments",
+    "image-coordinate aliases kept together",
+    "development packet hashes and no reused source IDs",
+    "no training admission"
+  ],
+  "validator_sha256": "090919a92e3c6156adaeebe2d6dc7a24bfc47de1ed3c01f4b8f747a051a4710d"
+}

@@ -1,0 +1,210 @@
+{
+  "status": "existing-source geographic reuse diagnostic only",
+  "source_anchors": 43,
+  "source_reviews": 214,
+  "source_language_metadata": {
+    "en": 213,
+    "pt": 1
+  },
+  "nonoverlap_grid_diagnostic": {
+    "w350_origin0": {
+      "review_bearing_cells": 28,
+      "coverage_screen_cells": 0,
+      "coverage_screen_cell_ids": [],
+      "within_grid_source_reuse": 0,
+      "minimum_independent_geographic_regions": 1,
+      "adopted_as_final_membership": false
+    },
+    "w350_halfcell": {
+      "review_bearing_cells": 32,
+      "coverage_screen_cells": 0,
+      "coverage_screen_cell_ids": [],
+      "within_grid_source_reuse": 0,
+      "minimum_independent_geographic_regions": 1,
+      "adopted_as_final_membership": false
+    },
+    "w500_origin0": {
+      "review_bearing_cells": 22,
+      "coverage_screen_cells": 3,
+      "coverage_screen_cell_ids": [
+        "w500_origin0:465:1804",
+        "w500_origin0:466:1803",
+        "w500_origin0:467:1802"
+      ],
+      "within_grid_source_reuse": 0,
+      "minimum_independent_geographic_regions": 1,
+      "adopted_as_final_membership": false
+    },
+    "w500_halfcell": {
+      "review_bearing_cells": 20,
+      "coverage_screen_cells": 3,
+      "coverage_screen_cell_ids": [
+        "w500_halfcell:462:1802",
+        "w500_halfcell:462:1805",
+        "w500_halfcell:466:1803"
+      ],
+      "within_grid_source_reuse": 0,
+      "minimum_independent_geographic_regions": 1,
+      "adopted_as_final_membership": false
+    }
+  },
+  "PP_Boston_available_images": 1327,
+  "radii": {
+    "250": {
+      "nonempty_source_groups": 39,
+      "at_least3_distinct_coordinates": 4,
+      "shared_image_components": 21,
+      "largest_component_sites": 6,
+      "component_site_ids": [
+        [
+          "ChIJ0WEQ3kJ344kRgqD4jNgR18s",
+          "ChIJ8_RCvWp344kRCTRS1Lks6KU",
+          "ChIJL9hFHWh344kR4u0Ypc7ug18",
+          "ChIJecplvEJ344kRdjumhjIYylk",
+          "ChIJgbyV0EJ344kRTzLd70y72lA",
+          "ChIJqbhAWkJ344kR8qCzVUUg3Z8"
+        ],
+        [
+          "ChIJ0zpihlJ344kRCAOlne5GEoc"
+        ],
+        [
+          "ChIJ25L83fx544kRiuWNvWYdSLA",
+          "ChIJ70NXYP1544kRXnfSiB1r4as"
+        ],
+        [
+          "ChIJ5b-LegB644kRvUOaAysmcRU",
+          "ChIJ__94-qpw44kRBYtpW0T5yA4"
+        ],
+        [
+          "ChIJ6ZPQHapw44kR0GWA414vJOI"
+        ],
+        [
+          "ChIJC5eyB0J344kRIgcXIHRzdK4",
+          "ChIJdelVAGp344kRnbhJtYxqBuo"
+        ],
+        [
+          "ChIJCdxNHFF344kRZyXENOL_AzI",
+          "ChIJK-7ymsF344kRN70NFmyfvK8",
+          "ChIJK89zW1R344kRz7jYZfKShKA"
+        ],
+        [
+          "ChIJE12gBq1w44kR_N0FJNiKAcg",
+          "ChIJhaThd61w44kRKvSIN6DksY8",
+          "ChIJsU8r3bFw44kRsWnYyHOKfkk"
+        ],
+        [
+          "ChIJFapjVFl344kRXcKedI8Cuc0",
+          "ChIJeR3K0F5344kRjtZYF7-MPlw"
+        ],
+        [
+          "ChIJM3icQVN344kRZsmgAwN0zc8"
+        ],
+        [
+          "ChIJMzhNVv5544kRqKx1Mlb1iLA",
+          "ChIJrwIkbZ5x44kReubXVxjKNJo"
+        ],
+        [
+          "ChIJOdNat01344kRr8NyNS4Is-8"
+        ],
+        [
+          "ChIJZweWZOJ544kReZtPOq9YZGQ"
+        ],
+        [
+          "ChIJ_Qt69Px544kR9sYP5zl1kw4"
+        ],
+        [
+          "ChIJaeBhK1d344kRma9tUbssEBo"
+        ],
+        [
+          "ChIJb8XYuVV344kRcoLcVhEuE1A",
+          "ChIJl4SpjlR344kR-a5J8f_YNvo",
+          "ChIJzyuk_lN344kRQcvilFvl7Bo"
+        ],
+        [
+          "ChIJbaeXiER344kRR_f4e89EQuM",
+          "ChIJfbjtxEN344kRXfCglgyQaOI",
+          "ChIJw9Pt_EN344kRkOjxvQDgKbo"
+        ],
+        [
+          "ChIJe9YuL0F344kRe7q8SEaMPWE"
+        ],
+        [
+          "ChIJgaT0OeR544kRDWVr7eYaS-g"
+        ],
+        [
+          "ChIJibK7VF9344kRqxrHJkNsISk"
+        ],
+        [
+          "ChIJqawa215344kROpcUJbbE0Vg"
+        ]
+      ],
+      "distinct_pp_image_ids": 43,
+      "distinct_pp_coordinates": 42
+    },
+    "500": {
+      "nonempty_source_groups": 43,
+      "at_least3_distinct_coordinates": 43,
+      "shared_image_components": 1,
+      "largest_component_sites": 43,
+      "component_site_ids": [
+        [
+          "ChIJ0WEQ3kJ344kRgqD4jNgR18s",
+          "ChIJ0zpihlJ344kRCAOlne5GEoc",
+          "ChIJ25L83fx544kRiuWNvWYdSLA",
+          "ChIJ38dFa69w44kRDZBuTuaYXkk",
+          "ChIJ5b-LegB644kRvUOaAysmcRU",
+          "ChIJ6ZPQHapw44kR0GWA414vJOI",
+          "ChIJ70NXYP1544kRXnfSiB1r4as",
+          "ChIJ8_RCvWp344kRCTRS1Lks6KU",
+          "ChIJB6Xitahw44kR9i_MAEut2RE",
+          "ChIJC5eyB0J344kRIgcXIHRzdK4",
+          "ChIJCdxNHFF344kRZyXENOL_AzI",
+          "ChIJE12gBq1w44kR_N0FJNiKAcg",
+          "ChIJFapjVFl344kRXcKedI8Cuc0",
+          "ChIJK-7ymsF344kRN70NFmyfvK8",
+          "ChIJK89zW1R344kRz7jYZfKShKA",
+          "ChIJL9hFHWh344kR4u0Ypc7ug18",
+          "ChIJM3icQVN344kRZsmgAwN0zc8",
+          "ChIJMzhNVv5544kRqKx1Mlb1iLA",
+          "ChIJOdNat01344kRr8NyNS4Is-8",
+          "ChIJQXMWnUV344kRzs9-HfLoekk",
+          "ChIJZweWZOJ544kReZtPOq9YZGQ",
+          "ChIJ_Qt69Px544kR9sYP5zl1kw4",
+          "ChIJ__94-qpw44kRBYtpW0T5yA4",
+          "ChIJaeBhK1d344kRma9tUbssEBo",
+          "ChIJb8XYuVV344kRcoLcVhEuE1A",
+          "ChIJbaeXiER344kRR_f4e89EQuM",
+          "ChIJdelVAGp344kRnbhJtYxqBuo",
+          "ChIJe9YuL0F344kRe7q8SEaMPWE",
+          "ChIJeR3K0F5344kRjtZYF7-MPlw",
+          "ChIJecplvEJ344kRdjumhjIYylk",
+          "ChIJfbjtxEN344kRXfCglgyQaOI",
+          "ChIJgaT0OeR544kRDWVr7eYaS-g",
+          "ChIJgbyV0EJ344kRTzLd70y72lA",
+          "ChIJhaThd61w44kRKvSIN6DksY8",
+          "ChIJibK7VF9344kRqxrHJkNsISk",
+          "ChIJl4SpjlR344kR-a5J8f_YNvo",
+          "ChIJlegDpmd344kRZ8VMOsqJ5xM",
+          "ChIJqawa215344kROpcUJbbE0Vg",
+          "ChIJqbhAWkJ344kR8qCzVUUg3Z8",
+          "ChIJrwIkbZ5x44kReubXVxjKNJo",
+          "ChIJsU8r3bFw44kRsWnYyHOKfkk",
+          "ChIJw9Pt_EN344kRkOjxvQDgKbo",
+          "ChIJzyuk_lN344kRQcvilFvl7Bo"
+        ]
+      ],
+      "distinct_pp_image_ids": 82,
+      "distinct_pp_coordinates": 81
+    }
+  },
+  "review_publish_fields_present": 214,
+  "exact_text_duplicate_groups": 0,
+  "training_admitted_locations": 0,
+  "individual_image_review_pairs_created": 0,
+  "source_rights_newly_established": false,
+  "independent_benchmark": false,
+  "new_reviews_acquired": 0,
+  "new_pixels_acquired": 0,
+  "gpu_calls": 0,
+  "interpretation": "geographic coverage improves reuse feasibility; anchors are not independent locations and setting membership remains unverified"
+}

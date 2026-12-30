@@ -1,0 +1,16 @@
+ppr_site_id,site_name,inspected_review_records,inspected_image_records,inspected_images_inside_current_500m,sampled_park_edge_views,geographic_association,setting_correspondence,training_admitted
+P0367-S0000,Daniel Michaux Coxe Park,0,0,0,0,candidate only,no reviewed-source sample at this anchor,False
+P0100-S0000,Rittenhouse Square,0,3,3,0,candidate only,no reviewed-source sample at this anchor,False
+P0273-S0000,Hawthorne Park,0,0,0,0,candidate only,no reviewed-source sample at this anchor,False
+P0095-S0000,Schuylkill River Park,0,0,0,0,candidate only,no reviewed-source sample at this anchor,False
+P0289-S0000,Fitler Square,0,3,3,0,candidate only,no reviewed-source sample at this anchor,False
+P0365-S0000,June 5th Memorial Park,0,0,0,0,candidate only,no reviewed-source sample at this anchor,False
+P0182-S0000,Marian Anderson Recreation Center,0,0,0,0,candidate only,no reviewed-source sample at this anchor,False
+P0049-S0000,Schuylkill Banks,0,3,1,0,candidate only,only one of three sampled footprint-nearest images belongs to current candidate; corridor scope requires separate membership version,False
+P0330-S0000,Julian Abele Park,0,0,0,0,candidate only,no reviewed-source sample at this anchor,False
+P0380-S0000,22nd and Catharine Park,0,0,0,0,candidate only,no reviewed-source sample at this anchor,False
+P0079-S0000,Kingsessing Recreation Center,0,0,0,0,candidate only,no reviewed-source sample at this anchor,False
+P0145-S0000,48th and Woodland Playground,30,3,3,0,candidate only,no source playground identified in three sampled views; retain broader-neighborhood possibility with coverage limitations,False
+P0299-S0000,Garden Court,0,0,0,0,candidate only,no reviewed-source sample at this anchor,False
+P0063-S0000,Clarence H Clark Park,30,3,3,1,candidate only,partial park-edge support; retain neighborhood candidate; park-wide representation unverified,False
+P0053-S0000,Grays Ferry Crescent,0,0,0,0,candidate only,no reviewed-source sample at this anchor,False

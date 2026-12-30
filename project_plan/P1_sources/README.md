@@ -2,9 +2,11 @@
 
 [Main plan](../README.md) · [Decisions](../DECISIONS.md)
 
-**Current status (December 30, 2026):** Bounded source inventory verified: 60 reviews at 2/15 sites; intended-scale matched source gate remains open.
+**Current status (December 30, 2026):** Existing Philadelphia source inventory verified; the original 214 Cambridge reviews at 43 anchors now have a direct PP geographic crosswalk. No new reviews collected; benchmark source-use/delivery gate remains open.
 
 ## Current documents and evidence
+
+- [Existing Cambridge source reuse and PP crosswalk](../P2_locations/evidence/cambridge_reuse_2026-12-30/README.md)
 
 - [Bounded inventory closure](evidence/bounded_source_inventory_2026-12-30/README.md)
 

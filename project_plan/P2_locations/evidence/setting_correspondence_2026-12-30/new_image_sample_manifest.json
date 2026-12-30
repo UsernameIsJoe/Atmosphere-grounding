@@ -1,0 +1,87 @@
+{
+  "status": "pixels_verified",
+  "selection": "three nearest distinct coordinates to each of two predeclared named footprints; diagnostic, not representative",
+  "sites": [
+    "48th and Woodland Playground",
+    "Schuylkill Banks"
+  ],
+  "images": [
+    {
+      "site_name": "48th and Woodland Playground",
+      "distance_to_footprint_m": 164.24791516898125,
+      "image_id": "514227ccfdc9f049260086c8",
+      "latitude": "39.943273",
+      "longitude": "-75.212970",
+      "city_filename": "Philadelphia",
+      "archive_path": "images/39.943273_-75.212970_514227ccfdc9f049260086c8_Philadelphia.JPG",
+      "image_bytes": "21449",
+      "zip_crc32": "48eba9b4",
+      "sha256": "993b397b0a5116438a469197354eda1e29a25d58d18711a5b3de5660bae35ff5"
+    },
+    {
+      "site_name": "48th and Woodland Playground",
+      "distance_to_footprint_m": 228.08249461661873,
+      "image_id": "51422e1bfdc9f04926008cba",
+      "latitude": "39.944171",
+      "longitude": "-75.208454",
+      "city_filename": "Philadelphia",
+      "archive_path": "images/39.944171_-75.208454_51422e1bfdc9f04926008cba_Philadelphia.JPG",
+      "image_bytes": "21120",
+      "zip_crc32": "fd7ff357",
+      "sha256": "2bf0abd4d6aab40ed8aefcdcf30eb700706072c4bbfa69b3e23575caae5c619f"
+    },
+    {
+      "site_name": "48th and Woodland Playground",
+      "distance_to_footprint_m": 228.4165258551179,
+      "image_id": "514228c2fdc9f049260087b9",
+      "latitude": "39.941171",
+      "longitude": "-75.206355",
+      "city_filename": "Philadelphia",
+      "archive_path": "images/39.941171_-75.206355_514228c2fdc9f049260087b9_Philadelphia.JPG",
+      "image_bytes": "16628",
+      "zip_crc32": "54f10358",
+      "sha256": "975b5d238aec5a583eccd4879ac06a0a6c33439ea0ba25303a0371af21e2cb9e"
+    },
+    {
+      "site_name": "Schuylkill Banks",
+      "distance_to_footprint_m": 35.80944884300854,
+      "image_id": "514227c0fdc9f049260086bf",
+      "latitude": "39.955282",
+      "longitude": "-75.178792",
+      "city_filename": "Philadelphia",
+      "archive_path": "images/39.955282_-75.178792_514227c0fdc9f049260086bf_Philadelphia.JPG",
+      "image_bytes": "18524",
+      "zip_crc32": "ba6dd68b",
+      "sha256": "80b0415026bf5943f9ea96bb0239503f4e998a2978a708d5fc3f2b965997312b"
+    },
+    {
+      "site_name": "Schuylkill Banks",
+      "distance_to_footprint_m": 38.21191026583376,
+      "image_id": "51422e75fdc9f04926008d17",
+      "latitude": "39.963598",
+      "longitude": "-75.179852",
+      "city_filename": "Philadelphia",
+      "archive_path": "images/39.963598_-75.179852_51422e75fdc9f04926008d17_Philadelphia.JPG",
+      "image_bytes": "14612",
+      "zip_crc32": "6c83d17c",
+      "sha256": "9822a9703f51f1ad93bdde747c35679068157e6ce1d6bd7ecb1543d93b786c90"
+    },
+    {
+      "site_name": "Schuylkill Banks",
+      "distance_to_footprint_m": 40.39830324900232,
+      "image_id": "50f61679beb2fed9100008e2",
+      "latitude": "39.957225",
+      "longitude": "-75.178046",
+      "city_filename": "Philadelphia",
+      "archive_path": "images/39.957225_-75.178046_50f61679beb2fed9100008e2_Philadelphia.JPG",
+      "image_bytes": "21136",
+      "zip_crc32": "78a180d7",
+      "sha256": "2190760f865101ea342df3b23beaabfbdc3f8ccc5cd2e12eed1ec09a2fee9ebf"
+    }
+  ],
+  "source_url": "https://www.dropbox.com/s/grzoiwsaeqrmc1l/place-pulse-2.0.zip?dl=1",
+  "source_geometries_sha256": "ba9f81e4d4401cec15f2f4c83fbfef8ddfed2b84413fc9fb9ed7253b97cd3b23",
+  "image_index_sha256": "b5750a8bf5f7448e0abb3e027d883051ce00a0add93c51fa4cd4468775f0f832",
+  "pixels_published": false,
+  "range_bytes_downloaded": 28585471
+}

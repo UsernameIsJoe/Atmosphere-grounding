@@ -1,0 +1,26 @@
+{
+  "scope": "development geometry sensitivity, not model stability or overfitting accuracy",
+  "primary_passing_units": 3,
+  "shifted_passing_units": 3,
+  "records": [
+    {
+      "primary_cell": "w500_origin0:465:1804",
+      "best_shifted_pass_cell": "w500_halfcell:466:1803",
+      "review_anchor_jaccard": 0.0,
+      "independent_evaluation": false
+    },
+    {
+      "primary_cell": "w500_origin0:466:1803",
+      "best_shifted_pass_cell": "w500_halfcell:466:1803",
+      "review_anchor_jaccard": 0.5,
+      "independent_evaluation": false
+    },
+    {
+      "primary_cell": "w500_origin0:467:1802",
+      "best_shifted_pass_cell": "w500_halfcell:466:1803",
+      "review_anchor_jaccard": 0.0,
+      "independent_evaluation": false
+    }
+  ],
+  "interpretation": "unchanged passing count hides unstable memberships; no boundary is selected by model score"
+}

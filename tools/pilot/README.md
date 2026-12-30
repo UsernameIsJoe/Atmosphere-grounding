@@ -18,3 +18,16 @@ The primary diagnostic excludes all train/evaluation-crossing votes. A secondary
 The output includes large temporary partition ledgers without voter identifiers. Keep these local; only compact derived tables, manifests, validation receipts and summaries are committed. Reproduction requires the separately acquired source metadata. Public source hashes do not provide raw-data access.
 
 All candidate setting memberships remain unverified and training admission is false. Radius, buffer and two-window choices are diagnostic settings, not proof of adequate independence or the final location method. Missing or disconnected-scale targets remain null; uncertainty in image ratings is not an independent confidence interval for a location mean.
+
+## Setting and existing-corpus diagnostics
+
+[Setting protocol](../../project_plan/P2_locations/SETTING_CORRESPONDENCE_PROTOCOL.md) separates weak area association, discussed referent, visual coverage and ABC usefulness. Diagnostic notes are not new model labels or verified identity.
+
+- `setting_image_sample.py`: plans two named-footprint samples; optional `--fetch` retrieves only the six selected PP views, using bounded ranges and CRC checks.
+- `check_setting_correspondence.py`: verifies existing source hashes, inspected pixels and candidate membership. No text/pixels are emitted. It needs the private source sample and source-pixel roots.
+- `test_setting_correspondence.py`: six source-integrity and non-promotion fault tests.
+- `cambridge_reuse_crosswalk.py`: joins the original 43 anchors/214 reviews to PP metadata, compares 250/500 m neighborhoods and retains four explicit nonoverlap grid diagnostics. Does not select on PP scores or make training pairs.
+- `validate_cambridge_reuse.py`: independently recounts source joins, graph components, grid assignments and the frozen development packet.
+- `fetch_pp_development_packet.py`: fetches at most 12 preselected PP source views from a fixed packet; raw pixels remain temporary local files. Packet rows never authorize review egress or a model run.
+
+All these commands are CPU-only. The declared source-use, semantic and independence limitations remain; none silently advances a benchmark gate.

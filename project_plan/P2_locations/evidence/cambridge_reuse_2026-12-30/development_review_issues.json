@@ -1,0 +1,28 @@
+{
+  "scope": "two observed development diagnostics, not exhaustive eligibility labels or classifier rules",
+  "packet_review_records": 40,
+  "packet_source_language_metadata": {
+    "en": 39,
+    "pt": 1
+  },
+  "records": [
+    {
+      "place_id": "ChIJ6ZPQHapw44kR0GWA414vJOI",
+      "review_index": 2,
+      "text_sha256": "926e92e283d90f5ac8d0b48fbdba9e8e1c3332db76898ca23cccbd58cb95fae0",
+      "diagnostic_issue": "retail_and_named_other_area_referent",
+      "assistant_note": "Shopping and a named square are reported under the Killian Court anchor; do not automatically attach this retail appraisal to the MIT court or infer a confirmed alternate city.",
+      "ABC_label_assigned": false,
+      "automatic_filter_rule_added": false
+    },
+    {
+      "place_id": "ChIJB6Xitahw44kR9i_MAEut2RE",
+      "review_index": 4,
+      "text_sha256": "4d8900dec994b5f181f5b443dde809ecd7a661f74c1b568f8b14317a18078f87",
+      "diagnostic_issue": "non_English_source_metadata",
+      "assistant_note": "Source language metadata is pt; preserve original and let the declared language policy decide processing. No translation or semantic C label is fabricated.",
+      "ABC_label_assigned": false,
+      "automatic_filter_rule_added": false
+    }
+  ]
+}

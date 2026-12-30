@@ -2,9 +2,13 @@
 
 [Main plan](../README.md) · [Decisions](../DECISIONS.md)
 
-**Current status (December 30, 2026):** Geometry and development split implemented: 15 sites, 3 shared-image components at 500 m; setting membership remains unverified.
+**Current status (December 30, 2026):** Setting/source follow-up executed: 100 existing reviews and 25 PP images inspected across the Philadelphia and Cambridge packets; three Cambridge neighborhood development cases prepared. Benchmark membership and geographic independence remain open.
 
 ## Current documents and evidence
+
+- [Setting correspondence protocol](SETTING_CORRESPONDENCE_PROTOCOL.md)
+- [Executed Philadelphia setting audit](evidence/setting_correspondence_2026-12-30/README.md)
+- [Cambridge existing-source crosswalk and three-area development packet](evidence/cambridge_reuse_2026-12-30/README.md)
 
 - [Geometry/split closure and admission ledger](evidence/closure_2026-12-30/README.md)
 

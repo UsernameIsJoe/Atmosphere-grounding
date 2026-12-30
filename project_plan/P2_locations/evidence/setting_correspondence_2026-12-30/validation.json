@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "source_reviews_checked": 60,
+  "source_image_hashes_crc_checked": 15,
+  "geodesic_membership_checks": 15,
+  "source_case_coverage_complete": true,
+  "owner_reference_unchanged": true,
+  "frozen_PP_membership_sha256": "00f205007cff028ef6b6f940d31b8755b3935e5ba15af64d4b510fd2ce274645",
+  "source_review_inventory_sha256": "01fa36a3fe0871e575d24b0420f1967e265b05d6759bbe917c5e82ebf2947374",
+  "checker_sha256": "f581bd57952e88646ae296e495927911f59b9f54db5bade6ad897ec1953f6f70",
+  "observation_file_sha256": {
+    "review_observations.json": "b6f1a24d9b21e189c2ace039043b34db4181254fcc802bd05b09c8b87aa71ad6",
+    "image_observations.json": "9ede5cfeb89c1cb9119f7cbda917a97edaba01afc3383c6c278ffa0498abac56",
+    "new_image_sample_manifest.json": "f86b5935baf04fb7a6c6892c556f893ee0b6c4734f89d87e2b1204345d0d771b"
+  },
+  "checks": [
+    "private source hashes reconcile with public inventory",
+    "no owner ABC relabeling or training admission",
+    "image hash/CRC/size",
+    "actual frozen-candidate membership and geodesic distances",
+    "no source-to-individual-image pairing"
+  ]
+}
