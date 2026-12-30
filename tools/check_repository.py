@@ -68,6 +68,16 @@ def check():
     for number in range(1, 13):
         if len(list((ROOT / 'project_plan').glob(f'P{number}_*/README.md'))) != 1:
             failures.append(f'Missing or ambiguous P{number} entry')
+    pilot_release = json.loads((ROOT / 'project_plan/pilot_protocol_release_v1.json').read_text())
+    for relative, expected in pilot_release['file_sha256'].items():
+        path = ROOT / relative
+        if not path.is_file() or digest(path) != expected:
+            failures.append('Changed frozen pilot protocol/configuration/membership: ' + relative)
+    if pilot_release['completed_pilot_phases'] != ['P1', 'P2', 'P3']:
+        failures.append('Pilot closure phase register changed')
+    if pilot_release['full_dataset_released'] or pilot_release['source_rights_newly_established'] or pilot_release['independent_accuracy_claimed']:
+        failures.append('Protocol freeze cannot promote dataset, source rights or independent accuracy')
+
     documents = [ROOT / 'README.md', ROOT / 'AGENTS.md', ROOT / 'archive/README.md']
     documents.extend((ROOT / 'archive/superseded').rglob('*.md'))
     documents.append(ROOT / 'archive/pre_phase_reorganization_2026-12-30/README.md')
@@ -105,6 +115,7 @@ def check():
                'unchanged_promoted_copies': len(manifest['unchanged_promoted_copies']),
                'reorganization_snapshots_preserved': len(snapshot['files']),
                'migrated_files_checked': len(migration['moved_files']),
+               'frozen_pilot_contract_files_verified': len(pilot_release['file_sha256']),
                'current_documents': len(documents), 'local_links_checked': link_count,
                'current_python_files_parsed': source_count, 'failures': failures}
     print(json.dumps(summary, indent=2))

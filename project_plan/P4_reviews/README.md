@@ -4,6 +4,8 @@
 
 **Current status (December 30, 2026):** Active: owner ABC v1 and local pipeline checks are implemented. Live ABC baseline and independent evaluation remain open.
 
+[P1–P3 pilot protocols are complete](../PILOT_PROTOCOL_RELEASE_V1.md). Proceed with the existing prepared 32-review validation packet; benchmark dataset requirements do not reopen the bounded source/geometry design work. No additional transfer or model run is included in this documentation freeze.
+
 ## Current documents and evidence
 
 - [Current owner ABC codebook](../../docs/topics/REVIEW_ABC_CODEBOOK_V1.md)

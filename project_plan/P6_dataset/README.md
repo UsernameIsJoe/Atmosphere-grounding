@@ -2,7 +2,7 @@
 
 [Main plan](../README.md) · [Decisions](../DECISIONS.md)
 
-**Current status (December 30, 2026):** Not frozen; depends on P2–P5.
+**Current status (December 30, 2026):** Dataset not released. P1–P3 pilot protocols are frozen; execution of the [dataset-release requirements](../DATASET_RELEASE_BLOCKERS.md) and completion of P4/P5 remain necessary. Protocol closure does not imply source clearance or an independent benchmark.
 
 ## Current documents and evidence
 
@@ -12,7 +12,7 @@
 
 ### freeze a matched pilot release
 
-**Dependencies:** G2–G5.
+**Dependencies:** frozen P1–P3 pilot contracts; original G1–G3 source/membership/target checks applied to the actual cohort; P4/P5 representation gates.
 
 **Tasks:** join image/text/target tables; build leakage components from source reuse, near duplicates, overlap and geographic correlation; freeze train/development/test IDs; fit preprocessing on training data only. Create a dataset card with counts by independent component, city, location and dimension. Separate language/source/time coverage from target coverage. Calculate whether uncertainty at available sample size can resolve a meaningful improvement.
 

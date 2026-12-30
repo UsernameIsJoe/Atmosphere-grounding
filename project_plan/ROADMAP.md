@@ -1,27 +1,29 @@
 # Project roadmap — P0–P12
 
-[Main plan](README.md). Current status is recorded in each phase page; older status claims below describe planning context.
+[Main plan](README.md) · [Frozen P1–P3 pilot protocols](PILOT_PROTOCOL_RELEASE_V1.md) · [Dataset-release requirements](DATASET_RELEASE_BLOCKERS.md). P1–P3 pilot protocol work is complete; P4 is active. Older evidence/status paragraphs below describe their dated context.
 
 ## Fixed foundation and open choices
 
 **Fixed for the initial research:** constructed local locations; no invented review–image pairs; visual representation before location emotion prediction; complementary CLIP plus explicit attributes; original-review and linked-statement representations; six separate Place Pulse-derived outputs; reviews retained at initial final inference.
 
-**Open:** exact location boundaries, source permissions, usable matched sample count, descriptor formulas and extractors, LLM/codebook serialization, pooling, encoder versions, projection sizes, loss refinements, relative image/location training schedule, fusion selection and expansion learning signals. Do not quietly treat an example radius or architecture width as an adopted requirement.
+**Open for dataset release and later research:** independent geographic partitions, expanded-source use/delivery, usable matched sample count, descriptor formulas and extractors, LLM/codebook serialization, pooling, encoder versions, projection sizes, loss refinements, relative image/location training schedule, fusion selection and expansion learning signals. The pilot baseline is now explicitly fixed to non-overlapping 500 m-wide squares; architecture widths and alternative adaptive methods remain open.
 
 **Current evidence:** 214 reviews across 43 places; 100 prepared Place Pulse image vectors, 86 complete and 14 partial. Neither is a matched multimodal training cohort. Text component tests expose attribution and probability limitations. No end-to-end predictor has been trained.
 
 **December 30 update:** [P1 inventory](P1_sources/evidence/bounded_source_inventory_2026-12-30/README.md), [P2 geographic baseline](P2_locations/evidence/closure_2026-12-30/README.md) and [P3 split-aware target preparation](P3_targets/evidence/split_targets_2026-12-30/README.md) are executed. Fixed training references yield 25/30 evaluation location/dimension entries from 1,160 reserved comparisons, while G1–G3 remain open: only 2/15 candidate sites have inspected reviews and setting correspondence remains unverified.
 
+[P1–P3 pilot release 1.0](PILOT_PROTOCOL_RELEASE_V1.md) · [Remaining dataset-release requirements](DATASET_RELEASE_BLOCKERS.md). Original source/benchmark checks remain in force; local P4 work proceeds under existing approvals.
+
 ## Dependency map
 
 ```mermaid
 flowchart TD
-    P0["P0: inventory and protocol"] --> P1["P1: source feasibility"]
-    P1 --> P2["P2: location pilot and split envelope"]
-    P2 --> P3["P3: human-derived targets"]
-    P2 --> P4["P4: review codebook and encodings"]
+    P0["P0: inventory and protocol"] --> P1["P1: source protocol frozen"]
+    P1 --> P2["P2: location baseline frozen"]
+    P2 --> P3["P3: target protocol frozen"]
+    P2 --> P4["P4: review validation active"]
     P2 --> P5["P5: CLIP and attribute measurements"]
-    P3 --> P6["P6: frozen matched dataset"]
+    P3 --> P6["P6: matched dataset release"]
     P4 --> P6
     P5 --> P6
     P6 --> P7["P7: first multimodal model"]
@@ -32,7 +34,7 @@ flowchart TD
     P11 --> P12["P12: genuinely new categories"]
 ```
 
-P4/P5 development on the existing permitted pilot material can begin alongside P1/P2. P3 conversion mechanics already exist; this stage adds split-aware benchmark construction. P10 and P11 are independent branches after a usable foundation, not a compulsory sequence. P9 can be waived by a written adequacy decision if the pilot already provides sufficient independent data and precise evaluation.
+P1–P3 pilot protocols are complete. Continue P4 validation and P5 preparation within the existing bounded scope. At P6, apply the frozen baseline to the actual cohort and enforce the retained source/benchmark checks before releasing a matched dataset. P10 and P11 are independent branches after a usable foundation, not a compulsory sequence. P9 can be waived by a written adequacy decision if the pilot already provides sufficient independent data and precise evaluation.
 
 ## P0 — establish the research contract
 
@@ -46,6 +48,8 @@ P4/P5 development on the existing permitted pilot material can begin alongside P
 
 ## P1 — establish usable data sources
 
+**Current pilot status: COMPLETE — source-pilot-1.0.** The frozen [pilot release](PILOT_PROTOCOL_RELEASE_V1.md) governs the bounded scope; original dataset/source gate requirements below remain applicable before an expanded dataset release.
+
 **Dependencies:** G0.
 
 **Tasks:** distinguish release availability from local bytes and permitted reuse; inventory Place Pulse image pixels/metadata/votes; verify intended use and storage for each review/image source; build acquisition manifests and a small deterministic sample; record languages, dates and missing capture-time metadata. Search PP-dense areas rather than assuming Cambridge is adequate.
@@ -58,9 +62,11 @@ P4/P5 development on the existing permitted pilot material can begin alongside P
 
 ## P2 — location association and geographic split design
 
+**Current pilot status: COMPLETE — locations-square-1.0.** The frozen [pilot release](PILOT_PROTOCOL_RELEASE_V1.md) governs the bounded scope; original dataset/source gate requirements below remain applicable before an expanded dataset release.
+
 **Dependencies:** G1; lightweight descriptive features from P4/P5 may refine the pilot.
 
-**Tasks:** define candidate association distance separately from final location extent; produce a source-membership table; compare fixed neighborhoods with one geographically constrained adaptive method. Use descriptive features only, never emotion targets, to refine boundaries. Record barriers, interiors versus streets, distinct coordinates, review-bearing establishments, repeated observations and spatial extents.
+**Tasks:** define candidate association distance separately from final location extent; produce a source-membership table using the frozen fixed-square baseline. Adaptive grouping is an optional later E12 comparison, not a pilot-closure prerequisite. Use descriptive features only, never emotion targets, to refine boundaries. Record barriers, interiors versus streets, distinct coordinates, review-bearing establishments, repeated observations and spatial extents.
 
 The December 21 agreed [scope](P2_locations/PILOT_SCOPE_AND_CITY_SELECTION.md) starts with **20 candidate locations in one city across two separated districts**, with an initial 600-raw-review inspection cap. These are engineering cases, not a statistically adequate training set. Include sparse, heterogeneous and ambiguous cases rather than selecting only easy examples. A later attempt at city transfer needs independent cities, not merely two districts.
 
@@ -71,6 +77,8 @@ The December 21 agreed [scope](P2_locations/PILOT_SCOPE_AND_CITY_SELECTION.md) s
 **Milestone MS2:** executable location-definition protocol and feasible association yield. Choose the initial method by setting coherence, coverage and bounded complexity; reserve downstream model comparison for development data.
 
 ## P3 — split-aware Place Pulse target preparation
+
+**Current pilot status: COMPLETE — targets-anchor-1.0.** The frozen [pilot release](PILOT_PROTOCOL_RELEASE_V1.md) governs the bounded scope; original dataset/source gate requirements below remain applicable before an expanded dataset release.
 
 **Dependencies:** G2. Reuse the audited vote-processing implementation and T12 outputs as development evidence.
 

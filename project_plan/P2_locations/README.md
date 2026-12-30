@@ -1,8 +1,10 @@
 # P2 — Location association and geographic split
 
-[Main plan](../README.md) · [Decisions](../DECISIONS.md)
+[Main plan](../README.md) · [Pilot release](../PILOT_PROTOCOL_RELEASE_V1.md) · [Decisions](../DECISIONS.md)
 
-**Current status (December 30, 2026):** Setting/source follow-up executed: 100 existing reviews and 25 PP images inspected across the Philadelphia and Cambridge packets; three Cambridge neighborhood development cases prepared. Benchmark membership and geographic independence remain open.
+**Pilot protocol status: COMPLETE — locations-square-1.0, frozen December 30, 2026.** Fixed-origin, non-overlapping 500 m-wide squares are the pilot baseline.
+
+Use the [frozen protocol](LOCATION_PROTOCOL_V1.md). P4 may proceed on the existing approved baseline. The original G2 dataset/source checks remain tracked in [dataset-release requirements](../DATASET_RELEASE_BLOCKERS.md); they are not retroactively marked passed. This closure makes no independent benchmark or new source-use claim.
 
 ## Current documents and evidence
 
@@ -17,19 +19,6 @@
 - [Philadelphia feasibility](evidence/philadelphia_feasibility_2026-12-21/README.md)
 - [Image density screen](evidence/image_density/README.md)
 
-## Phase contract
+## Completion receipt
 
-### location association and geographic split design
-
-**Dependencies:** G1; lightweight descriptive features from P4/P5 may refine the pilot.
-
-**Tasks:** define candidate association distance separately from final location extent; produce a source-membership table; compare fixed neighborhoods with one geographically constrained adaptive method. Use descriptive features only, never emotion targets, to refine boundaries. Record barriers, interiors versus streets, distinct coordinates, review-bearing establishments, repeated observations and spatial extents.
-
-The December 21 agreed [scope](PILOT_SCOPE_AND_CITY_SELECTION.md) starts with **20 candidate locations in one city across two separated districts**, with an initial 600-raw-review inspection cap. These are engineering cases, not a statistically adequate training set. Include sparse, heterogeneous and ambiguous cases rather than selecting only easy examples. A later attempt at city transfer needs independent cities, not merely two districts.
-
-**Deliverables:** candidate-boundary configurations, membership/overlap graph, coverage distributions and a rejection report; provisional geographic train/development/test envelopes. Reserve evaluation regions before descriptor/prompt/model tuning. Freeze final membership and leakage components at P6, rebuilding partitions if newly discovered overlap requires it.
-
-**Checkpoint G2:** every retained observation has traceable membership; no cross-envelope reused source or unresolved overlap; candidate groups have defensible shared setting and reported coverage. A few nearby images are not proof of complete location coverage. If overlap chains collapse most data into one component, revise grouping or sampling; do not split that component to inflate sample count.
-
-**Milestone MS2:** executable location-definition protocol and feasible association yield. Choose the initial method by setting coherence, coverage and bounded complexity; reserve downstream model comparison for development data.
-
+The [versioned release manifest](../pilot_protocol_release_v1.json) pins the active protocol/configuration and development membership. Existing [executed evidence](evidence/cambridge_reuse_2026-12-30/README.md) remains diagnostic provenance. Further boundary optimization, complete six-dimensional labels or perfect image/review co-occurrence are not prerequisites for P4.

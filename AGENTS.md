@@ -6,6 +6,14 @@ Start at `project_plan/README.md`, then the relevant P1–P12 phase page and `pr
 
 Generic review work is P4, not Place Pulse. Location definition remains active in `docs/topics/LOCATION_GROUPING.md`, linked from P2. Candidate boundary methods are not adopted defaults. Preserve reproducible paths and update the migration map when moving content. Original archive and promoted copies remain byte-identical.
 
+## Current authority — P1–P3 pilot release 1.0 complete
+
+The owner approved closing the bounded pilot protocol work. Read `project_plan/PILOT_PROTOCOL_RELEASE_V1.md`, its hashed manifest and `project_plan/DATASET_RELEASE_BLOCKERS.md`. P1 source-pilot-1.0, P2 locations-square-1.0 and P3 targets-anchor-1.0 are COMPLETE. P4 validation is the active next task. Do not reopen boundary/source/correspondence exploration as a default prerequisite for the already approved P4 packet.
+
+The frozen primary location unit is a fixed-origin, non-overlapping 500 m-wide projected square, with the current Cambridge w500_origin0 development membership. This is not a 500 m-radius circle or an optimal adaptive-method claim. Frozen training anchors and explicit missing masks are the primary pilot target protocol. Earlier circle target outputs are separate fixtures, not labels attached to new square cells. The release pins immutable protocol/configuration/membership hashes; changes require a new version.
+
+Original G1–G3 benchmark/source execution checks remain in force for affected new acquisition/use, dataset release and model fitting. No source rights, independent geography, matched dataset or training admission is fabricated by the COMPLETE pilot status. Apply the adopted protocols to the final cohort and regenerate compatible targets at P6. Missing dimensions and imperfect visual co-occurrence alone do not reopen pilot protocol design. Older status statements below refer to their dated evidence or dataset limits and do not override this owner-approved release.
+
 ## Current P1–P3 engineering results
 
 Read the December 30 evidence linked from the P1–P3 phase pages. The source inventory, geometry baseline and split-aware target preparation are implemented; G1–G3 benchmark gates are still open. There are only 2/15 sites with inspected reviews and zero setting-verified training admissions. The conservative internal-evaluation PP graph has zero comparisons. A separate frozen-training-reference diagnostic uses 1,160 held-out crossing comparisons and yields 25/30 evaluation location/dimension entries, with unchanged training rating states. This does not establish independent accuracy or finalize the location radius. Missing entries remain null. Do not reuse all-vote pilot scores as held-out labels, rerun broad model searches or claim the matched dataset is finished.

@@ -1,0 +1,26 @@
+{
+  "version": "locations-square-1.0",
+  "status": "frozen pilot baseline",
+  "unit": "constructed neighborhood area; no individual image-review pairs",
+  "geometry": "nonoverlapping square",
+  "side_m": 500,
+  "origin_projected_m": [
+    0,
+    0
+  ],
+  "cell_index_rule": "floor(x/500), floor(y/500); half-open cells",
+  "metric_crs_by_pilot_area": {
+    "Cambridge": "EPSG:26986",
+    "Philadelphia": "EPSG:26918"
+  },
+  "current_development_area": "Cambridge",
+  "current_membership_variant": "w500_origin0",
+  "membership_table": "project_plan/P2_locations/evidence/cambridge_reuse_2026-12-30/cell_source_membership.csv",
+  "development_packet": "project_plan/P2_locations/evidence/cambridge_reuse_2026-12-30/development_packet.json",
+  "coordinate_alias_rounding_decimals": 7,
+  "geographic_evaluation_guard_m": 500,
+  "benchmark_split_assigned": false,
+  "scope_note": "500 m width; center-to-corner about 354 m and maximum within-cell extent about 707 m. Area-centered association, not a direct point-pair distance guarantee.",
+  "alternative_variants": "350 m squares, half-cell origins and 250/500 m circles retained as development sensitivity/reference only",
+  "training_admitted": false
+}

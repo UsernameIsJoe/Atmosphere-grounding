@@ -2,7 +2,7 @@
 
 Predict location-level perceptual qualities from images and reviews. Place Pulse supplies the existing emotion references; reviews contribute input evidence, not ground-truth emotion targets.
 
-**Start with the [P1–P12 project plan](project_plan/README.md).** Current work is [P4: review processing](project_plan/P4_reviews/README.md). The owner audit and ABC codebook are implemented; live ABC validation remains open.
+**Start with the [P1–P12 project plan](project_plan/README.md).** [P1–P3 pilot protocols are complete and frozen](project_plan/PILOT_PROTOCOL_RELEASE_V1.md). Current work is [P4: review processing](project_plan/P4_reviews/README.md). The owner audit and ABC codebook are implemented; live ABC validation remains open.
 
 - [Active technical definitions](docs/topics/README.md)
 - [Reusable prior methods and results](references/README.md)

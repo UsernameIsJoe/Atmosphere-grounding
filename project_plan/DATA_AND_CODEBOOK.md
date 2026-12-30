@@ -1,5 +1,7 @@
 # Data contracts and review codebook establishment
 
+**Current pilot contract:** [P1–P3 release 1.0](PILOT_PROTOCOL_RELEASE_V1.md) freezes the bounded sources, fixed-origin 500 m-wide square baseline and training-only-anchor target protocol. Actual dataset release remains pending; [source/benchmark requirements](DATASET_RELEASE_BLOCKERS.md) remain enforced.
+
 ## December29 — current gate definition is owner-ABC v1
 
 [Codebook](../docs/topics/REVIEW_ABC_CODEBOOK_V1.md) now owns eligibility semantics, refined by32 owner-reviewed development records/73 units and explicit final clarifications. A clearly useful information/experience, B supporting full-review context, C neither. No extra gate labels. This supersedes earlier assistant eligibility assumptions while preserving all raw provenance, context, observation/claim tools and original-plus-linked goals. Human labels are gate references only, not per-review emotion targets or full target-identity gold. [Implementation/next validation](P4_reviews/evidence/review_abc_refinement_2026-12-29/README.md).
@@ -40,10 +42,10 @@ Derived arrays must include stable ID ordering and schema/dimension order. Check
 
 1. Use geographic sampling and coarse fixed neighborhoods to create the feasibility frame without needing a completed attribute pipeline.
 2. Reserve broad geographic envelopes with a buffer, and prohibit later growth across them.
-3. Compute only source-independent descriptive features needed for grouping; refine within envelopes using a bounded candidate method such as seeded growth.
+3. Apply the frozen fixed-square baseline. Descriptive-feature/adaptive refinements are optional later versioned experiments; do not require them before the approved P4 baseline.
 4. Record maximum extent, barriers, modality coverage minima, stopping rules, duplicates and legitimate heterogeneity. Values are selected from development feasibility, not an assumed 500 m optimum.
 5. Build a graph joining locations that reuse a source or have other predefined leakage relationships. Use connected components as a minimum split unit. Recheck after every grouping change.
-6. Freeze the production grouping configuration at P6. Evaluate radius/method sensitivity as explicit variants, not invisible changes to the benchmark.
+6. At P6 freeze actual cohort membership and splits under the already fixed pilot configuration. A different grouping method needs a new version; sensitivity remains explicit rather than an invisible benchmark change.
 
 Minimum image/review counts, buffer distance and maximum extent must be chosen and reported in the P2 protocol. The [December 21 scoped batch](P2_locations/PILOT_SCOPE_AND_CITY_SELECTION.md) of 20 candidates is a yield diagnostic only; its 250/500 m versions and review caps are not claims of adequate training size. Report distributions of independent coordinates, establishments, reviews, area/diameter and target observations, not a single average. Do not enlarge every sparse location until it passes if this combines unrelated settings.
 

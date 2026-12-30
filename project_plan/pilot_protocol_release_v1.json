@@ -1,0 +1,37 @@
+{
+  "version": "p123-pilot-protocols-1.0",
+  "date": "2026-12-30",
+  "kind": "bounded pilot protocol release; not dataset or model release",
+  "owner_decision": "D-2026-12-30-04",
+  "completed_pilot_phases": [
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "active_next_phase": "P4",
+  "protocol_versions": {
+    "P1": "source-pilot-1.0",
+    "P2": "locations-square-1.0",
+    "P3": "targets-anchor-1.0"
+  },
+  "file_sha256": {
+    "project_plan/P1_sources/SOURCE_PROTOCOL_V1.md": "f3ae8be6ad740e6ddc72fd106221d9abd79723ad2ac4a752d97c5b29845a6a78",
+    "project_plan/P2_locations/LOCATION_PROTOCOL_V1.md": "dbc91e804f119a6fe486820e6fa87607f025907e647c7fb24453382a331c0022",
+    "project_plan/P3_targets/TARGET_PROTOCOL_V1.md": "2993cc6f777d054fad0a4b9d1f0b2eeac5623f6021fd074458c9970c44f66671",
+    "configs/locations/location_grid_v1.json": "fb14abcb42971fc436d83a2108002d6af0a3b2c25011c1535daa8e5b2b6d8d33",
+    "project_plan/P2_locations/evidence/cambridge_reuse_2026-12-30/development_packet.json": "e8db2f78976f3ab3097943924c22d0693eb3f8f56432b7b60ef25754d4c13889",
+    "project_plan/P2_locations/evidence/cambridge_reuse_2026-12-30/cell_source_membership.csv": "5764dfe7fc41be0136b680ad6735220bd867708be834e6f38e70b1d1f4a35cc7"
+  },
+  "selected_membership_variant": "w500_origin0",
+  "selected_membership_scope": "three local development cases; alternate-grid rows in the pinned table are not selected",
+  "original_benchmark_gate_status": {
+    "G1": "expanded-source route/use/delivery unresolved; existing bounded owner approval retained",
+    "G2": "independent benchmark geography and cohort-wide memberships pending",
+    "G3": "apply fixed protocol to the final cohort and regenerate compatible targets/splits"
+  },
+  "full_dataset_released": false,
+  "source_rights_newly_established": false,
+  "independent_accuracy_claimed": false,
+  "model_run_included": false,
+  "change_policy": "new version and decision required for changes to pinned contracts/configuration/membership"
+}

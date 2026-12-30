@@ -2,7 +2,7 @@
 
 Discussion date: November 30, 2026. [Milestone](../../references/design_history/2026-11-30.md) · [Method](METHOD.md) · [Checklist: L1](../../references/PROJECT_CHECKLIST_2026-12-29.md) · [Image spacing audit](../../project_plan/P2_locations/evidence/image_density/README.md).
 
-**Status: discussion and candidate methods, not an adopted algorithm or radius.** This note preserves the researcher's adaptive-grouping proposal, its motivation, and relevant literature for later method development and paper writing. No grouping model has been implemented or validated by this note.
+**Current pilot baseline:** [locations-square-1.0](../../project_plan/P2_locations/LOCATION_PROTOCOL_V1.md) freezes fixed-origin non-overlapping 500 m-wide squares. The adaptive methods in this note remain discussion/reference candidates; no adaptive algorithm or circle radius is adopted. This note preserves the researcher's adaptive-grouping proposal, its motivation, and relevant literature for later method development and paper writing. No grouping model has been implemented or validated by this note.
 
 **December 21 scope clarification:** [the pilot scope](../../project_plan/P2_locations/PILOT_SCOPE_AND_CITY_SELECTION.md) adopts 20 candidate groups, a 500 m association-search bound and comparison of 250/500 m neighborhood versions. Neither is a fixed final location radius. Begin with transparent fixed-neighborhood candidates; defer sophisticated adaptive grouping until a baseline exists. Descriptive disagreement can be complementary experience and must not automatically reject a review. Philadelphia is prioritized by measured PP spacing; the local crosswalk and district selection remain open.
 
@@ -63,7 +63,7 @@ Overlap is allowed as a candidate design, not yet required. Keep observation IDs
 | **SKATER** [2, 4] | Builds a spatial connectivity graph, derives a minimum spanning tree and partitions it to reduce within-region attribute dissimilarity. | A non-overlapping spatial-regionalization comparison. | Spatial adjacency must be defined. Region count/size settings and handling of sparse observations need specification. Contiguity alone does not bound geographic diameter; size constraints in an implementation may not always be satisfied. |
 | **Max-p regionalization** [3] | Maximizes the number of contiguous regions satisfying a minimum extensive-attribute threshold, with homogeneity used to distinguish solutions. | Particularly relevant to balancing location count against sufficient data per location. | Canonical formulation partitions elementary geographic areas and uses one extensive-attribute threshold. Separate image and review-place minima, maximum extent, missing modalities and overlap are not automatic features; they need adaptation or additional checks. |
 
-**Suggested investigation order, not a researcher-approved selection:** seeded region growing for adaptive boundaries, compared with fixed-distance grouping and a non-overlapping regionalization approach such as Max-p. No algorithm has been selected as primary.
+**Suggested investigation order, not a researcher-approved selection:** seeded region growing for adaptive boundaries, compared with fixed-distance grouping and a non-overlapping regionalization approach such as Max-p. No adaptive algorithm has been selected; the primary pilot baseline is the frozen fixed-square rule.
 
 ## 6. What the earlier spatial literature contributes
 
@@ -75,6 +75,8 @@ The literature motivates the approach; it does not prove that our image/review g
 
 ## 7. Decisions still open
 
+These concern optional adaptive extensions; they do not reopen the frozen P2 pilot baseline.
+
 - Anchors or elementary spatial units; neighbourhood graph and physical barriers.
 - Initial and maximum extent; whether boundaries are circular, corridor-shaped or irregular.
 - Descriptive vector definitions, similarity metrics and treatment of legitimate heterogeneity.
@@ -82,7 +84,7 @@ The literature motivates the approach; it does not prove that our image/review g
 - Whether overlap is helpful; membership weighting, duplicate suppression and spatial split rules.
 - How image-level human comparisons support evaluation of representative area profiles.
 
-Checklist **L1 remains open**. This note records proposals and references without changing the milestone or claiming that a location definition has been finalized.
+The pilot baseline is now fixed by locations-square-1.0. The adaptive proposal and its open choices remain optional reference material; they do not keep P2 pilot work open. Dataset-wide membership and independent splits are still required before a benchmark release.
 
 ## References
 
