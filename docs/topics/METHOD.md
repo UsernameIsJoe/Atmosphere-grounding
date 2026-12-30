@@ -2,7 +2,7 @@
 
 Updated December 19, 2026 (America/New_York).
 
-[Today's development](../milestones/2026-12-19.md) · [Status](../STATUS.md) · [Architecture](MODEL_ARCHITECTURE.md) · [Review processing](REVIEW_PROCESSING.md)
+[Today's development](../../references/design_history/2026-12-19.md) · [Status](../STATUS.md) · [Architecture](MODEL_ARCHITECTURE.md) · [Review processing](REVIEW_PROCESSING.md)
 
 ## Unit and association
 
@@ -47,7 +47,7 @@ A projection is a trainable numerical vector conversion. A fixed precomputed CLI
 
 The initial output order is safe, lively, beautiful, wealthy, boring and depressing. These are separate comparative perception dimensions, not six exclusive classes or absolute intensity probabilities. Missing dimensions stay masked.
 
-Assume a workable conversion from human comparisons to image vectors for the architecture discussion. The [100-image preparation pilot](../../evidence/placepulse/pilot_2026-12-07/README.md) demonstrates reproducible processing with uncertainty/missingness, not a final split benchmark or matched location cohort. Rating robustness, split-aware fitting and location target construction remain open.
+Assume a workable conversion from human comparisons to image vectors for the architecture discussion. The [100-image preparation pilot](../../project_plan/P3_targets/evidence/pilot_2026-12-07/README.md) demonstrates reproducible processing with uncertainty/missingness, not a final split benchmark or matched location cohort. Rating robustness, split-aware fitting and location target construction remain open.
 
 Place Pulse supplies proposed training supervision and independent held-out evaluation partitions. A location target summarizes the selected rated views; it does not validate every lived experience or all conditions described in reviews. Never give a whole-location target to each constituent image.
 
@@ -61,4 +61,4 @@ Keep overlapping locations, shared review-bearing establishments, duplicates and
 - Attribute-conditioned interactions and actual evidence–experience links contribute beyond marginal information or extra model capacity.
 - Performance and stability transfer across held-out places and source selections, while preserving genuine local variation.
 
-The larger [human-grounded emotion-expansion ambition](REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) remains. New output emotions need their own learning signal and independent reference; accuracy on six dimensions cannot validate a seventh. No causal environmental effects, calibrated absolute intensity or successful end-to-end model are currently established.
+The larger [human-grounded emotion-expansion ambition](../../references/P11_P12/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) remains. New output emotions need their own learning signal and independent reference; accuracy on six dimensions cannot validate a seventh. No causal environmental effects, calibrated absolute intensity or successful end-to-end model are currently established.

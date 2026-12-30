@@ -53,8 +53,25 @@ def check():
         if not path.is_file() or digest(path) != record['sha256'] or digest(path) != digest(source):
             failures.append('Changed promoted copy: ' + record['current_path'])
 
-    documents = [ROOT / 'README.md', ROOT / 'archive/README.md']
-    for directory in ('docs', 'evidence', 'tools', '12-19 execution plan'):
+    migration = json.loads((ROOT / 'project_plan/REORGANIZATION_2026-12-30.json').read_text())
+    snapshot = json.loads((ROOT / 'archive/pre_phase_reorganization_2026-12-30/manifest.json').read_text())
+    for record in snapshot['files']:
+        path = ROOT / record['archived_path']
+        if not path.is_file() or digest(path) != record['sha256']:
+            failures.append('Changed reorganization snapshot: ' + record['original_path'])
+    for record in migration['moved_files']:
+        path = ROOT / record['new_path']
+        if not path.is_file():
+            failures.append('Missing migrated file: ' + record['new_path'])
+        elif not path.suffix == '.md' and digest(path) != record['original_sha256']:
+            failures.append('Changed migrated artifact: ' + record['new_path'])
+    for number in range(1, 13):
+        if len(list((ROOT / 'project_plan').glob(f'P{number}_*/README.md'))) != 1:
+            failures.append(f'Missing or ambiguous P{number} entry')
+    documents = [ROOT / 'README.md', ROOT / 'AGENTS.md', ROOT / 'archive/README.md']
+    documents.extend((ROOT / 'archive/superseded').rglob('*.md'))
+    documents.append(ROOT / 'archive/pre_phase_reorganization_2026-12-30/README.md')
+    for directory in ('docs', 'evidence', 'tools', 'project_plan', 'references', '12-19 execution plan'):
         documents.extend((ROOT / directory).rglob('*.md'))
     link_count = 0
     for document in documents:
@@ -73,7 +90,7 @@ def check():
                 continue
             if not target.exists():
                 failures.append(f'Broken link: {document.relative_to(ROOT)} → {raw}')
-            elif parsed.fragment and target.suffix == '.md' and 'pre_milestone_2026-11-30' not in target.parts:
+            elif parsed.fragment and target.suffix == '.md' and 'pre_milestone_2026-11-30' not in target.parts and 'pre_phase_reorganization_2026-12-30' not in target.parts:
                 if unquote(parsed.fragment) not in headings(target.read_text()):
                     failures.append(f'Broken anchor: {document.relative_to(ROOT)} → {raw}')
 
@@ -86,6 +103,8 @@ def check():
             failures.append(str(error))
     summary = {'original_files_preserved': len(originals),
                'unchanged_promoted_copies': len(manifest['unchanged_promoted_copies']),
+               'reorganization_snapshots_preserved': len(snapshot['files']),
+               'migrated_files_checked': len(migration['moved_files']),
                'current_documents': len(documents), 'local_links_checked': link_count,
                'current_python_files_parsed': source_count, 'failures': failures}
     print(json.dumps(summary, indent=2))

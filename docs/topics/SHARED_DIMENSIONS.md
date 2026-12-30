@@ -1,12 +1,12 @@
 # Shared evidence and image attributes — entities and derived descriptors
 
-Updated December 19, 2026 (America/New_York). [Overview](../../README.md) · [Method](METHOD.md) · [Checklist](../CHECKLIST.md).
+Updated December 19, 2026 (America/New_York). [Overview](../../README.md) · [Method](METHOD.md) · [Checklist](../../references/PROJECT_CHECKLIST_2026-12-29.md).
 
-**December 19 development:** [reviews remain final inputs](../milestones/2026-12-19.md). The [review-processing proposal](REVIEW_PROCESSING.md) uses original-text and linked-statement embeddings; this catalogue retains descriptor membership and stated conditions for an explicit bridge. Fixed counts and six-emotion slots are not mandatory review inputs. The descriptor inventory below remains a measurement proposal, not a newly validated extractor.
+**December 19 development:** [reviews remain final inputs](../../references/design_history/2026-12-19.md). The [review-processing proposal](REVIEW_PROCESSING.md) uses original-text and linked-statement embeddings; this catalogue retains descriptor membership and stated conditions for an explicit bridge. Fixed counts and six-emotion slots are not mandatory review inputs. The descriptor inventory below remains a measurement proposal, not a newly validated extractor.
 
 **Current design direction:** identify the visible entities and regions first, then apply reusable descriptive operations to their geometry, arrangement and appearance. The retained entity inventory is below. Properties/amounts, relationships and overall structure are derived from this common representation. Individual dimensions, formulas, thresholds and extractors still need definition and validation; no new pipeline is implemented by this document.
 
-Execution and validation: [P5 descriptor preparation](<../../12-19 execution plan/README.md#p5--clip-and-attribute-preparation>) and [data contracts](<../../12-19 execution plan/DATA_AND_CODEBOOK.md>). No new human-labeling campaign is required; earlier references below to human-checked audits apply only to already available compatible references or historical proposals. Automated geometry/stability checks do not establish semantic detection accuracy.
+Execution and validation: [P5 descriptor preparation](../../project_plan/ROADMAP.md#p5--clip-and-attribute-preparation) and [data contracts](../../project_plan/DATA_AND_CODEBOOK.md). No new human-labeling campaign is required; earlier references below to human-checked audits apply only to already available compatible references or historical proposals. Automated geometry/stability checks do not establish semantic detection accuracy.
 
 ## 1. Retained entity and content inventory
 
@@ -133,7 +133,7 @@ CLIP is included as complementary visual information in the [combined architectu
 
 ## Relationship to the larger research program
 
-The [review-validation and emotion-expansion discussion](REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) carries forward these descriptive definitions. It distinguishes correct text interpretation from visual predictability and proposes testing whether the evidence–attribute bridge helps extend human-grounded learning into additional emotions. Dimension-specific conditioning is a candidate mechanism; neither this mechanism nor new emotion targets are finalized.
+The [review-validation and emotion-expansion discussion](../../references/P11_P12/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) carries forward these descriptive definitions. It distinguishes correct text interpretation from visual predictability and proposes testing whether the evidence–attribute bridge helps extend human-grounded learning into additional emotions. Dimension-specific conditioning is a candidate mechanism; neither this mechanism nor new emotion targets are finalized.
 
 ## References and precedents
 

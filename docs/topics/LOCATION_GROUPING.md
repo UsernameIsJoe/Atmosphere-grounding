@@ -1,10 +1,10 @@
 # Defining training locations: spatial grouping and descriptive similarity
 
-Discussion date: November 30, 2026. [Milestone](../milestones/2026-11-30.md) · [Method](METHOD.md) · [Checklist: L1](../CHECKLIST.md) · [Image spacing audit](../../evidence/placepulse/DENSITY.md).
+Discussion date: November 30, 2026. [Milestone](../../references/design_history/2026-11-30.md) · [Method](METHOD.md) · [Checklist: L1](../../references/PROJECT_CHECKLIST_2026-12-29.md) · [Image spacing audit](../../project_plan/P2_locations/evidence/image_density/README.md).
 
 **Status: discussion and candidate methods, not an adopted algorithm or radius.** This note preserves the researcher's adaptive-grouping proposal, its motivation, and relevant literature for later method development and paper writing. No grouping model has been implemented or validated by this note.
 
-**December 21 scope clarification:** [the pilot scope](<../../12-19 execution plan/PILOT_SCOPE_AND_CITY_SELECTION.md>) adopts 20 candidate groups, a 500 m association-search bound and comparison of 250/500 m neighborhood versions. Neither is a fixed final location radius. Begin with transparent fixed-neighborhood candidates; defer sophisticated adaptive grouping until a baseline exists. Descriptive disagreement can be complementary experience and must not automatically reject a review. Philadelphia is prioritized by measured PP spacing; the local crosswalk and district selection remain open.
+**December 21 scope clarification:** [the pilot scope](../../project_plan/P2_locations/PILOT_SCOPE_AND_CITY_SELECTION.md) adopts 20 candidate groups, a 500 m association-search bound and comparison of 250/500 m neighborhood versions. Neither is a fixed final location radius. Begin with transparent fixed-neighborhood candidates; defer sophisticated adaptive grouping until a baseline exists. Descriptive disagreement can be complementary experience and must not automatically reject a review. Philadelphia is prioritized by measured PP spacing; the local crosswalk and district selection remain open.
 
 ## 1. What a training location represents
 

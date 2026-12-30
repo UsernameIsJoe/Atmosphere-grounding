@@ -2,7 +2,7 @@
 
 Updated December 19, 2026 (America/New_York).
 
-[Today's development](../milestones/2026-12-19.md) · [Model specification](../topics/MODEL_ARCHITECTURE.md) · [Review processing](../topics/REVIEW_PROCESSING.md) · [Vector definitions](../topics/SHARED_DIMENSIONS.md)
+[Today's development](../../references/design_history/2026-12-19.md) · [Model specification](../topics/MODEL_ARCHITECTURE.md) · [Review processing](../topics/REVIEW_PROCESSING.md) · [Vector definitions](../topics/SHARED_DIMENSIONS.md)
 
 **New premise: images and reviews remain inputs during training and final inference.** These diagrams show two research candidates, not a trained model or a final architecture selection. The earlier review-free C diagrams are superseded.
 
@@ -78,5 +78,5 @@ Outputs are **safe, lively, beautiful, wealthy, boring and depressing** as separ
 
 Compare visual-only, review-only, compact fusion and conditioned fusion, then test original versus additional linked text and disrupted associations. Evaluate on geographically held-out human references, preserving overlap/reused-source boundaries and target missingness.
 
-The existing 214-review corpus and 100-image target pilot are not a matched cohort. No new extraction or model training was executed by this diagram update. See [status](../STATUS.md) and the [completed studies](../experiments/README.md).
+The existing 214-review corpus and 100-image target pilot are not a matched cohort. No new extraction or model training was executed by this diagram update. See [status](../STATUS.md) and the [completed studies](../../references/EXPERIMENT_CATALOG.md).
 

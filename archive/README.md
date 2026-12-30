@@ -50,3 +50,12 @@ To run earlier scripts, enter the snapshot directory first. No original source c
 ## Preserved evidence versus superseded proposals
 
 Archiving preserves original paths and artifacts; it does not invalidate experimental findings. Use the [completed-experiment index](../docs/experiments/README.md) for relevant results and limitations. Earlier model proposals describe their own dates and may be superseded by the [current topics](../docs/topics/README.md).
+
+## December 30 phase reorganization
+
+- [Exact pre-cleanup Markdown](pre_phase_reorganization_2026-12-30/README.md), with a byte manifest.
+- [Superseded P4 instructions](superseded/P4/README.md).
+- [Old-to-new path map](../project_plan/REORGANIZATION_2026-12-30.json).
+- [Reusable references](../references/README.md) are gathered separately from superseded instructions.
+
+Current authority is the [P1–P12 plan](../project_plan/README.md).

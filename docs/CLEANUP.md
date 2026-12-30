@@ -33,4 +33,4 @@ Current work now lives in `docs/topics/`, completed-study navigation in `docs/ex
 
 ## December 19 development and navigation
 
-The new [dated discussion](milestones/2026-12-19.md) records reviews becoming final model inputs. Current architecture, review processing, diagrams, method, status, checklist, agent instructions and reading paths are reconciled. The December 8 expansion discussion is explicitly dated where its C premise is superseded. Archived experiments and processing implementations are unchanged; no training result is claimed.
+The new [dated discussion](../references/design_history/2026-12-19.md) records reviews becoming final model inputs. Current architecture, review processing, diagrams, method, status, checklist, agent instructions and reading paths are reconciled. The December 8 expansion discussion is explicitly dated where its C premise is superseded. Archived experiments and processing implementations are unchanged; no training result is claimed.

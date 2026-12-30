@@ -1,6 +1,6 @@
 # Place Pulse metadata audit
 
-[Current report](../../evidence/placepulse/README.md) · [Saved audit](../../evidence/placepulse/audit_summary.json) · [General reproduction guide](../../docs/REPRODUCING.md).
+[Current report](../../references/P3/PLACE_PULSE_RELEASE_AUDIT_2026-11-30.md) · [Saved audit](../../evidence/placepulse/audit_summary.json) · [General reproduction guide](../../docs/REPRODUCING.md).
 
 These two Python files are unchanged copies of the tested audit and the attributed original platform rating implementation. They inspect locally supplied metadata; they do not download images/reviews or train a perception model.
 
@@ -19,7 +19,7 @@ The image census in the saved report was a separate ZIP-directory/filename audit
 
 ## December 7 data-processing pilot
 
-The [executed 100-image pilot](../../evidence/placepulse/pilot_2026-12-07/README.md) adds new tools without changing either original audit implementation:
+The [executed 100-image pilot](../../project_plan/P3_targets/evidence/pilot_2026-12-07/README.md) adds new tools without changing either original audit implementation:
 
 - `fetch_metadata.py`: range-fetch metadata and an image filename index, validating ZIP CRCs and known hashes. Does not fetch image pixels.
 - `build_rating_pilot.py`: replay all six human comparison histories, log exclusions, and export a deterministic 100-image sample with relative scores, uncertainty, vote counts and masks.
@@ -37,7 +37,7 @@ The saved run has 86 complete vectors and 14 partially observed vectors across 5
 ## Re-rank saved city spacing for pilot selection
 
 ```bash
-python tools/placepulse/screen_pilot_cities.py evidence/placepulse/density_results.json evidence/placepulse/city_screening_2026-12-21.csv
+python tools/placepulse/screen_pilot_cities.py project_plan/P2_locations/evidence/image_density/density_results.json project_plan/P2_locations/evidence/image_density/city_screening_2026-12-21.csv
 ```
 
-This standard-library tool ranks existing city summaries by the percentage of anchors with at least four other coordinates within 500 m. It does not collect images/reviews or measure POI match yield. See the [scoped pilot report](<../../12-19 execution plan/PILOT_SCOPE_AND_CITY_SELECTION.md>).
+This standard-library tool ranks existing city summaries by the percentage of anchors with at least four other coordinates within 500 m. It does not collect images/reviews or measure POI match yield. See the [scoped pilot report](../../project_plan/P2_locations/PILOT_SCOPE_AND_CITY_SELECTION.md).

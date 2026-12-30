@@ -1,0 +1,329 @@
+{
+  "source_commit": "e228bb5b4f57903b1ef64e437f9ca5611f1d227f",
+  "files": [
+    {
+      "original_path": "README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/README.md",
+      "sha256": "f5d5ee2784e8ef767afee73a06107aeea31f64cc496c205a40581fa437de1c9f",
+      "bytes": 4772
+    },
+    {
+      "original_path": "AGENTS.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/AGENTS.md",
+      "sha256": "9ae5161fb378ea47003a7504ae0ac34948c2bab9bb25b343a2ca3dc14d375db9",
+      "bytes": 14924
+    },
+    {
+      "original_path": "docs/REPRODUCING.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/REPRODUCING.md",
+      "sha256": "05c26ccd189519f5418fee0fa96c2d0d6ff30ecab382d4f6d34056352aa57512",
+      "bytes": 3303
+    },
+    {
+      "original_path": "docs/MILESTONE.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/MILESTONE.md",
+      "sha256": "583eb8b0dd29fadb36860ba280b6a9dd64996c8c6bde6b778aae334a99ffdc76",
+      "bytes": 244
+    },
+    {
+      "original_path": "docs/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/README.md",
+      "sha256": "e28bc4e3bcb88ace0f284722ddf3233ac1d8c3a40b2395b79623753f394a5867",
+      "bytes": 3666
+    },
+    {
+      "original_path": "docs/CLEANUP.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/CLEANUP.md",
+      "sha256": "c1e2b44f68ea68fe784942db564ba0de10b5bc83ff3441d38abe4195d79664ba",
+      "bytes": 3695
+    },
+    {
+      "original_path": "docs/STATUS.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/STATUS.md",
+      "sha256": "cfd2d52e096ffbfa382d696e85f883c249c062652a3806f25ce9043da4205518",
+      "bytes": 17272
+    },
+    {
+      "original_path": "docs/CHECKLIST.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/CHECKLIST.md",
+      "sha256": "19b653b0a6366e177b3cbcf2c288333f955e20019ba19892be5e6ead8b1b7f0b",
+      "bytes": 14735
+    },
+    {
+      "original_path": "evidence/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/README.md",
+      "sha256": "21824b11d347277187de25977372abd1e1bb788e171454e39a7de6f9d625e589",
+      "bytes": 2415
+    },
+    {
+      "original_path": "12-19 execution plan/EXPERIMENT_PROTOCOL.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/12-19 execution plan/EXPERIMENT_PROTOCOL.md",
+      "sha256": "2d9ca641255796a661495d8457406f550fbb269e1a8c819745284db4cb0300fd",
+      "bytes": 12822
+    },
+    {
+      "original_path": "12-19 execution plan/EXECUTION_REGISTER.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/12-19 execution plan/EXECUTION_REGISTER.md",
+      "sha256": "619f9e8db00d4186fc5b80fa1fdca5f04d9f90d5586b9b074998007dc6aaa34b",
+      "bytes": 18996
+    },
+    {
+      "original_path": "12-19 execution plan/PILOT_SCOPE_AND_CITY_SELECTION.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/12-19 execution plan/PILOT_SCOPE_AND_CITY_SELECTION.md",
+      "sha256": "e7734e3c25c9930299c32bb7be149d8c0d0611d0d38713d343148c37b711bd07",
+      "bytes": 14643
+    },
+    {
+      "original_path": "12-19 execution plan/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/12-19 execution plan/README.md",
+      "sha256": "c013a163f7e0177a91a65042539823f2522af0e0ec7314e0de15097119c3612c",
+      "bytes": 31150
+    },
+    {
+      "original_path": "12-19 execution plan/LONG_TERM_EXTENSIONS.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/12-19 execution plan/LONG_TERM_EXTENSIONS.md",
+      "sha256": "fc4984449defd0d18bfafa69973b05ad2ae844558c072193e821ac33701e0680",
+      "bytes": 11683
+    },
+    {
+      "original_path": "12-19 execution plan/DECISIONS.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/12-19 execution plan/DECISIONS.md",
+      "sha256": "dcecfd7d571c51440624261c718038452eb7dfb76218f893046f229de726a7ef",
+      "bytes": 20974
+    },
+    {
+      "original_path": "12-19 execution plan/DATA_AND_CODEBOOK.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/12-19 execution plan/DATA_AND_CODEBOOK.md",
+      "sha256": "f3468635306b8e11aa98871d404734cf25090fc2448eccf0027dfc4047179a6f",
+      "bytes": 15742
+    },
+    {
+      "original_path": "docs/experiments/REVIEW_V0_2_TEST_PLAN.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/experiments/REVIEW_V0_2_TEST_PLAN.md",
+      "sha256": "f066d66f6ded5290804c8989de432d5babd5f2bc5f6ce235644647aa31156161",
+      "bytes": 5606
+    },
+    {
+      "original_path": "docs/experiments/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/experiments/README.md",
+      "sha256": "2963e0a61dab988d47db72dc4c3adf81ce0306697c9281d9a63ab015ca150a0d",
+      "bytes": 16136
+    },
+    {
+      "original_path": "docs/experiments/REVIEW_ABC_VALIDATION_PLAN.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/experiments/REVIEW_ABC_VALIDATION_PLAN.md",
+      "sha256": "f07a0598c28b98401a7f49418718e68a2ec0dcbc05f6148bbb6b4abaa7c3e307",
+      "bytes": 5305
+    },
+    {
+      "original_path": "docs/project_explained/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/project_explained/README.md",
+      "sha256": "8fd1acbeec39d96422feb31dc582175d555a82699cedce0ba5e1cd994fc25ca6",
+      "bytes": 4950
+    },
+    {
+      "original_path": "docs/topics/REVIEW_ABC_CODEBOOK_V1.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/topics/REVIEW_ABC_CODEBOOK_V1.md",
+      "sha256": "75b5cfbf5f41c070b2ab19aa55b295139bce546c008da71b3c07c9fdef5803bd",
+      "bytes": 8039
+    },
+    {
+      "original_path": "docs/topics/DATA.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/topics/DATA.md",
+      "sha256": "7c4bcb7fe2203fb0b09a63eda9688f369d0b632113b9a6ef74ef391d9f9d4fee",
+      "bytes": 2249
+    },
+    {
+      "original_path": "docs/topics/LOCATION_GROUPING.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/topics/LOCATION_GROUPING.md",
+      "sha256": "e81ac1bf1316ba1111fa78670acf711a8b8e4dfbf55f231ea589c7e64f830990",
+      "bytes": 11740
+    },
+    {
+      "original_path": "docs/topics/METHOD.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/topics/METHOD.md",
+      "sha256": "ef607e3f05146eed2fcff871df4254a62c842f5aaa8c2d5648a344be6d8628f3",
+      "bytes": 6602
+    },
+    {
+      "original_path": "docs/topics/REVIEW_STATEMENT_FIRST_V0_3.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/topics/REVIEW_STATEMENT_FIRST_V0_3.md",
+      "sha256": "03acb491c3f65ac09eee1ae08560d3a47b90dbc63745fc9fd3a6ab656d260a2d",
+      "bytes": 4694
+    },
+    {
+      "original_path": "docs/topics/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/topics/README.md",
+      "sha256": "d132a37eea22e746a778083f8fa588b9bc0f94f64be330412e0b8290f9baa015",
+      "bytes": 3374
+    },
+    {
+      "original_path": "docs/topics/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/topics/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md",
+      "sha256": "e560fdb6a4f036f3712cda0145510a3195fc962210bbd3b73c7c1f40e8703036",
+      "bytes": 13850
+    },
+    {
+      "original_path": "docs/topics/REVIEW_CODEBOOK_V0_1.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/topics/REVIEW_CODEBOOK_V0_1.md",
+      "sha256": "1e81632955ffab79fdd43d1985bb50162ac6a214120ea5969b523068d1094768",
+      "bytes": 11023
+    },
+    {
+      "original_path": "docs/topics/REVIEW_PROCESSING.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/topics/REVIEW_PROCESSING.md",
+      "sha256": "9fc724b91434d08cda51bb7b46a4043df0dc458ba991db697c9bb0a621b9fb2a",
+      "bytes": 30773
+    },
+    {
+      "original_path": "docs/topics/MODEL_ARCHITECTURE.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/topics/MODEL_ARCHITECTURE.md",
+      "sha256": "b21f862f67551376e5126f181304881814728e92603ef379c4cfbeecb114e2c6",
+      "bytes": 13369
+    },
+    {
+      "original_path": "docs/topics/REVIEW_CODEBOOK_V0_2.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/topics/REVIEW_CODEBOOK_V0_2.md",
+      "sha256": "170dbe6a3ff77ec4718b5cc9b479f797d1dee8ec0562d6ad967437fef7c267c8",
+      "bytes": 23053
+    },
+    {
+      "original_path": "docs/topics/SHARED_DIMENSIONS.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/topics/SHARED_DIMENSIONS.md",
+      "sha256": "0e3bf97c3781c095210e8f40d1e78fda9e7784ca74a549f857bfc271b8357ce8",
+      "bytes": 15944
+    },
+    {
+      "original_path": "docs/milestones/2026-12-19.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/milestones/2026-12-19.md",
+      "sha256": "8bae9ba621a65195ac0f80f0d637888be1799df4574a859b4fd3075445d6fcb9",
+      "bytes": 7722
+    },
+    {
+      "original_path": "docs/milestones/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/milestones/README.md",
+      "sha256": "f2f66661435ee177d22586e1f7d37c871a43e4c9ba69ba226b4d57efd13f4b22",
+      "bytes": 756
+    },
+    {
+      "original_path": "docs/milestones/2026-11-30.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/docs/milestones/2026-11-30.md",
+      "sha256": "49d1bba3c08b5818c61aba20f9b5dfd4e882f90bd1a7dacb88533df37ce310a8",
+      "bytes": 17516
+    },
+    {
+      "original_path": "evidence/placepulse/DENSITY.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/DENSITY.md",
+      "sha256": "6c651520bc754ea5060a0075ed6436eaca24ef72de34d7deed49b0a25fabc3ce",
+      "bytes": 4472
+    },
+    {
+      "original_path": "evidence/placepulse/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/README.md",
+      "sha256": "82181e5b36e6c36768f5a6c60bf74df92e0f54bfe44551f35c31699cd4c18812",
+      "bytes": 17058
+    },
+    {
+      "original_path": "evidence/placepulse/review_refinement_2026-12-29/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/review_refinement_2026-12-29/README.md",
+      "sha256": "c0846e0026c2f55d84f6645bdb255f051ecd42832e71f7734e3c704fbc2fe308",
+      "bytes": 3449
+    },
+    {
+      "original_path": "evidence/placepulse/review_claim_support_2026-12-29/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/review_claim_support_2026-12-29/README.md",
+      "sha256": "2c6123e82856f4a0bb276e9eade18e1bf315c9032ff5d94d11f48ea0107785ee",
+      "bytes": 8824
+    },
+    {
+      "original_path": "evidence/placepulse/review_v0_2_test_2026-12-27/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/review_v0_2_test_2026-12-27/README.md",
+      "sha256": "0fdb94852400f0f3407598a498beec23d93caedfaef096b00612e2d3572e8470",
+      "bytes": 9865
+    },
+    {
+      "original_path": "evidence/placepulse/review_abc_refinement_2026-12-29/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/review_abc_refinement_2026-12-29/README.md",
+      "sha256": "0a30d08dbe0c70521c871f1a94cb11ad4f29c50b28937c1f18194cb8b76fa924",
+      "bytes": 7474
+    },
+    {
+      "original_path": "evidence/placepulse/review_paired_recovery_2026-12-28/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/review_paired_recovery_2026-12-28/README.md",
+      "sha256": "256ae26ac33dcfeb3a302c466237c50ff2fd7903f1cd60b6c328212121afadda",
+      "bytes": 8104
+    },
+    {
+      "original_path": "evidence/placepulse/philadelphia_feasibility_2026-12-21/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/philadelphia_feasibility_2026-12-21/README.md",
+      "sha256": "cbe9cbf17ef14dea35418bc2c53a087747d00bfea5f6e9dbfadd259bc82fa53d",
+      "bytes": 11117
+    },
+    {
+      "original_path": "evidence/placepulse/review_source_feasibility_2026-12-21/PERMISSION_INQUIRY_DRAFT.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/review_source_feasibility_2026-12-21/PERMISSION_INQUIRY_DRAFT.md",
+      "sha256": "9a87a69861ba4089157ec1e5364c72eef06a9c8f124ce0a880c8571059a0e27a",
+      "bytes": 1955
+    },
+    {
+      "original_path": "evidence/placepulse/review_source_feasibility_2026-12-21/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/review_source_feasibility_2026-12-21/README.md",
+      "sha256": "14a752220a2c0de6c49483c19bfbe7868649740cdc164fbb573b18a05eabae8c",
+      "bytes": 14343
+    },
+    {
+      "original_path": "evidence/placepulse/linked_review_contract_2026-12-21/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/linked_review_contract_2026-12-21/README.md",
+      "sha256": "d122780cf0656068a8ab3e544beb5de7c87fc3b7d4ba8233ae6ded6342039e1b",
+      "bytes": 6050
+    },
+    {
+      "original_path": "evidence/placepulse/pilot_2026-12-07/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/pilot_2026-12-07/README.md",
+      "sha256": "a4dae4ca717fa92b9d259d80d9fc5e9faced71fd8234a8dc88b3e6f9b446e6fd",
+      "bytes": 9035
+    },
+    {
+      "original_path": "evidence/placepulse/review_statement_first_2026-12-28/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/review_statement_first_2026-12-28/README.md",
+      "sha256": "adfe5a563f2fa8d7e95fb973690d340dddace2c3a623fd8eaa9ade7c815f3f8e",
+      "bytes": 10643
+    },
+    {
+      "original_path": "evidence/placepulse/review_referent_live_2026-12-29/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/review_referent_live_2026-12-29/README.md",
+      "sha256": "4d50719034627f0fbe3a0d725bb7437818037b4405702118c52bfd70179d7c75",
+      "bytes": 6335
+    },
+    {
+      "original_path": "evidence/placepulse/review_targeted_repair_2026-12-28/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/review_targeted_repair_2026-12-28/README.md",
+      "sha256": "54b536b2a1bc924b1865ece4d6dccfc1752e0b9a125c4fd28e9bbeeed17f659d",
+      "bytes": 9043
+    },
+    {
+      "original_path": "evidence/placepulse/review_referent_consistency_2026-12-29/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/review_referent_consistency_2026-12-29/README.md",
+      "sha256": "853dbd68fada00a3ed279fd8ee7fcc1732619ff40068eabb9cf6beafdcae3ef7",
+      "bytes": 3775
+    },
+    {
+      "original_path": "evidence/placepulse/review_prompt_comparison_2026-12-29/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/review_prompt_comparison_2026-12-29/README.md",
+      "sha256": "b037d7826d3bcbeee5cfc9cd4f1a7c0aec2ebdf49a7e970dc8cab4cce1eb6c98",
+      "bytes": 6924
+    },
+    {
+      "original_path": "evidence/placepulse/review_confirmation_2026-12-28/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/evidence/placepulse/review_confirmation_2026-12-28/README.md",
+      "sha256": "fc890865d37fe04128b510cda6334d9343dbefb73745a4c4569fd4c7ec5b92a2",
+      "bytes": 8467
+    },
+    {
+      "original_path": "tools/placepulse/README.md",
+      "archived_path": "archive/pre_phase_reorganization_2026-12-30/repo/tools/placepulse/README.md",
+      "sha256": "7a1f829f2a70b804684c895088515bd74322a620aba0d51da42bcfdd122f3b57",
+      "bytes": 3238
+    }
+  ]
+}

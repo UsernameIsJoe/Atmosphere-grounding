@@ -2,17 +2,17 @@
 
 ## December29 — current ABC eligibility refinement
 
-[Owner-ABC v1](REVIEW_ABC_CODEBOOK_V1.md) supersedes older assistant eligibility rules in this page while retaining the method and original-plus-linked objective. A useful content/experience, B full-review support, C neither; only3 model labels. General staff experience can be A without being retyped as atmosphere; experience of an event is not automatically irrelevant. Another-place information can be B supporting the source-place comparison. Full context, multiple source units, qualifiers, source spans and optional descriptors remain. The ABC adapter does not replace claim/referent/link extraction or establish target truth. [Implementation receipt](../../evidence/placepulse/review_abc_refinement_2026-12-29/README.md).
+[Owner-ABC v1](REVIEW_ABC_CODEBOOK_V1.md) supersedes older assistant eligibility rules in this page while retaining the method and original-plus-linked objective. A useful content/experience, B full-review support, C neither; only3 model labels. General staff experience can be A without being retyped as atmosphere; experience of an event is not automatically irrelevant. Another-place information can be B supporting the source-place comparison. Full context, multiple source units, qualifiers, source spans and optional descriptors remain. The ABC adapter does not replace claim/referent/link extraction or establish target truth. [Implementation receipt](../../project_plan/P4_reviews/evidence/review_abc_refinement_2026-12-29/README.md).
 
 Updated December 21, 2026 (America/New_York).
 
-[Primary execution plan](<../../12-19 execution plan/README.md>) · [Current decisions](<../../12-19 execution plan/DECISIONS.md>) · [Execution register](<../../12-19 execution plan/EXECUTION_REGISTER.md>) · [Model architecture](MODEL_ARCHITECTURE.md) · [Shared attributes/evidence](SHARED_DIMENSIONS.md)
+[Primary execution plan](../../project_plan/ROADMAP.md) · [Current decisions](../../project_plan/DECISIONS.md) · [Execution register](../../project_plan/EXECUTION_REGISTER.md) · [Model architecture](MODEL_ARCHITECTURE.md) · [Shared attributes/evidence](SHARED_DIMENSIONS.md)
 
-**Current stage, December 27: [codebook v0.2 has actual diagnostic test results](../../evidence/placepulse/review_v0_2_test_2026-12-27/README.md).** Mechanical checks pass; the initial live outputs expose scope and semantic failures, with a separate four-case scope-ID retest. This is not full-batch or semantic validation. The user asked to proceed after the processing direction was summarized. This page remains the methodological rationale and recommendations, not an empirically validated pipeline. The assistant-created [v0.1 codebook](REVIEW_CODEBOOK_V0_1.md), schema and prepared requests are provisional engineering artifacts; they do not settle the definition below. No Runpod, model, embedding or research test is started by this document.
+**Current stage:** [P4](../../project_plan/P4_reviews/README.md) owns the latest status and [ABC validation plan](../../project_plan/P4_reviews/VALIDATION_PLAN.md). Earlier v0.1/v0.2 tests below remain historical diagnostic evidence, not the current eligibility contract.
 
 ## Latest working structural diagnostic, December28
 
-[Statement-first v0.3.2 contract](REVIEW_STATEMENT_FIRST_V0_3.md) and [actual results](../../evidence/placepulse/review_statement_first_2026-12-28/README.md) refine the logical sequence below: preserve source, partition coherent context statements before relevance, extract multiple atomic observations/subjects within each, then route setting/context/unresolved material and preserve supported links. Mapping is a separate later stage, not a noun-list gate. Staff appraisal must not erase neighboring meeting use or become setting atmosphere. One parent statement can contain different places and multiple propositions. The review-processing goal remains original plus linked information; an original-only comparator does not resolve failures in that component. Targeted development fixes do not establish full-batch readiness.
+[Statement-first v0.3.2 contract](../../references/P4/REVIEW_STATEMENT_FIRST_V0_3.md) and [actual results](../../references/P4/review_statement_first_2026-12-28/README.md) refine the logical sequence below: preserve source, partition coherent context statements before relevance, extract multiple atomic observations/subjects within each, then route setting/context/unresolved material and preserve supported links. Mapping is a separate later stage, not a noun-list gate. Staff appraisal must not erase neighboring meeting use or become setting atmosphere. One parent statement can contain different places and multiple propositions. The review-processing goal remains original plus linked information; an original-only comparator does not resolve failures in that component. Targeted development fixes do not establish full-batch readiness.
 
 ## 1. Goal
 
@@ -106,7 +106,7 @@ For concrete scope boundaries and two complete review walkthroughs, see [the ope
 
 ## 4. Authentic cases that constrain the method
 
-The [bounded source/setting inspection](../../evidence/placepulse/review_source_feasibility_2026-12-21/README.md) supplies these diagnostic examples. They are source-based illustrations, not a new semantic benchmark.
+The [bounded source/setting inspection](../../project_plan/P1_sources/evidence/review_source_feasibility_2026-12-21/README.md) supplies these diagnostic examples. They are source-based illustrations, not a new semantic benchmark.
 
 | Observed case, paraphrased | Processing implication |
 |---|---|
@@ -131,7 +131,7 @@ Existing work supports pursuing this direction while limiting the claims.
 | T10: segment similarity reflected length/position as well as topic | No automatic interpretation of representativeness as emotional importance |
 | T13–T14: geographic proximity did not guarantee shared setting | Keep setting correspondence distinct from textual plausibility and visual agreement |
 
-These findings are indexed in [completed experiments](../experiments/README.md). Reusing their lessons does not require rerunning their broad model comparisons.
+These findings are indexed in [completed experiments](../../references/EXPERIMENT_CATALOG.md). Reusing their lessons does not require rerunning their broad model comparisons.
 
 ### Research basis
 
@@ -175,15 +175,15 @@ These are proposed positions for discussion. They are not silently adopted becau
 
 ## 8. Implementation status and next step
 
-The existing [v0.1 implementation receipt](../../evidence/placepulse/linked_review_contract_2026-12-21/README.md) records twenty mechanical checks and sixty prepared requests. Those engineering facts remain true, but neither constitutes acceptance of the processing definition or independent scientific validation.
+The existing [v0.1 implementation receipt](../../references/P4/linked_review_contract_2026-12-21/README.md) records twenty mechanical checks and sixty prepared requests. Those engineering facts remain true, but neither constitutes acceptance of the processing definition or independent scientific validation.
 
-The draft's extraction-dependent original-text selection, blanket unresolved-referent hold and coarse entity-only routing need review against this definition before codebook revision. No code, schema, prompt or diagnostic test is changed by this document. The method is now carried into the document-stage [codebook v0.2](REVIEW_CODEBOOK_V0_2.md); implementation and tests remain subsequent work.
+The draft's extraction-dependent original-text selection, blanket unresolved-referent hold and coarse entity-only routing need review against this definition before codebook revision. No code, schema, prompt or diagnostic test is changed by this document. The method is now carried into the document-stage [codebook v0.2](../../archive/superseded/P4/REVIEW_CODEBOOK_V0_2.md); implementation and tests remain subsequent work.
 
 ## 9. Operational boundary recommendations from twelve authentic reviews
 
 Definition work continued December 21, 2026. These are **assistant-authored interpretations for method discussion**, not extracted model results, human annotations, expected test labels or training targets. The twelve cases were chosen purposively from the sixty already inspected records to expose scope and representation choices; no population retention rate or semantic accuracy follows.
 
-Source record prefixes below resolve uniquely in the [published inspection inventory](../../evidence/placepulse/review_source_feasibility_2026-12-21/review_inspection_inventory.csv). Original text stays in the local source copy; descriptions below are paraphrases.
+Source record prefixes below resolve uniquely in the [published inspection inventory](../../project_plan/P1_sources/evidence/review_source_feasibility_2026-12-21/review_inspection_inventory.csv). Original text stays in the local source copy; descriptions below are paraphrases.
 
 ### Recommended meaning of useful review content
 

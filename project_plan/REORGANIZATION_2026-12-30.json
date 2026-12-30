@@ -1,0 +1,945 @@
+{
+  "date": "2026-12-30",
+  "source_commit": "e228bb5b4f57903b1ef64e437f9ca5611f1d227f",
+  "primary_plan": "project_plan/README.md",
+  "moved_files": [
+    {
+      "old_path": "12-19 execution plan/DATA_AND_CODEBOOK.md",
+      "new_path": "project_plan/DATA_AND_CODEBOOK.md",
+      "original_sha256": "f3468635306b8e11aa98871d404734cf25090fc2448eccf0027dfc4047179a6f",
+      "current_sha256": "f8a23bc38371b7f3b5c3f7d34b5d5aa46f0816c07e1fe5975cc9ff9011733e94",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "12-19 execution plan/DECISIONS.md",
+      "new_path": "project_plan/DECISIONS.md",
+      "original_sha256": "dcecfd7d571c51440624261c718038452eb7dfb76218f893046f229de726a7ef",
+      "current_sha256": "df76bed49a138767a64cd83ed739caf661c98a8cc9ede637641a9e8336b6d324",
+      "content_policy": "Current guidance reorganized; exact original preserved in Markdown snapshot"
+    },
+    {
+      "old_path": "12-19 execution plan/EXECUTION_REGISTER.md",
+      "new_path": "project_plan/EXECUTION_REGISTER.md",
+      "original_sha256": "619f9e8db00d4186fc5b80fa1fdca5f04d9f90d5586b9b074998007dc6aaa34b",
+      "current_sha256": "ab4575c993939a50de51e51ac4767f8b383344273ca8db075e0ab03fc473e796",
+      "content_policy": "Current guidance reorganized; exact original preserved in Markdown snapshot"
+    },
+    {
+      "old_path": "12-19 execution plan/EXPERIMENT_PROTOCOL.md",
+      "new_path": "project_plan/EXPERIMENT_PROTOCOL.md",
+      "original_sha256": "2d9ca641255796a661495d8457406f550fbb269e1a8c819745284db4cb0300fd",
+      "current_sha256": "6bb3ba269ba1ce04b38b767c990a7e1cc5b1b6425bbee920c75b85a7c73d5761",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "12-19 execution plan/LONG_TERM_EXTENSIONS.md",
+      "new_path": "project_plan/LONG_TERM_EXTENSIONS.md",
+      "original_sha256": "fc4984449defd0d18bfafa69973b05ad2ae844558c072193e821ac33701e0680",
+      "current_sha256": "cc59a95ad5069e3ad548b8972f3f584aab3cf7d1a254ba3f87e688c5b575c4fa",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "12-19 execution plan/PILOT_SCOPE_AND_CITY_SELECTION.md",
+      "new_path": "project_plan/P2_locations/PILOT_SCOPE_AND_CITY_SELECTION.md",
+      "original_sha256": "e7734e3c25c9930299c32bb7be149d8c0d0611d0d38713d343148c37b711bd07",
+      "current_sha256": "c0c2e86ffa9cc615b811e507e162a147be8d298325f394b87b94dd14ba759bfe",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "12-19 execution plan/README.md",
+      "new_path": "project_plan/ROADMAP.md",
+      "original_sha256": "c013a163f7e0177a91a65042539823f2522af0e0ec7314e0de15097119c3612c",
+      "current_sha256": "a5304c66c9bcd733182a9faa9f40f3a6925f0bfacdb2220966ceba5c83a370ef",
+      "content_policy": "Current guidance reorganized; exact original preserved in Markdown snapshot"
+    },
+    {
+      "old_path": "docs/CHECKLIST.md",
+      "new_path": "references/PROJECT_CHECKLIST_2026-12-29.md",
+      "original_sha256": "19b653b0a6366e177b3cbcf2c288333f955e20019ba19892be5e6ead8b1b7f0b",
+      "current_sha256": "bc7e3c177a636b5c4ada42db3f981b0a1a8c2ae277e09c45acad689489cbdd81",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "docs/experiments/README.md",
+      "new_path": "references/EXPERIMENT_CATALOG.md",
+      "original_sha256": "2963e0a61dab988d47db72dc4c3adf81ce0306697c9281d9a63ab015ca150a0d",
+      "current_sha256": "5b2465e24929d7e31b71e20630ce5a1678a637eb2026effcb9762657d73361f5",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "docs/experiments/REVIEW_ABC_VALIDATION_PLAN.md",
+      "new_path": "project_plan/P4_reviews/VALIDATION_PLAN.md",
+      "original_sha256": "f07a0598c28b98401a7f49418718e68a2ec0dcbc05f6148bbb6b4abaa7c3e307",
+      "current_sha256": "61d744338472b5ac6c03d96d7d384c0acdba3296081be28779cf6dbcf6600098",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "docs/experiments/REVIEW_V0_2_TEST_PLAN.md",
+      "new_path": "archive/superseded/P4/REVIEW_V0_2_TEST_PLAN.md",
+      "original_sha256": "f066d66f6ded5290804c8989de432d5babd5f2bc5f6ce235644647aa31156161",
+      "current_sha256": "aa90b7ecfbf07e728059f6d780f8b9a32ed75f51d4adc5728c4b7660a73834c7",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "docs/milestones/2026-11-30.md",
+      "new_path": "references/design_history/2026-11-30.md",
+      "original_sha256": "49d1bba3c08b5818c61aba20f9b5dfd4e882f90bd1a7dacb88533df37ce310a8",
+      "current_sha256": "e9338275da9fccfadfebce13674fe83a8285e86f8f783a2b3fda6452b93a7bf2",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "docs/milestones/2026-12-19.md",
+      "new_path": "references/design_history/2026-12-19.md",
+      "original_sha256": "8bae9ba621a65195ac0f80f0d637888be1799df4574a859b4fd3075445d6fcb9",
+      "current_sha256": "088950512b8fa0c1d7b8eb9ac69047c753b8dc114599f4d536788475deff4ccb",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "docs/topics/REVIEW_CODEBOOK_V0_1.md",
+      "new_path": "archive/superseded/P4/REVIEW_CODEBOOK_V0_1.md",
+      "original_sha256": "1e81632955ffab79fdd43d1985bb50162ac6a214120ea5969b523068d1094768",
+      "current_sha256": "bd193eea1f477ed3f773945fa4142fd648219d9e852cb6792efe09f3481d7e82",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "docs/topics/REVIEW_CODEBOOK_V0_2.md",
+      "new_path": "archive/superseded/P4/REVIEW_CODEBOOK_V0_2.md",
+      "original_sha256": "170dbe6a3ff77ec4718b5cc9b479f797d1dee8ec0562d6ad967437fef7c267c8",
+      "current_sha256": "55dc2c34391881076820fb071e0ec087ac162992d608362ef54b41539aae561f",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "docs/topics/REVIEW_STATEMENT_FIRST_V0_3.md",
+      "new_path": "references/P4/REVIEW_STATEMENT_FIRST_V0_3.md",
+      "original_sha256": "03acb491c3f65ac09eee1ae08560d3a47b90dbc63745fc9fd3a6ab656d260a2d",
+      "current_sha256": "57320ad26abb9c4f7f1706099e5d72bb6b32ec77cce9d37f0d6e92f34689a5ad",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "docs/topics/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md",
+      "new_path": "references/P11_P12/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md",
+      "original_sha256": "e560fdb6a4f036f3712cda0145510a3195fc962210bbd3b73c7c1f40e8703036",
+      "current_sha256": "7cce49a14af6b3b2aed244fe476c99bdc81353fff9d8dbf015deae0c826927bd",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/DENSITY.md",
+      "new_path": "project_plan/P2_locations/evidence/image_density/README.md",
+      "original_sha256": "6c651520bc754ea5060a0075ed6436eaca24ef72de34d7deed49b0a25fabc3ce",
+      "current_sha256": "e8cdc1541bc3ab4fd06503f70be1361d5ff6b528d7596e8a945dcb057572bc7d",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/README.md",
+      "new_path": "references/P3/PLACE_PULSE_RELEASE_AUDIT_2026-11-30.md",
+      "original_sha256": "82181e5b36e6c36768f5a6c60bf74df92e0f54bfe44551f35c31699cd4c18812",
+      "current_sha256": "2eae4d8d4fb44b57391e09a3272aba395ed43c026f0514838b6c4409dedfe4db",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/city_screening_2026-12-21.csv",
+      "new_path": "project_plan/P2_locations/evidence/image_density/city_screening_2026-12-21.csv",
+      "original_sha256": "b160f8f0e03c8992300064770a1593c4651bf16647503842763c569c426f01f4",
+      "current_sha256": "b160f8f0e03c8992300064770a1593c4651bf16647503842763c569c426f01f4",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/density_results.json",
+      "new_path": "project_plan/P2_locations/evidence/image_density/density_results.json",
+      "original_sha256": "e8bc3624e79f1075c3bf6fa078ee0ec57d16a40965622e47923a7558fd6552a5",
+      "current_sha256": "e8bc3624e79f1075c3bf6fa078ee0ec57d16a40965622e47923a7558fd6552a5",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/linked_review_contract_2026-12-21/README.md",
+      "new_path": "references/P4/linked_review_contract_2026-12-21/README.md",
+      "original_sha256": "d122780cf0656068a8ab3e544beb5de7c87fc3b7d4ba8233ae6ded6342039e1b",
+      "current_sha256": "cf56a3790644e5ac994c18443650f84f114803a2522f3b4b4f834c273370282a",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/linked_review_contract_2026-12-21/contract_receipt.json",
+      "new_path": "references/P4/linked_review_contract_2026-12-21/contract_receipt.json",
+      "original_sha256": "b3799178bb934c105df51194f013f729c29199be23c44a8e0cc1781c1a754a31",
+      "current_sha256": "b3799178bb934c105df51194f013f729c29199be23c44a8e0cc1781c1a754a31",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/linked_review_contract_2026-12-21/execution_manifest.json",
+      "new_path": "references/P4/linked_review_contract_2026-12-21/execution_manifest.json",
+      "original_sha256": "e06514929a58b6951a0659e547a0acb35f4961dfbf7580d82c79c71e3f17ab86",
+      "current_sha256": "e06514929a58b6951a0659e547a0acb35f4961dfbf7580d82c79c71e3f17ab86",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/linked_review_contract_2026-12-21/request_manifest.json",
+      "new_path": "references/P4/linked_review_contract_2026-12-21/request_manifest.json",
+      "original_sha256": "8edfd40761bc5588ce1125233d1dedea568be5936b3311fcca898a89d0f5ac7d",
+      "current_sha256": "8edfd40761bc5588ce1125233d1dedea568be5936b3311fcca898a89d0f5ac7d",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/philadelphia_feasibility_2026-12-21/README.md",
+      "new_path": "project_plan/P2_locations/evidence/philadelphia_feasibility_2026-12-21/README.md",
+      "original_sha256": "cbe9cbf17ef14dea35418bc2c53a087747d00bfea5f6e9dbfadd259bc82fa53d",
+      "current_sha256": "418b305f020f62d3e2d9dd304b1538c5bd7e0b3fb78662cdfc9fae842555440b",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/philadelphia_feasibility_2026-12-21/candidate_coverage.csv",
+      "new_path": "project_plan/P2_locations/evidence/philadelphia_feasibility_2026-12-21/candidate_coverage.csv",
+      "original_sha256": "01292446651ae75dfbec9ab2d50620575132990b33d4f2157f78b410f856fe20",
+      "current_sha256": "01292446651ae75dfbec9ab2d50620575132990b33d4f2157f78b410f856fe20",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/philadelphia_feasibility_2026-12-21/candidate_membership.csv",
+      "new_path": "project_plan/P2_locations/evidence/philadelphia_feasibility_2026-12-21/candidate_membership.csv",
+      "original_sha256": "00f205007cff028ef6b6f940d31b8755b3935e5ba15af64d4b510fd2ce274645",
+      "current_sha256": "00f205007cff028ef6b6f940d31b8755b3935e5ba15af64d4b510fd2ce274645",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/philadelphia_feasibility_2026-12-21/image_check_manifest.json",
+      "new_path": "project_plan/P2_locations/evidence/philadelphia_feasibility_2026-12-21/image_check_manifest.json",
+      "original_sha256": "bdf2ba5ac702494c363b615907768adca6ddf8ad90d9bf7614e6755887c33f81",
+      "current_sha256": "bdf2ba5ac702494c363b615907768adca6ddf8ad90d9bf7614e6755887c33f81",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/philadelphia_feasibility_2026-12-21/pp_metadata_source.json",
+      "new_path": "project_plan/P2_locations/evidence/philadelphia_feasibility_2026-12-21/pp_metadata_source.json",
+      "original_sha256": "571ea170693ebe65261235fb6266706426c4db667fd614fdb79330dbf9825220",
+      "current_sha256": "571ea170693ebe65261235fb6266706426c4db667fd614fdb79330dbf9825220",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/philadelphia_feasibility_2026-12-21/ppr_source.json",
+      "new_path": "project_plan/P2_locations/evidence/philadelphia_feasibility_2026-12-21/ppr_source.json",
+      "original_sha256": "17fba5d8f8c539b0e564cdc2f836b965c81035f6670a55ffa1e357d7bca297f9",
+      "current_sha256": "17fba5d8f8c539b0e564cdc2f836b965c81035f6670a55ffa1e357d7bca297f9",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/philadelphia_feasibility_2026-12-21/summary.json",
+      "new_path": "project_plan/P2_locations/evidence/philadelphia_feasibility_2026-12-21/summary.json",
+      "original_sha256": "e97de7db3a1c1dd257c8c01f0ceefa5472860a8a66dc024876dcd6d3f60ede73",
+      "current_sha256": "e97de7db3a1c1dd257c8c01f0ceefa5472860a8a66dc024876dcd6d3f60ede73",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/philadelphia_feasibility_2026-12-21/verification.json",
+      "new_path": "project_plan/P2_locations/evidence/philadelphia_feasibility_2026-12-21/verification.json",
+      "original_sha256": "07ef6b809ae743ac6ae8037a7643c62cd3ddace79d07a4d651e74c6d7f211c89",
+      "current_sha256": "07ef6b809ae743ac6ae8037a7643c62cd3ddace79d07a4d651e74c6d7f211c89",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/pilot_2026-12-07/README.md",
+      "new_path": "project_plan/P3_targets/evidence/pilot_2026-12-07/README.md",
+      "original_sha256": "a4dae4ca717fa92b9d259d80d9fc5e9faced71fd8234a8dc88b3e6f9b446e6fd",
+      "current_sha256": "ce9a513590bb57da17d945e1f35dfdaa63cef9d2ed6145f8f25e29931a844ce9",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/pilot_2026-12-07/diagnostics.png",
+      "new_path": "project_plan/P3_targets/evidence/pilot_2026-12-07/diagnostics.png",
+      "original_sha256": "acd96778de340adca3bf48d99da13abc006cd17dab938a019239c460be7eaadc",
+      "current_sha256": "acd96778de340adca3bf48d99da13abc006cd17dab938a019239c460be7eaadc",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/pilot_2026-12-07/excluded_comparisons.jsonl",
+      "new_path": "project_plan/P3_targets/evidence/pilot_2026-12-07/excluded_comparisons.jsonl",
+      "original_sha256": "a7ca8ee627f29192a7737b0c6f032f63610fc47d6e0c28966db5a25cd89d6e4b",
+      "current_sha256": "a7ca8ee627f29192a7737b0c6f032f63610fc47d6e0c28966db5a25cd89d6e4b",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/pilot_2026-12-07/image_emotion_vectors.csv",
+      "new_path": "project_plan/P3_targets/evidence/pilot_2026-12-07/image_emotion_vectors.csv",
+      "original_sha256": "631527b6c7ce48c54d7d31ecfedea03bd6cc709614ff3975feb9d2f88e9c7d65",
+      "current_sha256": "631527b6c7ce48c54d7d31ecfedea03bd6cc709614ff3975feb9d2f88e9c7d65",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/pilot_2026-12-07/image_emotion_vectors.jsonl",
+      "new_path": "project_plan/P3_targets/evidence/pilot_2026-12-07/image_emotion_vectors.jsonl",
+      "original_sha256": "4a1aed8809e36bc91f1246e3caf2af5d4452214233b3c73c074a5ac6950f21a0",
+      "current_sha256": "4a1aed8809e36bc91f1246e3caf2af5d4452214233b3c73c074a5ac6950f21a0",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/pilot_2026-12-07/manifest.json",
+      "new_path": "project_plan/P3_targets/evidence/pilot_2026-12-07/manifest.json",
+      "original_sha256": "f85462f6886da430a1715dd847c8a3347addded05d2a40d3484fb93925976799",
+      "current_sha256": "f85462f6886da430a1715dd847c8a3347addded05d2a40d3484fb93925976799",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/pilot_2026-12-07/rating_provenance.csv",
+      "new_path": "project_plan/P3_targets/evidence/pilot_2026-12-07/rating_provenance.csv",
+      "original_sha256": "5e63bde964c3cd4f4908c0ae0c4aa59df6a2c9b95d80418f33363b5ce87523f1",
+      "current_sha256": "5e63bde964c3cd4f4908c0ae0c4aa59df6a2c9b95d80418f33363b5ce87523f1",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/pilot_2026-12-07/summary.json",
+      "new_path": "project_plan/P3_targets/evidence/pilot_2026-12-07/summary.json",
+      "original_sha256": "1d1c5a1f27ddf9523b7af0cb230250c9791276d720a63d94890592677299f18b",
+      "current_sha256": "1d1c5a1f27ddf9523b7af0cb230250c9791276d720a63d94890592677299f18b",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/pilot_2026-12-07/validation.json",
+      "new_path": "project_plan/P3_targets/evidence/pilot_2026-12-07/validation.json",
+      "original_sha256": "66ef60a6c680c75f7a1b7eae95bbcbdfef8bcdf8dfc01ff9f0fdf4923921edaf",
+      "current_sha256": "66ef60a6c680c75f7a1b7eae95bbcbdfef8bcdf8dfc01ff9f0fdf4923921edaf",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_abc_refinement_2026-12-29/README.md",
+      "new_path": "project_plan/P4_reviews/evidence/review_abc_refinement_2026-12-29/README.md",
+      "original_sha256": "0a30d08dbe0c70521c871f1a94cb11ad4f29c50b28937c1f18194cb8b76fa924",
+      "current_sha256": "0a2c98e12ed9646bc5ecadbe2cd50a5c36e4a3bfa15ec14f5c339c1344474280",
+      "content_policy": "Navigation relocated and migration provenance appended; exact original preserved"
+    },
+    {
+      "old_path": "evidence/placepulse/review_abc_refinement_2026-12-29/code_manifest.json",
+      "new_path": "project_plan/P4_reviews/evidence/review_abc_refinement_2026-12-29/code_manifest.json",
+      "original_sha256": "b29a0e883df336013df50f92c7a3bf4f7724f51c6144772962167452e21dba6e",
+      "current_sha256": "b29a0e883df336013df50f92c7a3bf4f7724f51c6144772962167452e21dba6e",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_abc_refinement_2026-12-29/local_validation.json",
+      "new_path": "project_plan/P4_reviews/evidence/review_abc_refinement_2026-12-29/local_validation.json",
+      "original_sha256": "04417d5ce71f160d403a85bf711483e9af6ceea9be9c5fbb5b4963e5ee37e176",
+      "current_sha256": "04417d5ce71f160d403a85bf711483e9af6ceea9be9c5fbb5b4963e5ee37e176",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_abc_refinement_2026-12-29/reference_manifest.json",
+      "new_path": "project_plan/P4_reviews/evidence/review_abc_refinement_2026-12-29/reference_manifest.json",
+      "original_sha256": "61e3d57a83d91bdc8787e4c1713d59e01bfb1b691a5173695e85a703e1df3d66",
+      "current_sha256": "61e3d57a83d91bdc8787e4c1713d59e01bfb1b691a5173695e85a703e1df3d66",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_claim_support_2026-12-29/README.md",
+      "new_path": "references/P4/review_claim_support_2026-12-29/README.md",
+      "original_sha256": "2c6123e82856f4a0bb276e9eade18e1bf315c9032ff5d94d11f48ea0107785ee",
+      "current_sha256": "2c6123e82856f4a0bb276e9eade18e1bf315c9032ff5d94d11f48ea0107785ee",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/review_claim_support_2026-12-29/cached_reference_baseline.json",
+      "new_path": "references/P4/review_claim_support_2026-12-29/cached_reference_baseline.json",
+      "original_sha256": "6e6835f0941c10f1b3f6c7e83ba35c63a82f3a075499d0b48ab70aab64c8a623",
+      "current_sha256": "6e6835f0941c10f1b3f6c7e83ba35c63a82f3a075499d0b48ab70aab64c8a623",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_claim_support_2026-12-29/cleanup_receipt.json",
+      "new_path": "references/P4/review_claim_support_2026-12-29/cleanup_receipt.json",
+      "original_sha256": "59bb013882f3d3c561e1f268fe2bd49a43f664c91c837b0081b9341dfdbf1afd",
+      "current_sha256": "59bb013882f3d3c561e1f268fe2bd49a43f664c91c837b0081b9341dfdbf1afd",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_claim_support_2026-12-29/code_manifest.json",
+      "new_path": "references/P4/review_claim_support_2026-12-29/code_manifest.json",
+      "original_sha256": "28cba875100f96f0862aa33635cccae9701f7f8bcd076661dfcbddb02b47906d",
+      "current_sha256": "28cba875100f96f0862aa33635cccae9701f7f8bcd076661dfcbddb02b47906d",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_claim_support_2026-12-29/evaluation_freeze.json",
+      "new_path": "references/P4/review_claim_support_2026-12-29/evaluation_freeze.json",
+      "original_sha256": "c1341f1b9cc0a6d5fe55413b254e93588fc124557225fddcfac1aaf4d77b2f2c",
+      "current_sha256": "c1341f1b9cc0a6d5fe55413b254e93588fc124557225fddcfac1aaf4d77b2f2c",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_claim_support_2026-12-29/metrics.json",
+      "new_path": "references/P4/review_claim_support_2026-12-29/metrics.json",
+      "original_sha256": "74c6fe2446c44b431641e352c3df9a371dcb28d199ddf463afd1b07e3c1e4f78",
+      "current_sha256": "74c6fe2446c44b431641e352c3df9a371dcb28d199ddf463afd1b07e3c1e4f78",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_claim_support_2026-12-29/protocol_receipt.json",
+      "new_path": "references/P4/review_claim_support_2026-12-29/protocol_receipt.json",
+      "original_sha256": "2011545b51a3895071ae6799f032cf57e2e65a7742fe014c66ac0b73cd9aa466",
+      "current_sha256": "2011545b51a3895071ae6799f032cf57e2e65a7742fe014c66ac0b73cd9aa466",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_claim_support_2026-12-29/reference_receipt.json",
+      "new_path": "references/P4/review_claim_support_2026-12-29/reference_receipt.json",
+      "original_sha256": "7e7c19368b934fdc12a59defc3bf29617467e5b166f1217270c59bdd93bc9d8a",
+      "current_sha256": "7e7c19368b934fdc12a59defc3bf29617467e5b166f1217270c59bdd93bc9d8a",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_confirmation_2026-12-28/README.md",
+      "new_path": "references/P4/review_confirmation_2026-12-28/README.md",
+      "original_sha256": "fc890865d37fe04128b510cda6334d9343dbefb73745a4c4569fd4c7ec5b92a2",
+      "current_sha256": "fc890865d37fe04128b510cda6334d9343dbefb73745a4c4569fd4c7ec5b92a2",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/review_confirmation_2026-12-28/cleanup_receipt.json",
+      "new_path": "references/P4/review_confirmation_2026-12-28/cleanup_receipt.json",
+      "original_sha256": "fd3684e7136ecef1413dfdd4ef403c7d703353eb55c89a1ab80f3315f966ec3e",
+      "current_sha256": "fd3684e7136ecef1413dfdd4ef403c7d703353eb55c89a1ab80f3315f966ec3e",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_confirmation_2026-12-28/code_manifest.json",
+      "new_path": "references/P4/review_confirmation_2026-12-28/code_manifest.json",
+      "original_sha256": "fd270f4a3859ece7dfc019856a1cdcad32bdb98225dc31db413604383c6ac8b2",
+      "current_sha256": "fd270f4a3859ece7dfc019856a1cdcad32bdb98225dc31db413604383c6ac8b2",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_confirmation_2026-12-28/metrics.json",
+      "new_path": "references/P4/review_confirmation_2026-12-28/metrics.json",
+      "original_sha256": "e380c03edab28368fc42d916c773d1c33080d982aed578650d9713a73e8c524b",
+      "current_sha256": "e380c03edab28368fc42d916c773d1c33080d982aed578650d9713a73e8c524b",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_confirmation_2026-12-28/protocol_hashes.json",
+      "new_path": "references/P4/review_confirmation_2026-12-28/protocol_hashes.json",
+      "original_sha256": "ecffe4e2053fb022aef2a9defdc099ef1da684d6199f25bfae89ff3fa56ac724",
+      "current_sha256": "ecffe4e2053fb022aef2a9defdc099ef1da684d6199f25bfae89ff3fa56ac724",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_confirmation_2026-12-28/receipt.json",
+      "new_path": "references/P4/review_confirmation_2026-12-28/receipt.json",
+      "original_sha256": "8559baf73a36295e6f362d3c09648b9eae364321bf2170c4ccdb4828b87e4a49",
+      "current_sha256": "8559baf73a36295e6f362d3c09648b9eae364321bf2170c4ccdb4828b87e4a49",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_confirmation_2026-12-28/replay_receipt.json",
+      "new_path": "references/P4/review_confirmation_2026-12-28/replay_receipt.json",
+      "original_sha256": "fab862ba63a734c49eb077d223fe27187edf6385a9ba3d24c063bc532599bee6",
+      "current_sha256": "fab862ba63a734c49eb077d223fe27187edf6385a9ba3d24c063bc532599bee6",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_confirmation_2026-12-28/runtime.json",
+      "new_path": "references/P4/review_confirmation_2026-12-28/runtime.json",
+      "original_sha256": "8887305d465b2e450da728d5d6dd3145af5e1d7ba7e6b361a0177e90ffa4dd8b",
+      "current_sha256": "8887305d465b2e450da728d5d6dd3145af5e1d7ba7e6b361a0177e90ffa4dd8b",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_confirmation_2026-12-28/source_inspection.json",
+      "new_path": "references/P4/review_confirmation_2026-12-28/source_inspection.json",
+      "original_sha256": "ebe3f0699408109a0d95e8bb0aa97b434f1705769092fba940ba306dd302faa7",
+      "current_sha256": "ebe3f0699408109a0d95e8bb0aa97b434f1705769092fba940ba306dd302faa7",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_paired_recovery_2026-12-28/README.md",
+      "new_path": "references/P4/review_paired_recovery_2026-12-28/README.md",
+      "original_sha256": "256ae26ac33dcfeb3a302c466237c50ff2fd7903f1cd60b6c328212121afadda",
+      "current_sha256": "256ae26ac33dcfeb3a302c466237c50ff2fd7903f1cd60b6c328212121afadda",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/review_paired_recovery_2026-12-28/cleanup_receipt.json",
+      "new_path": "references/P4/review_paired_recovery_2026-12-28/cleanup_receipt.json",
+      "original_sha256": "fa5f2066180fff2045ec16884b823d2c98f15c337ab11e84b68238e7525c5d20",
+      "current_sha256": "fa5f2066180fff2045ec16884b823d2c98f15c337ab11e84b68238e7525c5d20",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_paired_recovery_2026-12-28/code_manifest.json",
+      "new_path": "references/P4/review_paired_recovery_2026-12-28/code_manifest.json",
+      "original_sha256": "c07b91bb6255037901e8bf24cc86887d21782bcbcb46d236bf51bdf88cc06a53",
+      "current_sha256": "c07b91bb6255037901e8bf24cc86887d21782bcbcb46d236bf51bdf88cc06a53",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_paired_recovery_2026-12-28/metrics.json",
+      "new_path": "references/P4/review_paired_recovery_2026-12-28/metrics.json",
+      "original_sha256": "bd4ab06ff3c22eea783ce784d40302d0aa8ac39c4121ce83760ab2f8c9e3b495",
+      "current_sha256": "bd4ab06ff3c22eea783ce784d40302d0aa8ac39c4121ce83760ab2f8c9e3b495",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_paired_recovery_2026-12-28/protocol.json",
+      "new_path": "references/P4/review_paired_recovery_2026-12-28/protocol.json",
+      "original_sha256": "c8cc6ee3f0e73c89f5fd481225f31794cdb52fbff84f476144de13c1778bc29f",
+      "current_sha256": "c8cc6ee3f0e73c89f5fd481225f31794cdb52fbff84f476144de13c1778bc29f",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_paired_recovery_2026-12-28/qualitative_findings.json",
+      "new_path": "references/P4/review_paired_recovery_2026-12-28/qualitative_findings.json",
+      "original_sha256": "026a262130714e7a69aa16f7af98342c63893b22673a32566cbddc0bf952207d",
+      "current_sha256": "026a262130714e7a69aa16f7af98342c63893b22673a32566cbddc0bf952207d",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_paired_recovery_2026-12-28/receipt.json",
+      "new_path": "references/P4/review_paired_recovery_2026-12-28/receipt.json",
+      "original_sha256": "5fe2e826026180dbd3f6002e6506ca818b4a849cbea6fd180d7e193eae7cacda",
+      "current_sha256": "5fe2e826026180dbd3f6002e6506ca818b4a849cbea6fd180d7e193eae7cacda",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_paired_recovery_2026-12-28/replay_receipt.json",
+      "new_path": "references/P4/review_paired_recovery_2026-12-28/replay_receipt.json",
+      "original_sha256": "942a3ba6585af129c6e9e3791b0eb61dc92ea62d85aba282a89b7de5bee4840c",
+      "current_sha256": "942a3ba6585af129c6e9e3791b0eb61dc92ea62d85aba282a89b7de5bee4840c",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_paired_recovery_2026-12-28/runtime.json",
+      "new_path": "references/P4/review_paired_recovery_2026-12-28/runtime.json",
+      "original_sha256": "4eafc811db6654ca6074ff5b6016b4cee1932924832ad06a6ec6490a812dfba4",
+      "current_sha256": "4eafc811db6654ca6074ff5b6016b4cee1932924832ad06a6ec6490a812dfba4",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_prompt_comparison_2026-12-29/README.md",
+      "new_path": "references/P4/review_prompt_comparison_2026-12-29/README.md",
+      "original_sha256": "b037d7826d3bcbeee5cfc9cd4f1a7c0aec2ebdf49a7e970dc8cab4cce1eb6c98",
+      "current_sha256": "b037d7826d3bcbeee5cfc9cd4f1a7c0aec2ebdf49a7e970dc8cab4cce1eb6c98",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/review_prompt_comparison_2026-12-29/cleanup_receipt.json",
+      "new_path": "references/P4/review_prompt_comparison_2026-12-29/cleanup_receipt.json",
+      "original_sha256": "06c99b871d3958de9d5611a779cf6268b09fca9f1b7837b3c440a462b98d5b90",
+      "current_sha256": "06c99b871d3958de9d5611a779cf6268b09fca9f1b7837b3c440a462b98d5b90",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_prompt_comparison_2026-12-29/code_manifest.json",
+      "new_path": "references/P4/review_prompt_comparison_2026-12-29/code_manifest.json",
+      "original_sha256": "e515675bf6626d5a5bed893e2c51f516ab8fee57d30679a209b519ee4a24d6e7",
+      "current_sha256": "e515675bf6626d5a5bed893e2c51f516ab8fee57d30679a209b519ee4a24d6e7",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_prompt_comparison_2026-12-29/metrics.json",
+      "new_path": "references/P4/review_prompt_comparison_2026-12-29/metrics.json",
+      "original_sha256": "eb6b6b073f8012b7eb5b797ddd62a3aae93c92727095b8b7adb0f23c4e553e13",
+      "current_sha256": "eb6b6b073f8012b7eb5b797ddd62a3aae93c92727095b8b7adb0f23c4e553e13",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_prompt_comparison_2026-12-29/protocol_receipt.json",
+      "new_path": "references/P4/review_prompt_comparison_2026-12-29/protocol_receipt.json",
+      "original_sha256": "4bb0671e0270ae921d57199db0bfe0e2abb100307308d7127edc169741faf7e6",
+      "current_sha256": "4bb0671e0270ae921d57199db0bfe0e2abb100307308d7127edc169741faf7e6",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_referent_consistency_2026-12-29/README.md",
+      "new_path": "references/P4/review_referent_consistency_2026-12-29/README.md",
+      "original_sha256": "853dbd68fada00a3ed279fd8ee7fcc1732619ff40068eabb9cf6beafdcae3ef7",
+      "current_sha256": "853dbd68fada00a3ed279fd8ee7fcc1732619ff40068eabb9cf6beafdcae3ef7",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/review_referent_consistency_2026-12-29/metrics.json",
+      "new_path": "references/P4/review_referent_consistency_2026-12-29/metrics.json",
+      "original_sha256": "8b97ca82acf0cb0ce8321eabd7e20fac6778ea6b7ba5fe75243b491c3eaf4d4f",
+      "current_sha256": "8b97ca82acf0cb0ce8321eabd7e20fac6778ea6b7ba5fe75243b491c3eaf4d4f",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_referent_live_2026-12-29/README.md",
+      "new_path": "references/P4/review_referent_live_2026-12-29/README.md",
+      "original_sha256": "4d50719034627f0fbe3a0d725bb7437818037b4405702118c52bfd70179d7c75",
+      "current_sha256": "4d50719034627f0fbe3a0d725bb7437818037b4405702118c52bfd70179d7c75",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/review_referent_live_2026-12-29/cleanup_receipt.json",
+      "new_path": "references/P4/review_referent_live_2026-12-29/cleanup_receipt.json",
+      "original_sha256": "ca4bd823d40359faa0d6b2e0aba572e40d21796c4bfc354b7bb2a73800be8648",
+      "current_sha256": "ca4bd823d40359faa0d6b2e0aba572e40d21796c4bfc354b7bb2a73800be8648",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_referent_live_2026-12-29/code_manifest.json",
+      "new_path": "references/P4/review_referent_live_2026-12-29/code_manifest.json",
+      "original_sha256": "649aef287436b4a932b9dca10c35065e60d3ce8426c92d2d16a2c7fa5e1714d0",
+      "current_sha256": "649aef287436b4a932b9dca10c35065e60d3ce8426c92d2d16a2c7fa5e1714d0",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_referent_live_2026-12-29/metrics.json",
+      "new_path": "references/P4/review_referent_live_2026-12-29/metrics.json",
+      "original_sha256": "90f37f8b26d283cf68fda6810359c132ac251f0560aee28f6a5f60bae5286dc0",
+      "current_sha256": "90f37f8b26d283cf68fda6810359c132ac251f0560aee28f6a5f60bae5286dc0",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_referent_live_2026-12-29/protocol_receipt.json",
+      "new_path": "references/P4/review_referent_live_2026-12-29/protocol_receipt.json",
+      "original_sha256": "b929bfe0e4c009795fc02a76060e77f5c7a9265c5c0f762beecf80c099442637",
+      "current_sha256": "b929bfe0e4c009795fc02a76060e77f5c7a9265c5c0f762beecf80c099442637",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_referent_live_2026-12-29/routing_audit.json",
+      "new_path": "references/P4/review_referent_live_2026-12-29/routing_audit.json",
+      "original_sha256": "849a4faafd20bc3ceb5b3ad187719f7557bd77e19ec53e7e2d99ff6bcf717d35",
+      "current_sha256": "849a4faafd20bc3ceb5b3ad187719f7557bd77e19ec53e7e2d99ff6bcf717d35",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_refinement_2026-12-29/README.md",
+      "new_path": "references/P4/review_refinement_2026-12-29/README.md",
+      "original_sha256": "c0846e0026c2f55d84f6645bdb255f051ecd42832e71f7734e3c704fbc2fe308",
+      "current_sha256": "c0846e0026c2f55d84f6645bdb255f051ecd42832e71f7734e3c704fbc2fe308",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/review_refinement_2026-12-29/replay_metrics.json",
+      "new_path": "references/P4/review_refinement_2026-12-29/replay_metrics.json",
+      "original_sha256": "54740c89563f767b7c4d425bac6a7a9ad7b5c8a1fb447c932a5c09311fbf396a",
+      "current_sha256": "54740c89563f767b7c4d425bac6a7a9ad7b5c8a1fb447c932a5c09311fbf396a",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_source_feasibility_2026-12-21/PERMISSION_INQUIRY_DRAFT.md",
+      "new_path": "project_plan/P1_sources/evidence/review_source_feasibility_2026-12-21/PERMISSION_INQUIRY_DRAFT.md",
+      "original_sha256": "9a87a69861ba4089157ec1e5364c72eef06a9c8f124ce0a880c8571059a0e27a",
+      "current_sha256": "9a87a69861ba4089157ec1e5364c72eef06a9c8f124ce0a880c8571059a0e27a",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/review_source_feasibility_2026-12-21/README.md",
+      "new_path": "project_plan/P1_sources/evidence/review_source_feasibility_2026-12-21/README.md",
+      "original_sha256": "14a752220a2c0de6c49483c19bfbe7868649740cdc164fbb573b18a05eabae8c",
+      "current_sha256": "0cc3946445c52d807bb2123e1ec858353c3972349575afc286ccb9650e797552",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/review_source_feasibility_2026-12-21/bounded_access_manifest.json",
+      "new_path": "project_plan/P1_sources/evidence/review_source_feasibility_2026-12-21/bounded_access_manifest.json",
+      "original_sha256": "5ec252b7ee5b6d3f2c8d3b6955cfb9e343963cf9c6659b4f15346b4ccc3aa49e",
+      "current_sha256": "5ec252b7ee5b6d3f2c8d3b6955cfb9e343963cf9c6659b4f15346b4ccc3aa49e",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_source_feasibility_2026-12-21/candidate_name_crosswalk.csv",
+      "new_path": "project_plan/P1_sources/evidence/review_source_feasibility_2026-12-21/candidate_name_crosswalk.csv",
+      "original_sha256": "0b49b8a0b098fcbd51a64496486e9448d457af7f99e9d2ec5e1e27018952640e",
+      "current_sha256": "0b49b8a0b098fcbd51a64496486e9448d457af7f99e9d2ec5e1e27018952640e",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_source_feasibility_2026-12-21/diagnostic_cases.json",
+      "new_path": "project_plan/P1_sources/evidence/review_source_feasibility_2026-12-21/diagnostic_cases.json",
+      "original_sha256": "a31c514314fc7b33a51680030e2dc6e3bfb0955fd3ebccee8b9c3722521358fd",
+      "current_sha256": "a31c514314fc7b33a51680030e2dc6e3bfb0955fd3ebccee8b9c3722521358fd",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_source_feasibility_2026-12-21/existing_collector_receipt.json",
+      "new_path": "project_plan/P1_sources/evidence/review_source_feasibility_2026-12-21/existing_collector_receipt.json",
+      "original_sha256": "24efa1beac5513a688008d384834bc003d591db11822407cac05a383fab75479",
+      "current_sha256": "24efa1beac5513a688008d384834bc003d591db11822407cac05a383fab75479",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_source_feasibility_2026-12-21/mechanical_receipt.json",
+      "new_path": "project_plan/P1_sources/evidence/review_source_feasibility_2026-12-21/mechanical_receipt.json",
+      "original_sha256": "48dd23a149764de7ac9dfc9a9529af399f39b9ee7788e980706ef010dc7df2c4",
+      "current_sha256": "48dd23a149764de7ac9dfc9a9529af399f39b9ee7788e980706ef010dc7df2c4",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_source_feasibility_2026-12-21/review_inspection_inventory.csv",
+      "new_path": "project_plan/P1_sources/evidence/review_source_feasibility_2026-12-21/review_inspection_inventory.csv",
+      "original_sha256": "01fa36a3fe0871e575d24b0420f1967e265b05d6759bbe917c5e82ebf2947374",
+      "current_sha256": "01fa36a3fe0871e575d24b0420f1967e265b05d6759bbe917c5e82ebf2947374",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_source_feasibility_2026-12-21/source_use_matrix.json",
+      "new_path": "project_plan/P1_sources/evidence/review_source_feasibility_2026-12-21/source_use_matrix.json",
+      "original_sha256": "caf88fbcf8c0ecf3e0fe25f0b6ee2f57eb03cf5dc77094d66b5cd40041784320",
+      "current_sha256": "caf88fbcf8c0ecf3e0fe25f0b6ee2f57eb03cf5dc77094d66b5cd40041784320",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_source_feasibility_2026-12-21/validator_checks.json",
+      "new_path": "project_plan/P1_sources/evidence/review_source_feasibility_2026-12-21/validator_checks.json",
+      "original_sha256": "b4d239c02316d694e150bdd8e5e47cd0fef4a4493a964a1259ff3ec905522e13",
+      "current_sha256": "b4d239c02316d694e150bdd8e5e47cd0fef4a4493a964a1259ff3ec905522e13",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_statement_first_2026-12-28/README.md",
+      "new_path": "references/P4/review_statement_first_2026-12-28/README.md",
+      "original_sha256": "adfe5a563f2fa8d7e95fb973690d340dddace2c3a623fd8eaa9ade7c815f3f8e",
+      "current_sha256": "aea10d2ec054ae33a1bd3a5da598b06e9914f4044b077909f3bc6baebf057e5c",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/review_statement_first_2026-12-28/cleanup_receipt.json",
+      "new_path": "references/P4/review_statement_first_2026-12-28/cleanup_receipt.json",
+      "original_sha256": "530f8b21b19137244cdf6a001f4d9a4516f2d63a39403b4ae4bccf7c5eb909bd",
+      "current_sha256": "530f8b21b19137244cdf6a001f4d9a4516f2d63a39403b4ae4bccf7c5eb909bd",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_statement_first_2026-12-28/code_manifest.json",
+      "new_path": "references/P4/review_statement_first_2026-12-28/code_manifest.json",
+      "original_sha256": "9122d17565af002a034396c8c25a37e97ce51c75e96d80fd1947d8c3fe8cd492",
+      "current_sha256": "9122d17565af002a034396c8c25a37e97ce51c75e96d80fd1947d8c3fe8cd492",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_statement_first_2026-12-28/metrics.json",
+      "new_path": "references/P4/review_statement_first_2026-12-28/metrics.json",
+      "original_sha256": "eb860907c94f3546a4925a41b8ddb5e8544cb2f94a582e5cc95584b1b22c322a",
+      "current_sha256": "eb860907c94f3546a4925a41b8ddb5e8544cb2f94a582e5cc95584b1b22c322a",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_statement_first_2026-12-28/receipt.json",
+      "new_path": "references/P4/review_statement_first_2026-12-28/receipt.json",
+      "original_sha256": "b9a78f98f3d1188cc5bdf6f9b8ffef378e188dadb9e7455e0829c5ca2842af97",
+      "current_sha256": "b9a78f98f3d1188cc5bdf6f9b8ffef378e188dadb9e7455e0829c5ca2842af97",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_statement_first_2026-12-28/replay_receipt.json",
+      "new_path": "references/P4/review_statement_first_2026-12-28/replay_receipt.json",
+      "original_sha256": "64ccd9c8060b923454d6ef20d175bb2894444c901eea8194e744df745593362c",
+      "current_sha256": "64ccd9c8060b923454d6ef20d175bb2894444c901eea8194e744df745593362c",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_statement_first_2026-12-28/source_inspection.json",
+      "new_path": "references/P4/review_statement_first_2026-12-28/source_inspection.json",
+      "original_sha256": "d164cf0bd045cefe6eba81de334d16cdf514871209d8993e70c6341209707927",
+      "current_sha256": "d164cf0bd045cefe6eba81de334d16cdf514871209d8993e70c6341209707927",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_targeted_repair_2026-12-28/README.md",
+      "new_path": "references/P4/review_targeted_repair_2026-12-28/README.md",
+      "original_sha256": "54b536b2a1bc924b1865ece4d6dccfc1752e0b9a125c4fd28e9bbeeed17f659d",
+      "current_sha256": "54b536b2a1bc924b1865ece4d6dccfc1752e0b9a125c4fd28e9bbeeed17f659d",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/review_targeted_repair_2026-12-28/cleanup_receipt.json",
+      "new_path": "references/P4/review_targeted_repair_2026-12-28/cleanup_receipt.json",
+      "original_sha256": "8cc17d0e5d2ce9dc903ca1faa3668fbe1777ab0348171f303ca1d1f6e2a8bb36",
+      "current_sha256": "8cc17d0e5d2ce9dc903ca1faa3668fbe1777ab0348171f303ca1d1f6e2a8bb36",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_targeted_repair_2026-12-28/code_manifest.json",
+      "new_path": "references/P4/review_targeted_repair_2026-12-28/code_manifest.json",
+      "original_sha256": "03cd5943875309cf923ae03bcfdb90ca6ef1d4836fdd9e99fc6cc9210cb0252e",
+      "current_sha256": "03cd5943875309cf923ae03bcfdb90ca6ef1d4836fdd9e99fc6cc9210cb0252e",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_targeted_repair_2026-12-28/guard_revision_amendment.json",
+      "new_path": "references/P4/review_targeted_repair_2026-12-28/guard_revision_amendment.json",
+      "original_sha256": "d2046176ff21603338a6c5108eec43665cf2119658980391b03b86441e13353d",
+      "current_sha256": "d2046176ff21603338a6c5108eec43665cf2119658980391b03b86441e13353d",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_targeted_repair_2026-12-28/metrics.json",
+      "new_path": "references/P4/review_targeted_repair_2026-12-28/metrics.json",
+      "original_sha256": "2e966f27d0c0a42437810dcf4d6a7e6b859280e245ae7f2a7c3f966481218935",
+      "current_sha256": "2e966f27d0c0a42437810dcf4d6a7e6b859280e245ae7f2a7c3f966481218935",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_targeted_repair_2026-12-28/prompt_manifest.json",
+      "new_path": "references/P4/review_targeted_repair_2026-12-28/prompt_manifest.json",
+      "original_sha256": "eb0083a226faaddcda6e03c38ecae6a16023b6e6a0218ab09dd5c4bbfd8f5c25",
+      "current_sha256": "eb0083a226faaddcda6e03c38ecae6a16023b6e6a0218ab09dd5c4bbfd8f5c25",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_targeted_repair_2026-12-28/receipt.json",
+      "new_path": "references/P4/review_targeted_repair_2026-12-28/receipt.json",
+      "original_sha256": "ea733dee1a82ba46a1070735e4ea3c5042888a848d90da5020067bd4f2cd88a6",
+      "current_sha256": "ea733dee1a82ba46a1070735e4ea3c5042888a848d90da5020067bd4f2cd88a6",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_targeted_repair_2026-12-28/replay_receipt.json",
+      "new_path": "references/P4/review_targeted_repair_2026-12-28/replay_receipt.json",
+      "original_sha256": "a9f231a60951300c4e3f79279198d3a6359bbfc8a7991c1e6aac3a4302f14145",
+      "current_sha256": "a9f231a60951300c4e3f79279198d3a6359bbfc8a7991c1e6aac3a4302f14145",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/README.md",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/README.md",
+      "original_sha256": "0fdb94852400f0f3407598a498beec23d93caedfaef096b00612e2d3572e8470",
+      "current_sha256": "dac6931190f69c1fb2685cd3600958a837d5ba924a5e8a5afa9ac9561535596f",
+      "content_policy": "navigation-only Markdown edits"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/call_ledger.csv",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/call_ledger.csv",
+      "original_sha256": "eb55a1debc59569a379b6979cb2fabaf241f805c83f68a7e94f40a5621242857",
+      "current_sha256": "eb55a1debc59569a379b6979cb2fabaf241f805c83f68a7e94f40a5621242857",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/cleanup_receipt.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/cleanup_receipt.json",
+      "original_sha256": "cade128a919c8eb8af95f474e7bd9c60c6591000862135daa86fca1244679eea",
+      "current_sha256": "cade128a919c8eb8af95f474e7bd9c60c6591000862135daa86fca1244679eea",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/code_manifest.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/code_manifest.json",
+      "original_sha256": "bb4251df2fd94d49e4bdfa0c9b575c5b31f77ebaf9088b5d92707cdaa4c59646",
+      "current_sha256": "bb4251df2fd94d49e4bdfa0c9b575c5b31f77ebaf9088b5d92707cdaa4c59646",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/linked_manifest.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/linked_manifest.json",
+      "original_sha256": "b1c9a930c0b7ec5a04035ec973aa6e3b6841ae1a8489fb0adbb2d4a61a4a346d",
+      "current_sha256": "b1c9a930c0b7ec5a04035ec973aa6e3b6841ae1a8489fb0adbb2d4a61a4a346d",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/linked_receipts.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/linked_receipts.json",
+      "original_sha256": "ab12bbac55261a08dc6f321c649648952445b5f0e0bc89795386d045003f2175",
+      "current_sha256": "ab12bbac55261a08dc6f321c649648952445b5f0e0bc89795386d045003f2175",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/mechanical_receipt.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/mechanical_receipt.json",
+      "original_sha256": "e4ac15e02badb04217cb23ece9da9e1d3b16e08f9cb0dd74710de0f04a2b8e5a",
+      "current_sha256": "e4ac15e02badb04217cb23ece9da9e1d3b16e08f9cb0dd74710de0f04a2b8e5a",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/metrics.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/metrics.json",
+      "original_sha256": "58c06ba3d7239009d6aa8dccde55506af17c9f24c51e2f266d6bbddbe2adf7af",
+      "current_sha256": "58c06ba3d7239009d6aa8dccde55506af17c9f24c51e2f266d6bbddbe2adf7af",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/private_archive_manifest.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/private_archive_manifest.json",
+      "original_sha256": "99b5cb7c45b5cd281facf6c9a230d02bb3d008ee3012452a75174b2fb361ce09",
+      "current_sha256": "99b5cb7c45b5cd281facf6c9a230d02bb3d008ee3012452a75174b2fb361ce09",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/qualitative_findings.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/qualitative_findings.json",
+      "original_sha256": "5c62c4868781d226c6e272e3591642c03554f1e8093c6c843d717161217ea843",
+      "current_sha256": "5c62c4868781d226c6e272e3591642c03554f1e8093c6c843d717161217ea843",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/remote_raw_hashes.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/remote_raw_hashes.json",
+      "original_sha256": "71c7e3e45b5c2188e52aeba4814327ba22c968240ba01b3e6fc017146f3a73f8",
+      "current_sha256": "71c7e3e45b5c2188e52aeba4814327ba22c968240ba01b3e6fc017146f3a73f8",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/replay_receipt.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/replay_receipt.json",
+      "original_sha256": "d22fc0b8e437d4e5db4bc782174942a275728b1d1b77a2bc1b7607a48f460ca2",
+      "current_sha256": "d22fc0b8e437d4e5db4bc782174942a275728b1d1b77a2bc1b7607a48f460ca2",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/review_outcomes.csv",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/review_outcomes.csv",
+      "original_sha256": "d5a07f7abd42362cda95fcab500f6ad2d1fcd7d8012eaeb44b9913d2395a29ea",
+      "current_sha256": "d5a07f7abd42362cda95fcab500f6ad2d1fcd7d8012eaeb44b9913d2395a29ea",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/run_plan.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/run_plan.json",
+      "original_sha256": "c648f693f7ec837e5c9698c74a062563b616795df49a13bba60bdef6233a28e9",
+      "current_sha256": "c648f693f7ec837e5c9698c74a062563b616795df49a13bba60bdef6233a28e9",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/runtime.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/runtime.json",
+      "original_sha256": "59a93a12dc1751577811ffb4b672003740612cf174e6609e445fedd2e0e85b60",
+      "current_sha256": "59a93a12dc1751577811ffb4b672003740612cf174e6609e445fedd2e0e85b60",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/scope_manifest.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/scope_manifest.json",
+      "original_sha256": "65c8a8cd48917d2dd3d18455d8a64e516cd902711711dc02231059c87db6bee1",
+      "current_sha256": "65c8a8cd48917d2dd3d18455d8a64e516cd902711711dc02231059c87db6bee1",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/scope_receipts.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/scope_receipts.json",
+      "original_sha256": "5715a7188cfb6441d24772a412b3f445bf1c87f645691e8a5a117614e8c79161",
+      "current_sha256": "5715a7188cfb6441d24772a412b3f445bf1c87f645691e8a5a117614e8c79161",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/scope_selector_amendment.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/scope_selector_amendment.json",
+      "original_sha256": "8ae7c0ae342dfdd8257f4205a052c6510d9e9d2d40538b64105f0c5128bc143e",
+      "current_sha256": "8ae7c0ae342dfdd8257f4205a052c6510d9e9d2d40538b64105f0c5128bc143e",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/scope_selector_receipt.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/scope_selector_receipt.json",
+      "original_sha256": "0df20285574d7882214121c4446a2600f3f443b53b24e66afe333135cc584085",
+      "current_sha256": "0df20285574d7882214121c4446a2600f3f443b53b24e66afe333135cc584085",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/selector_mechanical_receipt.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/selector_mechanical_receipt.json",
+      "original_sha256": "14f6c11b1e9ab653d80afc34e549a249187188b4f88644e635542e5c436a6b0e",
+      "current_sha256": "14f6c11b1e9ab653d80afc34e549a249187188b4f88644e635542e5c436a6b0e",
+      "content_policy": "byte-identical artifact"
+    },
+    {
+      "old_path": "evidence/placepulse/review_v0_2_test_2026-12-27/summary.json",
+      "new_path": "references/P4/review_v0_2_test_2026-12-27/summary.json",
+      "original_sha256": "8e5b74809fc6b4c880b964567006fc3f32a135051c0cdcf1ecd85e7e9d372bf8",
+      "current_sha256": "8e5b74809fc6b4c880b964567006fc3f32a135051c0cdcf1ecd85e7e9d372bf8",
+      "content_policy": "byte-identical artifact"
+    }
+  ],
+  "codebook_navigation_change": {
+    "path": "docs/topics/REVIEW_ABC_CODEBOOK_V1.md",
+    "original_sha256": "75b5cfbf5f41c070b2ab19aa55b295139bce546c008da71b3c07c9fdef5803bd",
+    "current_sha256": "93eda9b4b83259c61a4c145a1b5b8b831ae69ac6ee54ee783407f3f1d47e014c",
+    "snapshot": "archive/pre_phase_reorganization_2026-12-30/repo/docs/topics/REVIEW_ABC_CODEBOOK_V1.md"
+  },
+  "semantics": "Documentation and navigation only; labels, prompts, metrics and executable review pipeline unchanged."
+}

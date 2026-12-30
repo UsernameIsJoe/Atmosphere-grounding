@@ -56,4 +56,4 @@ No deep extractor rewrite is required to implement the gate. The adapter accepts
 
 [Evaluator](../../tools/reviews/evaluate_review_abc.py) requires the matching codebook version and reference fingerprint. It scores fixed source IDs, so punctuation reproduction cannot create fake improvements. A/B/C confusion matrices, A precision/recall, B/C recall and technical pending counts are separate from contracts and source preservation. These are human development-reference agreement measures, not independent model or referent accuracy.
 
-See [local implementation receipt](../../evidence/placepulse/review_abc_refinement_2026-12-29/README.md) and [next validation plan](../experiments/REVIEW_ABC_VALIDATION_PLAN.md). No new model call or GPU rental is implied by this revision.
+See [local implementation receipt](../../project_plan/P4_reviews/evidence/review_abc_refinement_2026-12-29/README.md) and [next validation plan](../../project_plan/P4_reviews/VALIDATION_PLAN.md). No new model call or GPU rental is implied by this revision.

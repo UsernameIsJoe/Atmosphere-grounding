@@ -1,12 +1,12 @@
 # Evidence guide
 
-[Overview](../README.md) · [Key experiments](../docs/experiments/README.md) · [Current status](../docs/STATUS.md).
+[Overview](../README.md) · [Key experiments](../references/EXPERIMENT_CATALOG.md) · [Current status](../docs/STATUS.md).
 
 The figures below are original outputs copied unchanged from the preserved experiments. They are selected for reading the project; all protocols, raw bundles and result tables remain in the complete archive.
 
 ## Place Pulse structure and human labels
 
-[Verified release report](placepulse/README.md) · [Machine-readable audit](placepulse/audit_summary.json) · [Reproduction tool](../tools/placepulse/README.md).
+[Verified release report](../references/P3/PLACE_PULSE_RELEASE_AUDIT_2026-11-30.md) · [Machine-readable audit](placepulse/audit_summary.json) · [Reproduction tool](../tools/placepulse/README.md).
 
 The score-replay agreement measures provenance, not prediction accuracy.
 

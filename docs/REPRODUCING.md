@@ -1,6 +1,6 @@
 # Reproduction and working with the archive
 
-[Overview](../README.md) · [Current status](STATUS.md) · [Experiment guide](experiments/README.md).
+[Overview](../README.md) · [Current status](STATUS.md) · [Experiment guide](../references/EXPERIMENT_CATALOG.md).
 
 ## Check the reorganized repository
 
@@ -45,7 +45,7 @@ The 52 historical experimental workflow definitions are preserved inside the sna
 
 ## Experiment-specific artifacts
 
-The [key-experiment guide](experiments/README.md) links the relevant original reports. Follow each report's frozen protocol, model revisions, source hashes, raw-archive extraction instructions and runtime assumptions. Some original reports explicitly note external Actions artifacts or local ZIPs not committed to the repo; preserving the repo cannot recover those external bytes.
+The [key-experiment guide](../references/EXPERIMENT_CATALOG.md) links the relevant original reports. Follow each report's frozen protocol, model revisions, source hashes, raw-archive extraction instructions and runtime assumptions. Some original reports explicitly note external Actions artifacts or local ZIPs not committed to the repo; preserving the repo cannot recover those external bytes.
 
 The embedding report and analysis inputs precede the abbreviation fix. The corrected segmenter is preserved, but regeneration of embedding scores is still pending. Do not overwrite the recorded results while re-running a changed protocol.
 

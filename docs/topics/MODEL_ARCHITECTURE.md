@@ -2,13 +2,13 @@
 
 Updated December 19, 2026 (America/New_York).
 
-Execution: [staged project plan](<../../12-19 execution plan/README.md>), [data/codebook specification](<../../12-19 execution plan/DATA_AND_CODEBOOK.md>), [experiment protocol](<../../12-19 execution plan/EXPERIMENT_PROTOCOL.md>) and [long-term plug-in preparation](<../../12-19 execution plan/LONG_TERM_EXTENSIONS.md>). No new human annotation/validation campaign is planned; existing PP references remain usable.
+Execution: [staged project plan](../../project_plan/ROADMAP.md), [data/codebook specification](../../project_plan/DATA_AND_CODEBOOK.md), [experiment protocol](../../project_plan/EXPERIMENT_PROTOCOL.md) and [long-term plug-in preparation](../../project_plan/LONG_TERM_EXTENSIONS.md). No new human annotation/validation campaign is planned; existing PP references remain usable.
 
-[Today's development](../milestones/2026-12-19.md) · [Review processing](REVIEW_PROCESSING.md) · [Diagrams](../project_explained/README.md) · [Method](METHOD.md) · [Status](../STATUS.md)
+[Today's development](../../references/design_history/2026-12-19.md) · [Review processing](REVIEW_PROCESSING.md) · [Diagrams](../project_explained/README.md) · [Method](METHOD.md) · [Status](../STATUS.md)
 
 **Current premise:** predict a defined location's emotion vector using both visual information and its associated reviews during training and final inference. **Candidate 1 is the recommended starting model; candidate 2 is a proposed bridge experiment. Neither has been trained or selected as a final architecture.**
 
-This supersedes the December 7–8 requirement to remove reviews at inference. Review masking, teacher–student transfer and an identical shared image/location MLP are no longer requirements. The [dated development note](../milestones/2026-12-19.md) distinguishes the new premise from the earlier C proposal and preserves a link to its original revision.
+This supersedes the December 7–8 requirement to remove reviews at inference. Review masking, teacher–student transfer and an identical shared image/location MLP are no longer requirements. The [dated development note](../../references/design_history/2026-12-19.md) distinguishes the new premise from the earlier C proposal and preserves a link to its original revision.
 
 ## Inputs and targets
 
@@ -112,9 +112,9 @@ These comparisons have not been executed. Retain comparable capacity/tuning budg
 
 The repository contains 214 authentic review records across 43 places and a 100-image target-preparation pilot with 86 complete and 14 partial vectors. No newly matched location–review cohort, operational descriptor pipeline, CLIP/text input extraction for this architecture or trained model exists. Independent matched location count, not the much larger raw vote count or repeated LLM calls, limits location-level model fitting.
 
-The target summarizes human judgments of sampled views. Successful prediction against it does not independently validate night-time fear, belonging or the whole lived experience of a location. Additional output emotions remain part of the [longer-term research ambition](REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md), requiring their own learning signal and independent validation.
+The target summarizes human judgments of sampled views. Successful prediction against it does not independently validate night-time fear, belonging or the whole lived experience of a location. Additional output emotions remain part of the [longer-term research ambition](../../references/P11_P12/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md), requiring their own learning signal and independent validation.
 
-Known attribution errors, uncalibrated native probabilities and representativeness limitations in [T04–T10](../experiments/README.md) remain relevant. Do not restart those studies or present their mechanics as newly validated features.
+Known attribution errors, uncalibrated native probabilities and representativeness limitations in [T04–T10](../../references/EXPERIMENT_CATALOG.md) remain relevant. Do not restart those studies or present their mechanics as newly validated features.
 
 ## Research basis and limits
 
@@ -128,5 +128,5 @@ The [review-processing page](REVIEW_PROCESSING.md#research-basis) records the ex
 
 ## Earlier social-media precedent
 
-The [December 8 record](REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) and its [original architecture revision](https://github.com/UsernameIsJoe/Atmosphere-grounding/blob/e15e64515361cf542b7be5c3564d330f49751966/docs/topics/MODEL_ARCHITECTURE.md#research-follow-up--r-ecot-and-deferred-lessons) retain the R-ECoT discussion. The verified author summary described human-validated comment-derived weak labels; full methods/supplements were not retrieved. Do not infer unverified annotation procedures or treat that study as validation of our LLM-derived reviews.
+The [December 8 record](../../references/P11_P12/REVIEW_VALIDATION_AND_EMOTION_EXPANSION.md) and its [original architecture revision](https://github.com/UsernameIsJoe/Atmosphere-grounding/blob/e15e64515361cf542b7be5c3564d330f49751966/docs/topics/MODEL_ARCHITECTURE.md#research-follow-up--r-ecot-and-deferred-lessons) retain the R-ECoT discussion. The verified author summary described human-validated comment-derived weak labels; full methods/supplements were not retrieved. Do not infer unverified annotation procedures or treat that study as validation of our LLM-derived reviews.
 
