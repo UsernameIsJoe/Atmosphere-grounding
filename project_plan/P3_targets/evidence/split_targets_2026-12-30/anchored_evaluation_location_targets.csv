@@ -1,0 +1,31 @@
+ppr_site_id,site_name,dimension,score,status,coordinate_count,observed_coordinates,training_component,setting_verified,training_admitted,aggregate_uncertainty
+P0079-S0000,Kingsessing Recreation Center,safe,23.727227460262487,observed,12,12,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0079-S0000,Kingsessing Recreation Center,lively,25.190583726357634,observed,12,12,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0079-S0000,Kingsessing Recreation Center,beautiful,21.884500624329462,observed,12,12,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0079-S0000,Kingsessing Recreation Center,wealthy,22.672361297376472,observed,12,12,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0079-S0000,Kingsessing Recreation Center,boring,,missing_coordinate_targets,12,11,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0079-S0000,Kingsessing Recreation Center,depressing,25.353631693446445,observed,12,12,50e5f7d4d7c3df413b00056b,False,False,not_estimated_correlated_ratings
+P0145-S0000,48th and Woodland Playground,safe,23.206594869117474,observed,8,8,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0145-S0000,48th and Woodland Playground,lively,23.568804755188715,observed,8,8,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0145-S0000,48th and Woodland Playground,beautiful,19.539569128541842,observed,8,8,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0145-S0000,48th and Woodland Playground,wealthy,20.958931171075637,observed,8,8,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0145-S0000,48th and Woodland Playground,boring,25.366767642524056,observed,8,8,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0145-S0000,48th and Woodland Playground,depressing,26.60410970325524,observed,8,8,50e5f7d4d7c3df413b00056b,False,False,not_estimated_correlated_ratings
+P0299-S0000,Garden Court,safe,28.750520123993716,observed,10,10,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0299-S0000,Garden Court,lively,26.29705253372743,observed,10,10,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0299-S0000,Garden Court,beautiful,,missing_coordinate_targets,10,9,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0299-S0000,Garden Court,wealthy,28.82891706542564,observed,10,10,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0299-S0000,Garden Court,boring,20.385650848637262,observed,10,10,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0299-S0000,Garden Court,depressing,,missing_coordinate_targets,10,9,50e5f7d4d7c3df413b00056b,False,False,not_estimated_correlated_ratings
+P0063-S0000,Clarence H Clark Park,safe,26.465285493956248,observed,13,13,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0063-S0000,Clarence H Clark Park,lively,26.79459801198774,observed,13,13,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0063-S0000,Clarence H Clark Park,beautiful,,missing_coordinate_targets,13,12,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0063-S0000,Clarence H Clark Park,wealthy,23.672437813266846,observed,13,13,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0063-S0000,Clarence H Clark Park,boring,21.515600922841923,observed,13,13,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0063-S0000,Clarence H Clark Park,depressing,,missing_coordinate_targets,13,11,50e5f7d4d7c3df413b00056b,False,False,not_estimated_correlated_ratings
+P0053-S0000,Grays Ferry Crescent,safe,23.302446054317592,observed,7,7,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0053-S0000,Grays Ferry Crescent,lively,20.251640422095118,observed,7,7,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0053-S0000,Grays Ferry Crescent,beautiful,22.88549647622642,observed,7,7,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0053-S0000,Grays Ferry Crescent,wealthy,21.555544148948247,observed,7,7,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0053-S0000,Grays Ferry Crescent,boring,26.94499156040219,observed,7,7,50e5f7d4d7c3df413b00056a,False,False,not_estimated_correlated_ratings
+P0053-S0000,Grays Ferry Crescent,depressing,26.65999870421059,observed,7,7,50e5f7d4d7c3df413b00056b,False,False,not_estimated_correlated_ratings

@@ -1,0 +1,191 @@
+{
+  "version": "pilot-closure-1.0",
+  "status": "engineering-only; G1-G3 not passed",
+  "source_rows": 1555561,
+  "accepted_before_partition": 1546009,
+  "excluded_invalid_rows": 9552,
+  "vote_routes": {
+    "safe": {
+      "train": 502466,
+      "evaluation": 0,
+      "excluded": 3699
+    },
+    "lively": {
+      "train": 360814,
+      "evaluation": 0,
+      "excluded": 2878
+    },
+    "beautiful": {
+      "train": 217415,
+      "evaluation": 0,
+      "excluded": 1688
+    },
+    "wealthy": {
+      "train": 172757,
+      "evaluation": 0,
+      "excluded": 1332
+    },
+    "boring": {
+      "train": 142409,
+      "evaluation": 0,
+      "excluded": 1201
+    },
+    "depressing": {
+      "train": 147659,
+      "evaluation": 0,
+      "excluded": 1243
+    }
+  },
+  "image_assignment_counts": {
+    "train": 110902,
+    "evaluation": 40,
+    "guard": 46
+  },
+  "candidate_sites": 15,
+  "candidate_image_ids": 121,
+  "candidate_coordinates": 121,
+  "topology": {
+    "250": {
+      "component_count": 12,
+      "components": [
+        [
+          "P0049-S0000"
+        ],
+        [
+          "P0053-S0000"
+        ],
+        [
+          "P0063-S0000"
+        ],
+        [
+          "P0079-S0000"
+        ],
+        [
+          "P0095-S0000",
+          "P0289-S0000"
+        ],
+        [
+          "P0100-S0000"
+        ],
+        [
+          "P0145-S0000"
+        ],
+        [
+          "P0182-S0000"
+        ],
+        [
+          "P0273-S0000"
+        ],
+        [
+          "P0299-S0000"
+        ],
+        [
+          "P0330-S0000",
+          "P0380-S0000"
+        ],
+        [
+          "P0365-S0000",
+          "P0367-S0000"
+        ]
+      ],
+      "largest_component_size": 2,
+      "distinct_image_coordinates": {
+        "P0367-S0000": 5,
+        "P0100-S0000": 4,
+        "P0273-S0000": 1,
+        "P0095-S0000": 3,
+        "P0289-S0000": 4,
+        "P0365-S0000": 2,
+        "P0182-S0000": 4,
+        "P0049-S0000": 1,
+        "P0330-S0000": 2,
+        "P0380-S0000": 3,
+        "P0079-S0000": 5,
+        "P0145-S0000": 0,
+        "P0299-S0000": 3,
+        "P0063-S0000": 2,
+        "P0053-S0000": 0
+      }
+    },
+    "500": {
+      "component_count": 3,
+      "components": [
+        [
+          "P0049-S0000",
+          "P0095-S0000",
+          "P0100-S0000",
+          "P0182-S0000",
+          "P0289-S0000",
+          "P0330-S0000",
+          "P0365-S0000",
+          "P0367-S0000",
+          "P0380-S0000"
+        ],
+        [
+          "P0053-S0000",
+          "P0063-S0000",
+          "P0079-S0000",
+          "P0145-S0000",
+          "P0299-S0000"
+        ],
+        [
+          "P0273-S0000"
+        ]
+      ],
+      "largest_component_size": 9,
+      "distinct_image_coordinates": {
+        "P0367-S0000": 20,
+        "P0100-S0000": 13,
+        "P0273-S0000": 11,
+        "P0095-S0000": 14,
+        "P0289-S0000": 19,
+        "P0365-S0000": 12,
+        "P0182-S0000": 9,
+        "P0049-S0000": 14,
+        "P0330-S0000": 9,
+        "P0380-S0000": 9,
+        "P0079-S0000": 12,
+        "P0145-S0000": 8,
+        "P0299-S0000": 10,
+        "P0063-S0000": 13,
+        "P0053-S0000": 7
+      }
+    }
+  },
+  "geographic_windows": 2,
+  "independent_test_set": false,
+  "normalization_fitted": false,
+  "anchor_diagnostic": {
+    "training_states_unchanged": true,
+    "training_state_sha256": "bc5164d61b16c586f3437667f9d8dff0a51b838105352cc7effe876c07a444f8",
+    "retained_comparisons": 1160,
+    "skipped_non_dominant_anchor_comparisons": {
+      "lively": 4,
+      "depressing": 13,
+      "wealthy": 7,
+      "boring": 10,
+      "beautiful": 3
+    },
+    "observed_image_dimensions": 236,
+    "observed_location_dimensions": 25,
+    "possible_location_dimensions": 30,
+    "target_states": {
+      "observed": 25,
+      "missing_coordinate_targets": 5
+    },
+    "scale": "training anchors frozen; evaluation endpoint updated only",
+    "independent_test_set": false
+  },
+  "location_target_states": {
+    "observed": 42,
+    "missing_coordinate_targets": 39,
+    "incomparable_components": 9
+  },
+  "location_observed_by_partition": {
+    "train": 42,
+    "evaluation": 0
+  },
+  "all_candidate_setting_memberships": "unverified",
+  "benchmark_ready": false,
+  "perception_predictor_trained": false
+}

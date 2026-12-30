@@ -1,0 +1,123 @@
+{
+  "phase": "P2",
+  "status": "geometry and partition implementation verified; G2 remains open",
+  "candidate_sites": 15,
+  "requested_discovery_frame": 20,
+  "radius_comparison": {
+    "250": {
+      "component_count": 12,
+      "components": [
+        [
+          "P0049-S0000"
+        ],
+        [
+          "P0053-S0000"
+        ],
+        [
+          "P0063-S0000"
+        ],
+        [
+          "P0079-S0000"
+        ],
+        [
+          "P0095-S0000",
+          "P0289-S0000"
+        ],
+        [
+          "P0100-S0000"
+        ],
+        [
+          "P0145-S0000"
+        ],
+        [
+          "P0182-S0000"
+        ],
+        [
+          "P0273-S0000"
+        ],
+        [
+          "P0299-S0000"
+        ],
+        [
+          "P0330-S0000",
+          "P0380-S0000"
+        ],
+        [
+          "P0365-S0000",
+          "P0367-S0000"
+        ]
+      ],
+      "largest_component_size": 2,
+      "distinct_image_coordinates": {
+        "P0367-S0000": 5,
+        "P0100-S0000": 4,
+        "P0273-S0000": 1,
+        "P0095-S0000": 3,
+        "P0289-S0000": 4,
+        "P0365-S0000": 2,
+        "P0182-S0000": 4,
+        "P0049-S0000": 1,
+        "P0330-S0000": 2,
+        "P0380-S0000": 3,
+        "P0079-S0000": 5,
+        "P0145-S0000": 0,
+        "P0299-S0000": 3,
+        "P0063-S0000": 2,
+        "P0053-S0000": 0
+      }
+    },
+    "500": {
+      "component_count": 3,
+      "components": [
+        [
+          "P0049-S0000",
+          "P0095-S0000",
+          "P0100-S0000",
+          "P0182-S0000",
+          "P0289-S0000",
+          "P0330-S0000",
+          "P0365-S0000",
+          "P0367-S0000",
+          "P0380-S0000"
+        ],
+        [
+          "P0053-S0000",
+          "P0063-S0000",
+          "P0079-S0000",
+          "P0145-S0000",
+          "P0299-S0000"
+        ],
+        [
+          "P0273-S0000"
+        ]
+      ],
+      "largest_component_size": 9,
+      "distinct_image_coordinates": {
+        "P0367-S0000": 20,
+        "P0100-S0000": 13,
+        "P0273-S0000": 11,
+        "P0095-S0000": 14,
+        "P0289-S0000": 19,
+        "P0365-S0000": 12,
+        "P0182-S0000": 9,
+        "P0049-S0000": 14,
+        "P0330-S0000": 9,
+        "P0380-S0000": 9,
+        "P0079-S0000": 12,
+        "P0145-S0000": 8,
+        "P0299-S0000": 10,
+        "P0063-S0000": 13,
+        "P0053-S0000": 7
+      }
+    }
+  },
+  "candidate_source_table_sha256": "2ea52bd44bd471d36d072b35d27b2393ecf2e8d6673d9db19b87e90c9875c66e",
+  "role_assignment": "Center City train, West Philadelphia development-evaluation; no independent test partition",
+  "evaluation_guard_m": 500,
+  "source_aliases_crossing_partitions": 0,
+  "training_admitted_sites": 0,
+  "minimum_shared_image_components": 3,
+  "minimum_independent_geographic_windows": 2,
+  "semantic_membership": "unverified",
+  "next": "establish coherent image/review settings and adequate geography before freezing final membership"
+}

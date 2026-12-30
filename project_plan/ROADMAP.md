@@ -10,6 +10,8 @@
 
 **Current evidence:** 214 reviews across 43 places; 100 prepared Place Pulse image vectors, 86 complete and 14 partial. Neither is a matched multimodal training cohort. Text component tests expose attribution and probability limitations. No end-to-end predictor has been trained.
 
+**December 30 update:** [P1 inventory](P1_sources/evidence/bounded_source_inventory_2026-12-30/README.md), [P2 geographic baseline](P2_locations/evidence/closure_2026-12-30/README.md) and [P3 split-aware target preparation](P3_targets/evidence/split_targets_2026-12-30/README.md) are executed. Fixed training references yield 25/30 evaluation location/dimension entries from 1,160 reserved comparisons, while G1–G3 remain open: only 2/15 candidate sites have inspected reviews and setting correspondence remains unverified.
+
 ## Dependency map
 
 ```mermaid

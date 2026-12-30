@@ -2,9 +2,11 @@
 
 [Main plan](../README.md) · [Decisions](../DECISIONS.md)
 
-**Current status (December 30, 2026):** Bounded pilot authorized; source yield and permitted scale still need evidence.
+**Current status (December 30, 2026):** Bounded source inventory verified: 60 reviews at 2/15 sites; intended-scale matched source gate remains open.
 
 ## Current documents and evidence
+
+- [Bounded inventory closure](evidence/bounded_source_inventory_2026-12-30/README.md)
 
 - [Source feasibility](evidence/review_source_feasibility_2026-12-21/README.md)
 

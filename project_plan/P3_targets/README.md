@@ -2,9 +2,13 @@
 
 [Main plan](../README.md) · [Decisions](../DECISIONS.md)
 
-**Current status (December 30, 2026):** 100-image component pilot: 86 complete, 14 partial. Matched, split-aware target release remains open.
+**Current status (December 30, 2026):** Split-aware preparation executed: 1,160 held-out comparisons yield 25/30 evaluation target entries with frozen training references; benchmark gate remains open.
 
 ## Current documents and evidence
+
+- [Executed target protocol v1](TARGET_PROTOCOL_V1.md)
+
+- [Executed split-aware target preparation](evidence/split_targets_2026-12-30/README.md)
 
 - [Target preparation pilot](evidence/pilot_2026-12-07/README.md)
 - [Reusable release audit](../../references/P3/PLACE_PULSE_RELEASE_AUDIT_2026-11-30.md)

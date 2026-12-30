@@ -6,6 +6,10 @@ Start at `project_plan/README.md`, then the relevant P1–P12 phase page and `pr
 
 Generic review work is P4, not Place Pulse. Location definition remains active in `docs/topics/LOCATION_GROUPING.md`, linked from P2. Candidate boundary methods are not adopted defaults. Preserve reproducible paths and update the migration map when moving content. Original archive and promoted copies remain byte-identical.
 
+## Current P1–P3 engineering results
+
+Read the December 30 evidence linked from the P1–P3 phase pages. The source inventory, geometry baseline and split-aware target preparation are implemented; G1–G3 benchmark gates are still open. There are only 2/15 sites with inspected reviews and zero setting-verified training admissions. The conservative internal-evaluation PP graph has zero comparisons. A separate frozen-training-reference diagnostic uses 1,160 held-out crossing comparisons and yields 25/30 evaluation location/dimension entries, with unchanged training rating states. This does not establish independent accuracy or finalize the location radius. Missing entries remain null. Do not reuse all-vote pilot scores as held-out labels, rerun broad model searches or claim the matched dataset is finished.
+
 ## Current P4 contract
 
 Read `docs/topics/REVIEW_ABC_CODEBOOK_V1.md`, `project_plan/P4_reviews/README.md`, the validation plan and current implementation receipt. Owner ABC v1 refines the source-first pipeline: A clearly fits useful source-place information/experience; B helps the full review but is insufficient as A; C does neither. Clear means definition fit, not English fluency. Only A/B/C are model labels. Technical failure is pending, never fabricated C. Keep B available with A and full context; C does not delete sources. A does not establish target identity. General staff experience and actual event experience may qualify; do not revive older hardcoded staff/event/other-place routing. Preserve multiple source units, exact wording, qualifiers and relationships. Do not replace the linked-information objective with an original-only pivot.

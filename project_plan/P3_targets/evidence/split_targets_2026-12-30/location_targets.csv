@@ -1,0 +1,91 @@
+ppr_site_id,site_name,partition,dimension,score,status,coordinate_count,observed_coordinates,component_count,setting_verified,training_admitted
+P0367-S0000,Daniel Michaux Coxe Park,train,safe,25.648349820604956,observed,20,20,1,False,False
+P0367-S0000,Daniel Michaux Coxe Park,train,lively,26.519848233644247,observed,20,20,1,False,False
+P0367-S0000,Daniel Michaux Coxe Park,train,beautiful,25.623232486639516,observed,20,20,1,False,False
+P0367-S0000,Daniel Michaux Coxe Park,train,wealthy,,missing_coordinate_targets,20,19,1,False,False
+P0367-S0000,Daniel Michaux Coxe Park,train,boring,26.4367373847628,observed,20,20,1,False,False
+P0367-S0000,Daniel Michaux Coxe Park,train,depressing,,missing_coordinate_targets,20,19,1,False,False
+P0100-S0000,Rittenhouse Square,train,safe,30.475572121071217,observed,13,13,1,False,False
+P0100-S0000,Rittenhouse Square,train,lively,27.72344281736486,observed,13,13,1,False,False
+P0100-S0000,Rittenhouse Square,train,beautiful,25.401264163917784,observed,13,13,1,False,False
+P0100-S0000,Rittenhouse Square,train,wealthy,30.781958168637683,observed,13,13,1,False,False
+P0100-S0000,Rittenhouse Square,train,boring,,incomparable_components,13,13,3,False,False
+P0100-S0000,Rittenhouse Square,train,depressing,,missing_coordinate_targets,13,11,2,False,False
+P0273-S0000,Hawthorne Park,train,safe,23.644229900469146,observed,11,11,1,False,False
+P0273-S0000,Hawthorne Park,train,lively,27.384479603441946,observed,11,11,1,False,False
+P0273-S0000,Hawthorne Park,train,beautiful,24.15441910682056,observed,11,11,1,False,False
+P0273-S0000,Hawthorne Park,train,wealthy,22.896199447200683,observed,11,11,1,False,False
+P0273-S0000,Hawthorne Park,train,boring,,incomparable_components,11,11,2,False,False
+P0273-S0000,Hawthorne Park,train,depressing,,missing_coordinate_targets,11,10,1,False,False
+P0095-S0000,Schuylkill River Park,train,safe,25.677726489257346,observed,14,14,1,False,False
+P0095-S0000,Schuylkill River Park,train,lively,24.327628572257947,observed,14,14,1,False,False
+P0095-S0000,Schuylkill River Park,train,beautiful,22.980110685439165,observed,14,14,1,False,False
+P0095-S0000,Schuylkill River Park,train,wealthy,26.263826670538997,observed,14,14,1,False,False
+P0095-S0000,Schuylkill River Park,train,boring,,incomparable_components,14,14,3,False,False
+P0095-S0000,Schuylkill River Park,train,depressing,,missing_coordinate_targets,14,13,2,False,False
+P0289-S0000,Fitler Square,train,safe,26.582174366997094,observed,19,19,1,False,False
+P0289-S0000,Fitler Square,train,lively,26.128509912725008,observed,19,19,1,False,False
+P0289-S0000,Fitler Square,train,beautiful,23.415544198578903,observed,19,19,1,False,False
+P0289-S0000,Fitler Square,train,wealthy,26.154500596398055,observed,19,19,1,False,False
+P0289-S0000,Fitler Square,train,boring,,incomparable_components,19,19,5,False,False
+P0289-S0000,Fitler Square,train,depressing,,missing_coordinate_targets,19,17,2,False,False
+P0365-S0000,June 5th Memorial Park,train,safe,23.822707721517176,observed,12,12,1,False,False
+P0365-S0000,June 5th Memorial Park,train,lively,24.482819426728977,observed,12,12,1,False,False
+P0365-S0000,June 5th Memorial Park,train,beautiful,24.070269476078582,observed,12,12,1,False,False
+P0365-S0000,June 5th Memorial Park,train,wealthy,25.972586122247986,observed,12,12,1,False,False
+P0365-S0000,June 5th Memorial Park,train,boring,,incomparable_components,12,12,2,False,False
+P0365-S0000,June 5th Memorial Park,train,depressing,,missing_coordinate_targets,12,10,2,False,False
+P0182-S0000,Marian Anderson Recreation Center,train,safe,22.681478059088708,observed,9,9,1,False,False
+P0182-S0000,Marian Anderson Recreation Center,train,lively,28.03516536218237,observed,9,9,1,False,False
+P0182-S0000,Marian Anderson Recreation Center,train,beautiful,22.507013991069286,observed,9,9,1,False,False
+P0182-S0000,Marian Anderson Recreation Center,train,wealthy,22.09120934766138,observed,9,9,1,False,False
+P0182-S0000,Marian Anderson Recreation Center,train,boring,23.820521971144085,observed,9,9,1,False,False
+P0182-S0000,Marian Anderson Recreation Center,train,depressing,,missing_coordinate_targets,9,7,2,False,False
+P0049-S0000,Schuylkill Banks,train,safe,24.2058736840653,observed,14,14,1,False,False
+P0049-S0000,Schuylkill Banks,train,lively,24.873508933113538,observed,14,14,1,False,False
+P0049-S0000,Schuylkill Banks,train,beautiful,21.425026945082298,observed,14,14,1,False,False
+P0049-S0000,Schuylkill Banks,train,wealthy,25.438940436270975,observed,14,14,1,False,False
+P0049-S0000,Schuylkill Banks,train,boring,,incomparable_components,14,14,2,False,False
+P0049-S0000,Schuylkill Banks,train,depressing,,missing_coordinate_targets,14,12,1,False,False
+P0330-S0000,Julian Abele Park,train,safe,24.818802015994354,observed,9,9,1,False,False
+P0330-S0000,Julian Abele Park,train,lively,27.166820597298194,observed,9,9,1,False,False
+P0330-S0000,Julian Abele Park,train,beautiful,24.27950486352909,observed,9,9,1,False,False
+P0330-S0000,Julian Abele Park,train,wealthy,22.204669633863183,observed,9,9,1,False,False
+P0330-S0000,Julian Abele Park,train,boring,24.432666522276033,observed,9,9,1,False,False
+P0330-S0000,Julian Abele Park,train,depressing,,incomparable_components,9,9,2,False,False
+P0380-S0000,22nd and Catharine Park,train,safe,26.86764882073425,observed,9,9,1,False,False
+P0380-S0000,22nd and Catharine Park,train,lively,28.373788802197808,observed,9,9,1,False,False
+P0380-S0000,22nd and Catharine Park,train,beautiful,26.52412210003842,observed,9,9,1,False,False
+P0380-S0000,22nd and Catharine Park,train,wealthy,24.158256456671236,observed,9,9,1,False,False
+P0380-S0000,22nd and Catharine Park,train,boring,,incomparable_components,9,9,2,False,False
+P0380-S0000,22nd and Catharine Park,train,depressing,,incomparable_components,9,9,2,False,False
+P0079-S0000,Kingsessing Recreation Center,evaluation,safe,,missing_coordinate_targets,12,0,0,False,False
+P0079-S0000,Kingsessing Recreation Center,evaluation,lively,,missing_coordinate_targets,12,0,0,False,False
+P0079-S0000,Kingsessing Recreation Center,evaluation,beautiful,,missing_coordinate_targets,12,0,0,False,False
+P0079-S0000,Kingsessing Recreation Center,evaluation,wealthy,,missing_coordinate_targets,12,0,0,False,False
+P0079-S0000,Kingsessing Recreation Center,evaluation,boring,,missing_coordinate_targets,12,0,0,False,False
+P0079-S0000,Kingsessing Recreation Center,evaluation,depressing,,missing_coordinate_targets,12,0,0,False,False
+P0145-S0000,48th and Woodland Playground,evaluation,safe,,missing_coordinate_targets,8,0,0,False,False
+P0145-S0000,48th and Woodland Playground,evaluation,lively,,missing_coordinate_targets,8,0,0,False,False
+P0145-S0000,48th and Woodland Playground,evaluation,beautiful,,missing_coordinate_targets,8,0,0,False,False
+P0145-S0000,48th and Woodland Playground,evaluation,wealthy,,missing_coordinate_targets,8,0,0,False,False
+P0145-S0000,48th and Woodland Playground,evaluation,boring,,missing_coordinate_targets,8,0,0,False,False
+P0145-S0000,48th and Woodland Playground,evaluation,depressing,,missing_coordinate_targets,8,0,0,False,False
+P0299-S0000,Garden Court,evaluation,safe,,missing_coordinate_targets,10,0,0,False,False
+P0299-S0000,Garden Court,evaluation,lively,,missing_coordinate_targets,10,0,0,False,False
+P0299-S0000,Garden Court,evaluation,beautiful,,missing_coordinate_targets,10,0,0,False,False
+P0299-S0000,Garden Court,evaluation,wealthy,,missing_coordinate_targets,10,0,0,False,False
+P0299-S0000,Garden Court,evaluation,boring,,missing_coordinate_targets,10,0,0,False,False
+P0299-S0000,Garden Court,evaluation,depressing,,missing_coordinate_targets,10,0,0,False,False
+P0063-S0000,Clarence H Clark Park,evaluation,safe,,missing_coordinate_targets,13,0,0,False,False
+P0063-S0000,Clarence H Clark Park,evaluation,lively,,missing_coordinate_targets,13,0,0,False,False
+P0063-S0000,Clarence H Clark Park,evaluation,beautiful,,missing_coordinate_targets,13,0,0,False,False
+P0063-S0000,Clarence H Clark Park,evaluation,wealthy,,missing_coordinate_targets,13,0,0,False,False
+P0063-S0000,Clarence H Clark Park,evaluation,boring,,missing_coordinate_targets,13,0,0,False,False
+P0063-S0000,Clarence H Clark Park,evaluation,depressing,,missing_coordinate_targets,13,0,0,False,False
+P0053-S0000,Grays Ferry Crescent,evaluation,safe,,missing_coordinate_targets,7,0,0,False,False
+P0053-S0000,Grays Ferry Crescent,evaluation,lively,,missing_coordinate_targets,7,0,0,False,False
+P0053-S0000,Grays Ferry Crescent,evaluation,beautiful,,missing_coordinate_targets,7,0,0,False,False
+P0053-S0000,Grays Ferry Crescent,evaluation,wealthy,,missing_coordinate_targets,7,0,0,False,False
+P0053-S0000,Grays Ferry Crescent,evaluation,boring,,missing_coordinate_targets,7,0,0,False,False
+P0053-S0000,Grays Ferry Crescent,evaluation,depressing,,missing_coordinate_targets,7,0,0,False,False

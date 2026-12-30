@@ -1,0 +1,87 @@
+{
+  "config": {
+    "version": "pilot-closure-1.0",
+    "date": "2026-12-30",
+    "scope": "existing bounded pilot, diagnostic only; not an untouched benchmark or new source acquisition",
+    "candidate_radii_m": [
+      250,
+      500
+    ],
+    "primary_diagnostic_radius_m": 500,
+    "window_roles": {
+      "Center_City": "train",
+      "West_Philadelphia": "evaluation"
+    },
+    "evaluation_guard_m": 500,
+    "coordinate_rounding_decimals": 7,
+    "vote_partition_rule": "both endpoints must share train/evaluation role; guard and crossing edges are excluded",
+    "rating_rule": "existing original TrueSkill, exported vote order, separate partition/dimension/connected component",
+    "location_target_rule": "equal distinct-coordinate mean only when every member coordinate is observed in one comparison component; otherwise null",
+    "scale_rule": "training-cohort-only centering/scaling; no cross-partition raw-score RMSE; evaluation pairwise ordering only where identifiable",
+    "semantic_membership": "unverified: geographic candidate membership does not establish shared setting",
+    "full_benchmark_ready": false,
+    "secondary_anchor_diagnostic": "fit training references only; freeze training states; update held-out endpoint only using comparisons to the largest training comparison component per dimension; never feed evaluation judgments back to training"
+  },
+  "config_sha256": "a3e062f7f03972cdf096e31652a2112c14779d1fdb49201c8b35f9953c4aba6f",
+  "source_files": [
+    {
+      "path": "studies.tsv",
+      "bytes": 600,
+      "sha256": "156f69bc2b0a4d575d3c8ecfe0cfe08e3e026e4f970a4c2a12b25f4d3bee41bd"
+    },
+    {
+      "path": "places.tsv",
+      "bytes": 41005,
+      "sha256": "b97089e2ee058c005bf03144cea0269354512c44c3e3f442bdf32c2fea28ec54"
+    },
+    {
+      "path": "locations.tsv",
+      "bytes": 12582464,
+      "sha256": "fa5c60c9fb739ded9ddc2133f5a7036796c43afa37ec825aeeb5b448cc8313d7"
+    },
+    {
+      "path": "votes.tsv",
+      "bytes": 257549073,
+      "sha256": "54b24e057dd6653391fbdbe4a03983bfd1479a84569bed3f17820c0ba0c1e5fd"
+    },
+    {
+      "path": "qscores.tsv",
+      "bytes": 86550323,
+      "sha256": "6aa6ffc4b7888a6af4883bbf2abb0aa5d6ad03b458b49209fbaf850e4cdcb40d"
+    }
+  ],
+  "image_index_sha256": "b5750a8bf5f7448e0abb3e027d883051ce00a0add93c51fa4cd4468775f0f832",
+  "candidate_membership_sha256": "00f205007cff028ef6b6f940d31b8755b3935e5ba15af64d4b510fd2ce274645",
+  "candidate_coverage_sha256": "01292446651ae75dfbec9ab2d50620575132990b33d4f2157f78b410f856fe20",
+  "code_sha256": "a226dedb0d3aa25f4a908f44ade7cc546825e45db753e1bbcec5d298a00eb9c4",
+  "rating_implementation_sha256": "6221b55e8eaaba59b477404086d79b3c3059ffb3b1a6d66d190a9176312ad784",
+  "anchored_evaluation_ledger": {
+    "sha256": "f86f451cce28beeac147703c5f956731648e60efc493b154e8c44597c5a5434f",
+    "rows": 1160
+  },
+  "private_ledgers": {
+    "train": {
+      "file": "train_votes.jsonl",
+      "sha256": "9b1d7fc318850567fbabcb7f8acc73296941e5659cc723673c1113d1913f2f6e",
+      "rows": 1543520
+    },
+    "evaluation": {
+      "file": "evaluation_votes.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rows": 0
+    },
+    "excluded": {
+      "file": "excluded_votes.jsonl",
+      "sha256": "5cd78d98826469b2ac2db4a61a50c191aa6b47a088dc88763f9d1305c284a8b7",
+      "rows": 12041
+    }
+  },
+  "output_sha256": {
+    "image_targets.csv": "63e56e7c3e0859e870818cccbebca82d68b526510773f5b367addc7af50825a9",
+    "anchored_evaluation_image_targets.csv": "9d3860b0ded04a46586ee1f6a1b788845d891c82a84b24c29244f485f5221863",
+    "location_targets.csv": "3b6149a52350479152485f8955e5fa3f5610d4031e98b3b914c093c9658d7cf7",
+    "candidate_split_membership.csv": "2ea52bd44bd471d36d072b35d27b2393ecf2e8d6673d9db19b87e90c9875c66e",
+    "summary.json": "6ea291a3e507241a3c6fdc8993c1d6197cdb5527d2dfc2741df892e11f8ffb3e",
+    "anchored_evaluation_location_targets.csv": "2bf8d6031ece106397da88b86932482044b9c3c498187f86e43d5e2340cafa82"
+  }
+}

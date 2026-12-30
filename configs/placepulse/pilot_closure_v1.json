@@ -1,0 +1,23 @@
+{
+  "version": "pilot-closure-1.0",
+  "date": "2026-12-30",
+  "scope": "existing bounded pilot, diagnostic only; not an untouched benchmark or new source acquisition",
+  "candidate_radii_m": [
+    250,
+    500
+  ],
+  "primary_diagnostic_radius_m": 500,
+  "window_roles": {
+    "Center_City": "train",
+    "West_Philadelphia": "evaluation"
+  },
+  "evaluation_guard_m": 500,
+  "coordinate_rounding_decimals": 7,
+  "vote_partition_rule": "both endpoints must share train/evaluation role; guard and crossing edges are excluded",
+  "rating_rule": "existing original TrueSkill, exported vote order, separate partition/dimension/connected component",
+  "location_target_rule": "equal distinct-coordinate mean only when every member coordinate is observed in one comparison component; otherwise null",
+  "scale_rule": "training-cohort-only centering/scaling; no cross-partition raw-score RMSE; evaluation pairwise ordering only where identifiable",
+  "semantic_membership": "unverified: geographic candidate membership does not establish shared setting",
+  "full_benchmark_ready": false,
+  "secondary_anchor_diagnostic": "fit training references only; freeze training states; update held-out endpoint only using comparisons to the largest training comparison component per dimension; never feed evaluation judgments back to training"
+}

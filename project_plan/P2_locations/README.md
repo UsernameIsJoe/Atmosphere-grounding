@@ -2,9 +2,11 @@
 
 [Main plan](../README.md) · [Decisions](../DECISIONS.md)
 
-**Current status (December 30, 2026):** Candidate geography only; location coherence and leakage-safe split remain open.
+**Current status (December 30, 2026):** Geometry and development split implemented: 15 sites, 3 shared-image components at 500 m; setting membership remains unverified.
 
 ## Current documents and evidence
+
+- [Geometry/split closure and admission ledger](evidence/closure_2026-12-30/README.md)
 
 - [Location definition and grouping methods](../../docs/topics/LOCATION_GROUPING.md)
 - [Pilot scope and city selection](PILOT_SCOPE_AND_CITY_SELECTION.md)

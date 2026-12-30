@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-30",
+  "scope": "existing owner-authorized bounded pilot; no new acquisition or inferred legal clearance",
+  "owner_authorization": "retained; no repeated approval requested",
+  "inventory_verified": true,
+  "existing_review_records": 60,
+  "review_candidate_counts": {
+    "P0063-S0000": 30,
+    "P0145-S0000": 30
+  },
+  "exact_dates": 0,
+  "relative_only_dates": 60,
+  "scene_verified_records": 0,
+  "training_admitted_records": 0,
+  "pilot_candidate_sites": 15,
+  "candidates_with_review_inspection": 2,
+  "remaining_candidates_without_inspected_reviews": 13,
+  "independent_benchmark": false,
+  "p1_bounded_inventory": "complete",
+  "G1_benchmark_source_gate": "open: intended-scale source route and coherent matched yield not established",
+  "sources": [
+    {
+      "source": "PP release",
+      "role": "image metadata and human comparisons",
+      "availability": "cached metadata verified by P2/P3 run",
+      "pixel_cache": "nine prior diagnostic images only; no full pixel cache",
+      "new_downloads": 0
+    },
+    {
+      "source": "published Philadelphia research review sample",
+      "role": "review processing diagnostic inputs",
+      "available_records": 60,
+      "retained_private": true,
+      "source_use_state": "existing source matrix unresolved for new training corpus"
+    },
+    {
+      "source": "existing Cambridge reviews",
+      "role": "historical experiments; different geography",
+      "available_records": 214,
+      "places": 43,
+      "adopted_for_Philadelphia_benchmark": false
+    }
+  ],
+  "provenance": {
+    "review_inspection_inventory.csv": "01fa36a3fe0871e575d24b0420f1967e265b05d6759bbe917c5e82ebf2947374",
+    "mechanical_receipt.json": "48dd23a149764de7ac9dfc9a9529af399f39b9ee7788e980706ef010dc7df2c4",
+    "source_use_matrix.json": "caf88fbcf8c0ecf3e0fe25f0b6ee2f57eb03cf5dc77094d66b5cd40041784320"
+  },
+  "new_review_acquisition": 0,
+  "gpu_spend": 0
+}

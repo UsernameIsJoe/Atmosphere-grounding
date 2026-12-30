@@ -98,3 +98,9 @@ Implemented versioned schema/prompt, source-safe compiler/adapter, fixed-ID eval
 ## December 30, 2026 — phase-owned documentation
 
 P1–P12 under `project_plan/` is the primary navigation. Review artifacts belong to P4 rather than Place Pulse. Active technical definitions retain stable technical paths. Reusable prior results live in `references/`; superseded instructions and exact pre-cleanup Markdown live in `archive/`. Phase status is not advanced by this reorganization. Labels, prompts, model outputs and metrics are unchanged.
+
+## D-2026-12-30-02 — executed P1–P3 engineering closure; benchmark not promoted
+
+The owner requested finalizing P1–P3. Recount existing source inventory and implement geography/target preparation using existing local metadata only. Preserve owner authorization; do not request the same permission again or imply independently verified external rights. Freeze a two-window development diagnostic, 250/500 m comparison and 500 m evaluation guard. This is not a final radius, adaptive grouping result or independent test set.
+
+The conservative held-out-internal reference path has zero comparisons. A separately recorded fixed-training-reference diagnostic reserves 1,160 crossing comparisons and updates only held-out endpoints; training-state hashes remain identical. It yields 25/30 evaluation location/dimension entries and leaves five null. This engineering result is not independent accuracy or a ready benchmark. Seven focused contract tests and full private-ledger recount pass. All 15 setting memberships remain unverified and no location is admitted to training. Read the P1–P3 phase receipts and target protocol before reusing these tables. No raw review texts, voter identities, new human labels, GPU calls or perception predictor were added. Further source/setting and independent-geography evidence is required before G1–G3 pass.

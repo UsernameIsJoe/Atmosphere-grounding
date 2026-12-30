@@ -1,0 +1,13 @@
+{
+  "contract_tests": 7,
+  "contract_tests_passed": 7,
+  "validator_sha256": "b69f71df0b9fcd8fb89bdf753663eee396d9e794c72ac4711295db0b72d1a892",
+  "test_code_sha256": "1885e50d2b723302bbef6b33bb98f3be7fe41aa05245c18b8cd3004a1d340921",
+  "validation_receipt": "validation.json",
+  "cost": {
+    "gpu_calls": 0,
+    "gpu_spend_usd": 0,
+    "new_reviews_acquired": 0
+  },
+  "limitations": "engineering reliability checks, not semantic or independent model accuracy"
+}

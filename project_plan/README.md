@@ -4,9 +4,9 @@ This P1–P12 structure is the main project guide. Updated December 30, 2026. **
 
 | Phase | Work | Status |
 |---|---|---|
-| [P1](P1_sources/README.md) | Usable data sources | Bounded pilot authorized; source yield and permitted scale still need evidence. |
-| [P2](P2_locations/README.md) | Location association and geographic split | Candidate geography only; location coherence and leakage-safe split remain open. |
-| [P3](P3_targets/README.md) | Place Pulse target preparation | 100-image component pilot: 86 complete, 14 partial. Matched, split-aware target release remains open. |
+| [P1](P1_sources/README.md) | Usable data sources | Bounded source inventory verified: 60 reviews at 2/15 sites; intended-scale matched source gate remains open. |
+| [P2](P2_locations/README.md) | Location association and geographic split | Geometry and development split implemented: 15 sites, 3 shared-image components at 500 m; setting membership remains unverified. |
+| [P3](P3_targets/README.md) | Place Pulse target preparation | Split-aware preparation executed: 1,160 held-out comparisons yield 25/30 evaluation target entries with frozen training references; benchmark gate remains open. |
 | [P4](P4_reviews/README.md) | Review processing | Active: owner ABC v1 and local pipeline checks are implemented. Live ABC baseline and independent evaluation remain open. |
 | [P5](P5_visuals/README.md) | CLIP and attributes | Design documented; measured descriptor bank and frozen visual cache remain open. |
 | [P6](P6_dataset/README.md) | Matched pilot release | Not frozen; depends on P2–P5. |

@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "source_rows_reconciled": 1555561,
+  "train_evaluation_shared_endpoints": 0,
+  "coordinate_aliases_crossing_partitions": 0,
+  "image_dimension_rows": 726,
+  "location_dimension_rows": 90,
+  "anchor_comparisons_checked": 1160,
+  "checks": [
+    "partition-ledger row recount and hashes",
+    "no train/evaluation shared vote endpoints",
+    "coordinate aliases do not cross partitions",
+    "image targets missingness and finite uncertainty",
+    "no location target across disconnected rating scales",
+    "all provisional locations excluded from training",
+    "output hashes"
+  ],
+  "not_established": [
+    "setting correspondence",
+    "external source reuse rights",
+    "independent benchmark adequacy",
+    "perception model accuracy"
+  ]
+}
