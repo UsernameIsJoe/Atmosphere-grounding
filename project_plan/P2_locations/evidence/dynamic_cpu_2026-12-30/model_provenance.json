@@ -1,0 +1,21 @@
+{
+  "model_id": "Xenova/segformer-b0-finetuned-ade-512-512",
+  "revision": "d3e5499fa8701ff0453ca940a8dfeae39b2f1504",
+  "model_card": "https://huggingface.co/Xenova/segformer-b0-finetuned-ade-512-512",
+  "files": {
+    "README.md": "a746a8d3e8725d395217d4e93bc25d3890c4fefc13c1301d7983833a11fb703d",
+    "preprocessor_config.json": "dbabd93c735c8a5c39ef207c6c4459bf2d261a5dcc55e1ba1c1b982e5947f518",
+    "model.onnx": "3e5c18a4be395f16646438d54c42377ddc202edfa33d5eced0c9506de75c44c2",
+    "config.json": "435799652b2b64c3e422dea20fed4c59651dae9f0e291fd885e9e067fee0ce2a"
+  },
+  "provider": "CPUExecutionProvider",
+  "weights_committed": false,
+  "telemetry": {
+    "initial_attempt": "automatic review blocked a Microsoft telemetry request with unverified payload",
+    "safer_run": "ORT_DISABLE_TELEMETRY=1 before process/import, plus disable_telemetry_events() before session creation",
+    "API_reference": "https://onnxruntime.ai/docs/api/python/api_summary.html#telemetry-events",
+    "local_run_completed": true
+  },
+  "source_pixels_committed": false,
+  "semantic_accuracy_validated": false
+}

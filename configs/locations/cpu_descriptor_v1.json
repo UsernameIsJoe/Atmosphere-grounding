@@ -1,0 +1,22 @@
+{
+  "version": "ade-coverage-cpu-0.1",
+  "model_id": "Xenova/segformer-b0-finetuned-ade-512-512",
+  "model_revision": "d3e5499fa8701ff0453ca940a8dfeae39b2f1504",
+  "model_file_sha256": "3e5c18a4be395f16646438d54c42377ddc202edfa33d5eced0c9506de75c44c2",
+  "provider": "CPUExecutionProvider",
+  "categories": {
+    "vegetation": ["tree", "grass", "plant", "flower", "palm"],
+    "water": ["water", "sea", "river", "swimming pool", "waterfall", "lake"],
+    "buildings": ["wall", "building", "windowpane", "house", "skyscraper", "bridge", "tower", "hovel"],
+    "pedestrian_surface": ["sidewalk", "path", "stairs", "stairway", "step"],
+    "amenities": ["table", "chair", "armchair", "seat", "fence", "railing", "bench", "fountain", "plaything", "sculpture", "ashcan", "stool"],
+    "people": ["person"],
+    "vehicles": ["car", "boat", "bus", "truck", "airplane", "van", "ship", "minibike", "bicycle"],
+    "road": ["road", "runway"],
+    "sky": ["sky"],
+    "ground": ["earth", "field", "rock", "sand", "dirt track", "land"],
+    "other": []
+  },
+  "measurement": "fraction of 128x128 argmax semantic-output cells; exhaustive disjoint categories with residual other",
+  "limitations": "pretrained ADE model and coarse mapping are unvalidated descriptive proxies, not identity truth or full P5 attribute bank; no emotion categories or PP ratings"
+}

@@ -1,0 +1,19 @@
+{
+  "version": "dynamic-region-0.1",
+  "initial_radius_m": 250.0,
+  "maximum_radius_m": 500.0,
+  "adjacency_m": 250.0,
+  "maximum_diameter_m": 750.0,
+  "descriptor_distance_limit": 0.4,
+  "maximum_prototypes": 2,
+  "maximum_iterations": 12,
+  "maximum_coordinates": 128,
+  "review_association_gap_m": 250.0,
+  "metric_crs": "EPSG:26986",
+  "coordinate_alias_rounding_decimals": 7,
+  "descriptor_metric": "Hellinger distance on disjoint semantic-output coverage fractions",
+  "growth_rule": "fixed_initial_prototypes",
+  "text_policy": "raw review sentiment/ratings are not grouping features; validated text-descriptor adapter pending P4",
+  "barrier_policy": "optional supplied barrier geometry blocks graph edges; unavailable real barrier layer must be reported",
+  "admission": "prototype only; no training or independent benchmark admission"
+}

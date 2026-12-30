@@ -1,0 +1,1474 @@
+{
+  "method": "geometry_only",
+  "config": {
+    "version": "dynamic-region-0.1",
+    "initial_radius_m": 250.0,
+    "maximum_radius_m": 500.0,
+    "adjacency_m": 250.0,
+    "maximum_diameter_m": 750.0,
+    "descriptor_distance_limit": 0.4,
+    "maximum_prototypes": 2,
+    "maximum_iterations": 12,
+    "maximum_coordinates": 128,
+    "review_association_gap_m": 250.0,
+    "metric_crs": "EPSG:26986",
+    "coordinate_alias_rounding_decimals": 7,
+    "descriptor_metric": "Hellinger distance on disjoint semantic-output coverage fractions",
+    "growth_rule": "fixed_initial_prototypes",
+    "text_policy": "raw review sentiment/ratings are not grouping features; validated text-descriptor adapter pending P4",
+    "barrier_policy": "optional supplied barrier geometry blocks graph edges; unavailable real barrier layer must be reported",
+    "admission": "prototype only; no training or independent benchmark admission"
+  },
+  "regions": [
+    {
+      "member_ids": [
+        "42.3743780,-71.1197510"
+      ],
+      "initial_ids": [
+        "42.3743780,-71.1197510"
+      ],
+      "initial_geographic_ids": [
+        "42.3743780,-71.1197510"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3743780,-71.1197510"
+      ],
+      "iterations": 1,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJ0WEQ3kJ344kRgqD4jNgR18s",
+      "seed_ids": [
+        "ChIJ0WEQ3kJ344kRgqD4jNgR18s",
+        "ChIJ8_RCvWp344kRCTRS1Lks6KU",
+        "ChIJL9hFHWh344kR4u0Ypc7ug18",
+        "ChIJecplvEJ344kRdjumhjIYylk",
+        "ChIJgbyV0EJ344kRTzLd70y72lA",
+        "ChIJqbhAWkJ344kR8qCzVUUg3Z8"
+      ],
+      "review_anchor_ids": [
+        "ChIJ0WEQ3kJ344kRgqD4jNgR18s",
+        "ChIJ8_RCvWp344kRCTRS1Lks6KU",
+        "ChIJL9hFHWh344kR4u0Ypc7ug18",
+        "ChIJecplvEJ344kRdjumhjIYylk",
+        "ChIJgbyV0EJ344kRTzLd70y72lA",
+        "ChIJqbhAWkJ344kR8qCzVUUg3Z8"
+      ],
+      "raw_review_count": 30,
+      "image_ids": [
+        "513d6a2afdc9f0358700499f"
+      ],
+      "distinct_coordinates": 1,
+      "maximum_anchor_distance_m": 130.47371655611525,
+      "maximum_pair_distance_m": 0.0,
+      "engineering_coverage_screen": false,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3661120,-71.0983750",
+        "42.3667210,-71.0980110",
+        "42.3672710,-71.0953420",
+        "42.3677980,-71.0974050"
+      ],
+      "initial_ids": [
+        "42.3677980,-71.0974050"
+      ],
+      "initial_geographic_ids": [
+        "42.3677980,-71.0974050"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [
+        "42.3661120,-71.0983750",
+        "42.3667210,-71.0980110",
+        "42.3672710,-71.0953420"
+      ],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3677980,-71.0974050"
+      ],
+      "iterations": 2,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": [
+            "42.3661120,-71.0983750",
+            "42.3667210,-71.0980110",
+            "42.3672710,-71.0953420"
+          ]
+        },
+        {
+          "iteration": 2,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJ0zpihlJ344kRCAOlne5GEoc",
+      "seed_ids": [
+        "ChIJ0zpihlJ344kRCAOlne5GEoc",
+        "ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "ChIJM3icQVN344kRZsmgAwN0zc8",
+        "ChIJhaThd61w44kRKvSIN6DksY8"
+      ],
+      "review_anchor_ids": [
+        "ChIJ0zpihlJ344kRCAOlne5GEoc",
+        "ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "ChIJM3icQVN344kRZsmgAwN0zc8",
+        "ChIJhaThd61w44kRKvSIN6DksY8"
+      ],
+      "raw_review_count": 20,
+      "image_ids": [
+        "513d6929fdc9f03587004628",
+        "513d6acffdc9f03587004b74",
+        "513d6ad7fdc9f03587004b87",
+        "513d6cacfdc9f03587005019"
+      ],
+      "distinct_coordinates": 4,
+      "maximum_anchor_distance_m": 403.1756156309753,
+      "maximum_pair_distance_m": 281.0496324958494,
+      "engineering_coverage_screen": true,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3589250,-71.1089070",
+        "42.3598310,-71.1087030",
+        "42.3606860,-71.1087000",
+        "42.3611000,-71.1111960"
+      ],
+      "initial_ids": [
+        "42.3589250,-71.1089070",
+        "42.3598310,-71.1087030"
+      ],
+      "initial_geographic_ids": [
+        "42.3589250,-71.1089070",
+        "42.3598310,-71.1087030"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [
+        "42.3606860,-71.1087000",
+        "42.3611000,-71.1111960"
+      ],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3589250,-71.1089070",
+        "42.3598310,-71.1087030"
+      ],
+      "iterations": 2,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": [
+            "42.3606860,-71.1087000",
+            "42.3611000,-71.1111960"
+          ]
+        },
+        {
+          "iteration": 2,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJ25L83fx544kRiuWNvWYdSLA",
+      "seed_ids": [
+        "ChIJ25L83fx544kRiuWNvWYdSLA"
+      ],
+      "review_anchor_ids": [
+        "ChIJ25L83fx544kRiuWNvWYdSLA",
+        "ChIJ70NXYP1544kRXnfSiB1r4as"
+      ],
+      "raw_review_count": 10,
+      "image_ids": [
+        "513d6822fdc9f0358700427c",
+        "513d6998fdc9f035870047ac",
+        "513d6b31fdc9f03587004c71",
+        "513d6b7afdc9f03587004d1b"
+      ],
+      "distinct_coordinates": 4,
+      "maximum_anchor_distance_m": 440.39614345103183,
+      "maximum_pair_distance_m": 306.4703738094872,
+      "engineering_coverage_screen": true,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3565190,-71.0943120"
+      ],
+      "initial_ids": [
+        "42.3565190,-71.0943120"
+      ],
+      "initial_geographic_ids": [
+        "42.3565190,-71.0943120",
+        "42.3589460,-71.0973070",
+        "42.3589970,-71.0972060"
+      ],
+      "initial_pruned_ids": [
+        "42.3589460,-71.0973070",
+        "42.3589970,-71.0972060"
+      ],
+      "pruned_ids": [
+        "42.3589460,-71.0973070",
+        "42.3589970,-71.0972060"
+      ],
+      "added_ids": [],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3565190,-71.0943120"
+      ],
+      "iterations": 1,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJ5b-LegB644kRvUOaAysmcRU",
+      "seed_ids": [
+        "ChIJ5b-LegB644kRvUOaAysmcRU"
+      ],
+      "review_anchor_ids": [
+        "ChIJ5b-LegB644kRvUOaAysmcRU"
+      ],
+      "raw_review_count": 5,
+      "image_ids": [
+        "513d6c01fdc9f03587004e6b"
+      ],
+      "distinct_coordinates": 1,
+      "maximum_anchor_distance_m": 189.04773345034434,
+      "maximum_pair_distance_m": 0.0,
+      "engineering_coverage_screen": false,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3578770,-71.0903160",
+        "42.3585350,-71.0892730",
+        "42.3600040,-71.0876260"
+      ],
+      "initial_ids": [
+        "42.3578770,-71.0903160",
+        "42.3585350,-71.0892730"
+      ],
+      "initial_geographic_ids": [
+        "42.3578770,-71.0903160",
+        "42.3585350,-71.0892730"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [
+        "42.3600040,-71.0876260"
+      ],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3578770,-71.0903160",
+        "42.3585350,-71.0892730"
+      ],
+      "iterations": 2,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": [
+            "42.3600040,-71.0876260"
+          ]
+        },
+        {
+          "iteration": 2,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJ6ZPQHapw44kR0GWA414vJOI",
+      "seed_ids": [
+        "ChIJ6ZPQHapw44kR0GWA414vJOI"
+      ],
+      "review_anchor_ids": [
+        "ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "ChIJMzhNVv5544kRqKx1Mlb1iLA"
+      ],
+      "raw_review_count": 10,
+      "image_ids": [
+        "513d6aa9fdc9f03587004b0e",
+        "513d6bb8fdc9f03587004db3",
+        "513d6c87fdc9f03587004fb9"
+      ],
+      "distinct_coordinates": 3,
+      "maximum_anchor_distance_m": 347.6262145436582,
+      "maximum_pair_distance_m": 323.92518290598434,
+      "engineering_coverage_screen": true,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3589250,-71.1089070",
+        "42.3598310,-71.1087030",
+        "42.3606860,-71.1087000",
+        "42.3611000,-71.1111960"
+      ],
+      "initial_ids": [
+        "42.3598310,-71.1087030",
+        "42.3606860,-71.1087000"
+      ],
+      "initial_geographic_ids": [
+        "42.3598310,-71.1087030",
+        "42.3606860,-71.1087000"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [
+        "42.3589250,-71.1089070",
+        "42.3611000,-71.1111960"
+      ],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3598310,-71.1087030",
+        "42.3606860,-71.1087000"
+      ],
+      "iterations": 2,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": [
+            "42.3589250,-71.1089070",
+            "42.3611000,-71.1111960"
+          ]
+        },
+        {
+          "iteration": 2,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJ70NXYP1544kRXnfSiB1r4as",
+      "seed_ids": [
+        "ChIJ70NXYP1544kRXnfSiB1r4as"
+      ],
+      "review_anchor_ids": [
+        "ChIJ25L83fx544kRiuWNvWYdSLA",
+        "ChIJ70NXYP1544kRXnfSiB1r4as",
+        "ChIJZweWZOJ544kReZtPOq9YZGQ"
+      ],
+      "raw_review_count": 15,
+      "image_ids": [
+        "513d6822fdc9f0358700427c",
+        "513d6998fdc9f035870047ac",
+        "513d6b31fdc9f03587004c71",
+        "513d6b7afdc9f03587004d1b"
+      ],
+      "distinct_coordinates": 4,
+      "maximum_anchor_distance_m": 290.54571278635564,
+      "maximum_pair_distance_m": 306.4703738094872,
+      "engineering_coverage_screen": true,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3775230,-71.1220600",
+        "42.3777590,-71.1203110",
+        "42.3796420,-71.1223570",
+        "42.3798160,-71.1214210"
+      ],
+      "initial_ids": [
+        "42.3775230,-71.1220600",
+        "42.3777590,-71.1203110"
+      ],
+      "initial_geographic_ids": [
+        "42.3775230,-71.1220600",
+        "42.3777590,-71.1203110"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [
+        "42.3796420,-71.1223570",
+        "42.3798160,-71.1214210"
+      ],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3775230,-71.1220600",
+        "42.3777590,-71.1203110"
+      ],
+      "iterations": 2,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": [
+            "42.3796420,-71.1223570",
+            "42.3798160,-71.1214210"
+          ]
+        },
+        {
+          "iteration": 2,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJC5eyB0J344kRIgcXIHRzdK4",
+      "seed_ids": [
+        "ChIJC5eyB0J344kRIgcXIHRzdK4",
+        "ChIJdelVAGp344kRnbhJtYxqBuo"
+      ],
+      "review_anchor_ids": [
+        "ChIJC5eyB0J344kRIgcXIHRzdK4",
+        "ChIJdelVAGp344kRnbhJtYxqBuo"
+      ],
+      "raw_review_count": 10,
+      "image_ids": [
+        "513d67f9fdc9f035870041f1",
+        "513d6921fdc9f0358700460c",
+        "513d6959fdc9f035870046c7",
+        "513d6c16fdc9f03587004ea2"
+      ],
+      "distinct_coordinates": 4,
+      "maximum_anchor_distance_m": 347.66057562390233,
+      "maximum_pair_distance_m": 268.58716898823224,
+      "engineering_coverage_screen": true,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3683610,-71.1071880",
+        "42.3685580,-71.1048400"
+      ],
+      "initial_ids": [
+        "42.3683610,-71.1071880",
+        "42.3685580,-71.1048400"
+      ],
+      "initial_geographic_ids": [
+        "42.3683610,-71.1071880",
+        "42.3685580,-71.1048400"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3683610,-71.1071880",
+        "42.3685580,-71.1048400"
+      ],
+      "iterations": 1,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJCdxNHFF344kRZyXENOL_AzI",
+      "seed_ids": [
+        "ChIJCdxNHFF344kRZyXENOL_AzI",
+        "ChIJK-7ymsF344kRN70NFmyfvK8"
+      ],
+      "review_anchor_ids": [
+        "ChIJCdxNHFF344kRZyXENOL_AzI",
+        "ChIJK-7ymsF344kRN70NFmyfvK8"
+      ],
+      "raw_review_count": 10,
+      "image_ids": [
+        "513d679cfdc9f03587004105",
+        "513d698afdc9f03587004780"
+      ],
+      "distinct_coordinates": 2,
+      "maximum_anchor_distance_m": 183.75246774937824,
+      "maximum_pair_distance_m": 194.6352627435474,
+      "engineering_coverage_screen": false,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3634300,-71.1181620",
+        "42.3653390,-71.1181390",
+        "42.3664440,-71.1159530"
+      ],
+      "initial_ids": [
+        "42.3664440,-71.1159530"
+      ],
+      "initial_geographic_ids": [
+        "42.3664440,-71.1159530",
+        "42.3682620,-71.1135170"
+      ],
+      "initial_pruned_ids": [
+        "42.3682620,-71.1135170"
+      ],
+      "pruned_ids": [
+        "42.3682620,-71.1135170"
+      ],
+      "added_ids": [
+        "42.3634300,-71.1181620",
+        "42.3653390,-71.1181390"
+      ],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3664440,-71.1159530"
+      ],
+      "iterations": 3,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": [
+            "42.3653390,-71.1181390"
+          ]
+        },
+        {
+          "iteration": 2,
+          "added": [
+            "42.3634300,-71.1181620"
+          ]
+        },
+        {
+          "iteration": 3,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJFapjVFl344kRXcKedI8Cuc0",
+      "seed_ids": [
+        "ChIJFapjVFl344kRXcKedI8Cuc0"
+      ],
+      "review_anchor_ids": [
+        "ChIJFapjVFl344kRXcKedI8Cuc0",
+        "ChIJeR3K0F5344kRjtZYF7-MPlw"
+      ],
+      "raw_review_count": 10,
+      "image_ids": [
+        "513d6838fdc9f035870042c7",
+        "513d68fffdc9f03587004589",
+        "513d6958fdc9f035870046c4"
+      ],
+      "distinct_coordinates": 3,
+      "maximum_anchor_distance_m": 497.0282389117311,
+      "maximum_pair_distance_m": 381.04033988562776,
+      "engineering_coverage_screen": true,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3686640,-71.1105010"
+      ],
+      "initial_ids": [
+        "42.3686640,-71.1105010"
+      ],
+      "initial_geographic_ids": [
+        "42.3686640,-71.1105010"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3686640,-71.1105010"
+      ],
+      "iterations": 1,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJK89zW1R344kRz7jYZfKShKA",
+      "seed_ids": [
+        "ChIJK89zW1R344kRz7jYZfKShKA"
+      ],
+      "review_anchor_ids": [
+        "ChIJK-7ymsF344kRN70NFmyfvK8",
+        "ChIJK89zW1R344kRz7jYZfKShKA"
+      ],
+      "raw_review_count": 10,
+      "image_ids": [
+        "513d6953fdc9f035870046b4"
+      ],
+      "distinct_coordinates": 1,
+      "maximum_anchor_distance_m": 103.00036126247689,
+      "maximum_pair_distance_m": 0.0,
+      "engineering_coverage_screen": false,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3578770,-71.0903160",
+        "42.3585350,-71.0892730",
+        "42.3596930,-71.0848660",
+        "42.3600040,-71.0876260",
+        "42.3600190,-71.0838780"
+      ],
+      "initial_ids": [
+        "42.3600040,-71.0876260"
+      ],
+      "initial_geographic_ids": [
+        "42.3600040,-71.0876260"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [
+        "42.3578770,-71.0903160",
+        "42.3585350,-71.0892730",
+        "42.3596930,-71.0848660",
+        "42.3600190,-71.0838780"
+      ],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3600040,-71.0876260"
+      ],
+      "iterations": 3,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": [
+            "42.3585350,-71.0892730",
+            "42.3596930,-71.0848660"
+          ]
+        },
+        {
+          "iteration": 2,
+          "added": [
+            "42.3578770,-71.0903160",
+            "42.3600190,-71.0838780"
+          ]
+        },
+        {
+          "iteration": 3,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJMzhNVv5544kRqKx1Mlb1iLA",
+      "seed_ids": [
+        "ChIJMzhNVv5544kRqKx1Mlb1iLA"
+      ],
+      "review_anchor_ids": [
+        "ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "ChIJMzhNVv5544kRqKx1Mlb1iLA",
+        "ChIJrwIkbZ5x44kReubXVxjKNJo"
+      ],
+      "raw_review_count": 15,
+      "image_ids": [
+        "513d6801fdc9f03587004208",
+        "513d695cfdc9f035870046d6",
+        "513d6aa9fdc9f03587004b0e",
+        "513d6bb8fdc9f03587004db3",
+        "513d6c87fdc9f03587004fb9"
+      ],
+      "distinct_coordinates": 5,
+      "maximum_anchor_distance_m": 403.4921095617937,
+      "maximum_pair_distance_m": 581.2912063229151,
+      "engineering_coverage_screen": true,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3714390,-71.0995530",
+        "42.3716310,-71.0980290",
+        "42.3734760,-71.0988920",
+        "42.3748860,-71.1001510"
+      ],
+      "initial_ids": [
+        "42.3714390,-71.0995530"
+      ],
+      "initial_geographic_ids": [
+        "42.3714390,-71.0995530",
+        "42.3730840,-71.1027770"
+      ],
+      "initial_pruned_ids": [
+        "42.3730840,-71.1027770"
+      ],
+      "pruned_ids": [
+        "42.3730840,-71.1027770"
+      ],
+      "added_ids": [
+        "42.3716310,-71.0980290",
+        "42.3734760,-71.0988920",
+        "42.3748860,-71.1001510"
+      ],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3714390,-71.0995530"
+      ],
+      "iterations": 3,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": [
+            "42.3716310,-71.0980290",
+            "42.3734760,-71.0988920"
+          ]
+        },
+        {
+          "iteration": 2,
+          "added": [
+            "42.3748860,-71.1001510"
+          ]
+        },
+        {
+          "iteration": 3,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJOdNat01344kRr8NyNS4Is-8",
+      "seed_ids": [
+        "ChIJOdNat01344kRr8NyNS4Is-8"
+      ],
+      "review_anchor_ids": [
+        "ChIJOdNat01344kRr8NyNS4Is-8"
+      ],
+      "raw_review_count": 5,
+      "image_ids": [
+        "513d68effdc9f0358700454e",
+        "513d68f9fdc9f03587004573",
+        "513d69c1fdc9f0358700483c",
+        "513d6a4afdc9f03587004a0a"
+      ],
+      "distinct_coordinates": 4,
+      "maximum_anchor_distance_m": 438.9694883733518,
+      "maximum_pair_distance_m": 401.58215350307904,
+      "engineering_coverage_screen": false,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3589250,-71.1089070",
+        "42.3598310,-71.1087030",
+        "42.3606860,-71.1087000",
+        "42.3611000,-71.1111960"
+      ],
+      "initial_ids": [
+        "42.3611000,-71.1111960"
+      ],
+      "initial_geographic_ids": [
+        "42.3611000,-71.1111960"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [
+        "42.3589250,-71.1089070",
+        "42.3598310,-71.1087030",
+        "42.3606860,-71.1087000"
+      ],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3611000,-71.1111960"
+      ],
+      "iterations": 3,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": [
+            "42.3598310,-71.1087030",
+            "42.3606860,-71.1087000"
+          ]
+        },
+        {
+          "iteration": 2,
+          "added": [
+            "42.3589250,-71.1089070"
+          ]
+        },
+        {
+          "iteration": 3,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJZweWZOJ544kReZtPOq9YZGQ",
+      "seed_ids": [
+        "ChIJZweWZOJ544kReZtPOq9YZGQ"
+      ],
+      "review_anchor_ids": [
+        "ChIJ70NXYP1544kRXnfSiB1r4as",
+        "ChIJZweWZOJ544kReZtPOq9YZGQ"
+      ],
+      "raw_review_count": 10,
+      "image_ids": [
+        "513d6822fdc9f0358700427c",
+        "513d6998fdc9f035870047ac",
+        "513d6b31fdc9f03587004c71",
+        "513d6b7afdc9f03587004d1b"
+      ],
+      "distinct_coordinates": 4,
+      "maximum_anchor_distance_m": 377.8126402700893,
+      "maximum_pair_distance_m": 306.4703738094872,
+      "engineering_coverage_screen": true,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3571030,-71.1010530",
+        "42.3572630,-71.1041070",
+        "42.3583300,-71.1033770"
+      ],
+      "initial_ids": [
+        "42.3572630,-71.1041070"
+      ],
+      "initial_geographic_ids": [
+        "42.3572630,-71.1041070"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [
+        "42.3571030,-71.1010530",
+        "42.3583300,-71.1033770"
+      ],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3572630,-71.1041070"
+      ],
+      "iterations": 3,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": [
+            "42.3583300,-71.1033770"
+          ]
+        },
+        {
+          "iteration": 2,
+          "added": [
+            "42.3571030,-71.1010530"
+          ]
+        },
+        {
+          "iteration": 3,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJ_Qt69Px544kR9sYP5zl1kw4",
+      "seed_ids": [
+        "ChIJ_Qt69Px544kR9sYP5zl1kw4"
+      ],
+      "review_anchor_ids": [
+        "ChIJ_Qt69Px544kR9sYP5zl1kw4"
+      ],
+      "raw_review_count": 5,
+      "image_ids": [
+        "513d6a72fdc9f03587004a80",
+        "513d6c82fdc9f03587004fac",
+        "513d6ca1fdc9f03587004ffc"
+      ],
+      "distinct_coordinates": 3,
+      "maximum_anchor_distance_m": 449.6374891043564,
+      "maximum_pair_distance_m": 252.2252185581655,
+      "engineering_coverage_screen": false,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3584110,-71.0983930",
+        "42.3589460,-71.0973070",
+        "42.3589970,-71.0972060"
+      ],
+      "initial_ids": [
+        "42.3589970,-71.0972060"
+      ],
+      "initial_geographic_ids": [
+        "42.3589970,-71.0972060"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [
+        "42.3584110,-71.0983930",
+        "42.3589460,-71.0973070"
+      ],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3589970,-71.0972060"
+      ],
+      "iterations": 2,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": [
+            "42.3584110,-71.0983930",
+            "42.3589460,-71.0973070"
+          ]
+        },
+        {
+          "iteration": 2,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJ__94-qpw44kRBYtpW0T5yA4",
+      "seed_ids": [
+        "ChIJ__94-qpw44kRBYtpW0T5yA4"
+      ],
+      "review_anchor_ids": [
+        "ChIJ5b-LegB644kRvUOaAysmcRU",
+        "ChIJ__94-qpw44kRBYtpW0T5yA4"
+      ],
+      "raw_review_count": 10,
+      "image_ids": [
+        "513d68b6fdc9f03587004486",
+        "513d6960fdc9f035870046e3",
+        "513d6b3afdc9f03587004c86",
+        "513d6c3cfdc9f03587004f04"
+      ],
+      "distinct_coordinates": 3,
+      "maximum_anchor_distance_m": 362.53952342928244,
+      "maximum_pair_distance_m": 117.46929851140835,
+      "engineering_coverage_screen": true,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3646020,-71.1075140"
+      ],
+      "initial_ids": [
+        "42.3646020,-71.1075140"
+      ],
+      "initial_geographic_ids": [
+        "42.3646020,-71.1075140"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3646020,-71.1075140"
+      ],
+      "iterations": 1,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJaeBhK1d344kRma9tUbssEBo",
+      "seed_ids": [
+        "ChIJaeBhK1d344kRma9tUbssEBo"
+      ],
+      "review_anchor_ids": [
+        "ChIJaeBhK1d344kRma9tUbssEBo"
+      ],
+      "raw_review_count": 4,
+      "image_ids": [
+        "513d6a56fdc9f03587004a31"
+      ],
+      "distinct_coordinates": 1,
+      "maximum_anchor_distance_m": 137.80916764923978,
+      "maximum_pair_distance_m": 0.0,
+      "engineering_coverage_screen": false,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3631050,-71.1022170"
+      ],
+      "initial_ids": [
+        "42.3631050,-71.1022170"
+      ],
+      "initial_geographic_ids": [
+        "42.3631050,-71.1022170"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3631050,-71.1022170"
+      ],
+      "iterations": 1,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJb8XYuVV344kRcoLcVhEuE1A",
+      "seed_ids": [
+        "ChIJb8XYuVV344kRcoLcVhEuE1A",
+        "ChIJl4SpjlR344kR-a5J8f_YNvo",
+        "ChIJzyuk_lN344kRQcvilFvl7Bo"
+      ],
+      "review_anchor_ids": [
+        "ChIJb8XYuVV344kRcoLcVhEuE1A",
+        "ChIJl4SpjlR344kR-a5J8f_YNvo",
+        "ChIJzyuk_lN344kRQcvilFvl7Bo"
+      ],
+      "raw_review_count": 15,
+      "image_ids": [
+        "513d67ddfdc9f035870041a8"
+      ],
+      "distinct_coordinates": 1,
+      "maximum_anchor_distance_m": 197.2846930287892,
+      "maximum_pair_distance_m": 0.0,
+      "engineering_coverage_screen": false,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3723250,-71.1141600",
+        "42.3734800,-71.1148180",
+        "42.3756570,-71.1155100"
+      ],
+      "initial_ids": [
+        "42.3723250,-71.1141600",
+        "42.3734800,-71.1148180",
+        "42.3756570,-71.1155100"
+      ],
+      "initial_geographic_ids": [
+        "42.3723250,-71.1141600",
+        "42.3734800,-71.1148180",
+        "42.3756570,-71.1155100"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3723250,-71.1141600",
+        "42.3756570,-71.1155100"
+      ],
+      "iterations": 1,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJbaeXiER344kRR_f4e89EQuM",
+      "seed_ids": [
+        "ChIJbaeXiER344kRR_f4e89EQuM",
+        "ChIJfbjtxEN344kRXfCglgyQaOI",
+        "ChIJw9Pt_EN344kRkOjxvQDgKbo"
+      ],
+      "review_anchor_ids": [
+        "ChIJbaeXiER344kRR_f4e89EQuM",
+        "ChIJfbjtxEN344kRXfCglgyQaOI",
+        "ChIJw9Pt_EN344kRkOjxvQDgKbo"
+      ],
+      "raw_review_count": 15,
+      "image_ids": [
+        "513d6785fdc9f035870040cb",
+        "513d6797fdc9f035870040fb",
+        "513d67effdc9f035870041d4"
+      ],
+      "distinct_coordinates": 3,
+      "maximum_anchor_distance_m": 198.24924462604685,
+      "maximum_pair_distance_m": 386.44969575139004,
+      "engineering_coverage_screen": true,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3781460,-71.1163890",
+        "42.3783020,-71.1164470"
+      ],
+      "initial_ids": [
+        "42.3781460,-71.1163890",
+        "42.3783020,-71.1164470"
+      ],
+      "initial_geographic_ids": [
+        "42.3781460,-71.1163890",
+        "42.3783020,-71.1164470"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3781460,-71.1163890",
+        "42.3783020,-71.1164470"
+      ],
+      "iterations": 1,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJe9YuL0F344kRe7q8SEaMPWE",
+      "seed_ids": [
+        "ChIJe9YuL0F344kRe7q8SEaMPWE"
+      ],
+      "review_anchor_ids": [
+        "ChIJe9YuL0F344kRe7q8SEaMPWE"
+      ],
+      "raw_review_count": 5,
+      "image_ids": [
+        "513d68f9fdc9f03587004575",
+        "513d6c9afdc9f03587004fe9"
+      ],
+      "distinct_coordinates": 2,
+      "maximum_anchor_distance_m": 64.68196500126976,
+      "maximum_pair_distance_m": 17.974356390545736,
+      "engineering_coverage_screen": false,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3634300,-71.1181620",
+        "42.3639280,-71.1209010",
+        "42.3653390,-71.1181390",
+        "42.3664440,-71.1159530"
+      ],
+      "initial_ids": [
+        "42.3653390,-71.1181390",
+        "42.3664440,-71.1159530"
+      ],
+      "initial_geographic_ids": [
+        "42.3653390,-71.1181390",
+        "42.3664440,-71.1159530"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [
+        "42.3634300,-71.1181620",
+        "42.3639280,-71.1209010"
+      ],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3653390,-71.1181390",
+        "42.3664440,-71.1159530"
+      ],
+      "iterations": 3,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": [
+            "42.3634300,-71.1181620"
+          ]
+        },
+        {
+          "iteration": 2,
+          "added": [
+            "42.3639280,-71.1209010"
+          ]
+        },
+        {
+          "iteration": 3,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJeR3K0F5344kRjtZYF7-MPlw",
+      "seed_ids": [
+        "ChIJeR3K0F5344kRjtZYF7-MPlw"
+      ],
+      "review_anchor_ids": [
+        "ChIJFapjVFl344kRXcKedI8Cuc0",
+        "ChIJeR3K0F5344kRjtZYF7-MPlw"
+      ],
+      "raw_review_count": 10,
+      "image_ids": [
+        "513d6838fdc9f035870042c7",
+        "513d68fffdc9f03587004589",
+        "513d6958fdc9f035870046c4",
+        "513d69e6fdc9f035870048b8"
+      ],
+      "distinct_coordinates": 4,
+      "maximum_anchor_distance_m": 452.86276779680276,
+      "maximum_pair_distance_m": 494.19133345946034,
+      "engineering_coverage_screen": true,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3558940,-71.1138370",
+        "42.3563060,-71.1144410",
+        "42.3580540,-71.1128920"
+      ],
+      "initial_ids": [
+        "42.3558940,-71.1138370",
+        "42.3563060,-71.1144410"
+      ],
+      "initial_geographic_ids": [
+        "42.3558940,-71.1138370",
+        "42.3563060,-71.1144410"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [
+        "42.3580540,-71.1128920"
+      ],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3558940,-71.1138370",
+        "42.3563060,-71.1144410"
+      ],
+      "iterations": 2,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": [
+            "42.3580540,-71.1128920"
+          ]
+        },
+        {
+          "iteration": 2,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJgaT0OeR544kRDWVr7eYaS-g",
+      "seed_ids": [
+        "ChIJgaT0OeR544kRDWVr7eYaS-g"
+      ],
+      "review_anchor_ids": [
+        "ChIJgaT0OeR544kRDWVr7eYaS-g"
+      ],
+      "raw_review_count": 5,
+      "image_ids": [
+        "513d67f4fdc9f035870041e3",
+        "513d69aefdc9f035870047ff",
+        "513d6b47fdc9f03587004ca2"
+      ],
+      "distinct_coordinates": 3,
+      "maximum_anchor_distance_m": 318.88929449344926,
+      "maximum_pair_distance_m": 252.24059232363817,
+      "engineering_coverage_screen": false,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3613260,-71.1164360"
+      ],
+      "initial_ids": [
+        "42.3613260,-71.1164360"
+      ],
+      "initial_geographic_ids": [
+        "42.3613260,-71.1164360"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3613260,-71.1164360"
+      ],
+      "iterations": 1,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJibK7VF9344kRqxrHJkNsISk",
+      "seed_ids": [
+        "ChIJibK7VF9344kRqxrHJkNsISk"
+      ],
+      "review_anchor_ids": [
+        "ChIJibK7VF9344kRqxrHJkNsISk"
+      ],
+      "raw_review_count": 5,
+      "image_ids": [
+        "513d67abfdc9f0358700412c"
+      ],
+      "distinct_coordinates": 1,
+      "maximum_anchor_distance_m": 133.9682002599188,
+      "maximum_pair_distance_m": 0.0,
+      "engineering_coverage_screen": false,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3676020,-71.1193810",
+        "42.3677610,-71.1208990"
+      ],
+      "initial_ids": [
+        "42.3676020,-71.1193810"
+      ],
+      "initial_geographic_ids": [
+        "42.3676020,-71.1193810"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [
+        "42.3677610,-71.1208990"
+      ],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3676020,-71.1193810"
+      ],
+      "iterations": 2,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": [
+            "42.3677610,-71.1208990"
+          ]
+        },
+        {
+          "iteration": 2,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJqawa215344kROpcUJbbE0Vg",
+      "seed_ids": [
+        "ChIJqawa215344kROpcUJbbE0Vg"
+      ],
+      "review_anchor_ids": [
+        "ChIJqawa215344kROpcUJbbE0Vg"
+      ],
+      "raw_review_count": 5,
+      "image_ids": [
+        "513d6b0ffdc9f03587004c1d",
+        "513d6bbcfdc9f03587004dbc"
+      ],
+      "distinct_coordinates": 2,
+      "maximum_anchor_distance_m": 291.3633558155563,
+      "maximum_pair_distance_m": 126.27809866210073,
+      "engineering_coverage_screen": false,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3585350,-71.0892730",
+        "42.3596930,-71.0848660",
+        "42.3600040,-71.0876260",
+        "42.3600190,-71.0838780"
+      ],
+      "initial_ids": [
+        "42.3596930,-71.0848660",
+        "42.3600040,-71.0876260",
+        "42.3600190,-71.0838780"
+      ],
+      "initial_geographic_ids": [
+        "42.3596930,-71.0848660",
+        "42.3600040,-71.0876260",
+        "42.3600190,-71.0838780"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [
+        "42.3585350,-71.0892730"
+      ],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3596930,-71.0848660",
+        "42.3600040,-71.0876260"
+      ],
+      "iterations": 2,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": [
+            "42.3585350,-71.0892730"
+          ]
+        },
+        {
+          "iteration": 2,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJrwIkbZ5x44kReubXVxjKNJo",
+      "seed_ids": [
+        "ChIJrwIkbZ5x44kReubXVxjKNJo"
+      ],
+      "review_anchor_ids": [
+        "ChIJMzhNVv5544kRqKx1Mlb1iLA",
+        "ChIJrwIkbZ5x44kReubXVxjKNJo"
+      ],
+      "raw_review_count": 10,
+      "image_ids": [
+        "513d6801fdc9f03587004208",
+        "513d695cfdc9f035870046d6",
+        "513d6bb8fdc9f03587004db3",
+        "513d6c87fdc9f03587004fb9"
+      ],
+      "distinct_coordinates": 4,
+      "maximum_anchor_distance_m": 446.3832208198514,
+      "maximum_pair_distance_m": 474.02618477325376,
+      "engineering_coverage_screen": true,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    },
+    {
+      "member_ids": [
+        "42.3650120,-71.0929480",
+        "42.3657620,-71.0928760"
+      ],
+      "initial_ids": [
+        "42.3650120,-71.0929480",
+        "42.3657620,-71.0928760"
+      ],
+      "initial_geographic_ids": [
+        "42.3650120,-71.0929480",
+        "42.3657620,-71.0928760"
+      ],
+      "initial_pruned_ids": [],
+      "pruned_ids": [],
+      "added_ids": [],
+      "regrown_core_ids": [],
+      "prototype_ids": [
+        "42.3650120,-71.0929480",
+        "42.3657620,-71.0928760"
+      ],
+      "iterations": 1,
+      "stop": "converged",
+      "trace": [
+        {
+          "iteration": 1,
+          "added": []
+        }
+      ],
+      "seed_id": "ChIJsU8r3bFw44kRsWnYyHOKfkk",
+      "seed_ids": [
+        "ChIJsU8r3bFw44kRsWnYyHOKfkk"
+      ],
+      "review_anchor_ids": [
+        "ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "ChIJhaThd61w44kRKvSIN6DksY8",
+        "ChIJsU8r3bFw44kRsWnYyHOKfkk"
+      ],
+      "raw_review_count": 15,
+      "image_ids": [
+        "513d6bbafdc9f03587004db8",
+        "513d6c34fdc9f03587004ef2"
+      ],
+      "distinct_coordinates": 2,
+      "maximum_anchor_distance_m": 208.54809962821537,
+      "maximum_pair_distance_m": 83.51852391125327,
+      "engineering_coverage_screen": false,
+      "training_admitted": false,
+      "semantic_identity_verified": false
+    }
+  ],
+  "empty_seed_ids": [
+    "ChIJ38dFa69w44kRDZBuTuaYXkk",
+    "ChIJB6Xitahw44kR9i_MAEut2RE",
+    "ChIJQXMWnUV344kRzs9-HfLoekk",
+    "ChIJlegDpmd344kRZ8VMOsqJ5xM"
+  ],
+  "membership_geometry": "coordinate support; no authoritative boundary polygon or individual review-image pairs"
+}
