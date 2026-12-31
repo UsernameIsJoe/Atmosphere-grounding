@@ -1,0 +1,17 @@
+{
+  "source_sha256": {
+    "project_plan/P2_locations/evidence/joint_cpu_2026-12-31/nodes.json": "49c27d48a4038778f9535af22320123218cef1971bb3533ed25555b9ef5ef8bc",
+    "project_plan/P2_locations/evidence/joint_cpu_2026-12-31/memberships.json": "fe2747abbc0db043b3b238b721f30d20f0a6cbbae2afd771ae24c275b1c44047",
+    "project_plan/P2_locations/evidence/joint_cpu_2026-12-31/sensitivity.json": "e5ec1aadcaa45bfcc1a8c6fe3f0600f3d19cf9186a42e5fe6dcc493de8b77558",
+    "configs/locations/joint_development_v03.json": "443da0cdf1a1d9216729002ae0ff6e2a4658993e0a0118ff1270e11b5a7c011a",
+    "tools/locations/plot_joint_report.py": "53e624b45aee0568d12e4eed1871c2454974db9bf610fdd85768d8e756c35c62"
+  },
+  "figure_sha256": {
+    "joint_membership_cases.svg": "cc8894d59dad70e5031ab2535276e31ccbfbdd88f1aac3801a022c0f71986c59",
+    "joint_robustness.svg": "7a9c0db1e9d4f49c9080c896b103041597ca9e675478493028ac97cc782cd76d",
+    "joint_source_map.svg": "fef65d67d152493f04fc7bcbb636f4917e9281fc45e8dbdc74ffbe2309b8d47b"
+  },
+  "projection": "EPSG:26986, metres displayed as kilometres",
+  "basemap": null,
+  "boundary_polygons_inferred": false
+}

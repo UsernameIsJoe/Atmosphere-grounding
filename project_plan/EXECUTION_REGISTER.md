@@ -1,8 +1,8 @@
 # Current execution register
 
-[Main plan](README.md). Updated December 30, 2026. The previous dated register is preserved in the [snapshot](../archive/pre_phase_reorganization_2026-12-30/repo/12-19%20execution%20plan/EXECUTION_REGISTER.md).
+[Main plan](README.md). Updated December 31, 2026. The previous dated register is preserved in the [snapshot](../archive/pre_phase_reorganization_2026-12-30/repo/12-19%20execution%20plan/EXECUTION_REGISTER.md).
 
-**Current tasks: P2 dynamic validation and P4 review validation.** [P1–P3 pilot protocols are complete and frozen](PILOT_PROTOCOL_RELEASE_V1.md). [Dataset-release requirements](DATASET_RELEASE_BLOCKERS.md) remain tracked for expanded use and P6/P7.
+**Current tasks: [P2 dynamic validation — main method, flowchart, maps and results](P2_locations/README.md) and P4 review validation.** [P1–P3 pilot protocols are complete and frozen](PILOT_PROTOCOL_RELEASE_V1.md). [Dataset-release requirements](DATASET_RELEASE_BLOCKERS.md) remain tracked for expanded use and P6/P7.
 
 **Active: [P4 review processing](P4_reviews/README.md).** Owner audit: 32 reviews, 73 source units (47 A / 17 B / 9 C). Owner ABC v1 is implemented with 22 local checks and 32 label-free requests prepared. These are development-exposed labels, not independent test accuracy. No live ABC baseline has been recorded.
 
@@ -45,3 +45,7 @@ Next: integrate validated descriptive text and real setting/barrier cues, then e
 ## Joint P2 development test — December 31
 
 Executed [mixed image/review-node CPU test](P2_locations/evidence/joint_cpu_2026-12-31/README.md): eight establishments, 40 source reviews (35 represented; five temporary scope/language holds), 31 saved image views/30 coordinates. Real local MiniLM embeddings are complete contextual chunks, not validated P4 extraction; image coverage remains coarse proxies. Both node types join growth. Eight engineering checks pass. Mean/distribution variants have identical membership here; six of eight results differ from geography. Twenty-metre seed jitter has mean Jaccard 0.928, minimum 0.400; tighter thresholds change three seeds. This is no accuracy or overfitting verdict. HST exposes missing-initial-image/complementary-evidence limitations. Automatic complementary joining and real barrier/shrink tests remain pending. No Runpod, target/owner-label edits, frozen-release changes or training admission.
+
+## P2 reporting and navigation correction — December 31
+
+The P2 phase README now owns the current method, implemented-versus-proposed table, process flowchart, actual-coordinate source map, geography-versus-similarity case maps, per-seed stability figures, code links and bounded next actions. The root README, plan, technical topic and agent instructions point there first. Dated evidence remains unchanged for reproduction and historical comparisons. A new plotting script builds the figures from saved results without inference. This correction runs no grouping model, changes no memberships or targets and preserves frozen contracts.

@@ -1,5 +1,7 @@
 # Defining training locations: spatial grouping and descriptive similarity
 
+**Start with the [P2 method and results report](../../project_plan/P2_locations/README.md): current joint process, flowchart, maps, tests and next work.** This topic retains the original proposal and technical background; the dated notes below are historical context.
+
 Discussion date: November 30, 2026. [Milestone](../../references/design_history/2026-11-30.md) · [Method](METHOD.md) · [Checklist: L1](../../references/PROJECT_CHECKLIST_2026-12-29.md) · [Image spacing audit](../../project_plan/P2_locations/evidence/image_density/README.md).
 
 **Current pilot baseline:** [locations-square-1.0](../../project_plan/P2_locations/LOCATION_PROTOCOL_V1.md) freezes fixed-origin non-overlapping 500 m-wide squares. The adaptive methods in this note remain discussion/reference candidates; no adaptive algorithm or circle radius is adopted. This note preserves the researcher's adaptive-grouping proposal, its motivation, and relevant literature for later method development and paper writing. No grouping model has been implemented or validated by this note.

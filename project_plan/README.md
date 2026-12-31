@@ -1,13 +1,13 @@
 # Atmosphere grounding — primary project plan
 
-This P1–P12 structure is the main project guide. Updated December 30, 2026. **P1/P3 pilot contracts and the fixed P2 baseline are frozen; P2 dynamic validation and P4 are active.** P4 is not yet validated for a full batch. Current phase pages govern status. Dated experiment reports retain their original claims and do not override current decisions.
+This P1–P12 structure is the main project guide. Updated December 31, 2026. **P1/P3 pilot contracts and the fixed P2 baseline are frozen; P2 dynamic validation and P4 are active.** P4 is not yet validated for a full batch. Current phase pages govern status. Dated experiment reports retain their original claims and do not override current decisions.
 
 [P1–P3 pilot release 1.0](PILOT_PROTOCOL_RELEASE_V1.md) · [Remaining dataset-release requirements](DATASET_RELEASE_BLOCKERS.md). Original source/benchmark checks remain in force; local P4 work proceeds under existing approvals.
 
 | Phase | Work | Status |
 |---|---|---|
 | [P1](P1_sources/README.md) | Usable data sources | COMPLETE — source-pilot-1.0 frozen for the bounded pilot. Expanded-source release requirements tracked separately. |
-| [P2](P2_locations/README.md) | Location association and geographic split | Fixed baseline complete; dynamic 0.2 implemented and CPU-tested on 82 PP views. Text/barrier and semantic validation pending. |
+| [P2](P2_locations/README.md) | Location association and geographic split | [Current method, flowchart, maps and results](P2_locations/README.md): joint CPU prototype tested on 8 places / 40 reviews / 31 views. Boundary stability and complementary evidence remain open; fixed baseline preserved. |
 | [P3](P3_targets/README.md) | Place Pulse target preparation | COMPLETE — targets-anchor-1.0: frozen training references and masked targets. Final-cohort target execution remains a release task. |
 | [P4](P4_reviews/README.md) | Review processing | Active: owner ABC v1 and local pipeline checks are implemented. Live ABC baseline and independent evaluation remain open. |
 | [P5](P5_visuals/README.md) | CLIP and attributes | Design documented; measured descriptor bank and frozen visual cache remain open. |
