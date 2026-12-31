@@ -1,0 +1,9 @@
+{
+  "source_sha256": {
+    "project_plan/P3_targets/evidence/split_targets_2026-12-30/summary.json": "6ea291a3e507241a3c6fdc8993c1d6197cdb5527d2dfc2741df892e11f8ffb3e"
+  },
+  "renderer": "tools/reporting/plot_phase_reports.py",
+  "renderer_sha256": "932a60a4661113cb4c787691a2f4eb949a94e21d784c6f120d378b65cfeb70ea",
+  "figure_sha256": "097a040c5aa888b427c7380bfae1ef863e5645313303acfc4e2b4d0029d9f92b",
+  "scope": "Saved receipt visualization; no source acquisition, human relabeling or inference"
+}

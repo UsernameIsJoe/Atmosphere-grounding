@@ -1,0 +1,9 @@
+{
+  "source_sha256": {
+    "project_plan/P1_sources/evidence/bounded_source_inventory_2026-12-30/inventory.json": "38d4d9478f12f9e89e28cca95bd7c3c45579cd55f6be10a3ed317db2b33522ab"
+  },
+  "renderer": "tools/reporting/plot_phase_reports.py",
+  "renderer_sha256": "932a60a4661113cb4c787691a2f4eb949a94e21d784c6f120d378b65cfeb70ea",
+  "figure_sha256": "a1a163f25cd221a5dc028af304640ad301bc1c6b6bbd87e63d78bb5ba7491719",
+  "scope": "Saved receipt visualization; no source acquisition, human relabeling or inference"
+}

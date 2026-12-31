@@ -6,10 +6,10 @@ This P1–P12 structure is the main project guide. Updated December 31, 2026. **
 
 | Phase | Work | Status |
 |---|---|---|
-| [P1](P1_sources/README.md) | Usable data sources | COMPLETE — source-pilot-1.0 frozen for the bounded pilot. Expanded-source release requirements tracked separately. |
+| [P1](P1_sources/README.md) | Usable data sources | Protocol frozen; 60 Philadelphia diagnostic reviews at 2/15 sites, separate Cambridge engineering corpus. Expanded source delivery and matched-cohort release remain open. |
 | [P2](P2_locations/README.md) | Location association and geographic split | [Current method, flowchart, maps and results](P2_locations/README.md): joint CPU prototype tested on 8 places / 40 reviews / 31 views. Boundary stability and complementary evidence remain open; fixed baseline preserved. |
-| [P3](P3_targets/README.md) | Place Pulse target preparation | COMPLETE — targets-anchor-1.0: frozen training references and masked targets. Final-cohort target execution remains a release task. |
-| [P4](P4_reviews/README.md) | Review processing | Active: owner ABC v1 and local pipeline checks are implemented. Live ABC baseline and independent evaluation remain open. |
+| [P3](P3_targets/README.md) | Place Pulse target preparation | Protocol frozen; 25/30 supported evaluation entries in older Philadelphia diagnostic. Current-membership targets and final cohort not released. |
+| [P4](P4_reviews/README.md) | Review processing | ABC compiler/preparer/runner/evaluator implemented; 22 recorded mechanical checks, 32 prepared requests. Live baseline, confusion matrix and independent evaluation not run. |
 | [P5](P5_visuals/README.md) | CLIP and attributes | Design documented; measured descriptor bank and frozen visual cache remain open. |
 | [P6](P6_dataset/README.md) | Matched pilot release | Not frozen; depends on P2–P5. |
 | [P7](P7_model/README.md) | First model | No trained multimodal pilot model yet. |
@@ -67,11 +67,11 @@ The fixed baseline remains frozen. Continue dynamic P2 validation alongside P4 a
 
 ## P2 — location association and geographic split design
 
-**Current status: locations-square-1.0 baseline complete; dynamic-region-0.2 implemented/tested, with validation active.** The frozen [pilot release](PILOT_PROTOCOL_RELEASE_V1.md) governs the bounded scope; original dataset/source gate requirements below remain applicable before an expanded dataset release.
+**Current status: fixed-square baseline complete; joint dynamic prototype tested, with validation active.** Read the [P2 report with flowchart, maps and results](P2_locations/README.md). The frozen [pilot release](PILOT_PROTOCOL_RELEASE_V1.md) governs the bounded scope; original dataset/source gate requirements below remain applicable before an expanded dataset release.
 
 **Dependencies:** G1; lightweight descriptive features from P4/P5 may refine the pilot.
 
-**Tasks:** define candidate association distance separately from final location extent; produce a source-membership table using the frozen fixed-square baseline. Adaptive grouping is an optional later E12 comparison, not a pilot-closure prerequisite. Use descriptive features only, never emotion targets, to refine boundaries. Record barriers, interiors versus streets, distinct coordinates, review-bearing establishments, repeated observations and spatial extents.
+**Tasks:** define candidate association distance separately from final location extent; produce a source-membership table using the frozen fixed-square baseline. The owner-requested joint dynamic prototype is now active alongside the fixed comparator, not a condition for reopening the frozen pilot protocol. Use descriptive features only, never emotion targets, to refine boundaries. Record barriers, interiors versus streets, distinct coordinates, review-bearing establishments, repeated observations and spatial extents.
 
 The December 21 agreed [scope](P2_locations/PILOT_SCOPE_AND_CITY_SELECTION.md) starts with **20 candidate locations in one city across two separated districts**, with an initial 600-raw-review inspection cap. These are engineering cases, not a statistically adequate training set. Include sparse, heterogeneous and ambiguous cases rather than selecting only easy examples. A later attempt at city transfer needs independent cities, not merely two districts.
 
@@ -83,11 +83,11 @@ The December 21 agreed [scope](P2_locations/PILOT_SCOPE_AND_CITY_SELECTION.md) s
 
 ## P3 — split-aware Place Pulse target preparation
 
-**Current pilot status: COMPLETE — targets-anchor-1.0.** The frozen [pilot release](PILOT_PROTOCOL_RELEASE_V1.md) governs the bounded scope; original dataset/source gate requirements below remain applicable before an expanded dataset release.
+**Current pilot status: protocol COMPLETE — targets-anchor-1.0; final current-membership target tables not yet generated.** See the [P3 process and support-mask report](P3_targets/README.md). The frozen [pilot release](PILOT_PROTOCOL_RELEASE_V1.md) governs the bounded scope; original dataset/source gate requirements below remain applicable before an expanded dataset release.
 
 **Dependencies:** G2. Reuse the audited vote-processing implementation and T12 outputs as development evidence.
 
-**Tasks:** verify image/vote/study joins, ties and exclusions; define rating fitting using only permitted training judgments; retain per-dimension observations, missingness and rating uncertainty. Define location targets from selected rated views using a fixed review-independent rule. Start with per-dimension mean ratings as a transparent candidate only where scale comparability is justified.
+**Tasks:** verify image/vote/study joins, ties and exclusions; define rating fitting using only permitted training judgments; retain per-dimension observations, missingness and rating uncertainty. Define location targets from selected rated views using a fixed review-independent rule. Use the frozen training-anchor protocol and coordinate-balanced means with explicit missingness; retain the conservative partition-internal diagnostic separately.
 
 **Deliverables:** partitioned vote ledgers, image target table, location target table, scale/normalization specification and independent recount report. See [evaluation protocol](EXPERIMENT_PROTOCOL.md) for cross-boundary comparisons and separately fitted rating scales.
 
@@ -96,6 +96,8 @@ The December 21 agreed [scope](P2_locations/PILOT_SCOPE_AND_CITY_SELECTION.md) s
 **Milestone MS3:** a benchmark-ready target protocol. If rating scales cannot be compared across partitions, prioritize held-out pairwise ordering and within-partition rank metrics over cross-partition raw-score error.
 
 ## P4 — review codebook, extraction and encodings
+
+**Current status:** implementation and recorded local checks exist; live ABC baseline is not run. See the [P4 definitions, flowchart, reference chart and validation sequence](P4_reviews/README.md).
 
 **Dependencies:** source feasibility and provisional split envelopes. Adapt accepted components; do not restart model-capacity/probability studies.
 

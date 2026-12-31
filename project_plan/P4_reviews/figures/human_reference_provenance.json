@@ -1,0 +1,10 @@
+{
+  "source_sha256": {
+    "project_plan/P4_reviews/evidence/review_abc_refinement_2026-12-29/local_validation.json": "04417d5ce71f160d403a85bf711483e9af6ceea9be9c5fbb5b4963e5ee37e176",
+    "project_plan/P4_reviews/evidence/review_abc_refinement_2026-12-29/reference_manifest.json": "61e3d57a83d91bdc8787e4c1713d59e01bfb1b691a5173695e85a703e1df3d66"
+  },
+  "renderer": "tools/reporting/plot_phase_reports.py",
+  "renderer_sha256": "932a60a4661113cb4c787691a2f4eb949a94e21d784c6f120d378b65cfeb70ea",
+  "figure_sha256": "4ce7c9547f51d6f9856a4b7ac28c9ca8d6d3e80c7f151130f5fee0fa7617caa1",
+  "scope": "Saved receipt visualization; no source acquisition, human relabeling or inference"
+}

@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="543.889062pt" height="269.421844pt" viewBox="0 0 543.889062 269.421844" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 269.421844 
+L 543.889062 269.421844 
+L 543.889062 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 90.289062 164.590125 
+L 536.689062 164.590125 
+L 536.689062 22.318125 
+L 90.289062 22.318125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 90.289062 158.123216 
+L 149.809062 158.123216 
+L 149.809062 28.785034 
+L 90.289062 28.785034 
+z
+" clip-path="url(#pdd832402ef)" style="fill: #2477aa"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 149.809062 158.123216 
+L 536.689062 158.123216 
+L 536.689062 28.785034 
+L 149.809062 28.785034 
+z
+" clip-path="url(#pdd832402ef)" style="fill: #d0d5db"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m5f9450aa68" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m5f9450aa68" x="90.289062" y="164.590125" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="90.289062" y="179.188563" transform="rotate(-0 90.289062 179.188563)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m5f9450aa68" x="149.809062" y="164.590125" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="149.809062" y="179.188563" transform="rotate(-0 149.809062 179.188563)">2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m5f9450aa68" x="209.329062" y="164.590125" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="209.329062" y="179.188563" transform="rotate(-0 209.329062 179.188563)">4</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m5f9450aa68" x="268.849063" y="164.590125" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="268.849063" y="179.188563" transform="rotate(-0 268.849063 179.188563)">6</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m5f9450aa68" x="328.369062" y="164.590125" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="328.369062" y="179.188563" transform="rotate(-0 328.369062 179.188563)">8</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m5f9450aa68" x="387.889062" y="164.590125" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="387.889062" y="179.188563" transform="rotate(-0 387.889062 179.188563)">10</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m5f9450aa68" x="447.409063" y="164.590125" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="447.409063" y="179.188563" transform="rotate(-0 447.409063 179.188563)">12</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m5f9450aa68" x="506.929062" y="164.590125" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="506.929062" y="179.188563" transform="rotate(-0 506.929062 179.188563)">14</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="313.489062" y="192.866688" transform="rotate(-0 313.489062 192.866688)">Sites in the 15-site diagnostic frame</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9">
+      <defs>
+       <path id="m70692dd40c" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m70692dd40c" x="90.289062" y="93.454125" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(22.365625 92.414281)">Philadelphia</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(7.2 103.612094)">candidate sites</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_5">
+    <path d="M 90.289062 164.590125 
+L 90.289062 22.318125 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 90.289062 164.590125 
+L 536.689062 164.590125 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="120.049062" y="96.2135" transform="rotate(-0 120.049062 96.2135)">2</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="343.249062" y="96.2135" transform="rotate(-0 343.249062 96.2135)">13</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start" x="90.289062" y="16.318125" transform="rotate(-0 90.289062 16.318125)">P1: source inspection is not yet cohort coverage</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_7">
+     <path d="M 165.649297 241.909238 
+L 461.328828 241.909238 
+Q 463.128828 241.909238 463.128828 240.109238 
+L 463.128828 227.798925 
+Q 463.128828 225.998925 461.328828 225.998925 
+L 165.649297 225.998925 
+Q 163.849297 225.998925 163.849297 227.798925 
+L 163.849297 240.109238 
+Q 163.849297 241.909238 165.649297 241.909238 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_8">
+     <path d="M 167.449297 236.437519 
+L 185.449297 236.437519 
+L 185.449297 230.137519 
+L 167.449297 230.137519 
+z
+" style="fill: #2477aa"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="192.649297" y="236.437519" transform="rotate(-0 192.649297 236.437519)">With inspected reviews</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 315.119609 236.437519 
+L 333.119609 236.437519 
+L 333.119609 230.137519 
+L 315.119609 230.137519 
+z
+" style="fill: #d0d5db"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="340.319609" y="236.437519" transform="rotate(-0 340.319609 236.437519)">Without inspected reviews</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(29.809062 250.272094)">60 review records at 2 sites; 0 admitted to training.</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(29.809062 260.350125)">Cambridge is a separate 214-review engineering corpus.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdd832402ef">
+   <rect x="90.289062" y="22.318125" width="446.4" height="142.272"/>
+  </clipPath>
+ </defs>
+</svg>

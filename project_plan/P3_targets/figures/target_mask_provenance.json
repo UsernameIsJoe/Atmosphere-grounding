@@ -1,0 +1,9 @@
+{
+  "source_sha256": {
+    "project_plan/P3_targets/evidence/split_targets_2026-12-30/anchored_evaluation_location_targets.csv": "2bf8d6031ece106397da88b86932482044b9c3c498187f86e43d5e2340cafa82"
+  },
+  "renderer": "tools/reporting/plot_phase_reports.py",
+  "renderer_sha256": "932a60a4661113cb4c787691a2f4eb949a94e21d784c6f120d378b65cfeb70ea",
+  "figure_sha256": "a64ebf5195ecd58bf2bc6cedf31e82fe0e363af679df9ab81638a7650ae502b8",
+  "scope": "Saved receipt visualization; no source acquisition, human relabeling or inference"
+}
