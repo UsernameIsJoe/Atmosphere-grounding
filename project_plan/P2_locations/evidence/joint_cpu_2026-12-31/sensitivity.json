@@ -1,0 +1,258 @@
+[
+  {
+    "seed": "r:ChIJOdNat01344kRr8NyNS4Is-8",
+    "shift": [
+      20,
+      0
+    ],
+    "jaccard": 0.7142857142857143
+  },
+  {
+    "seed": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+    "shift": [
+      20,
+      0
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJhaThd61w44kRKvSIN6DksY8",
+    "shift": [
+      20,
+      0
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+    "shift": [
+      20,
+      0
+    ],
+    "jaccard": 0.8888888888888888
+  },
+  {
+    "seed": "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+    "shift": [
+      20,
+      0
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJMzhNVv5544kRqKx1Mlb1iLA",
+    "shift": [
+      20,
+      0
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJB6Xitahw44kR9i_MAEut2RE",
+    "shift": [
+      20,
+      0
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+    "shift": [
+      20,
+      0
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJOdNat01344kRr8NyNS4Is-8",
+    "shift": [
+      -20,
+      0
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+    "shift": [
+      -20,
+      0
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJhaThd61w44kRKvSIN6DksY8",
+    "shift": [
+      -20,
+      0
+    ],
+    "jaccard": 0.9
+  },
+  {
+    "seed": "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+    "shift": [
+      -20,
+      0
+    ],
+    "jaccard": 0.9
+  },
+  {
+    "seed": "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+    "shift": [
+      -20,
+      0
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJMzhNVv5544kRqKx1Mlb1iLA",
+    "shift": [
+      -20,
+      0
+    ],
+    "jaccard": 0.625
+  },
+  {
+    "seed": "r:ChIJB6Xitahw44kR9i_MAEut2RE",
+    "shift": [
+      -20,
+      0
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+    "shift": [
+      -20,
+      0
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJOdNat01344kRr8NyNS4Is-8",
+    "shift": [
+      0,
+      20
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+    "shift": [
+      0,
+      20
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJhaThd61w44kRKvSIN6DksY8",
+    "shift": [
+      0,
+      20
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+    "shift": [
+      0,
+      20
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+    "shift": [
+      0,
+      20
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJMzhNVv5544kRqKx1Mlb1iLA",
+    "shift": [
+      0,
+      20
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJB6Xitahw44kR9i_MAEut2RE",
+    "shift": [
+      0,
+      20
+    ],
+    "jaccard": 0.4
+  },
+  {
+    "seed": "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+    "shift": [
+      0,
+      20
+    ],
+    "jaccard": 0.6666666666666666
+  },
+  {
+    "seed": "r:ChIJOdNat01344kRr8NyNS4Is-8",
+    "shift": [
+      0,
+      -20
+    ],
+    "jaccard": 0.7142857142857143
+  },
+  {
+    "seed": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+    "shift": [
+      0,
+      -20
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJhaThd61w44kRKvSIN6DksY8",
+    "shift": [
+      0,
+      -20
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+    "shift": [
+      0,
+      -20
+    ],
+    "jaccard": 0.8888888888888888
+  },
+  {
+    "seed": "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+    "shift": [
+      0,
+      -20
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJMzhNVv5544kRqKx1Mlb1iLA",
+    "shift": [
+      0,
+      -20
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJB6Xitahw44kR9i_MAEut2RE",
+    "shift": [
+      0,
+      -20
+    ],
+    "jaccard": 1.0
+  },
+  {
+    "seed": "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+    "shift": [
+      0,
+      -20
+    ],
+    "jaccard": 1.0
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "version": "joint-development-0.3",
+  "initial_radius_m": 250,
+  "maximum_radius_m": 500,
+  "maximum_diameter_m": 750,
+  "edge_gap_m": 250,
+  "balance_bin_m": 100,
+  "maximum_iterations": 12,
+  "image_hellinger_max": 0.3,
+  "text_cosine_min": 0.45,
+  "status": "development engineering values, not calibrated",
+  "complementary_auto_join": false
+}

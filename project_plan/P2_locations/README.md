@@ -10,6 +10,8 @@ Original G2 dataset/source checks remain in [dataset-release requirements](../DA
 
 ## Current documents and evidence
 
+- [December 31 joint CPU test: review embeddings, mixed-node growth, stability and remaining gaps](evidence/joint_cpu_2026-12-31/README.md)
+
 - [CPU dynamic implementation, controls and v0.2 rule change](evidence/dynamic_cpu_2026-12-30/README.md)
 - [Dynamic algorithm specification](DYNAMIC_GROUPING_V0_2.md)
 

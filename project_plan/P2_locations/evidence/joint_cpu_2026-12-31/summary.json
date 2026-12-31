@@ -1,0 +1,91 @@
+{
+  "status": "bounded development engineering test; not semantic accuracy or training admission",
+  "review_places": 8,
+  "source_reviews": 40,
+  "used_reviews": 35,
+  "pending_reviews": 5,
+  "source_chunks": 37,
+  "image_coordinates": 30,
+  "image_views": 31,
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "checks": {
+    "all_source_hashes_match": true,
+    "no_emotion_target_fields": true,
+    "all_initial_observations_retained": true,
+    "modality_weight_sums": true,
+    "order_invariance": true,
+    "bounds": true,
+    "complete_fringe": true,
+    "duplicate_node_invariance": true
+  },
+  "methods": {
+    "geography": {
+      "unique_groups": 5,
+      "expanded_seeds": 8,
+      "added_nodes_by_kind": {
+        "image": 26,
+        "review_place": 13
+      },
+      "fringe_assignments": 30,
+      "changed_vs_geography": 0
+    },
+    "mean": {
+      "unique_groups": 6,
+      "expanded_seeds": 7,
+      "added_nodes_by_kind": {
+        "image": 15,
+        "review_place": 8
+      },
+      "fringe_assignments": 46,
+      "changed_vs_geography": 6
+    },
+    "distribution": {
+      "unique_groups": 6,
+      "expanded_seeds": 7,
+      "added_nodes_by_kind": {
+        "image": 15,
+        "review_place": 8
+      },
+      "fringe_assignments": 46,
+      "changed_vs_geography": 6
+    }
+  },
+  "jitter_mean_jaccard": 0.928062996031746,
+  "jitter_min_jaccard": 0.4,
+  "channel_permutations": [
+    {
+      "permuted_channel": "image",
+      "deterministic_permutation": "reverse channel vectors, fixed node geography",
+      "changed_seed_memberships": 4
+    },
+    {
+      "permuted_channel": "review_place",
+      "deterministic_permutation": "reverse channel vectors, fixed node geography",
+      "changed_seed_memberships": 5
+    }
+  ],
+  "threshold_sensitivity": [
+    {
+      "text_cosine_min": 0.4,
+      "image_hellinger_max": 0.35,
+      "changed_seed_memberships": 0
+    },
+    {
+      "text_cosine_min": 0.5,
+      "image_hellinger_max": 0.25,
+      "changed_seed_memberships": 3
+    }
+  ],
+  "missing_initial_image_seeds": [
+    "Harvard-MIT Health Sciences and Technology"
+  ],
+  "elapsed_seconds": 1.3239804669999558,
+  "semantic_accuracy": null,
+  "training_admissions": 0,
+  "complementary_auto_join_enabled": false,
+  "review_representation": "complete source context chunks; unvalidated assistant scope holds; not P4 extracted statement output",
+  "image_representation": "saved 11-category segmentation coverage proxies; not full attribute bank",
+  "threshold_selection": "predeclared engineering values; no optimization on this frame"
+}

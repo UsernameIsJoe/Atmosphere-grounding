@@ -1,0 +1,15 @@
+{
+  "sha256": {
+    "configs/locations/joint_development_v03.json": "443da0cdf1a1d9216729002ae0ff6e2a4658993e0a0118ff1270e11b5a7c011a",
+    "project_plan/P2_locations/evidence/joint_cpu_2026-12-31/README.md": "0c2997fb7a1dab270c43a8a36df798460a5c8dc933f481a1b065cf82e89386c5",
+    "project_plan/P2_locations/evidence/joint_cpu_2026-12-31/memberships.json": "fe2747abbc0db043b3b238b721f30d20f0a6cbbae2afd771ae24c275b1c44047",
+    "project_plan/P2_locations/evidence/joint_cpu_2026-12-31/nodes.json": "49c27d48a4038778f9535af22320123218cef1971bb3533ed25555b9ef5ef8bc",
+    "project_plan/P2_locations/evidence/joint_cpu_2026-12-31/review_scope_manifest.json": "9f4b17568714cdeca7cde07beb21dde26f13f13bccd76511dc882247aa332c66",
+    "project_plan/P2_locations/evidence/joint_cpu_2026-12-31/sensitivity.json": "e5ec1aadcaa45bfcc1a8c6fe3f0600f3d19cf9186a42e5fe6dcc493de8b77558",
+    "project_plan/P2_locations/evidence/joint_cpu_2026-12-31/source_provenance.json": "010bed9ea72ff90f30cdd4421f17cf9d4d68caca9b4859450dd9b62d516f2b03",
+    "project_plan/P2_locations/evidence/joint_cpu_2026-12-31/summary.json": "0a56065412f69c213bf47b9f8164f22f4cfd6a2849a3f972c136ec9c5f5831ea",
+    "project_plan/P2_locations/evidence/joint_cpu_2026-12-31/text_model_provenance.json": "26f9c52d28ae971041bf15d539815fd6cfbb059d39d93a16e67bb271f69177de",
+    "tools/locations/test_joint_pilot.py": "bbadc94e8c608fbfe6b7479f0ed2d6c3aa56f84b2c1ce4bbaa019bd59ec8ecf5"
+  },
+  "excluded": "self; locally cached model weights; no private human-label source read or modified"
+}

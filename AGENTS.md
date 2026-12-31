@@ -6,6 +6,10 @@ Start at `project_plan/README.md`, then the relevant P1–P12 phase page and `pr
 
 Generic review work is P4, not Place Pulse. Location definition remains active in `docs/topics/LOCATION_GROUPING.md`, linked from P2. Candidate boundary methods are not adopted defaults. Preserve reproducible paths and update the migration map when moving content. Original archive and promoted copies remain byte-identical.
 
+## Latest executed joint P2 development test — December 31
+
+Read `project_plan/P2_locations/evidence/joint_cpu_2026-12-31/README.md`. Eight establishments/40 source reviews, 35 represented with local contextual MiniLM embeddings and 31 saved image views/30 coordinates; not validated P4 linked statements or full P5 attributes. Both image and review-place nodes join growth; all initial observations contribute with spatial balancing. Eight engineering checks pass. Mean and retained-profile controls give identical membership, so no distribution benefit shown. Seed jitter mean/min Jaccard 0.928/0.400; tighter thresholds change 3/8 seeds. No semantic accuracy, independence or overfitting conclusion. This is separate same-modality similarity on a mixed spatial graph, not validated cross-modal fusion. Complementary/missing-modality cases remain fringe/unresolved; HST has no initial image support. No automatic complementary join or real barrier/shrink test. No Runpod, PP targets, owner labels or frozen-release files changed.
+
 ## Latest owner request — dynamic P2 CPU implementation
 
 The owner explicitly requested implementing/testing the intended dynamic location method and analyzing rule changes. **Do not use Runpod for this task.** `project_plan/P2_locations/DYNAMIC_GROUPING_V0_2.md` and its executed evidence are current. The dynamic prototype is implemented/tested with local CPU descriptors; P2 validation remains active alongside P4. The earlier COMPLETE release covers the fixed baseline, not the full dynamic method. Preserve its pinned files.

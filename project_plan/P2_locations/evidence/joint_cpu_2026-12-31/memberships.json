@@ -1,0 +1,1956 @@
+{
+  "geography": [
+    {
+      "seed": "r:ChIJOdNat01344kRr8NyNS4Is-8",
+      "initial": [
+        "i:42.3714390,-71.0995530",
+        "i:42.3730840,-71.1027770",
+        "r:ChIJOdNat01344kRr8NyNS4Is-8"
+      ],
+      "members": [
+        "i:42.3714390,-71.0995530",
+        "i:42.3716310,-71.0980290",
+        "i:42.3730840,-71.1027770",
+        "i:42.3734760,-71.0988920",
+        "i:42.3735150,-71.1042140",
+        "i:42.3748860,-71.1001510",
+        "r:ChIJOdNat01344kRr8NyNS4Is-8"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3716310,-71.0980290",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": 0.29682160259189283
+        },
+        {
+          "node": "i:42.3734760,-71.0988920",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": 0.24980409424247343
+        },
+        {
+          "node": "i:42.3735150,-71.1042140",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": 0.20486059512745206
+        },
+        {
+          "node": "i:42.3748860,-71.1001510",
+          "kind": "image",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.17613379316229003
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3677980,-71.0974050",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.18912615087602677
+        },
+        {
+          "node": "i:42.3685580,-71.1048400",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.17125368258325846
+        },
+        {
+          "node": "i:42.3710180,-71.1053170",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.2194516403414125
+        },
+        {
+          "node": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.8444078470428298
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3714390,-71.0995530": 0.5,
+          "i:42.3730840,-71.1027770": 0.5
+        },
+        "review_place": {
+          "r:ChIJOdNat01344kRr8NyNS4Is-8": 1.0
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+      "initial": [
+        "i:42.3677980,-71.0974050",
+        "r:ChIJ0zpihlJ344kRCAOlne5GEoc"
+      ],
+      "members": [
+        "i:42.3661120,-71.0983750",
+        "i:42.3667210,-71.0980110",
+        "i:42.3672710,-71.0953420",
+        "i:42.3677980,-71.0974050",
+        "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+        "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+        "r:ChIJhaThd61w44kRKvSIN6DksY8"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3661120,-71.0983750",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": 0.19350854850874127
+        },
+        {
+          "node": "i:42.3667210,-71.0980110",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": 0.07847012678409578
+        },
+        {
+          "node": "i:42.3672710,-71.0953420",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": 0.37502160823420194
+        },
+        {
+          "node": "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.840166121027161
+        },
+        {
+          "node": "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.8688412975752446
+        },
+        {
+          "node": "r:ChIJhaThd61w44kRKvSIN6DksY8",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.7947413872697506
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3685580,-71.1048400",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.21358098658135385
+        },
+        {
+          "node": "i:42.3714390,-71.0995530",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.3057785878660464
+        },
+        {
+          "node": "i:42.3716310,-71.0980290",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.3526667025012989
+        },
+        {
+          "node": "r:ChIJOdNat01344kRr8NyNS4Is-8",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.8444078470428298
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3677980,-71.0974050": 1.0
+        },
+        "review_place": {
+          "r:ChIJ0zpihlJ344kRCAOlne5GEoc": 1.0
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJhaThd61w44kRKvSIN6DksY8",
+      "initial": [
+        "i:42.3657620,-71.0928760",
+        "i:42.3672710,-71.0953420",
+        "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "r:ChIJhaThd61w44kRKvSIN6DksY8"
+      ],
+      "members": [
+        "i:42.3650120,-71.0929480",
+        "i:42.3657620,-71.0928760",
+        "i:42.3661120,-71.0983750",
+        "i:42.3667210,-71.0980110",
+        "i:42.3672710,-71.0953420",
+        "i:42.3677980,-71.0974050",
+        "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+        "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+        "r:ChIJhaThd61w44kRKvSIN6DksY8"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3650120,-71.0929480",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": 0.19329587469630152
+        },
+        {
+          "node": "i:42.3667210,-71.0980110",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": 0.24971173228109297
+        },
+        {
+          "node": "i:42.3677980,-71.0974050",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": 0.2758064504473457
+        },
+        {
+          "node": "i:42.3661120,-71.0983750",
+          "kind": "image",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.373078625967951
+        },
+        {
+          "node": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.863991190826979
+        },
+        {
+          "node": "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.8816335390673578
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3693080,-71.0900690",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.41269338005603035
+        },
+        {
+          "node": "i:42.3696910,-71.0923160",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.47067401288074373
+        },
+        {
+          "node": "i:42.3711670,-71.0926130",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.3625222363680092
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3657620,-71.0928760": 0.5,
+          "i:42.3672710,-71.0953420": 0.5
+        },
+        "review_place": {
+          "r:ChIJE12gBq1w44kR_N0FJNiKAcg": 0.5,
+          "r:ChIJhaThd61w44kRKvSIN6DksY8": 0.5
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+      "initial": [
+        "i:42.3650120,-71.0929480",
+        "i:42.3657620,-71.0928760",
+        "i:42.3672710,-71.0953420",
+        "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "r:ChIJhaThd61w44kRKvSIN6DksY8"
+      ],
+      "members": [
+        "i:42.3650120,-71.0929480",
+        "i:42.3657620,-71.0928760",
+        "i:42.3661120,-71.0983750",
+        "i:42.3667210,-71.0980110",
+        "i:42.3672710,-71.0953420",
+        "i:42.3677980,-71.0974050",
+        "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+        "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+        "r:ChIJhaThd61w44kRKvSIN6DksY8"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3667210,-71.0980110",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": 0.2092917563630871
+        },
+        {
+          "node": "i:42.3677980,-71.0974050",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": 0.2458259595967071
+        },
+        {
+          "node": "i:42.3661120,-71.0983750",
+          "kind": "image",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.35700093914571784
+        },
+        {
+          "node": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.863991190826979
+        },
+        {
+          "node": "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.8816335390673578
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3696910,-71.0923160",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.4486401918698323
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3650120,-71.0929480": 0.3333333333333333,
+          "i:42.3657620,-71.0928760": 0.3333333333333333,
+          "i:42.3672710,-71.0953420": 0.3333333333333333
+        },
+        "review_place": {
+          "r:ChIJE12gBq1w44kR_N0FJNiKAcg": 0.5,
+          "r:ChIJhaThd61w44kRKvSIN6DksY8": 0.5
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+      "initial": [
+        "i:42.3661120,-71.0983750",
+        "i:42.3667210,-71.0980110",
+        "r:ChIJM3icQVN344kRZsmgAwN0zc8"
+      ],
+      "members": [
+        "i:42.3650120,-71.0929480",
+        "i:42.3657620,-71.0928760",
+        "i:42.3661120,-71.0983750",
+        "i:42.3667210,-71.0980110",
+        "i:42.3672710,-71.0953420",
+        "i:42.3677980,-71.0974050",
+        "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+        "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+        "r:ChIJhaThd61w44kRKvSIN6DksY8"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3672710,-71.0953420",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": 0.36274538920655547
+        },
+        {
+          "node": "i:42.3677980,-71.0974050",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": 0.10918107773609467
+        },
+        {
+          "node": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.8688412975752446
+        },
+        {
+          "node": "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.8503952750230592
+        },
+        {
+          "node": "r:ChIJhaThd61w44kRKvSIN6DksY8",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.8178963787471139
+        },
+        {
+          "node": "i:42.3650120,-71.0929480",
+          "kind": "image",
+          "iteration": 3,
+          "reason": "geometry",
+          "score": 0.25914321258238276
+        },
+        {
+          "node": "i:42.3657620,-71.0928760",
+          "kind": "image",
+          "iteration": 3,
+          "reason": "geometry",
+          "score": 0.37611256493725226
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3631050,-71.1022170",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.23385392611694833
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3661120,-71.0983750": 0.5,
+          "i:42.3667210,-71.0980110": 0.5
+        },
+        "review_place": {
+          "r:ChIJM3icQVN344kRZsmgAwN0zc8": 1.0
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJMzhNVv5544kRqKx1Mlb1iLA",
+      "initial": [
+        "i:42.3600040,-71.0876260",
+        "r:ChIJMzhNVv5544kRqKx1Mlb1iLA"
+      ],
+      "members": [
+        "i:42.3578770,-71.0903160",
+        "i:42.3585350,-71.0892730",
+        "i:42.3596930,-71.0848660",
+        "i:42.3600040,-71.0876260",
+        "i:42.3600190,-71.0838780",
+        "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "r:ChIJMzhNVv5544kRqKx1Mlb1iLA"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3585350,-71.0892730",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": 0.21855478616054555
+        },
+        {
+          "node": "i:42.3596930,-71.0848660",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": 0.29495051756397334
+        },
+        {
+          "node": "i:42.3578770,-71.0903160",
+          "kind": "image",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.45346992283665444
+        },
+        {
+          "node": "i:42.3600190,-71.0838780",
+          "kind": "image",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.35056150937900343
+        },
+        {
+          "node": "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.7217003903946548
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3614830,-71.0921370",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.3112072892247075
+        },
+        {
+          "node": "i:42.3616010,-71.0918960",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.23468083975733345
+        },
+        {
+          "node": "i:42.3622990,-71.0905220",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.20241788119253917
+        },
+        {
+          "node": "r:ChIJB6Xitahw44kR9i_MAEut2RE",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.2001157650210652
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3600040,-71.0876260": 1.0
+        },
+        "review_place": {
+          "r:ChIJMzhNVv5544kRqKx1Mlb1iLA": 1.0
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJB6Xitahw44kR9i_MAEut2RE",
+      "initial": [
+        "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "r:ChIJB6Xitahw44kR9i_MAEut2RE"
+      ],
+      "members": [
+        "i:42.3578770,-71.0903160",
+        "i:42.3585350,-71.0892730",
+        "i:42.3600040,-71.0876260",
+        "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "r:ChIJB6Xitahw44kR9i_MAEut2RE",
+        "r:ChIJMzhNVv5544kRqKx1Mlb1iLA"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3578770,-71.0903160",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": null
+        },
+        {
+          "node": "i:42.3585350,-71.0892730",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": null
+        },
+        {
+          "node": "i:42.3600040,-71.0876260",
+          "kind": "image",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": null
+        },
+        {
+          "node": "r:ChIJMzhNVv5544kRqKx1Mlb1iLA",
+          "kind": "review_place",
+          "iteration": 3,
+          "reason": "geometry",
+          "score": 0.5939768376316994
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3565190,-71.0943120",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3584110,-71.0983930",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3589460,-71.0973070",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3589970,-71.0972060",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3614830,-71.0921370",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3616010,-71.0918960",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3622990,-71.0905220",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        }
+      ],
+      "initial_weights": {
+        "image": {},
+        "review_place": {
+          "r:ChIJ6ZPQHapw44kR0GWA414vJOI": 0.5,
+          "r:ChIJB6Xitahw44kR9i_MAEut2RE": 0.5
+        }
+      },
+      "initial_modality_missing": [
+        "image"
+      ]
+    },
+    {
+      "seed": "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+      "initial": [
+        "i:42.3578770,-71.0903160",
+        "i:42.3585350,-71.0892730",
+        "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "r:ChIJB6Xitahw44kR9i_MAEut2RE"
+      ],
+      "members": [
+        "i:42.3578770,-71.0903160",
+        "i:42.3585350,-71.0892730",
+        "i:42.3600040,-71.0876260",
+        "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "r:ChIJB6Xitahw44kR9i_MAEut2RE",
+        "r:ChIJMzhNVv5544kRqKx1Mlb1iLA"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3600040,-71.0876260",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "geometry",
+          "score": 0.297709777640729
+        },
+        {
+          "node": "r:ChIJMzhNVv5544kRqKx1Mlb1iLA",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "geometry",
+          "score": 0.5939768376316994
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3565190,-71.0943120",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.2902842858614853
+        },
+        {
+          "node": "i:42.3589460,-71.0973070",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.41468481459960865
+        },
+        {
+          "node": "i:42.3589970,-71.0972060",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.5360810034535712
+        },
+        {
+          "node": "i:42.3614830,-71.0921370",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.45374070301522307
+        },
+        {
+          "node": "i:42.3616010,-71.0918960",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.3878088711454383
+        },
+        {
+          "node": "i:42.3622990,-71.0905220",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.33342441351992186
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3578770,-71.0903160": 0.5,
+          "i:42.3585350,-71.0892730": 0.5
+        },
+        "review_place": {
+          "r:ChIJ6ZPQHapw44kR0GWA414vJOI": 0.5,
+          "r:ChIJB6Xitahw44kR9i_MAEut2RE": 0.5
+        }
+      },
+      "initial_modality_missing": []
+    }
+  ],
+  "mean": [
+    {
+      "seed": "r:ChIJOdNat01344kRr8NyNS4Is-8",
+      "initial": [
+        "i:42.3714390,-71.0995530",
+        "i:42.3730840,-71.1027770",
+        "r:ChIJOdNat01344kRr8NyNS4Is-8"
+      ],
+      "members": [
+        "i:42.3714390,-71.0995530",
+        "i:42.3716310,-71.0980290",
+        "i:42.3730840,-71.1027770",
+        "i:42.3734760,-71.0988920",
+        "i:42.3735150,-71.1042140",
+        "i:42.3748860,-71.1001510",
+        "r:ChIJOdNat01344kRr8NyNS4Is-8"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3716310,-71.0980290",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.29682160259189283
+        },
+        {
+          "node": "i:42.3734760,-71.0988920",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.24980409424247343
+        },
+        {
+          "node": "i:42.3735150,-71.1042140",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.20486059512745206
+        },
+        {
+          "node": "i:42.3748860,-71.1001510",
+          "kind": "image",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.17613379316229003
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3677980,-71.0974050",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.18912615087602677
+        },
+        {
+          "node": "i:42.3685580,-71.1048400",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.17125368258325846
+        },
+        {
+          "node": "i:42.3710180,-71.1053170",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.2194516403414125
+        },
+        {
+          "node": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.8444078470428298
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3714390,-71.0995530": 0.5,
+          "i:42.3730840,-71.1027770": 0.5
+        },
+        "review_place": {
+          "r:ChIJOdNat01344kRr8NyNS4Is-8": 1.0
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+      "initial": [
+        "i:42.3677980,-71.0974050",
+        "r:ChIJ0zpihlJ344kRCAOlne5GEoc"
+      ],
+      "members": [
+        "i:42.3661120,-71.0983750",
+        "i:42.3667210,-71.0980110",
+        "i:42.3677980,-71.0974050",
+        "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+        "r:ChIJM3icQVN344kRZsmgAwN0zc8"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3661120,-71.0983750",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.19350854850874127
+        },
+        {
+          "node": "i:42.3667210,-71.0980110",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.07847012678409578
+        },
+        {
+          "node": "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.8688412975752446
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3672710,-71.0953420",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.37502160823420194
+        },
+        {
+          "node": "i:42.3685580,-71.1048400",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.21358098658135385
+        },
+        {
+          "node": "i:42.3714390,-71.0995530",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.3057785878660464
+        },
+        {
+          "node": "i:42.3716310,-71.0980290",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.3526667025012989
+        },
+        {
+          "node": "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.840166121027161
+        },
+        {
+          "node": "r:ChIJOdNat01344kRr8NyNS4Is-8",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.8444078470428298
+        },
+        {
+          "node": "r:ChIJhaThd61w44kRKvSIN6DksY8",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.7947413872697506
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3677980,-71.0974050": 1.0
+        },
+        "review_place": {
+          "r:ChIJ0zpihlJ344kRCAOlne5GEoc": 1.0
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJhaThd61w44kRKvSIN6DksY8",
+      "initial": [
+        "i:42.3657620,-71.0928760",
+        "i:42.3672710,-71.0953420",
+        "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "r:ChIJhaThd61w44kRKvSIN6DksY8"
+      ],
+      "members": [
+        "i:42.3650120,-71.0929480",
+        "i:42.3657620,-71.0928760",
+        "i:42.3667210,-71.0980110",
+        "i:42.3672710,-71.0953420",
+        "i:42.3677980,-71.0974050",
+        "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+        "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+        "r:ChIJhaThd61w44kRKvSIN6DksY8"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3650120,-71.0929480",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.19329587469630152
+        },
+        {
+          "node": "i:42.3667210,-71.0980110",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.24971173228109297
+        },
+        {
+          "node": "i:42.3677980,-71.0974050",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.2758064504473457
+        },
+        {
+          "node": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.863991190826979
+        },
+        {
+          "node": "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.8816335390673578
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3661120,-71.0983750",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.373078625967951
+        },
+        {
+          "node": "i:42.3693080,-71.0900690",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.41269338005603035
+        },
+        {
+          "node": "i:42.3696910,-71.0923160",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.47067401288074373
+        },
+        {
+          "node": "i:42.3711670,-71.0926130",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.3625222363680092
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3657620,-71.0928760": 0.5,
+          "i:42.3672710,-71.0953420": 0.5
+        },
+        "review_place": {
+          "r:ChIJE12gBq1w44kR_N0FJNiKAcg": 0.5,
+          "r:ChIJhaThd61w44kRKvSIN6DksY8": 0.5
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+      "initial": [
+        "i:42.3650120,-71.0929480",
+        "i:42.3657620,-71.0928760",
+        "i:42.3672710,-71.0953420",
+        "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "r:ChIJhaThd61w44kRKvSIN6DksY8"
+      ],
+      "members": [
+        "i:42.3650120,-71.0929480",
+        "i:42.3657620,-71.0928760",
+        "i:42.3667210,-71.0980110",
+        "i:42.3672710,-71.0953420",
+        "i:42.3677980,-71.0974050",
+        "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+        "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+        "r:ChIJhaThd61w44kRKvSIN6DksY8"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3667210,-71.0980110",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.2092917563630871
+        },
+        {
+          "node": "i:42.3677980,-71.0974050",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.2458259595967071
+        },
+        {
+          "node": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.863991190826979
+        },
+        {
+          "node": "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.8816335390673578
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3661120,-71.0983750",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.35700093914571784
+        },
+        {
+          "node": "i:42.3696910,-71.0923160",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.4486401918698323
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3650120,-71.0929480": 0.3333333333333333,
+          "i:42.3657620,-71.0928760": 0.3333333333333333,
+          "i:42.3672710,-71.0953420": 0.3333333333333333
+        },
+        "review_place": {
+          "r:ChIJE12gBq1w44kR_N0FJNiKAcg": 0.5,
+          "r:ChIJhaThd61w44kRKvSIN6DksY8": 0.5
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+      "initial": [
+        "i:42.3661120,-71.0983750",
+        "i:42.3667210,-71.0980110",
+        "r:ChIJM3icQVN344kRZsmgAwN0zc8"
+      ],
+      "members": [
+        "i:42.3661120,-71.0983750",
+        "i:42.3667210,-71.0980110",
+        "i:42.3677980,-71.0974050",
+        "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+        "r:ChIJM3icQVN344kRZsmgAwN0zc8"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3677980,-71.0974050",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.10918107773609467
+        },
+        {
+          "node": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.8688412975752446
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3631050,-71.1022170",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.23385392611694833
+        },
+        {
+          "node": "i:42.3650120,-71.0929480",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.25914321258238276
+        },
+        {
+          "node": "i:42.3657620,-71.0928760",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.37611256493725226
+        },
+        {
+          "node": "i:42.3672710,-71.0953420",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.36274538920655547
+        },
+        {
+          "node": "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.8503952750230592
+        },
+        {
+          "node": "r:ChIJhaThd61w44kRKvSIN6DksY8",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.8178963787471139
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3661120,-71.0983750": 0.5,
+          "i:42.3667210,-71.0980110": 0.5
+        },
+        "review_place": {
+          "r:ChIJM3icQVN344kRZsmgAwN0zc8": 1.0
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJMzhNVv5544kRqKx1Mlb1iLA",
+      "initial": [
+        "i:42.3600040,-71.0876260",
+        "r:ChIJMzhNVv5544kRqKx1Mlb1iLA"
+      ],
+      "members": [
+        "i:42.3585350,-71.0892730",
+        "i:42.3596930,-71.0848660",
+        "i:42.3600040,-71.0876260",
+        "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "r:ChIJMzhNVv5544kRqKx1Mlb1iLA"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3585350,-71.0892730",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.21855478616054555
+        },
+        {
+          "node": "i:42.3596930,-71.0848660",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.29495051756397334
+        },
+        {
+          "node": "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.7217003903946548
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3578770,-71.0903160",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.45346992283665444
+        },
+        {
+          "node": "i:42.3600190,-71.0838780",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.35056150937900343
+        },
+        {
+          "node": "i:42.3614830,-71.0921370",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.3112072892247075
+        },
+        {
+          "node": "i:42.3616010,-71.0918960",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.23468083975733345
+        },
+        {
+          "node": "i:42.3622990,-71.0905220",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.20241788119253917
+        },
+        {
+          "node": "r:ChIJB6Xitahw44kR9i_MAEut2RE",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.2001157650210652
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3600040,-71.0876260": 1.0
+        },
+        "review_place": {
+          "r:ChIJMzhNVv5544kRqKx1Mlb1iLA": 1.0
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJB6Xitahw44kR9i_MAEut2RE",
+      "initial": [
+        "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "r:ChIJB6Xitahw44kR9i_MAEut2RE"
+      ],
+      "members": [
+        "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "r:ChIJB6Xitahw44kR9i_MAEut2RE"
+      ],
+      "additions": [],
+      "fringe": [
+        {
+          "node": "i:42.3565190,-71.0943120",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3578770,-71.0903160",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3584110,-71.0983930",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3585350,-71.0892730",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3589460,-71.0973070",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3589970,-71.0972060",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3600040,-71.0876260",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3614830,-71.0921370",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3616010,-71.0918960",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3622990,-71.0905220",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "r:ChIJMzhNVv5544kRqKx1Mlb1iLA",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.5939768376316994
+        }
+      ],
+      "initial_weights": {
+        "image": {},
+        "review_place": {
+          "r:ChIJ6ZPQHapw44kR0GWA414vJOI": 0.5,
+          "r:ChIJB6Xitahw44kR9i_MAEut2RE": 0.5
+        }
+      },
+      "initial_modality_missing": [
+        "image"
+      ]
+    },
+    {
+      "seed": "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+      "initial": [
+        "i:42.3578770,-71.0903160",
+        "i:42.3585350,-71.0892730",
+        "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "r:ChIJB6Xitahw44kR9i_MAEut2RE"
+      ],
+      "members": [
+        "i:42.3578770,-71.0903160",
+        "i:42.3585350,-71.0892730",
+        "i:42.3600040,-71.0876260",
+        "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "r:ChIJB6Xitahw44kR9i_MAEut2RE",
+        "r:ChIJMzhNVv5544kRqKx1Mlb1iLA"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3600040,-71.0876260",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.297709777640729
+        },
+        {
+          "node": "r:ChIJMzhNVv5544kRqKx1Mlb1iLA",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.5939768376316994
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3565190,-71.0943120",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.2902842858614853
+        },
+        {
+          "node": "i:42.3589460,-71.0973070",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.41468481459960865
+        },
+        {
+          "node": "i:42.3589970,-71.0972060",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.5360810034535712
+        },
+        {
+          "node": "i:42.3614830,-71.0921370",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.45374070301522307
+        },
+        {
+          "node": "i:42.3616010,-71.0918960",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.3878088711454383
+        },
+        {
+          "node": "i:42.3622990,-71.0905220",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.33342441351992186
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3578770,-71.0903160": 0.5,
+          "i:42.3585350,-71.0892730": 0.5
+        },
+        "review_place": {
+          "r:ChIJ6ZPQHapw44kR0GWA414vJOI": 0.5,
+          "r:ChIJB6Xitahw44kR9i_MAEut2RE": 0.5
+        }
+      },
+      "initial_modality_missing": []
+    }
+  ],
+  "distribution": [
+    {
+      "seed": "r:ChIJOdNat01344kRr8NyNS4Is-8",
+      "initial": [
+        "i:42.3714390,-71.0995530",
+        "i:42.3730840,-71.1027770",
+        "r:ChIJOdNat01344kRr8NyNS4Is-8"
+      ],
+      "members": [
+        "i:42.3714390,-71.0995530",
+        "i:42.3716310,-71.0980290",
+        "i:42.3730840,-71.1027770",
+        "i:42.3734760,-71.0988920",
+        "i:42.3735150,-71.1042140",
+        "i:42.3748860,-71.1001510",
+        "r:ChIJOdNat01344kRr8NyNS4Is-8"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3716310,-71.0980290",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.29682160259189283
+        },
+        {
+          "node": "i:42.3734760,-71.0988920",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.24980409424247343
+        },
+        {
+          "node": "i:42.3735150,-71.1042140",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.13210900415783888
+        },
+        {
+          "node": "i:42.3748860,-71.1001510",
+          "kind": "image",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.13089605494958043
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3677980,-71.0974050",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.13068004394728994
+        },
+        {
+          "node": "i:42.3685580,-71.1048400",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.1460202229450631
+        },
+        {
+          "node": "i:42.3710180,-71.1053170",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.1994588307769197
+        },
+        {
+          "node": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.8444078470428298
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3714390,-71.0995530": 0.5,
+          "i:42.3730840,-71.1027770": 0.5
+        },
+        "review_place": {
+          "r:ChIJOdNat01344kRr8NyNS4Is-8": 1.0
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+      "initial": [
+        "i:42.3677980,-71.0974050",
+        "r:ChIJ0zpihlJ344kRCAOlne5GEoc"
+      ],
+      "members": [
+        "i:42.3661120,-71.0983750",
+        "i:42.3667210,-71.0980110",
+        "i:42.3677980,-71.0974050",
+        "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+        "r:ChIJM3icQVN344kRZsmgAwN0zc8"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3661120,-71.0983750",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.19350854850874127
+        },
+        {
+          "node": "i:42.3667210,-71.0980110",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.07847012678409578
+        },
+        {
+          "node": "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.8688412975752446
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3672710,-71.0953420",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.37502160823420194
+        },
+        {
+          "node": "i:42.3685580,-71.1048400",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.21358098658135385
+        },
+        {
+          "node": "i:42.3714390,-71.0995530",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.3057785878660464
+        },
+        {
+          "node": "i:42.3716310,-71.0980290",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.3526667025012989
+        },
+        {
+          "node": "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.840166121027161
+        },
+        {
+          "node": "r:ChIJOdNat01344kRr8NyNS4Is-8",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.8444078470428298
+        },
+        {
+          "node": "r:ChIJhaThd61w44kRKvSIN6DksY8",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.7947413872697506
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3677980,-71.0974050": 1.0
+        },
+        "review_place": {
+          "r:ChIJ0zpihlJ344kRCAOlne5GEoc": 1.0
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJhaThd61w44kRKvSIN6DksY8",
+      "initial": [
+        "i:42.3657620,-71.0928760",
+        "i:42.3672710,-71.0953420",
+        "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "r:ChIJhaThd61w44kRKvSIN6DksY8"
+      ],
+      "members": [
+        "i:42.3650120,-71.0929480",
+        "i:42.3657620,-71.0928760",
+        "i:42.3667210,-71.0980110",
+        "i:42.3672710,-71.0953420",
+        "i:42.3677980,-71.0974050",
+        "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+        "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+        "r:ChIJhaThd61w44kRKvSIN6DksY8"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3650120,-71.0929480",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.19329587469630152
+        },
+        {
+          "node": "i:42.3667210,-71.0980110",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.24971173228109297
+        },
+        {
+          "node": "i:42.3677980,-71.0974050",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.2758064504473457
+        },
+        {
+          "node": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.863991190826979
+        },
+        {
+          "node": "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.8816335390673578
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3661120,-71.0983750",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.373078625967951
+        },
+        {
+          "node": "i:42.3693080,-71.0900690",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.41269338005603035
+        },
+        {
+          "node": "i:42.3696910,-71.0923160",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.4666621917584433
+        },
+        {
+          "node": "i:42.3711670,-71.0926130",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.3625222363680092
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3657620,-71.0928760": 0.5,
+          "i:42.3672710,-71.0953420": 0.5
+        },
+        "review_place": {
+          "r:ChIJE12gBq1w44kR_N0FJNiKAcg": 0.5,
+          "r:ChIJhaThd61w44kRKvSIN6DksY8": 0.5
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+      "initial": [
+        "i:42.3650120,-71.0929480",
+        "i:42.3657620,-71.0928760",
+        "i:42.3672710,-71.0953420",
+        "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "r:ChIJhaThd61w44kRKvSIN6DksY8"
+      ],
+      "members": [
+        "i:42.3650120,-71.0929480",
+        "i:42.3657620,-71.0928760",
+        "i:42.3667210,-71.0980110",
+        "i:42.3672710,-71.0953420",
+        "i:42.3677980,-71.0974050",
+        "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+        "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+        "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+        "r:ChIJhaThd61w44kRKvSIN6DksY8"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3667210,-71.0980110",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.16860367044023483
+        },
+        {
+          "node": "i:42.3677980,-71.0974050",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.22331684148159833
+        },
+        {
+          "node": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.863991190826979
+        },
+        {
+          "node": "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.8816335390673578
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3661120,-71.0983750",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.35623120939266123
+        },
+        {
+          "node": "i:42.3696910,-71.0923160",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.4297207016960676
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3650120,-71.0929480": 0.3333333333333333,
+          "i:42.3657620,-71.0928760": 0.3333333333333333,
+          "i:42.3672710,-71.0953420": 0.3333333333333333
+        },
+        "review_place": {
+          "r:ChIJE12gBq1w44kR_N0FJNiKAcg": 0.5,
+          "r:ChIJhaThd61w44kRKvSIN6DksY8": 0.5
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJM3icQVN344kRZsmgAwN0zc8",
+      "initial": [
+        "i:42.3661120,-71.0983750",
+        "i:42.3667210,-71.0980110",
+        "r:ChIJM3icQVN344kRZsmgAwN0zc8"
+      ],
+      "members": [
+        "i:42.3661120,-71.0983750",
+        "i:42.3667210,-71.0980110",
+        "i:42.3677980,-71.0974050",
+        "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+        "r:ChIJM3icQVN344kRZsmgAwN0zc8"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3677980,-71.0974050",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.07847012678409578
+        },
+        {
+          "node": "r:ChIJ0zpihlJ344kRCAOlne5GEoc",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.8688412975752446
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3631050,-71.1022170",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.17710301936950484
+        },
+        {
+          "node": "i:42.3650120,-71.0929480",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.16860367044023483
+        },
+        {
+          "node": "i:42.3657620,-71.0928760",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.3034276580163758
+        },
+        {
+          "node": "i:42.3672710,-71.0953420",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.35544726995058756
+        },
+        {
+          "node": "r:ChIJE12gBq1w44kR_N0FJNiKAcg",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.8503952750230592
+        },
+        {
+          "node": "r:ChIJhaThd61w44kRKvSIN6DksY8",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.8178963787471139
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3661120,-71.0983750": 0.5,
+          "i:42.3667210,-71.0980110": 0.5
+        },
+        "review_place": {
+          "r:ChIJM3icQVN344kRZsmgAwN0zc8": 1.0
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJMzhNVv5544kRqKx1Mlb1iLA",
+      "initial": [
+        "i:42.3600040,-71.0876260",
+        "r:ChIJMzhNVv5544kRqKx1Mlb1iLA"
+      ],
+      "members": [
+        "i:42.3585350,-71.0892730",
+        "i:42.3596930,-71.0848660",
+        "i:42.3600040,-71.0876260",
+        "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "r:ChIJMzhNVv5544kRqKx1Mlb1iLA"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3585350,-71.0892730",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.21855478616054555
+        },
+        {
+          "node": "i:42.3596930,-71.0848660",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.29495051756397334
+        },
+        {
+          "node": "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.7217003903946548
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3578770,-71.0903160",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.45346992283665444
+        },
+        {
+          "node": "i:42.3600190,-71.0838780",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.35056150937900343
+        },
+        {
+          "node": "i:42.3614830,-71.0921370",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.3112072892247075
+        },
+        {
+          "node": "i:42.3616010,-71.0918960",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.23468083975733345
+        },
+        {
+          "node": "i:42.3622990,-71.0905220",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.20241788119253917
+        },
+        {
+          "node": "r:ChIJB6Xitahw44kR9i_MAEut2RE",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.2001157650210652
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3600040,-71.0876260": 1.0
+        },
+        "review_place": {
+          "r:ChIJMzhNVv5544kRqKx1Mlb1iLA": 1.0
+        }
+      },
+      "initial_modality_missing": []
+    },
+    {
+      "seed": "r:ChIJB6Xitahw44kR9i_MAEut2RE",
+      "initial": [
+        "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "r:ChIJB6Xitahw44kR9i_MAEut2RE"
+      ],
+      "members": [
+        "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "r:ChIJB6Xitahw44kR9i_MAEut2RE"
+      ],
+      "additions": [],
+      "fringe": [
+        {
+          "node": "i:42.3565190,-71.0943120",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3578770,-71.0903160",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3584110,-71.0983930",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3585350,-71.0892730",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3589460,-71.0973070",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3589970,-71.0972060",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3600040,-71.0876260",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3614830,-71.0921370",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3616010,-71.0918960",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "i:42.3622990,-71.0905220",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": null
+        },
+        {
+          "node": "r:ChIJMzhNVv5544kRqKx1Mlb1iLA",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.7217003903946548
+        }
+      ],
+      "initial_weights": {
+        "image": {},
+        "review_place": {
+          "r:ChIJ6ZPQHapw44kR0GWA414vJOI": 0.5,
+          "r:ChIJB6Xitahw44kR9i_MAEut2RE": 0.5
+        }
+      },
+      "initial_modality_missing": [
+        "image"
+      ]
+    },
+    {
+      "seed": "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+      "initial": [
+        "i:42.3578770,-71.0903160",
+        "i:42.3585350,-71.0892730",
+        "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "r:ChIJB6Xitahw44kR9i_MAEut2RE"
+      ],
+      "members": [
+        "i:42.3578770,-71.0903160",
+        "i:42.3585350,-71.0892730",
+        "i:42.3600040,-71.0876260",
+        "r:ChIJ6ZPQHapw44kR0GWA414vJOI",
+        "r:ChIJB6Xitahw44kR9i_MAEut2RE",
+        "r:ChIJMzhNVv5544kRqKx1Mlb1iLA"
+      ],
+      "additions": [
+        {
+          "node": "i:42.3600040,-71.0876260",
+          "kind": "image",
+          "iteration": 1,
+          "reason": "within_modality_similarity",
+          "score": 0.21855478616054555
+        },
+        {
+          "node": "r:ChIJMzhNVv5544kRqKx1Mlb1iLA",
+          "kind": "review_place",
+          "iteration": 2,
+          "reason": "within_modality_similarity",
+          "score": 0.7217003903946548
+        }
+      ],
+      "fringe": [
+        {
+          "node": "i:42.3565190,-71.0943120",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.2902842858614853
+        },
+        {
+          "node": "i:42.3589460,-71.0973070",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.3216260499891239
+        },
+        {
+          "node": "i:42.3589970,-71.0972060",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.43279187392613205
+        },
+        {
+          "node": "i:42.3614830,-71.0921370",
+          "reason": "dissimilar_or_complementary_unresolved",
+          "initial_similarity": 0.37545931856426107
+        },
+        {
+          "node": "i:42.3616010,-71.0918960",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.2987547286414765
+        },
+        {
+          "node": "i:42.3622990,-71.0905220",
+          "reason": "unconnected_or_diameter_bound",
+          "initial_similarity": 0.2321902716590783
+        }
+      ],
+      "initial_weights": {
+        "image": {
+          "i:42.3578770,-71.0903160": 0.5,
+          "i:42.3585350,-71.0892730": 0.5
+        },
+        "review_place": {
+          "r:ChIJ6ZPQHapw44kR0GWA414vJOI": 0.5,
+          "r:ChIJB6Xitahw44kR9i_MAEut2RE": 0.5
+        }
+      },
+      "initial_modality_missing": []
+    }
+  ]
+}
